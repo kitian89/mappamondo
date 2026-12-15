@@ -30,6 +30,7 @@
     var n = (p && p.username) || '?', st = ' style="width:' + sz + 'px;height:' + sz + 'px;font-size:' + Math.round(sz * .45) + 'px"';
     return p && p.photo_url ? '<img class="avs" alt="" src="' + esc(p.photo_url) + '"' + st + '>' : '<span class="avs"' + st + '>' + esc(n.charAt(0).toUpperCase()) + '</span>';
   }
+  function rb(p) { var r = p && p.role; return r === 'admin' ? '<span class="rbg adm">Admin</span>' : r === 'moderator' ? '<span class="rbg mod">Mod</span>' : ''; }
   function errMsg(e) {
     var m = (e && e.message) || '';
     if (/RATE_EXPERIENCES/.test(m)) return t('errRate');
@@ -181,14 +182,14 @@
     if (x.budget_amount != null) chips.push('💶 ' + esc(x.budget_amount) + ' ' + esc(x.budget_currency || ''));
     [['📍', (x.places || []).length], ['🍽️', (x.eat || []).length], ['🛏️', (x.stay || []).length], ['📷', (x.photos || []).length], ['♥', st && st.likes], ['💬', st && st.comments]]
       .forEach(function (a) { if (a[1]) chips.push(a[0] + ' ' + a[1]); });
-    return '<a class="post pc" href="' + expUrl(x.id) + '"><div class="pm"><div class="meta">' + avatar(p, 22) + '<b>' + esc(p.username || '?') + '</b> · ' + stars(x.rating) +
+    return '<a class="post pc" href="' + expUrl(x.id) + '"><div class="pm"><div class="meta">' + avatar(p, 22) + '<b>' + esc(p.username || '?') + '</b>' + rb(p) + ' · ' + stars(x.rating) +
       (range(x) ? ' · ' + esc(range(x)) : '') + (x.hidden ? ' <span class="lbl">' + E('hiddenL') + '</span>' : '') + '</div>' +
       (showCity && c ? '<div class="meta">📍 ' + esc(c.n) + ', ' + esc(c.c) + '</div>' : '') +
       '<div class="cut">' + esc(x.story) + '</div>' + (chips.length ? '<div class="chips">' + chips.join(' · ') + '</div>' : '') + '</div>' +
       (th ? '<img class="th" alt="" src="' + esc(th) + '">' : '') + '</a>';
   }
   async function feed(el, o) {
-    var q = sb.from('experiences').select('*, profiles!user_id(username,photo_url)').order('created_at', { ascending: false }).limit(o.limit || 50);
+    var q = sb.from('experiences').select('*, profiles!user_id(username,photo_url,role)').order('created_at', { ascending: false }).limit(o.limit || 50);
     if (o.city) q = q.eq('city_id', o.city);
     if (o.user) q = q.eq('user_id', o.user);
     if (o.users) q = q.in('user_id', o.users);
@@ -289,10 +290,10 @@
   }
   async function expPage(el) {
     var id = new URLSearchParams(location.search).get('id'), x = null;
-    if (id) { var r = await sb.from('experiences').select('*, profiles!user_id(username,photo_url,country)').eq('id', id).maybeSingle(); x = r.data; }
+    if (id) { var r = await sb.from('experiences').select('*, profiles!user_id(username,photo_url,role,country)').eq('id', id).maybeSingle(); x = r.data; }
     if (!x) { el.innerHTML = backLink(url('community')) + '<p class="note">' + E('nf') + '</p>'; return; }
     var p = x.profiles || {}, c = city(x.city_id), mine = !!(ME && x.user_id === ME.id);
-    var h = backLink(c ? c.u : url('community'), c ? c.n : '') + '<h1 class="ah">' + avatar(p, 44) + '<a href="' + userUrl(p.username) + '" style="color:inherit">' + esc(p.username) + '</a></h1>' +
+    var h = backLink(c ? c.u : url('community'), c ? c.n : '') + '<h1 class="ah">' + avatar(p, 44) + '<a href="' + userUrl(p.username) + '" style="color:inherit">' + esc(p.username) + '</a>' + rb(p) + '</h1>' +
       '<div class="meta">' + stars(x.rating) + (c ? ' · ' + esc(c.n) + ', ' + esc(c.c) : '') + (range(x) ? ' · ' + esc(range(x)) : '') + (x.hidden ? ' <span class="lbl">' + E('hiddenL') + '</span>' : '') + '</div>' +
       '<div class="box"><b>' + E('lTrip') + '</b><div style="white-space:pre-wrap;margin-top:6px">' + esc(x.story) + '</div>' + trb() + '</div>';
     if (x.budget_amount != null) h += '<p class="meta">' + E('lBud') + ': <b>' + esc(x.budget_amount) + ' ' + esc(x.budget_currency || '') + '</b></p>';
@@ -323,11 +324,11 @@
   }
   var replyTo = null;
   async function loadComments(x) {
-    var box = $('#cm'), r = await sb.from('comments').select('*, profiles!user_id(username,photo_url)').eq('experience_id', x.id).order('created_at', { ascending: true });
+    var box = $('#cm'), r = await sb.from('comments').select('*, profiles!user_id(username,photo_url,role)').eq('experience_id', x.id).order('created_at', { ascending: true });
     var cm = r.data || [], top = cm.filter(function (c) { return !c.parent_id; });
     function one(c, sub) {
       var p = c.profiles || {}, d = c.created_at ? new Date(c.created_at).toLocaleDateString(L) : '';
-      return '<div class="cm' + (sub ? ' rp' : '') + '"><div class="meta">' + avatar(p, 22) + '<b>' + esc(p.username || '?') + '</b>' + (d ? ' · ' + esc(d) : '') + (c.hidden ? ' <span class="lbl">' + E('hiddenL') + '</span>' : '') + '</div>' +
+      return '<div class="cm' + (sub ? ' rp' : '') + '"><div class="meta">' + avatar(p, 22) + '<b>' + esc(p.username || '?') + '</b>' + rb(p) + (d ? ' · ' + esc(d) : '') + (c.hidden ? ' <span class="lbl">' + E('hiddenL') + '</span>' : '') + '</div>' +
         '<div style="white-space:pre-wrap">' + esc(c.body) + '</div>' + trb() +
         (sub || !ME || !PROFILE ? '' : '<button type="button" class="ic" data-r="' + esc(c.id) + '" data-n="' + esc(p.username || '') + '">' + E('reply') + '</button>') +
         (ME && PROFILE && c.user_id !== ME.id ? ' <button type="button" class="ic" data-rp="' + esc(c.id) + '" aria-label="' + E('rpBtn') + '">🚩</button>' : '') +
@@ -445,6 +446,21 @@
     window.open('https://translate.google.com/?sl=auto&tl=' + encodeURIComponent(L) + '&op=translate&text=' + encodeURIComponent(txt.slice(0, 4500)), '_blank', 'noopener');
   });
 
+  /* paese suggerito in base al dispositivo (fuso orario, poi lingua del browser): nessuna chiamata a servizi esterni */
+  var TZC = { 'Europe/Rome': 'IT', 'Europe/Madrid': 'ES', 'Atlantic/Canary': 'ES', 'Europe/Paris': 'FR', 'Europe/Berlin': 'DE', 'Europe/London': 'GB', 'Europe/Lisbon': 'PT', 'Europe/Vienna': 'AT',
+    'Europe/Zurich': 'CH', 'Europe/Brussels': 'BE', 'Europe/Amsterdam': 'NL', 'Europe/Athens': 'GR', 'Europe/Dublin': 'IE', 'Europe/Warsaw': 'PL', 'Europe/Prague': 'CZ', 'Europe/Stockholm': 'SE',
+    'Europe/Oslo': 'NO', 'Europe/Copenhagen': 'DK', 'Europe/Helsinki': 'FI', 'Europe/Budapest': 'HU', 'Europe/Bucharest': 'RO', 'Europe/Istanbul': 'TR', 'Europe/Zagreb': 'HR', 'Europe/Malta': 'MT',
+    'America/New_York': 'US', 'America/Chicago': 'US', 'America/Denver': 'US', 'America/Los_Angeles': 'US', 'America/Toronto': 'CA', 'America/Vancouver': 'CA', 'America/Mexico_City': 'MX',
+    'America/Sao_Paulo': 'BR', 'America/Argentina/Buenos_Aires': 'AR', 'Asia/Tokyo': 'JP', 'Asia/Seoul': 'KR', 'Asia/Shanghai': 'CN', 'Asia/Kolkata': 'IN', 'Asia/Bangkok': 'TH', 'Asia/Dubai': 'AE',
+    'Australia/Sydney': 'AU', 'Australia/Melbourne': 'AU', 'Pacific/Auckland': 'NZ', 'Africa/Cairo': 'EG', 'Africa/Casablanca': 'MA', 'Africa/Johannesburg': 'ZA' };
+  function guessCountry(valid) {
+    var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { }
+    var c = TZC[tz]; if (c && valid.indexOf(c) > -1) return c;
+    var ls = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+    for (var i = 0; i < ls.length; i++) { var m = /[-_]([A-Za-z]{2})\b/.exec(ls[i] || ''); if (m && valid.indexOf(m[1].toUpperCase()) > -1) return m[1].toUpperCase(); }
+    return '';
+  }
+
   /* ------------------------------------------------------------ account e profili */
   async function accountPage(el) {
     if (!ME) {
@@ -453,11 +469,12 @@
       return;
     }
     if (PROFILE) { await profileView(el, PROFILE); return; }
+    var gc = guessCountry(CC);
     var opts = CC.map(function (c) { return { c: c, n: cname(c) }; }).sort(function (a, b) { return a.n.localeCompare(b.n, L); })
-      .map(function (x) { return '<option value="' + x.c + '">' + flag(x.c) + ' ' + esc(x.n) + '</option>'; }).join('');
+      .map(function (x) { return '<option value="' + x.c + '"' + (x.c === gc ? ' selected' : '') + '>' + flag(x.c) + ' ' + esc(x.n) + '</option>'; }).join('');
     el.innerHTML = '<h1>' + E('regT') + '</h1><p class="sub">' + E('regD') + '</p><div class="box"><form id="rf" style="display:grid;gap:12px">' +
       '<input name="u" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_.\\-]{3,20}" placeholder="' + E('fUser') + '" autocomplete="off">' +
-      '<label class="note">' + E('cName') + '<select name="c" required><option value="">' + E('cSel') + '</option>' + opts + '</select></label>' +
+      '<label class="note">' + E('cName') + '<select name="c" required><option value="">' + E('cSel') + '</option>' + opts + '</select></label>' + (gc ? '<p class="note" style="margin:-6px 0 0">' + E('cAuto') + '</p>' : '') +
       '<label class="note" style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="o" required style="width:auto"> ' + E('over14') + '</label>' +
       '<button type="submit">' + E('regBtn') + '</button><span class="note" id="rm"></span></form></div>' +
       '<p><button type="button" class="ic" id="lo">' + E('logout') + '</button></p>';
@@ -488,17 +505,17 @@
     var followers = fo.filter(function (f) { return f.followee_id === uid; }).map(function (f) { return f.follower_id; });
     var others = {}; following.concat(followers).forEach(function (i) { others[i] = 1; });
     var pm = {}, oid = Object.keys(others);
-    if (oid.length) { var r4 = await sb.from('profiles').select('id,username,photo_url,country').in('id', oid); (r4.data || []).forEach(function (q) { pm[q.id] = q; }); }
+    if (oid.length) { var r4 = await sb.from('profiles').select('id,username,photo_url,country,role').in('id', oid); (r4.data || []).forEach(function (q) { pm[q.id] = q; }); }
     var isF = !!(ME && followers.indexOf(ME.id) > -1);
     var st = { rev: mine.length, lik: likes, com: r3.count || 0 };
     function ulist(a) {
       if (!a.length) return '<p class="note">' + E('noneY') + '</p>';
-      return '<ul class="rl">' + a.map(function (i) { var q = pm[i]; return q ? '<li><a href="' + userUrl(q.username) + '" style="color:inherit;text-decoration:none;display:flex;align-items:center;gap:8px">' + avatar(q, 22) + flag(q.country) + ' ' + esc(q.username) + '</a></li>' : ''; }).join('') + '</ul>';
+      return '<ul class="rl">' + a.map(function (i) { var q = pm[i]; return q ? '<li><a href="' + userUrl(q.username) + '" style="color:inherit;text-decoration:none;display:flex;align-items:center;gap:8px">' + avatar(q, 22) + flag(q.country) + ' ' + esc(q.username) + rb(q) + '</a></li>' : ''; }).join('') + '</ul>';
     }
     var visited = [], seen = {};
     mine.forEach(function (x) { var c = city(x.city_id); if (c && !seen[x.city_id]) { seen[x.city_id] = 1; visited.push('<a href="' + esc(c.u) + '">' + esc(c.n) + ', ' + esc(c.c) + '</a>'); } });
     var h = '<div class="ph">' + (p.photo_url ? '<img class="av" alt="" src="' + esc(p.photo_url) + '">' : '<div class="av">' + esc((p.username || '?').charAt(0).toUpperCase()) + '</div>') +
-      '<div><h1 style="margin:0">' + esc(p.username) + '</h1><div class="meta">' + flag(p.country) + ' ' + esc(cname(p.country)) + '</div></div></div>';
+      '<div><h1 style="margin:0">' + esc(p.username) + rb(p) + '</h1><div class="meta">' + flag(p.country) + ' ' + esc(cname(p.country)) + '</div></div></div>';
     if (own) h += '<p><label class="ic" style="cursor:pointer;display:inline-block">📷 ' + E('chPhoto') + '<input type="file" id="pfile" accept="image/*" hidden></label> <button type="button" class="ic" id="lo">' + E('logout') + '</button>' +
       (isMod() ? ' <a class="ic" href="' + url('moderation') + '">🛡️ ' + E('modT') + '</a>' : '') + '</p>';
     else if (ME && PROFILE) h += '<p><button type="button" id="fb">' + E(isF ? 'unfollow' : 'follow') + '</button></p>';
@@ -584,7 +601,7 @@
     });
   }
   Object.assign(MM, {
-    lang: L, t: t, E: E, esc: esc, url: url, avatar: avatar, city: city, modal: modal, upload: upload, shrink: shrink, errMsg: errMsg, trb: trb,
+    lang: L, t: t, E: E, esc: esc, url: url, avatar: avatar, city: city, modal: modal, upload: upload, shrink: shrink, errMsg: errMsg, trb: trb, rb: rb,
     openReport: openReport, stars: stars, fmt: fmt, flag: flag, isMod: isMod, uuid: uuid, utm: utm, tagOf: tagOf, excerpt: excerpt, prow: prow,
     backLink: backLink, cities: CITIES, mount: function () { mount(); },
     sb: function () { return sb; }, ME: function () { return ME; }, PROFILE: function () { return PROFILE; }

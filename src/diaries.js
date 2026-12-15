@@ -20,7 +20,7 @@
   function dUrl(id) { return url('diary') + '?id=' + encodeURIComponent(id); }
   function nd(r) {
     var p = r.profiles || {};
-    return { id: r.id, uid: r.user_id, author: p.username || '?', photo: p.photo_url || null, title: r.title, start: r.start_date, end: r.end_date, done: !!r.done,
+    return { id: r.id, uid: r.user_id, author: p.username || '?', photo: p.photo_url || null, role: p.role || '', title: r.title, start: r.start_date, end: r.end_date, done: !!r.done,
       cities: r.cities || [], summary: r.summary || '', vis: r.vis, cover: r.cover_url || '', hidden: !!r.hidden, ts: Date.parse(r.created_at) || 0 };
   }
   function ne(r) {
@@ -44,7 +44,7 @@
   }
   function dmini(d) { return '<a class="dc" href="' + dUrl(d.id) + '">' + dcover(d) + '<div class="db"><div class="meta">' + pill(d) + '</div><b>' + esc(d.title) + '</b><div class="meta">' + esc(drange(d)) + '</div></div></a>'; }
   async function fetchDiaries(limit, userId) {
-    var q = sb().from('diaries').select('*, profiles!user_id(username,photo_url)').order('created_at', { ascending: false }).limit(limit);
+    var q = sb().from('diaries').select('*, profiles!user_id(username,photo_url,role)').order('created_at', { ascending: false }).limit(limit);
     if (Array.isArray(userId)) q = q.in('user_id', userId); else if (userId) q = q.eq('user_id', userId);
     var r = await q; if (r.error) throw r.error;
     var rows = (r.data || []).map(nd), st = {};
@@ -247,7 +247,7 @@
     async function load() {
       var D = null, ES = [], LK = [];
       if (id) {
-        var r = await sb().from('diaries').select('*, profiles!user_id(username,photo_url)').eq('id', id).maybeSingle();
+        var r = await sb().from('diaries').select('*, profiles!user_id(username,photo_url,role)').eq('id', id).maybeSingle();
         if (r.data) {
           D = nd(r.data);
           var e = await sb().from('diary_entries').select('*').eq('diary_id', id).order('entry_date', { ascending: true }); ES = (e.data || []).map(ne);
@@ -274,7 +274,7 @@
       var s = sumStats(), prog = '';
       if (st === 'live' && D.end) prog = ' · ' + E('diDay') + ' ' + dayN(today(), D.start) + ' ' + E('diOf') + ' ' + dayN(D.end, D.start);
       var h = A.backLink(url('diaries')) + (!book && D.cover ? '<img class="dcov" alt="" src="' + esc(D.cover) + '">' : '') + '<h1>' + esc(D.title) + '</h1>' +
-        '<div class="meta">' + pill(D) + A.avatar({ username: D.author, photo_url: D.photo }, 22) + '<a href="' + url('user') + '?u=' + encodeURIComponent(D.author) + '" style="color:inherit;text-decoration:none"><b>' + esc(D.author) + '</b></a> · ' + esc(drange(D)) + prog +
+        '<div class="meta">' + pill(D) + A.avatar({ username: D.author, photo_url: D.photo }, 22) + '<a href="' + url('user') + '?u=' + encodeURIComponent(D.author) + '" style="color:inherit;text-decoration:none"><b>' + esc(D.author) + '</b></a>' + A.rb({ role: D.role }) + ' · ' + esc(drange(D)) + prog +
         (D.vis === 'private' ? ' <span class="lbl">' + E('diPriv2') + '</span>' : '') + (D.hidden ? ' <span class="lbl">' + E('hiddenL') + '</span>' : '') + '</div>';
       var cc = D.cities.map(function (c) { var ci = A.city(c); return ci ? '<a class="lbl" style="margin:0;text-decoration:none" href="' + esc(ci.u) + '">📍 ' + esc(ci.n) + '</a>' : ''; }).join(' ');
       if (cc && !book) h += '<p style="display:flex;gap:6px;flex-wrap:wrap;margin:10px 0">' + cc + '</p>';
@@ -338,11 +338,11 @@
   var dReply = null;
   async function dComments(D) {
     var box = $('#dcm'); if (!box) return;
-    var r = await sb().from('diary_comments').select('*, profiles!user_id(username,photo_url)').eq('diary_id', D.id).order('created_at', { ascending: true });
+    var r = await sb().from('diary_comments').select('*, profiles!user_id(username,photo_url,role)').eq('diary_id', D.id).order('created_at', { ascending: true });
     var cm = r.data || [], top = cm.filter(function (c) { return !c.parent_id; });
     function one(c, sub) {
       var p = c.profiles || {}, dt = c.created_at ? new Date(c.created_at).toLocaleDateString(L) : '';
-      return '<div class="cm' + (sub ? ' rp' : '') + '"><div class="meta">' + A.avatar(p, 22) + '<b>' + esc(p.username || '?') + '</b>' + (dt ? ' · ' + esc(dt) : '') + (c.hidden ? ' <span class="lbl">' + E('hiddenL') + '</span>' : '') + '</div>' +
+      return '<div class="cm' + (sub ? ' rp' : '') + '"><div class="meta">' + A.avatar(p, 22) + '<b>' + esc(p.username || '?') + '</b>' + A.rb(p) + (dt ? ' · ' + esc(dt) : '') + (c.hidden ? ' <span class="lbl">' + E('hiddenL') + '</span>' : '') + '</div>' +
         '<div style="white-space:pre-wrap">' + esc(c.body) + '</div>' + A.trb() +
         (sub || !canWrite() ? '' : '<button type="button" class="ic" data-r="' + esc(c.id) + '" data-n="' + esc(p.username || '') + '">' + E('reply') + '</button>') +
         (canWrite() && c.user_id !== me().id ? ' <button type="button" class="ic" data-rp="' + esc(c.id) + '" aria-label="' + E('rpBtn') + '">🚩</button>' : '') +

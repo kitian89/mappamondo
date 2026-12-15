@@ -171,3 +171,8 @@ footer a{display:block;color:#cfdbe5;text-decoration:none;padding:3px 0}footer a
 .nl{display:grid;gap:8px;max-width:640px}
 .nt{display:flex;gap:12px;align-items:center;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
 .nt:hover{border-color:var(--acc)}.nt.nu{border-left:4px solid var(--acc);background:var(--wash)}
+
+/* ---- badge ruolo ---- */
+.rbg{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:6px;font:700 .62rem/1.5 "Figtree",system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;vertical-align:middle}
+.rbg.adm{background:var(--acc);color:var(--onacc)}
+.rbg.mod{background:var(--wash);color:var(--ink);border:1px solid var(--line)}
