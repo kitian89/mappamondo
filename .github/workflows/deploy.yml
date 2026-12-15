@@ -1,0 +1,57 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '7 * * * *'   # ogni ora: aggiorna le pagine di anteprima e tiene sveglio Supabase
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+      SITE_URL: ${{ vars.SITE_URL }}
+      BASE_PATH: ${{ vars.BASE_PATH }}
+      OWNER_NAME: ${{ vars.OWNER_NAME }}          # nome mostrato nei testi legali
+      CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}    # email di contatto nei testi legali
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Config Supabase (chiave anon, pubblica per natura)
+        run: |
+          if [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_ANON_KEY" ]; then
+            printf "window.APP_CFG={url:'%s',key:'%s'};\n" "$SUPABASE_URL" "$SUPABASE_ANON_KEY" > config.js
+          fi
+      - name: Build
+        run: |
+          SITE="${SITE_URL:-https://example.com}"
+          ARGS="--site $SITE --base ${BASE_PATH:-}"
+          if [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_ANON_KEY" ]; then ARGS="$ARGS --fetch"; fi
+          python3 build.py $ARGS
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

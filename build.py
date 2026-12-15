@@ -1,0 +1,731 @@
+#!/usr/bin/env python3
+"""Mappamondo - generatore del sito statico con indirizzi veri.
+
+Uso:
+    python3 build.py --site https://tuodominio.it            (sito alla radice del dominio)
+    python3 build.py --site https://utente.github.io --base /nome-repo   (GitHub Pages "di progetto")
+
+Legge data.json (stati, città, nomi nelle 4 lingue, descrizioni, tag del quiz)
+e scrive tutte le pagine nella cartella public/.
+"""
+import argparse, datetime, html, json, os, re, shutil, sys, unicodedata, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ap = argparse.ArgumentParser()
+ap.add_argument('--site', default='https://example.com', help='URL pubblico del sito, senza / finale')
+ap.add_argument('--base', default='', help='prefisso del percorso se il sito sta in una sottocartella, es. /mappamondo')
+ap.add_argument('--owner', default=os.environ.get('OWNER_NAME') or '[NOME DEL TITOLARE]', help='nome di chi gestisce il sito (testi legali)')
+ap.add_argument('--contact', default=os.environ.get('CONTACT_EMAIL') or '[EMAIL DI CONTATTO]', help='email di contatto (testi legali)')
+ap.add_argument('--out', default=os.path.join(HERE, 'public'))
+ap.add_argument('--fetch', action='store_true', help='legge da Supabase esperienze e diari pubblici e crea le pagine di anteprima (servono SUPABASE_URL e SUPABASE_ANON_KEY)')
+ap.add_argument('--max-previews', type=int, default=500, help='massimo di esperienze e di diari per cui creare l\'anteprima')
+A = ap.parse_args()
+SITE, BASE, OUT = A.site.rstrip('/'), A.base.rstrip('/'), A.out
+UUID = re.compile(r'^[0-9a-fA-F-]{36}$')
+
+
+def api_all(path_):
+    base = re.sub(r'/rest/v1/?$', '', os.environ['SUPABASE_URL'].rstrip('/')) + '/rest/v1/'
+    key = os.environ['SUPABASE_ANON_KEY']
+    out, off = [], 0
+    while True:
+        req = urllib.request.Request(base + path_ + ('&' if '?' in path_ else '?') + f'limit=1000&offset={off}', headers=({'apikey': key, 'Authorization': 'Bearer ' + key} if key.startswith('eyJ') else {'apikey': key}))   # le chiavi sb_publishable_ non sono JWT
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                chunk = json.load(r)
+        except Exception as ex:                       # in GitHub Actions un errore qui blocca la pubblicazione: resta online la versione precedente
+            sys.exit(f'Errore leggendo Supabase ({path_.split("?")[0]}): {ex}')
+        out += chunk
+        if len(chunk) < 1000 or len(out) >= 20000:
+            return out
+        off += 1000
+
+
+# Si leggono i dati PRIMA di cancellare la cartella di uscita: se Supabase non risponde, il lavoro si ferma e non si perde nulla.
+PREV_EXPS, PREV_DIAS, PREV_ENTS = [], [], {}
+if A.fetch:
+    if not os.environ.get('SUPABASE_URL') or not os.environ.get('SUPABASE_ANON_KEY'):
+        sys.exit('--fetch richiede le variabili SUPABASE_URL e SUPABASE_ANON_KEY')
+    nmax = max(1, A.max_previews)
+    PREV_EXPS = [x for x in api_all('experiences?select=*,profiles(username,photo_url,country)&order=created_at.desc')
+                 if UUID.match(str(x.get('id', ''))) and not x.get('hidden')][:nmax]
+    PREV_DIAS = [d for d in api_all('diaries?select=*,profiles(username,photo_url,country)&order=created_at.desc')
+                 if UUID.match(str(d.get('id', ''))) and d.get('vis') == 'public' and not d.get('hidden')][:nmax]
+    for i in range(0, len(PREV_DIAS), 20):
+        ids = ','.join(d['id'] for d in PREV_DIAS[i:i + 20])
+        for z in api_all(f'diary_entries?select=*&diary_id=in.({ids})&order=entry_date.asc'):
+            PREV_ENTS.setdefault(z['diary_id'], []).append(z)
+
+shutil.rmtree(OUT, ignore_errors=True)      # si rigenera sempre tutto: i contenuti rimossi spariscono
+
+data = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))
+D, T, TAGS, QTAG, QT, EXTRA = data['D'], data['T'], data['TAGS'], data['QTAG'], data['QT'], data['EXTRA']
+LANGS = ['it', 'en', 'es', 'fr']
+LOCALE = {'it': 'it_IT', 'en': 'en_US', 'es': 'es_ES', 'fr': 'fr_FR'}
+LANGNAME = {'it': 'Italiano', 'en': 'English', 'es': 'Español', 'fr': 'Français'}
+TODAY = datetime.date.today().isoformat()
+
+SEO = {
+    'it': dict(country_t='{n}: guide di viaggio e città da visitare', country_d='Scopri le città e i luoghi da non perdere in {n}: guide di viaggio ed esperienze dei viaggiatori.',
+               city_t='{n}, {c}: guida di viaggio e cosa vedere', exp_soon='Le esperienze dei viaggiatori arriveranno presto.',
+               home_t='Mappamondo – Guide di viaggio per città e stati', dest_d='Tutte le città e gli stati con una guida di viaggio.',
+               exp_t='{c}: l’esperienza di viaggio di {u}', dia_t='{t}: il diario di viaggio di {u}', open_e='Apri l’esperienza: Mi piace e commenti', open_d='Apri il diario: Mi piace e vista a libro', guide='Guida di {c}'),
+    'en': dict(country_t='{n}: travel guides and cities to visit', country_d='Discover the cities and must-see places in {n}: travel guides and travelers’ experiences.',
+               city_t='{n}, {c}: travel guide and what to see', exp_soon='Traveler experiences are coming soon.',
+               home_t='Mappamondo – Travel guides by city and country', dest_d='All cities and countries with a travel guide.',
+               exp_t='{c}: {u}’s travel experience', dia_t='{t}: {u}’s travel diary', open_e='Open the experience: likes and comments', open_d='Open the diary: likes and book view', guide='{c} travel guide'),
+    'es': dict(country_t='{n}: guías de viaje y ciudades que visitar', country_d='Descubre las ciudades y los lugares imprescindibles de {n}: guías de viaje y experiencias de viajeros.',
+               city_t='{n}, {c}: guía de viaje y qué ver', exp_soon='Las experiencias de los viajeros llegarán pronto.',
+               home_t='Mappamondo – Guías de viaje por ciudad y país', dest_d='Todas las ciudades y países con guía de viaje.',
+               exp_t='{c}: la experiencia de viaje de {u}', dia_t='{t}: el diario de viaje de {u}', open_e='Abrir la experiencia: me gusta y comentarios', open_d='Abrir el diario: me gusta y vista de libro', guide='Guía de {c}'),
+    'fr': dict(country_t='{n} : guides de voyage et villes à visiter', country_d='Découvrez les villes et les lieux à ne pas manquer en {n} : guides de voyage et expériences des voyageurs.',
+               city_t='{n}, {c} : guide de voyage et que voir', exp_soon='Les expériences des voyageurs arrivent bientôt.',
+               home_t='Mappamondo – Guides de voyage par ville et pays', dest_d='Toutes les villes et pays avec un guide de voyage.',
+               exp_t='{c} : l’expérience de voyage de {u}', dia_t='{t} : le carnet de voyage de {u}', open_e='Ouvrir l’expérience : j’aime et commentaires', open_d='Ouvrir le carnet : j’aime et vue livre', guide='Guide de {c}'),
+}
+
+SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'
+
+EXTRA_I18N = {
+    'it': dict(feedT='Seguiti', feedNo='Non segui ancora nessuno. Trova persone nella Community e premi “Segui” sul loro profilo.', feedExpT='Esperienze di chi segui', feedDiaT='Diari di chi segui', notT='Notifiche', notEmpty='Nessuna notifica per ora.', nLike='{u} ha messo mi piace alla tua esperienza', nComment='{u} ha commentato la tua esperienza', nReply='{u} ha risposto a un tuo commento', nFollow='{u} ha iniziato a seguirti', nDLike='{u} ha messo mi piace al tuo diario', nDComment='{u} ha commentato il tuo diario', nDReply='{u} ha risposto a un tuo commento sul diario',
+               trB='Traduci', trOrig='Mostra originale', trSame='Il testo è già nella tua lingua.',
+               privT='I tuoi dati', privD='Puoi scaricare una copia dei tuoi dati o eliminare definitivamente il tuo account.', exportB='Scarica i miei dati', delB='Elimina il mio account', delT="Eliminare l'account?", delD='Verranno cancellati per sempre profilo, esperienze, commenti, like, diari e foto. Non si può annullare.', delType='Per confermare scrivi il tuo nome utente:', delBtn='Elimina definitivamente', delErr="Non sono riuscito a eliminare l'account, riprova.",
+               loginG='Continua con Google', logout='Esci', over14='Confermo di avere almeno 14 anni', errGeneric='Qualcosa è andato storto, riprova.',
+               noBackend='Questa funzione sarà attiva quando il sito sarà collegato al database.', hiddenL='nascosto', visitedL='Luoghi visitati',
+               regSignedOut='Accedi con Google per scrivere esperienze, commentare e seguire altre persone.',
+               modT='Moderazione', modEmpty='Nessuna segnalazione aperta.', modHide='Nascondi', modRestore='Ripristina', modDismiss='Ignora segnalazione',
+               modOpenPost='Apri', modOpen='Segnalazioni aperte', modNo='Questa pagina è riservata ai moderatori.', modExp='Esperienza', modCom='Commento', shKickC='Guida di viaggio', errRateD='Hai raggiunto il limite di 3 diari in 24 ore.', errRateE='Hai raggiunto il limite di 30 giorni scritti in 24 ore.'),
+    'en': dict(feedT='Following', feedNo='You are not following anyone yet. Find people in the Community and press “Follow” on their profile.', feedExpT='Experiences from people you follow', feedDiaT='Diaries from people you follow', notT='Notifications', notEmpty='No notifications yet.', nLike='{u} liked your experience', nComment='{u} commented on your experience', nReply='{u} replied to your comment', nFollow='{u} started following you', nDLike='{u} liked your diary', nDComment='{u} commented on your diary', nDReply='{u} replied to your comment on the diary',
+               trB='Translate', trOrig='Show original', trSame='This text is already in your language.',
+               privT='Your data', privD='You can download a copy of your data or permanently delete your account.', exportB='Download my data', delB='Delete my account', delT='Delete your account?', delD='Your profile, experiences, comments, likes, diaries and photos will be deleted forever. This cannot be undone.', delType='To confirm, type your username:', delBtn='Delete permanently', delErr='Could not delete the account, please try again.',
+               loginG='Continue with Google', logout='Log out', over14='I confirm I am at least 14 years old', errGeneric='Something went wrong, please try again.',
+               noBackend='This feature will be active once the site is connected to the database.', hiddenL='hidden', visitedL='Visited places',
+               regSignedOut='Log in with Google to write experiences, comment and follow other people.',
+               modT='Moderation', modEmpty='No open reports.', modHide='Hide', modRestore='Restore', modDismiss='Dismiss report',
+               modOpenPost='Open', modOpen='Open reports', modNo='This page is for moderators only.', modExp='Experience', modCom='Comment', shKickC='Travel guide', errRateD='You reached the limit of 3 diaries in 24 hours.', errRateE='You reached the limit of 30 diary days in 24 hours.'),
+    'es': dict(feedT='Siguiendo', feedNo='Todavía no sigues a nadie. Encuentra personas en la Comunidad y pulsa «Seguir» en su perfil.', feedExpT='Experiencias de quien sigues', feedDiaT='Diarios de quien sigues', notT='Notificaciones', notEmpty='Aún no hay notificaciones.', nLike='A {u} le gustó tu experiencia', nComment='{u} comentó tu experiencia', nReply='{u} respondió a tu comentario', nFollow='{u} empezó a seguirte', nDLike='A {u} le gustó tu diario', nDComment='{u} comentó tu diario', nDReply='{u} respondió a tu comentario en el diario',
+               trB='Traducir', trOrig='Mostrar original', trSame='El texto ya está en tu idioma.',
+               privT='Tus datos', privD='Puedes descargar una copia de tus datos o eliminar tu cuenta de forma permanente.', exportB='Descargar mis datos', delB='Eliminar mi cuenta', delT='¿Eliminar la cuenta?', delD='Tu perfil, experiencias, comentarios, likes, diarios y fotos se borrarán para siempre. No se puede deshacer.', delType='Para confirmar, escribe tu nombre de usuario:', delBtn='Eliminar definitivamente', delErr='No se pudo eliminar la cuenta, inténtalo de nuevo.',
+               loginG='Continuar con Google', logout='Salir', over14='Confirmo que tengo al menos 14 años', errGeneric='Algo salió mal, inténtalo de nuevo.',
+               noBackend='Esta función estará activa cuando el sitio esté conectado a la base de datos.', hiddenL='oculto', visitedL='Lugares visitados',
+               regSignedOut='Entra con Google para escribir experiencias, comentar y seguir a otras personas.',
+               modT='Moderación', modEmpty='No hay denuncias abiertas.', modHide='Ocultar', modRestore='Restaurar', modDismiss='Ignorar denuncia',
+               modOpenPost='Abrir', modOpen='Denuncias abiertas', modNo='Esta página es solo para moderadores.', modExp='Experiencia', modCom='Comentario', shKickC='Guía de viaje', errRateD='Has alcanzado el límite de 3 diarios en 24 horas.', errRateE='Has alcanzado el límite de 30 días escritos en 24 horas.'),
+    'fr': dict(feedT='Abonnements', feedNo='Vous ne suivez personne pour l’instant. Trouvez des gens dans la Communauté et appuyez sur « Suivre » sur leur profil.', feedExpT='Expériences des personnes suivies', feedDiaT='Carnets des personnes suivies', notT='Notifications', notEmpty='Aucune notification pour l’instant.', nLike='{u} a aimé votre expérience', nComment='{u} a commenté votre expérience', nReply='{u} a répondu à votre commentaire', nFollow='{u} a commencé à vous suivre', nDLike='{u} a aimé votre carnet', nDComment='{u} a commenté votre carnet', nDReply='{u} a répondu à votre commentaire sur le carnet',
+               trB='Traduire', trOrig='Afficher l’original', trSame='Le texte est déjà dans votre langue.',
+               privT='Vos données', privD='Vous pouvez télécharger une copie de vos données ou supprimer définitivement votre compte.', exportB='Télécharger mes données', delB='Supprimer mon compte', delT='Supprimer le compte ?', delD='Votre profil, expériences, commentaires, likes, carnets et photos seront supprimés pour toujours. Action irréversible.', delType="Pour confirmer, saisissez votre nom d'utilisateur :", delBtn='Supprimer définitivement', delErr='Impossible de supprimer le compte, réessayez.',
+               loginG='Continuer avec Google', logout='Se déconnecter', over14='Je confirme avoir au moins 14 ans', errGeneric='Une erreur est survenue, réessayez.',
+               noBackend='Cette fonction sera active quand le site sera relié à la base de données.', hiddenL='masqué', visitedL='Lieux visités',
+               regSignedOut='Connectez-vous avec Google pour écrire des expériences, commenter et suivre d’autres personnes.',
+               modT='Modération', modEmpty='Aucun signalement ouvert.', modHide='Masquer', modRestore='Rétablir', modDismiss='Ignorer le signalement',
+               modOpenPost='Ouvrir', modOpen='Signalements ouverts', modNo='Cette page est réservée aux modérateurs.', modExp='Expérience', modCom='Commentaire', shKickC='Guide de voyage', errRateD='Vous avez atteint la limite de 3 carnets en 24 heures.', errRateE='Vous avez atteint la limite de 30 jours écrits en 24 heures.'),
+}
+
+e = lambda s: html.escape(str(s), quote=True)
+
+
+def jsj(o):
+    """JSON sicuro da inserire dentro <script>: <, > e & diventano \\uXXXX, cosi' un testo utente non puo' chiudere il tag."""
+    return json.dumps(o, ensure_ascii=False).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
+
+
+def slug(s):
+    s = unicodedata.normalize('NFD', s).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+
+def norm(s):
+    return unicodedata.normalize('NFD', str(s).lower()).encode('ascii', 'ignore').decode()
+
+
+cs = {l: {c['id']: slug(c['n'][l]) for c in D} for l in LANGS}
+ct = {l: {ci['id']: slug(ci['n'][l]) for c in D for ci in c['c']} for l in LANGS}
+for l in LANGS:  # gli indirizzi devono essere unici
+    assert len(set(cs[l].values())) == len(cs[l]), 'slug stati duplicati in ' + l
+    assert len(set(ct[l].values())) == len(ct[l]), 'slug città duplicati in ' + l
+
+
+NEW = {
+    'it': dict(skip='Vai al contenuto', saveB='♡ Salva', savedB='♥ Salvato', savedT='I miei posti salvati', savedEmpty='Non hai ancora salvato nessuna città. Apri una città e premi “Salva”.',
+               savedNote='I posti salvati restano solo su questo dispositivo.', savedRm='Rimuovi', top='Torna su', fAll='Tutti', updated='Ultimo aggiornamento', share_off='Offline',
+               ch_art='Arte e cultura', ch_food='Cibo', ch_relax='Relax', ch_fun='Divertimento', ch_europe='Europa', ch_far='Lontano', filtT='Filtra per interesse', filtNone='Nessuna città con questo filtro.'),
+    'en': dict(skip='Skip to content', saveB='♡ Save', savedB='♥ Saved', savedT='My saved places', savedEmpty='You have not saved any city yet. Open a city and press “Save”.',
+               savedNote='Saved places stay on this device only.', savedRm='Remove', top='Back to top', fAll='All', updated='Last updated', share_off='Offline',
+               ch_art='Art & culture', ch_food='Food', ch_relax='Relax', ch_fun='Fun', ch_europe='Europe', ch_far='Far away', filtT='Filter by interest', filtNone='No city matches this filter.'),
+    'es': dict(skip='Ir al contenido', saveB='♡ Guardar', savedB='♥ Guardado', savedT='Mis lugares guardados', savedEmpty='Aún no has guardado ninguna ciudad. Abre una ciudad y pulsa «Guardar».',
+               savedNote='Los lugares guardados solo se quedan en este dispositivo.', savedRm='Quitar', top='Volver arriba', fAll='Todas', updated='Última actualización', share_off='Sin conexión',
+               ch_art='Arte y cultura', ch_food='Comida', ch_relax='Relax', ch_fun='Diversión', ch_europe='Europa', ch_far='Lejos', filtT='Filtrar por interés', filtNone='Ninguna ciudad con este filtro.'),
+    'fr': dict(skip='Aller au contenu', saveB='♡ Enregistrer', savedB='♥ Enregistré', savedT='Mes lieux enregistrés', savedEmpty='Vous n’avez encore enregistré aucune ville. Ouvrez une ville et appuyez sur « Enregistrer ».',
+               savedNote='Les lieux enregistrés restent uniquement sur cet appareil.', savedRm='Retirer', top='Haut de page', fAll='Toutes', updated='Dernière mise à jour', share_off='Hors ligne',
+               ch_art='Art et culture', ch_food='Gastronomie', ch_relax='Détente', ch_fun='Divertissement', ch_europe='Europe', ch_far='Loin', filtT='Filtrer par intérêt', filtNone='Aucune ville pour ce filtre.'),
+}
+CHIPS = ['art', 'food', 'relax', 'fun', 'europe', 'far']
+
+UTIL = ['destinations', 'community', 'where-to', 'about', 'privacy', 'terms', 'rules', 'saved', 'feed', 'notifications']
+
+
+def path(l, *parts):
+    return f'{BASE}/{l}/' + ''.join(p + '/' for p in parts)
+
+
+def country_path(l, c):
+    return path(l, cs[l][c['id']])
+
+
+def city_path(l, c, ci):
+    return path(l, cs[l][c['id']], ct[l][ci['id']])
+
+
+pages_for_sitemap = []  # lista di dict lang->path
+
+
+def write(rel, content):
+    full = os.path.join(OUT, rel)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, 'w', encoding='utf-8') as f:
+        f.write(content)
+
+
+def layout(l, sec, title, desc, body, alts, jsonld=None, scripts='', noindex=False, image=None, og_type='website'):
+    t = T[l]
+    nav = [('destinations', t['mDest']), ('community', t['mComm']), ('diaries', t['mDiary']), ('where-to', t['mAdv']), ('about', t['mAbout'])]
+    navh = ''.join(f'<a href="{path(l, k)}"' + (' class="on"' if sec == k else '') + f'>{e(v)}</a>' for k, v in nav)
+    opts = ''.join(f'<option value="{k}"' + (' selected' if k == l else '') + f'>{LANGNAME[k]}</option>' for k in LANGS)
+    canon = SITE + alts[l]
+    hl = ''.join(f'<link rel="alternate" hreflang="{k}" href="{SITE}{alts[k]}">' for k in LANGS)
+    hl += f'<link rel="alternate" hreflang="x-default" href="{SITE}{alts["it"]}">'
+    img = image or f'{SITE}{BASE}/assets/og-default.png'
+    og = (f'<meta property="og:type" content="{og_type}"><meta property="og:site_name" content="Mappamondo">'
+          f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
+          f'<meta property="og:url" content="{canon}"><meta property="og:locale" content="{LOCALE[l]}">'
+          + ''.join(f'<meta property="og:locale:alternate" content="{LOCALE[k]}">' for k in LANGS if k != l)
+          + f'<meta property="og:image" content="{e(img)}">' + ('' if image else '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">')
+          + f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{e(img)}">')
+    ld = ''.join(f'<script type="application/ld+json">{jsj(j)}</script>' for j in (jsonld or []))
+    countries = [c for c in D]
+    robots = '<meta name="robots" content="noindex">' if noindex else ''
+    foot_c = ''.join(f'<a href="{country_path(l, c)}">{e(c["n"][l])}</a>' for c in countries)
+    logo = ('<svg class="lg" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/>'
+            '<path d="M16 5l4 11-4 11-4-11z" fill="currentColor"/><circle cx="16" cy="16" r="2" fill="var(--bg)"/></svg>')
+    return f'''<!DOCTYPE html>
+<html lang="{l}"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{canon}">{robots}{hl}{og}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&display=swap">
+<link rel="manifest" href="{BASE}/manifest.webmanifest"><meta name="theme-color" content="#0E7C86"><link rel="apple-touch-icon" href="{BASE}/assets/icon-192.png">
+<link rel="stylesheet" href="{BASE}/assets/site.css">
+<script>try{{var th=localStorage.getItem('theme');if(th)document.documentElement.setAttribute('data-theme',th)}}catch(e){{}}</script>
+{ld}</head>
+<body>
+<a class="skip" href="#main">{e(NEW[l]['skip'])}</a>
+<header><a class="logo" href="{path(l)}">{logo}Mappamondo</a>
+<button id="mb" class="ic" type="button" aria-label="Menu">☰</button>
+<nav id="nav">{navh}</nav>
+<div class="tools"><div class="srch"><input id="q" type="search" autocomplete="off" aria-label="{e(t['search'])}" placeholder="{e(t['search'])}"><div id="sr" hidden></div></div>
+<a id="acc" class="ic" href="{path(l, 'account')}" style="text-decoration:none;white-space:nowrap">👤 {e(t['loginS'])}</a>
+<button id="th" class="ic" type="button" aria-label="Theme">🌓</button>
+<select id="lang" aria-label="Language" data-alt="{e(json.dumps(alts))}">{opts}</select></div></header>
+<main id="main">{body}</main><button id="top" class="ic" type="button" aria-label="{e(NEW[l]['top'])}" hidden>↑</button>
+<footer><div class="fin">
+<div><h4>Mappamondo</h4>{e(t['tag'])}</div>
+<div><h4>{e(t['explore'])}</h4><a href="{path(l)}">{e(t['mHome'])}</a><a href="{path(l, 'destinations')}">{e(t['mDest'])}</a><a href="{path(l, 'community')}">{e(t['mComm'])}</a><a href="{path(l, 'diaries')}">{e(t['mDiary'])}</a><a href="{path(l, 'saved')}">♥ {e(NEW[l]['savedT'])}</a><a href="{path(l, 'where-to')}">{e(t['mAdv'])}</a></div>
+<div><h4>{e(t['countries'])}</h4>{foot_c}</div>
+<div><h4>{e(t['info'])}</h4><a href="{path(l, 'about')}">{e(t['mAbout'])}</a><a href="{path(l, 'privacy')}">{e(t['priv'])}</a><a href="{path(l, 'terms')}">{e(t['terms'])}</a><a href="{path(l, 'rules')}">{e(t['rulesT'])}</a></div>
+</div><div class="cp">© {datetime.date.today().year} Mappamondo · {e(t['rights'])}</div></footer>
+<script>window.SITE_CFG={jsj({'lang': l, 'search': f'{BASE}/assets/search-{l}.json', 'none': t['none'], 'base': BASE, 'sw': f'{BASE}/sw.js', 'saveB': NEW[l]['saveB'], 'savedB': NEW[l]['savedB']})}</script>
+<script src="{BASE}/assets/site.js" defer></script>
+<script src="{BASE}/assets/config.js"></script>
+<script>window.APP_CFG=Object.assign(window.APP_CFG||{{}},{jsj({'lang': l, 'base': BASE})})</script>
+<script src="{SUPABASE_JS}" defer></script>
+<script src="{BASE}/assets/i18n-{l}.js" defer></script><script src="{BASE}/assets/cities-{l}.js" defer></script>
+<script src="{BASE}/assets/share.js" defer></script>
+<script src="{BASE}/assets/app.js" defer></script>
+<script src="{BASE}/assets/diaries.js" defer></script>{scripts}
+</body></html>'''
+
+
+def emit(key_parts, builder, index=True):
+    """Crea la stessa pagina nelle 4 lingue. key_parts(l) -> lista di segmenti dell'indirizzo."""
+    alts = {l: path(l, *key_parts(l)) for l in LANGS}
+    if index:
+        pages_for_sitemap.append(alts)
+    for l in LANGS:
+        title, desc, sec, body, extra = builder(l, alts)
+        html_ = layout(l, sec, title, desc, body, alts, **extra)
+        write('/'.join([l] + key_parts(l) + ['index.html']), html_)
+
+
+def desc_of(ci, l):
+    return ci['d'].get(l) or ci['d'].get('en') or ''
+
+
+def tile(href, name, sub, tags=None):
+    dt = f' data-tags="{e(" ".join(tags))}"' if tags is not None else ''
+    return f'<a class="tile" href="{href}"{dt}><b>{e(name)}</b><span>{e(sub)}</span></a>'
+
+
+# ---------------------------------------------------------------- home
+def home_builder(l, alts):
+    t = T[l]
+    countries = [{'id': c['id'], 'll': c['ll'], 'name': c['n'][l]} for c in D]
+    urls = {c['id']: country_path(l, c) for c in D}
+    globe = ('<div class="gl" data-only="null"><canvas></canvas><div class="gb">'
+             '<button type="button" class="ic" data-z="1" aria-label="Zoom in">＋</button>'
+             '<button type="button" class="ic" data-z="-1" aria-label="Zoom out">－</button></div></div>')
+    hero = (f'<section class="hero"><div class="hero-t"><h1>Mappamondo</h1><p>{e(t["tag"])}</p>'
+            f'<a class="cta" href="{path(l, "where-to")}">{e(t["mAdv"])}</a><span>{e(t["advIntro"])}</span></div>{globe}</section>')
+    tiles = ''.join(tile(country_path(l, c), c['n'][l], f'{len(c["c"])} {t["n"]}' if c['c'] else t['soonC']) for c in D)
+    body = (hero + f'<div class="sh"><h2>{e(t["latest"])}</h2><a class="back" href="{path(l, "community")}">{e(t["seeAll"])}</a></div><div id="exp-latest" data-n="4"></div>'
+            + f'<div class="sh"><h2>{e(t["diLive"])}</h2><a class="back" href="{path(l, "diaries")}">{e(t["seeAll"])}</a></div><div id="dia-live"></div>'
+            + f'<div class="sh"><h2>{e(t["countries"])}</h2></div><div class="grid">{tiles}</div>')
+    scripts = (f'<script>window.SITE={jsj({"lang": l, "urls": urls, "countries": countries})}</script>'
+               f'<script src="{BASE}/assets/globe.js" defer></script>')
+    ld = [{'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Mappamondo', 'url': SITE + alts[l], 'inLanguage': l}]
+    return SEO[l]['home_t'], t['tag'], 'home', body, dict(jsonld=ld, scripts=scripts)
+
+
+emit(lambda l: [], home_builder)
+
+
+# ---------------------------------------------------------------- destinations
+def dest_builder(l, alts):
+    t = T[l]
+    nw = NEW[l]
+    chips = f'<div class="chips" role="group" aria-label="{e(nw["filtT"])}"><button type="button" class="chip on" data-f="">{e(nw["fAll"])}</button>' + ''.join(f'<button type="button" class="chip" data-f="{k}" aria-pressed="false">{e(nw["ch_" + k])}</button>' for k in CHIPS) + '</div>'
+    out = f'<h1>{e(t["mDest"])}</h1>{chips}<p class="note" id="filtnone" hidden>{e(nw["filtNone"])}</p>'
+    for c in D:
+        out += f'<div class="sh grp"><h2><a href="{country_path(l, c)}" style="color:inherit;text-decoration:none">{e(c["n"][l])}</a></h2></div>'
+        if c['c']:
+            out += '<div class="grid">' + ''.join(tile(city_path(l, c, ci), ci['n'][l], '', [x for x in TAGS.get(ci['id'], []) if x in CHIPS]) for ci in c['c']) + '</div>'
+        else:
+            out += f'<p class="note">{e(t["soonC"])}</p>'
+    return f'{t["mDest"]} | Mappamondo', SEO[l]['dest_d'], 'destinations', out, {}
+
+
+emit(lambda l: ['destinations'], dest_builder)
+
+
+# ---------------------------------------------------------------- countries and cities
+for c in D:
+    def country_builder(l, alts, c=c):
+        t = T[l]
+        n = c['n'][l]
+        crumb = f'<a class="back" href="{path(l)}">{e(t["back"])}</a>'
+        if c['c']:
+            grid = '<div class="grid">' + ''.join(tile(city_path(l, c, ci), ci['n'][l], '') for ci in c['c']) + '</div>'
+        else:
+            grid = f'<p class="note">{e(t["noGuideC"])}</p>'
+        body = f'{crumb}<h1>{e(n)}</h1><h2>{e(t["cities"])}</h2>{grid}'
+        ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Mappamondo', 'item': SITE + path(l)},
+            {'@type': 'ListItem', 'position': 2, 'name': n, 'item': SITE + alts[l]}]}]
+        return SEO[l]['country_t'].format(n=n), SEO[l]['country_d'].format(n=n), 'destinations', body, dict(jsonld=ld)
+
+    emit(lambda l, c=c: [cs[l][c['id']]], country_builder)
+
+    for ci in c['c']:
+        def city_builder(l, alts, c=c, ci=ci):
+            t = T[l]
+            n, cn = ci['n'][l], c['n'][l]
+            d = desc_of(ci, l)
+            places = ''.join(f'<div class="place"><span>📍 {e(p)}</span></div>' for p in ci['p'])
+            body = (f'<a class="back" href="{country_path(l, c)}">{e(t["back"])} {e(cn)}</a><h1>{e(n)}</h1><p>{e(d)}</p>'
+                    f'<p><button type="button" class="ic" id="sharebtn" data-title="{e(n + ", " + cn)}" data-quote="{e(d)}">↗ {e(t["shT"])}</button> <button type="button" class="ic" id="fav" data-id="{e(ci["id"])}">{e(NEW[l]["saveB"])}</button></p>'
+                    f'<div class="box"><b>{e(t["must"])}</b> <span class="lbl">{e(t["lEd"])}</span>{places}</div>'
+                    f'<div id="exp-share" data-city="{e(ci["id"])}"></div><h2>{e(t["comm"])}</h2><div id="exp-city" data-city="{e(ci["id"])}"></div>')
+            ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+                      {'@type': 'ListItem', 'position': 1, 'name': 'Mappamondo', 'item': SITE + path(l)},
+                      {'@type': 'ListItem', 'position': 2, 'name': cn, 'item': SITE + country_path(l, c)},
+                      {'@type': 'ListItem', 'position': 3, 'name': n, 'item': SITE + alts[l]}]},
+                  {'@context': 'https://schema.org', '@type': 'TouristDestination', 'name': n, 'description': d, 'url': SITE + alts[l],
+                   'inLanguage': l, 'containedInPlace': {'@type': 'Country', 'name': cn},
+                   'geo': {'@type': 'GeoCoordinates', 'latitude': ci['ll'][1], 'longitude': ci['ll'][0]},
+                   'touristType': [], 'includesAttraction': [{'@type': 'TouristAttraction', 'name': p} for p in ci['p']]}]
+            ld[1].pop('touristType')
+            return SEO[l]['city_t'].format(n=n, c=cn), d, 'destinations', body, dict(jsonld=ld)
+
+        emit(lambda l, c=c, ci=ci: [cs[l][c['id']], ct[l][ci['id']]], city_builder)
+
+
+# ---------------------------------------------------------------- quiz (where-to)
+def quiz_builder(l, alts):
+    t = T[l]
+    cities, seen = [], set()
+    for c in D:
+        for ci in c['c']:
+            seen.add(ci['id'])
+            cities.append({'id': ci['id'], 'n': ci['n'][l], 'co': c['n'][l], 'd': desc_of(ci, l), 'u': city_path(l, c, ci), 'g': TAGS.get(ci['id'], [])})
+    for x in EXTRA:
+        if x['id'] in seen:
+            continue
+        nm = x['n'] if isinstance(x['n'], str) else (x['n'].get(l) or x['n']['en'])
+        co = x['c'] if isinstance(x['c'], str) else (x['c'].get(l) or x['c']['en'])
+        cities.append({'id': x['id'], 'n': nm, 'co': co, 'd': '', 'u': None, 'g': x['g']})
+    qz = {'t': {k: t[k] for k in ('of', 'rec', 'alt', 'again', 'see', 'noGuide', 'soonShort')},
+          'q': QT[l]['q'], 'o': QT[l]['o'], 'tag': QTAG, 'cities': cities}
+    body = (f'<h1>{e(t["advTitle"])}</h1><p class="sub">{e(t["advIntro"])}</p><div id="quiz"></div>'
+            f'<noscript><p class="note">JavaScript</p></noscript>')
+    scripts = f'<script>window.QZ={jsj(qz)}</script><script src="{BASE}/assets/quiz.js" defer></script>'
+    return f'{t["mAdv"]} | Mappamondo', t['advIntro'], 'where-to', body, dict(scripts=scripts)
+
+
+emit(lambda l: ['where-to'], quiz_builder)
+
+
+
+def legal_sections(l, kind):
+    o, c = html.escape(A.owner), html.escape(A.contact)
+    L = {
+    'it': {
+     'privacy': [
+      ('Titolare del trattamento', f'Il titolare del trattamento è {o}, contattabile all’indirizzo {c}.'),
+      ('Quali dati raccogliamo', 'Se ti registri con Google riceviamo il tuo indirizzo email e l’identificativo dell’account; non riceviamo la tua password. Nel profilo inserisci nome utente, paese e la conferma di avere almeno 14 anni; puoi aggiungere una foto. Tutto ciò che pubblichi (esperienze, commenti, diari, foto, posti consigliati) è memorizzato e, se pubblico, visibile a tutti. Se non ti registri non raccogliamo dati personali.'),
+      ('Perché li usiamo', 'Per farti accedere, mostrare i tuoi contenuti, permettere like, commenti e follow, moderare le segnalazioni e prevenire abusi (limiti di pubblicazione). Non vendiamo i dati e non facciamo profilazione pubblicitaria.'),
+      ('Base giuridica', 'L’esecuzione del servizio che richiedi registrandoti, il tuo consenso (ad esempio quando pubblichi contenuti pubblici) e il legittimo interesse a mantenere il sito sicuro.'),
+      ('Con chi li condividiamo', 'Usiamo fornitori che trattano i dati per nostro conto: Supabase (database, accesso e archiviazione file, server nell’Unione Europea), Google (accesso con Google), GitHub (hosting delle pagine) e Google Fonts (caratteri; il tuo indirizzo IP viene visto dal servizio quando carichi la pagina).'),
+      ('Cookie e archiviazione locale', 'Non usiamo cookie di pubblicità o di tracciamento. Il browser conserva solo dati tecnici: tema chiaro/scuro, lingua, i luoghi che salvi, e la sessione di accesso se sei registrato.'),
+      ('Traduzione dei testi', 'Il pulsante “Traduci” usa, quando c’è, il traduttore del tuo browser: il testo resta sul tuo dispositivo. Altrimenti apre Google Traduttore in una nuova scheda e invia a Google il testo da tradurre solo se premi il pulsante.'),
+      ('Per quanto tempo', 'Conserviamo i dati finché il tuo account esiste. Quando elimini l’account dal tuo profilo, cancelliamo profilo, contenuti e foto. Copie tecniche di sicurezza possono restare per un breve periodo.'),
+      ('I tuoi diritti', 'Puoi accedere ai tuoi dati e scaricarli dal profilo (“Scarica i miei dati”), correggerli, eliminarli (“Elimina il mio account”), opporti al trattamento o chiedere la limitazione scrivendo a ' + c + '. Puoi anche presentare reclamo al Garante per la protezione dei dati personali.'),
+      ('Minori', 'Il servizio è riservato a chi ha almeno 14 anni.'),
+      ('Modifiche', 'Possiamo aggiornare questa informativa; la data qui sotto indica l’ultima versione.')],
+     'terms': [
+      ('Il servizio', f'Mappamondo è un sito di guide di viaggio con contenuti scritti dagli utenti, gestito da {o}. Usandolo accetti questi termini.'),
+      ('Account', 'Per pubblicare serve un account. Sei responsabile di ciò che pubblichi con il tuo account. Scegli un nome utente che non violi diritti di altri.'),
+      ('I tuoi contenuti', 'Resti titolare di testi e foto che pubblichi. Ci concedi una licenza gratuita, non esclusiva, per mostrarli e condividerli sul sito e nelle anteprime social, finché restano online. Pubblica solo contenuti tuoi o che hai il diritto di usare.'),
+      ('Regole', 'I contenuti devono rispettare le regole della community: niente odio, molestie, spam, truffe, contenuti illegali o dati personali di altri. Le segnalazioni possono nascondere un contenuto in attesa di verifica; i moderatori possono rimuovere contenuti o sospendere account.'),
+      ('Informazioni di viaggio', 'Guide ed esperienze sono indicative e possono essere errate o datate. Verifica sempre orari, prezzi, requisiti d’ingresso e sicurezza prima di partire.'),
+      ('Responsabilità', 'Il servizio è offerto “così com’è”, senza garanzie. Nei limiti consentiti dalla legge non rispondiamo di danni derivanti dall’uso del sito o dai contenuti degli utenti.'),
+      ('Chiusura dell’account', 'Puoi eliminare il tuo account in qualsiasi momento dal profilo. Possiamo sospendere chi viola questi termini.'),
+      ('Legge applicabile', 'Si applica la legge italiana, salvi i diritti inderogabili del consumatore.'),
+      ('Contatti', f'Per domande o richieste: {c}.')]},
+    'en': {
+     'privacy': [
+      ('Data controller', f'The data controller is {o}, reachable at {c}.'),
+      ('What we collect', 'If you sign up with Google we receive your email address and account identifier; we never receive your password. In your profile you enter a username, a country and a confirmation that you are at least 14; you may add a photo. Everything you publish (experiences, comments, diaries, photos, recommended places) is stored and, when public, visible to everyone. If you do not sign up we collect no personal data.'),
+      ('Why we use it', 'To sign you in, show your content, enable likes, comments and follows, handle reports and prevent abuse (posting limits). We do not sell data and do not do advertising profiling.'),
+      ('Legal basis', 'Performing the service you request by signing up, your consent (for example when you publish public content) and our legitimate interest in keeping the site safe.'),
+      ('Who we share it with', 'Providers acting on our behalf: Supabase (database, sign-in and file storage, servers in the European Union), Google (Google sign-in), GitHub (page hosting) and Google Fonts (typefaces; the service sees your IP address when the page loads).'),
+      ('Cookies and local storage', 'We use no advertising or tracking cookies. Your browser stores only technical data: light/dark theme, language, the places you save, and the sign-in session if you are registered.'),
+      ('Translation', 'The “Translate” button uses your browser’s built-in translator when available: the text stays on your device. Otherwise it opens Google Translate in a new tab and sends the text to Google only if you press the button.'),
+      ('How long', 'We keep data while your account exists. When you delete your account from your profile we erase profile, content and photos. Technical safety copies may remain for a short time.'),
+      ('Your rights', 'You can access and download your data from your profile (“Download my data”), correct it, delete it (“Delete my account”), object to or ask to restrict processing by writing to ' + c + '. You may also complain to your data protection authority.'),
+      ('Minors', 'The service is for people aged 14 or over.'),
+      ('Changes', 'We may update this notice; the date below shows the latest version.')],
+     'terms': [
+      ('The service', f'Mappamondo is a travel guide site with user-written content, run by {o}. By using it you accept these terms.'),
+      ('Accounts', 'You need an account to publish. You are responsible for what you publish with your account. Choose a username that does not infringe others’ rights.'),
+      ('Your content', 'You keep ownership of the text and photos you publish. You grant us a free, non-exclusive licence to display and share them on the site and in social previews while they stay online. Only publish content that is yours or that you may use.'),
+      ('Rules', 'Content must follow the community rules: no hate, harassment, spam, scams, illegal content or other people’s personal data. Reports may hide content pending review; moderators may remove content or suspend accounts.'),
+      ('Travel information', 'Guides and experiences are indicative and may be wrong or outdated. Always check opening hours, prices, entry requirements and safety before you travel.'),
+      ('Liability', 'The service is provided “as is”, without warranties. To the extent allowed by law we are not liable for damage arising from use of the site or from user content.'),
+      ('Closing your account', 'You can delete your account at any time from your profile. We may suspend anyone who breaks these terms.'),
+      ('Governing law', 'Italian law applies, without prejudice to mandatory consumer rights.'),
+      ('Contact', f'For questions or requests: {c}.')]},
+    'es': {
+     'privacy': [
+      ('Responsable del tratamiento', f'El responsable es {o}, contacto: {c}.'),
+      ('Qué datos recogemos', 'Si te registras con Google recibimos tu correo y el identificador de la cuenta; nunca tu contraseña. En el perfil indicas nombre de usuario, país y la confirmación de tener al menos 14 años; puedes añadir una foto. Lo que publicas (experiencias, comentarios, diarios, fotos, lugares) se guarda y, si es público, lo ve cualquiera. Sin registro no recogemos datos personales.'),
+      ('Para qué los usamos', 'Para iniciar sesión, mostrar tus contenidos, permitir likes, comentarios y seguimientos, gestionar denuncias y evitar abusos. No vendemos datos ni hacemos perfiles publicitarios.'),
+      ('Base jurídica', 'La prestación del servicio que solicitas al registrarte, tu consentimiento (por ejemplo al publicar contenido público) y nuestro interés legítimo en mantener el sitio seguro.'),
+      ('Con quién los compartimos', 'Proveedores que actúan por nuestra cuenta: Supabase (base de datos, acceso y archivos, servidores en la Unión Europea), Google (inicio de sesión), GitHub (alojamiento) y Google Fonts (tipografías; el servicio ve tu IP al cargar la página).'),
+      ('Cookies y almacenamiento local', 'No usamos cookies publicitarias ni de seguimiento. El navegador guarda solo datos técnicos: tema claro/oscuro, idioma, los lugares que guardas y la sesión si estás registrado.'),
+      ('Traducción', 'El botón «Traducir» usa el traductor del navegador cuando existe: el texto no sale de tu dispositivo. Si no, abre Google Traductor en otra pestaña y envía el texto a Google solo si pulsas el botón.'),
+      ('Cuánto tiempo', 'Mientras exista tu cuenta. Al eliminarla desde tu perfil borramos perfil, contenidos y fotos. Pueden quedar copias técnicas de seguridad durante poco tiempo.'),
+      ('Tus derechos', 'Puedes acceder y descargar tus datos desde el perfil («Descargar mis datos»), rectificarlos, eliminarlos («Eliminar mi cuenta»), oponerte o pedir la limitación escribiendo a ' + c + '. También puedes reclamar ante tu autoridad de protección de datos.'),
+      ('Menores', 'El servicio es para mayores de 14 años.'),
+      ('Cambios', 'Podemos actualizar este aviso; la fecha de abajo indica la última versión.')],
+     'terms': [
+      ('El servicio', f'Mappamondo es un sitio de guías de viaje con contenido de los usuarios, gestionado por {o}. Al usarlo aceptas estos términos.'),
+      ('Cuentas', 'Para publicar necesitas una cuenta. Eres responsable de lo que publicas. Elige un nombre de usuario que no vulnere derechos ajenos.'),
+      ('Tus contenidos', 'Sigues siendo titular de tus textos y fotos. Nos concedes una licencia gratuita y no exclusiva para mostrarlos y compartirlos en el sitio y en vistas previas sociales mientras estén en línea. Publica solo contenido tuyo o que puedas usar.'),
+      ('Normas', 'Nada de odio, acoso, spam, estafas, contenido ilegal ni datos personales ajenos. Las denuncias pueden ocultar un contenido hasta revisarlo; los moderadores pueden retirar contenidos o suspender cuentas.'),
+      ('Información de viaje', 'Las guías y experiencias son orientativas y pueden ser inexactas o antiguas. Comprueba siempre horarios, precios, requisitos de entrada y seguridad antes de viajar.'),
+      ('Responsabilidad', 'El servicio se ofrece «tal cual», sin garantías. En la medida permitida por la ley no respondemos de daños derivados del uso del sitio o del contenido de los usuarios.'),
+      ('Cierre de cuenta', 'Puedes eliminar tu cuenta cuando quieras desde el perfil. Podemos suspender a quien incumpla estos términos.'),
+      ('Ley aplicable', 'Se aplica la ley italiana, sin perjuicio de los derechos irrenunciables del consumidor.'),
+      ('Contacto', f'Para dudas o solicitudes: {c}.')]},
+    'fr': {
+     'privacy': [
+      ('Responsable du traitement', f'Le responsable est {o}, joignable à {c}.'),
+      ('Données collectées', 'Si vous vous inscrivez avec Google, nous recevons votre e-mail et l’identifiant du compte, jamais votre mot de passe. Dans le profil vous indiquez un nom d’utilisateur, un pays et la confirmation d’avoir au moins 14 ans ; vous pouvez ajouter une photo. Ce que vous publiez (expériences, commentaires, carnets, photos, lieux) est conservé et, s’il est public, visible par tous. Sans inscription, nous ne collectons aucune donnée personnelle.'),
+      ('Finalités', 'Vous connecter, afficher vos contenus, permettre likes, commentaires et abonnements, traiter les signalements et prévenir les abus. Nous ne vendons pas les données et ne faisons pas de profilage publicitaire.'),
+      ('Base juridique', 'L’exécution du service demandé en vous inscrivant, votre consentement (par exemple en publiant du contenu public) et notre intérêt légitime à sécuriser le site.'),
+      ('Destinataires', 'Prestataires agissant pour notre compte : Supabase (base de données, connexion et fichiers, serveurs dans l’Union européenne), Google (connexion), GitHub (hébergement) et Google Fonts (polices ; le service voit votre adresse IP au chargement de la page).'),
+      ('Cookies et stockage local', 'Aucun cookie publicitaire ou de suivi. Le navigateur ne garde que des données techniques : thème clair/sombre, langue, les lieux enregistrés et la session si vous êtes inscrit.'),
+      ('Traduction', 'Le bouton « Traduire » utilise le traducteur du navigateur quand il existe : le texte reste sur votre appareil. Sinon il ouvre Google Traduction dans un nouvel onglet et n’envoie le texte à Google que si vous appuyez sur le bouton.'),
+      ('Durée', 'Tant que votre compte existe. Quand vous le supprimez depuis votre profil, nous effaçons profil, contenus et photos. Des copies techniques de sécurité peuvent subsister brièvement.'),
+      ('Vos droits', 'Vous pouvez accéder à vos données et les télécharger depuis le profil (« Télécharger mes données »), les rectifier, les supprimer (« Supprimer mon compte »), vous opposer ou demander la limitation en écrivant à ' + c + '. Vous pouvez aussi saisir votre autorité de protection des données.'),
+      ('Mineurs', 'Le service est réservé aux personnes de 14 ans ou plus.'),
+      ('Modifications', 'Nous pouvons mettre à jour cette information ; la date ci-dessous indique la dernière version.')],
+     'terms': [
+      ('Le service', f'Mappamondo est un site de guides de voyage avec contenus d’utilisateurs, géré par {o}. En l’utilisant vous acceptez ces conditions.'),
+      ('Comptes', 'Un compte est nécessaire pour publier. Vous êtes responsable de ce que vous publiez. Choisissez un nom d’utilisateur qui ne porte pas atteinte aux droits d’autrui.'),
+      ('Vos contenus', 'Vous restez titulaire de vos textes et photos. Vous nous accordez une licence gratuite et non exclusive pour les afficher et les partager sur le site et dans les aperçus sociaux tant qu’ils sont en ligne. Ne publiez que ce qui est à vous ou que vous pouvez utiliser.'),
+      ('Règles', 'Pas de haine, harcèlement, spam, arnaque, contenu illégal ni données personnelles d’autrui. Les signalements peuvent masquer un contenu en attendant vérification ; les modérateurs peuvent retirer des contenus ou suspendre des comptes.'),
+      ('Informations de voyage', 'Guides et expériences sont indicatifs et peuvent être inexacts ou dépassés. Vérifiez toujours horaires, prix, conditions d’entrée et sécurité avant de partir.'),
+      ('Responsabilité', 'Le service est fourni « tel quel », sans garantie. Dans la mesure permise par la loi, nous ne répondons pas des dommages liés à l’usage du site ou aux contenus des utilisateurs.'),
+      ('Fermeture du compte', 'Vous pouvez supprimer votre compte à tout moment depuis le profil. Nous pouvons suspendre quiconque enfreint ces conditions.'),
+      ('Droit applicable', 'Le droit italien s’applique, sans préjudice des droits impératifs du consommateur.'),
+      ('Contact', f'Pour toute question : {c}.')]},
+    }
+    return L[l][kind]
+
+
+def legal_body(l, kind):
+    secs = legal_sections(l, kind)
+    h = ''.join(f'<h2>{i + 1}. {e(a)}</h2><p>{x}</p>' if '<' in x else f'<h2>{i + 1}. {e(a)}</h2><p>{x}</p>' for i, (a, x) in enumerate(secs))
+    return f'<div class="legal">{h}<p class="note">{e(NEW[l]["updated"])}: {TODAY}</p></div>'
+
+
+# ---------------------------------------------------------------- info pages
+def community_builder(l, alts):
+    t = T[l]
+    body = (f'<h1>{e(t["mComm"])}</h1><div id="exp-community"></div>'
+            f'<p><a href="{path(l, "rules")}">{e(t["rulesT"])}</a></p>')
+    return f'{t["mComm"]} | Mappamondo', t['tag'], 'community', body, {}
+
+
+emit(lambda l: ['community'], community_builder)
+
+
+def info_builder(key, label, text_fn):
+    def b(l, alts):
+        t = T[l]
+        return f'{t[label]} | Mappamondo', t['tag'], key, f'<h1>{e(t[label])}</h1>{text_fn(l)}', {}
+    return b
+
+
+emit(lambda l: ['about'], info_builder('about', 'mAbout', lambda l: f'<p>{e(T[l]["aboutT"])}</p>'))
+emit(lambda l: ['privacy'], info_builder('privacy', 'priv', lambda l: legal_body(l, 'privacy')))
+emit(lambda l: ['terms'], info_builder('terms', 'terms', lambda l: legal_body(l, 'terms')))
+emit(lambda l: ['rules'], info_builder('rules', 'rulesT', lambda l: '<div class="box"><ul style="margin:0;padding-left:20px">' + ''.join(f'<li style="margin:6px 0">{e(x)}</li>' for x in T[l]['rulesL']) + '</ul></div>'))
+
+
+def saved_builder(l, alts):
+    nw = NEW[l]
+    items = {ci['id']: {'n': ci['n'][l], 'co': c['n'][l], 'u': city_path(l, c, ci)} for c in D for ci in c['c']}
+    body = (f'<h1>♥ {e(nw["savedT"])}</h1><p class="note">{e(nw["savedNote"])}</p><div id="saved-list" class="grid"></div><p class="note" id="saved-empty" hidden>{e(nw["savedEmpty"])}</p>'
+            f'<script>window.SAVED={jsj({"items": items, "rm": nw["savedRm"]})}</script>')
+    return f'{nw["savedT"]} | Mappamondo', nw['savedNote'], 'saved', body, dict(noindex=True)
+
+
+emit(lambda l: ['saved'], saved_builder, index=False)
+
+# ---------------------------------------------------------------- pagine dinamiche (non indicizzate)
+def dyn_builder(key, cid, label):
+    def b(l, alts):
+        t = T[l]
+        return f'{t[label]} | Mappamondo', t['tag'], key, f'<div id="{cid}"><p class="note">…</p></div>', dict(noindex=True)
+    return b
+
+
+emit(lambda l: ['account'], dyn_builder('account', 'page-account', 'regT'), index=False)
+emit(lambda l: ['user'], dyn_builder('user', 'page-user', 'mComm'), index=False)
+emit(lambda l: ['experience'], dyn_builder('experience', 'page-exp', 'mComm'), index=False)
+emit(lambda l: ['moderation'], dyn_builder('moderation', 'page-mod', 'rulesT'), index=False)
+emit(lambda l: ['diaries'], dyn_builder('diaries', 'page-diaries', 'diT'), index=False)
+
+
+def dyn2(key, cid, label):
+    def bld(l, alts):
+        return f'{EXTRA_I18N[l][label]} | Mappamondo', T[l]['tag'], key, f'<div id="{cid}"><p class="note">…</p></div>', dict(noindex=True)
+    return bld
+
+
+emit(lambda l: ['feed'], dyn2('feed', 'page-feed', 'feedT'), index=False)
+emit(lambda l: ['notifications'], dyn2('notifications', 'page-notif', 'notT'), index=False)
+emit(lambda l: ['diary'], dyn_builder('diaries', 'page-diary', 'diT'), index=False)
+
+# ---------------------------------------------------------------- anteprime di esperienze e diari (da Supabase)
+CITY_BY_ID = {ci['id']: (c, ci) for c in D for ci in c['c']}
+MON = {'it': 'gen feb mar apr mag giu lug ago set ott nov dic', 'en': 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec',
+       'es': 'ene feb mar abr may jun jul ago sep oct nov dic', 'fr': 'janv. févr. mars avr. mai juin juil. août sept. oct. nov. déc.'}
+
+
+def dfmt(d, l):
+    y, m, dd = str(d)[:10].split('-')
+    return f"{int(dd)} {MON[l].split()[int(m) - 1]} {y}"
+
+
+def drange(a, b, l):
+    if not a:
+        return ''
+    return dfmt(a, l) + (' – ' + dfmt(b, l) if b and b != a else '')
+
+
+def stars(n):
+    return '★' * max(1, min(5, int(n or 5)))
+
+
+def excerpt(txt, n):
+    txt = re.sub(r'\s+', ' ', txt or '').strip()
+    return txt if len(txt) <= n else re.sub(r'\s+\S*$', '', txt[:n - 1]) + '…'
+
+
+def photo_url(items):
+    for it in items or []:
+        u = (it or {}).get('u') or ''
+        if u.startswith('http'):
+            return u
+    return None
+
+
+def rlist_html(ic, label, arr, t):
+    if not arr:
+        return ''
+    return (f'<div class="pl"><span class="lbl" style="margin:0">{e(t[label])}</span><ul>'
+            + ''.join(f'<li>{ic} {e(x.get("n", ""))} <span class="tag">{"★" * max(1, min(5, int(x.get("r") or 5)))}</span></li>' for x in arr) + '</ul></div>')
+
+
+def exp_preview(x):
+    def b(l, alts):
+        t = T[l]; p = x.get('profiles') or {}; user = p.get('username') or '?'
+        co, ci = CITY_BY_ID.get(x['city_id'], (None, None))
+        cn = ci['n'][l] if ci else x['city_id']
+        con = co['n'][l] if co else ''
+        title = SEO[l]['exp_t'].format(c=cn, u=user) + ' ' + stars(x['rating'])
+        desc = excerpt(x['story'], 155)
+        dr = drange(x.get('trip_start'), x.get('trip_end'), l)
+        img = photo_url(x.get('photos'))
+        guide = f'<a class="ic" href="{city_path(l, co, ci)}" style="text-decoration:none">📍 {e(SEO[l]["guide"].format(c=cn))}</a>' if ci else ''
+        body = (f'<a class="back" href="{city_path(l, co, ci) if ci else path(l)}">{e(t["back"])} {e(cn)}</a><h1>{e(cn)}{", " + e(con) if con else ""}</h1>'
+                f'<div class="meta"><b>{e(user)}</b> · <span class="sr">{stars(x["rating"])}</span>{" · " + e(dr) if dr else ""}</div>'
+                f'<div class="box"><b>{e(t["lTrip"])}</b><div style="white-space:pre-wrap;margin-top:6px">{e(x["story"])}</div></div>'
+                + (f'<p class="meta">{e(t["lBud"])}: <b>{e(x["budget_amount"])} {e(x.get("budget_currency") or "")}</b></p>' if x.get('budget_amount') is not None else '')
+                + rlist_html('📍', 'lPl', x.get('places'), t) + rlist_html('🍽️', 'lEat', x.get('eat'), t) + rlist_html('🛏️', 'lStay', x.get('stay'), t)
+                + ''.join(f'<figure class="fg"><img loading="lazy" alt="{e(ph.get("c") or cn)}" src="{e(ph["u"])}">' + (f'<figcaption>{e(ph.get("c"))}</figcaption>' if ph.get('c') else '') + '</figure>'
+                          for ph in (x.get('photos') or []) if str(ph.get('u', '')).startswith('http'))
+                + f'<p class="dact"><a class="btn" href="{path(l, "experience")}?id={x["id"]}">{e(SEO[l]["open_e"])}</a>{guide}</p>')
+        ld = [{'@context': 'https://schema.org', '@type': 'Review', 'url': SITE + alts[l], 'inLanguage': l, 'datePublished': str(x.get('created_at', ''))[:10],
+               'author': {'@type': 'Person', 'name': user}, 'reviewBody': excerpt(x['story'], 400),
+               'reviewRating': {'@type': 'Rating', 'ratingValue': int(x.get('rating') or 5), 'bestRating': 5, 'worstRating': 1},
+               'itemReviewed': {'@type': 'TouristDestination', 'name': cn, **({'containedInPlace': {'@type': 'Country', 'name': con}} if con else {})}}]
+        return title, desc, 'community', body, dict(jsonld=ld, image=img, og_type='article')
+    return b
+
+
+def dia_preview(d, entries):
+    def b(l, alts):
+        t = T[l]; p = d.get('profiles') or {}; user = p.get('username') or '?'
+        title = SEO[l]['dia_t'].format(t=d['title'], u=user)
+        es = sorted(entries, key=lambda z: (z['entry_date'], z.get('created_at', '')))
+        cities = [CITY_BY_ID[c] for c in (d.get('cities') or []) if c in CITY_BY_ID]
+        first_photo = d.get('cover_url') if str(d.get('cover_url') or '').startswith('http') else next((photo_url(z.get('photos')) for z in es if photo_url(z.get('photos'))), None)
+        desc = excerpt(d.get('summary') or (es[0]['body'] if es else d['title']), 155)
+        dr = drange(d['start_date'], d.get('end_date'), l)
+        chips = ''.join(f'<a class="lbl" style="margin:0;text-decoration:none" href="{city_path(l, co, ci)}">📍 {e(ci["n"][l])}</a>' for co, ci in cities)
+        ph_n = sum(len(z.get('photos') or []) for z in es)
+        tl = ''
+        for z in es:
+            n = (datetime.date.fromisoformat(z['entry_date']) - datetime.date.fromisoformat(d['start_date'])).days + 1
+            cname = CITY_BY_ID[z['city_id']][1]['n'][l] if z.get('city_id') in CITY_BY_ID else ''
+            tl += (f'<div class="te"><div class="meta"><b>{(e(t["diDay"]) + " " + str(n) + " · ") if n >= 1 else ""}{e(dfmt(z["entry_date"], l))}</b>'
+                   + (f' · 📍 {e(cname)}' if cname else '') + (f' <span class="mood">{e(z["mood"])}</span>' if z.get('mood') else '') + '</div>'
+                   + (f'<h3>{e(z["title"])}</h3>' if z.get('title') else '') + f'<div style="white-space:pre-wrap">{e(z["body"])}</div>'
+                   + (f'<p class="chips">📍 {" · ".join(e(x) for x in z["places"])}</p>' if z.get('places') else '')
+                   + ('<div class="pg2">' + ''.join(f'<figure><img loading="lazy" alt="{e(ph.get("c") or d["title"])}" src="{e(ph["u"])}">' + (f'<figcaption class="note">{e(ph.get("c"))}</figcaption>' if ph.get('c') else '') + '</figure>'
+                                                     for ph in z['photos'] if str(ph.get('u', '')).startswith('http')) + '</div>' if z.get('photos') else '')
+                   + (f'<p class="meta">💶 {e(z["spent_amount"])} {e(z.get("spent_currency") or "")}</p>' if z.get('spent_amount') else '') + '</div>')
+        body = (f'<a class="back" href="{path(l, "diaries")}">{e(t["back"])} {e(t["diT"])}</a>'
+                + (f'<img class="dcov" alt="{e(d["title"])}" src="{e(first_photo)}">' if first_photo else '') + f'<h1>{e(d["title"])}</h1>'
+                f'<div class="meta"><b>{e(user)}</b> · {e(dr)}{" · " + e(t["diDone"]) if d.get("done") else ""}</div>'
+                + (f'<p style="display:flex;gap:6px;flex-wrap:wrap;margin:10px 0">{chips}</p>' if chips else '')
+                + (f'<p style="white-space:pre-wrap">{e(d["summary"])}</p>' if d.get('summary') else '')
+                + f'<div class="ds"><div><b>{len(es)}</b><span>{e(t["diDays"])}</span></div><div><b>{ph_n}</b><span>{e(t["lPh"])}</span></div></div>'
+                + (f'<div class="tl">{tl}</div>' if tl else f'<p class="note">{e(t["diNoE"])}</p>')
+                + f'<p class="dact"><a class="btn" href="{path(l, "diary")}?id={d["id"]}">{e(SEO[l]["open_d"])}</a></p>')
+        ld = [{'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': d['title'], 'url': SITE + alts[l], 'inLanguage': l, 'datePublished': str(d.get('created_at', ''))[:10],
+               'author': {'@type': 'Person', 'name': user}, 'description': desc, **({'image': first_photo} if first_photo else {})}]
+        return title, desc, 'diaries', body, dict(jsonld=ld, image=first_photo, og_type='article')
+    return b
+
+
+n_prev = {'e': 0, 'd': 0}
+for x in PREV_EXPS:
+    emit(lambda l, x=x: ['e', x['id']], exp_preview(x)); n_prev['e'] += 1
+for d in PREV_DIAS:
+    emit(lambda l, d=d: ['d', d['id']], dia_preview(d, PREV_ENTS.get(d['id'], []))); n_prev['d'] += 1
+
+# ---------------------------------------------------------------- root, 404, sitemap, robots, search index
+alts_root = {l: path(l) for l in LANGS}
+root = f'''<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><title>Mappamondo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="canonical" href="{SITE}{alts_root['it']}">
+{''.join(f'<link rel="alternate" hreflang="{k}" href="{SITE}{alts_root[k]}">' for k in LANGS)}<link rel="alternate" hreflang="x-default" href="{SITE}{alts_root['it']}">
+<meta http-equiv="refresh" content="0;url={alts_root['it']}">
+<script>var l=(function(){{try{{var s=localStorage.getItem('lang');if(s)return s}}catch(e){{}}return(navigator.language||'it').slice(0,2)}})();if(['it','en','es','fr'].indexOf(l)<0)l='it';location.replace('{BASE}/'+l+'/')</script>
+</head><body><p>{''.join(f'<a href="{alts_root[k]}">{LANGNAME[k]}</a> ' for k in LANGS)}</p></body></html>'''
+write('index.html', root)
+
+write('404.html', f'''<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><title>404 | Mappamondo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<script>(function(){{var p=location.pathname,B={jsj(BASE)},m;if(p.indexOf(B+'/')===0){{m=p.slice(B.length).match(/^\\/(it|en|es|fr)\\/(e|d)\\/([0-9a-f-]{{36}})\\/?$/i);if(m)location.replace(B+'/'+m[1]+'/'+(m[2]==='e'?'experience':'diary')+'/?id='+m[3])}}}})()</script>
+<link rel="stylesheet" href="{BASE}/assets/site.css"></head><body><main><h1>404</h1>
+<p>{''.join(f'<a class="btn" style="margin-right:8px" href="{alts_root[k]}">{LANGNAME[k]}</a>' for k in LANGS)}</p></main></body></html>''')
+
+sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+for alts in pages_for_sitemap:
+    for l in LANGS:
+        sm.append(f'<url><loc>{SITE}{alts[l]}</loc><lastmod>{TODAY}</lastmod>'
+                  + ''.join(f'<xhtml:link rel="alternate" hreflang="{k}" href="{SITE}{alts[k]}"/>' for k in LANGS)
+                  + f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{alts["it"]}"/></url>')
+sm.append('</urlset>')
+write('sitemap.xml', '\n'.join(sm))
+write('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+write('.nojekyll', '')
+
+for l in LANGS:
+    idx = []
+    for c in D:
+        idx.append({'n': c['n'][l], 'u': country_path(l, c), 'k': ' '.join(norm(c['n'][k]) for k in LANGS)})
+        for ci in c['c']:
+            idx.append({'n': f'{ci["n"][l]}, {c["n"][l]}', 'u': city_path(l, c, ci), 'k': ' '.join(norm(ci['n'][k]) for k in LANGS)})
+    write(f'assets/search-{l}.json', json.dumps(idx, ensure_ascii=False))
+
+os.makedirs(os.path.join(OUT, 'assets'), exist_ok=True)
+for l in LANGS:
+    i18n = dict(T[l]); i18n.update(EXTRA_I18N[l])
+    write(f'assets/i18n-{l}.js', 'window.I18N=' + json.dumps(i18n, ensure_ascii=False) + ';')
+    cities = {ci['id']: {'n': ci['n'][l], 'c': c['n'][l], 'u': city_path(l, c, ci)} for c in D for ci in c['c']}
+    write(f'assets/cities-{l}.js', 'window.CITIES=' + json.dumps(cities, ensure_ascii=False) + ';')
+shutil.copy(os.path.join(HERE, 'config.js'), os.path.join(OUT, 'assets', 'config.js'))
+for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'diaries.js', 'og-default.png'):
+    shutil.copy(os.path.join(HERE, 'src', f), os.path.join(OUT, 'assets', f))
+
+# ---------------------------------------------------------------- app installabile (PWA)
+from PIL import Image, ImageDraw
+def make_icon(px):
+    im = Image.new('RGB', (px, px), '#0E7C86')
+    d = ImageDraw.Draw(im)
+    m, w = px * .16, max(2, round(px * .045))
+    d.ellipse([m, m, px - m, px - m], outline='white', width=w)
+    c = px / 2
+    d.polygon([(c, px * .24), (c + px * .09, c), (c, px * .76), (c - px * .09, c)], fill='white')
+    d.ellipse([c - px * .045, c - px * .045, c + px * .045, c + px * .045], fill='#0E7C86')
+    return im
+for px in (192, 512):
+    make_icon(px).save(os.path.join(OUT, 'assets', f'icon-{px}.png'))
+write('manifest.webmanifest', json.dumps({
+    'name': 'Mappamondo', 'short_name': 'Mappamondo', 'start_url': f'{BASE}/it/', 'scope': f'{BASE}/', 'display': 'standalone',
+    'background_color': '#0A1522', 'theme_color': '#0E7C86', 'description': T['it']['tag'],
+    'icons': [{'src': f'{BASE}/assets/icon-192.png', 'sizes': '192x192', 'type': 'image/png'},
+              {'src': f'{BASE}/assets/icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}]}, ensure_ascii=False))
+write('sw.js', """// cache semplice: pagine e risorse visitate restano disponibili offline; i dati (Supabase) non vengono mai messi in cache
+const V = 'mm-%s';
+self.addEventListener('install', e => self.skipWaiting());
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener('fetch', e => {
+  const r = e.request, u = new URL(r.url);
+  if (r.method !== 'GET' || u.origin !== location.origin) return;
+  e.respondWith(fetch(r).then(res => { if (res.ok) { const c = res.clone(); caches.open(V).then(k => k.put(r, c)); } return res; })
+    .catch(() => caches.match(r).then(m => m || caches.match('%s/404.html'))));
+});
+""" % (TODAY, BASE))
+
+
+n_pages = len(pages_for_sitemap) * len(LANGS)
+print(f'ok: {n_pages} pagine HTML ({len(pages_for_sitemap)} per lingua x {len(LANGS)} lingue) in {OUT}')
+if A.fetch:
+    print(f"anteprime create: {n_prev['e']} esperienze e {n_prev['d']} diari (x {len(LANGS)} lingue)")
