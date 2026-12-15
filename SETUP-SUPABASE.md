@@ -91,3 +91,11 @@ Crea la tabella dei commenti dei diari, la tabella delle notifiche e i trigger c
 - **Commenti sui diari**: solo sui diari pubblici; con risposte, segnalazioni, nascondimento automatico dopo 3 segnalazioni e pannello moderatori.
 - Le notifiche vecchie non si cancellano da sole: se la tabella cresce, puoi pulirla con
   `delete from public.notifications where created_at < now() - interval '90 days';`
+
+## Gestione del team (admin e moderatori)
+
+Dopo gli altri file SQL, esegui anche `supabase/roles.sql` (una volta sola; l'avviso "destructive" non e' rilevante, non cancella dati).
+Il **primo admin** lo crei ancora a mano con `update public.profiles set role = 'admin' where username = 'IL_TUO_NOME';`.
+Da quel momento, nel tuo profilo compare "Gestione team": elenco di admin e moderatori, form per aggiungerne (la persona deve essersi gia' registrata),
+pulsanti per cambiare o togliere il ruolo e un registro delle ultime 10 modifiche. Non puoi cambiare il tuo stesso ruolo.
+Le modifiche passano da una funzione del database che controlla che chi chiama sia admin: non si puo' aggirare dal browser.

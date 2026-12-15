@@ -176,3 +176,5 @@ footer a{display:block;color:#cfdbe5;text-decoration:none;padding:3px 0}footer a
 .rbg{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:6px;font:700 .62rem/1.5 "Figtree",system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;vertical-align:middle}
 .rbg.adm{background:var(--acc);color:var(--onacc)}
 .rbg.mod{background:var(--wash);color:var(--ink);border:1px solid var(--line)}
+
+.tl2 li{flex-wrap:wrap;gap:8px}.tact{display:flex;gap:6px;flex-wrap:wrap}

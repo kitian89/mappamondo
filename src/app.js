@@ -130,6 +130,61 @@
     header(); mount();
   }
 
+  /* ------------------------------------------------------------ gestione del team (solo admin) */
+  function isAdmin() { return !!(PROFILE && PROFILE.role === 'admin'); }
+  function teamErr(e) {
+    var m = (e && e.message) || '';
+    return m.indexOf('USER_NOT_FOUND') > -1 ? t('tNf') : m.indexOf('SELF_CHANGE') > -1 ? t('tSelf') : m.indexOf('FORBIDDEN') > -1 ? t('tForb') : t('errGeneric');
+  }
+  async function teamPage(el) {
+    if (!ME || !PROFILE) { el.innerHTML = loginNote(E('teamT')); return; }
+    if (!isAdmin()) { el.innerHTML = '<h1>' + E('teamT') + '</h1><p class="note">' + E('teamNo') + '</p>'; return; }
+    var r = await sb.from('profiles').select('id,username,photo_url,country,role').in('role', ['admin', 'moderator']).order('username', { ascending: true });
+    if (r.error) throw r.error;
+    var rows = r.data || [], ad = rows.filter(function (x) { return x.role === 'admin'; }), mo = rows.filter(function (x) { return x.role === 'moderator'; });
+    var lg = await sb.from('role_changes').select('*, admin:profiles!role_changes_admin_id_fkey(username), target:profiles!role_changes_target_id_fkey(username)').order('created_at', { ascending: false }).limit(10);
+    function row(x) {
+      var me_ = x.id === ME.id, btns = '';
+      if (!me_) {
+        btns = (x.role === 'admin' ? '<button type="button" class="ic" data-u="' + esc(x.username) + '" data-to="moderator">' + E('teamToMod') + '</button>' : '<button type="button" class="ic" data-u="' + esc(x.username) + '" data-to="admin">' + E('teamToAdmin') + '</button>') +
+          ' <button type="button" class="ic" data-u="' + esc(x.username) + '" data-to="user">' + E('teamRm') + '</button>';
+      }
+      return '<li><a href="' + userUrl(x.username) + '" style="color:inherit;text-decoration:none;display:flex;align-items:center;gap:8px">' + avatar(x, 26) + flag(x.country) + ' ' + esc(x.username) + rb(x) + '</a>' +
+        (me_ ? '<span class="note">' + E('teamYou') + '</span>' : '<span class="tact">' + btns + '</span>') + '</li>';
+    }
+    var h = '<h1>' + E('teamT') + '</h1><p class="note">' + E('teamD') + '</p>' +
+      '<h2>' + E('teamAdm') + ' (' + ad.length + ')</h2><ul class="rl tl2">' + ad.map(row).join('') + '</ul>' +
+      '<h2>' + E('teamMod') + ' (' + mo.length + ')</h2>' + (mo.length ? '<ul class="rl tl2">' + mo.map(row).join('') + '</ul>' : '<p class="note">' + E('teamNoMod') + '</p>') +
+      '<h2>' + E('teamAdd') + '</h2><form id="tf" class="box" style="display:grid;gap:10px;max-width:420px"><input name="u" required minlength="3" maxlength="20" autocomplete="off" placeholder="' + E('fUser') + '">' +
+      '<select name="r"><option value="moderator">' + E('teamRMod') + '</option><option value="admin">' + E('teamRAdm') + '</option></select>' +
+      '<button type="submit">' + E('teamBtn') + '</button><span class="note" id="tm"></span><p class="note" style="margin:0">' + E('teamReg') + '</p></form>' +
+      '<h2>' + E('teamLog') + '</h2>';
+    var L2 = (lg.data || []);
+    h += L2.length ? '<ul class="rl">' + L2.map(function (x) {
+      return '<li><span><b>' + esc((x.admin && x.admin.username) || '?') + '</b> → <b>' + esc((x.target && x.target.username) || '?') + '</b>: ' + esc(x.old_role) + ' → ' + esc(x.new_role) + '</span><span class="note">' + esc(new Date(x.created_at).toLocaleDateString(L)) + '</span></li>';
+    }).join('') + '</ul>' : '<p class="note">' + E('teamNoLog') + '</p>';
+    el.innerHTML = h;
+    async function change(u, to, msg) {
+      var q = await sb.rpc('set_user_role', { target: u, new_role: to });
+      if (q.error) { console.error(q.error); if (msg) msg.textContent = teamErr(q.error); return false; }
+      teamPage(el); return true;
+    }
+    el.querySelectorAll('button[data-to]').forEach(function (b) {
+      b.onclick = function () {
+        var u = b.getAttribute('data-u'), to = b.getAttribute('data-to');
+        var m = modal('<p>' + E(to === 'user' ? 'teamConfRm' : 'teamConf').replace('{u}', '<b>' + esc(u) + '</b>') + '</p><p><button type="button" id="cy">OK</button> <button type="button" class="ic" id="cn">' + E('cancel') + '</button> <span class="note" id="cm2"></span></p>');
+        m.$('#cn').onclick = m.close;
+        m.$('#cy').onclick = async function () { this.disabled = true; var ok = await change(u, to, m.$('#cm2')); if (ok) m.close(); else this.disabled = false; };
+      };
+    });
+    var tf = $('#tf');
+    tf.onsubmit = async function (e) {
+      e.preventDefault(); var msg = $('#tm'), b = tf.querySelector('button[type=submit]'); b.disabled = true; msg.textContent = '';
+      var ok = await change(tf.u.value.trim(), tf.r.value, msg);
+      if (!ok) b.disabled = false;
+    };
+  }
+
   /* ------------------------------------------------------------ feed "Seguiti" e notifiche */
   var NK = { like: 'nLike', comment: 'nComment', reply: 'nReply', follow: 'nFollow', diary_like: 'nDLike', diary_comment: 'nDComment', diary_reply: 'nDReply' };
   function loginNote(title) { return '<h1>' + title + '</h1><p class="note"><a href="' + url('account') + '">' + E('needLoginC') + '</a></p>'; }
@@ -526,6 +581,7 @@
     h += '<h2>' + E('revs') + ' (' + mine.length + ')</h2><div id="pfeed"></div><div id="pdia"></div>';
     h += '<h2>' + E('fwg') + ' (' + following.length + ')</h2>' + ulist(following) + '<h2>' + E(own ? 'fwr' : 'fwr2') + ' (' + followers.length + ')</h2>' + ulist(followers);
     h += '<h2>' + E('visitedL') + '</h2>' + (visited.length ? '<p class="meta">📍 ' + visited.join(' · ') + '</p>' : '<p class="note">' + E('noneY') + '</p>');
+    if (own && isAdmin()) h += '<p><a class="ic" href="' + url('team') + '" style="text-decoration:none">🛡️ ' + E('teamLink') + '</a>' + ' <a class="ic" href="' + url('moderation') + '" style="text-decoration:none">' + E('modT') + '</a></p>';
     if (own) h += '<h2>' + E('privT') + '</h2><p class="note">' + E('privD') + '</p><p><button type="button" class="ic" id="dx">⬇ ' + E('exportB') + '</button> ' + '<button type="button" class="ic" id="dd" style="color:#b3261e">' + E('delB') + '</button></p>';
     el.innerHTML = h;
     if (own) { $('#dx').onclick = function () { exportData().catch(function (e) { console.error(e); alert(E('errGeneric')); }); }; $('#dd').onclick = deleteAccountModal; }
@@ -593,7 +649,7 @@
 
   /* ------------------------------------------------------------ montaggio */
   function mount() {
-    [['#page-account', accountPage], ['#page-user', userPage], ['#page-exp', expPage], ['#page-mod', modPage], ['#page-feed', feedPage], ['#page-notif', notifPage],
+    [['#page-account', accountPage], ['#page-user', userPage], ['#page-exp', expPage], ['#page-mod', modPage], ['#page-feed', feedPage], ['#page-team', teamPage], ['#page-notif', notifPage],
      ['#exp-share', shareBlock], ['#exp-city', cityFeed], ['#exp-latest', latestFeed], ['#exp-community', communityFeed]].concat(MM.mounts).forEach(function (m) {
       var el = $(m[0]); if (!el) return;
       if (!sb) { el.innerHTML = '<p class="note">' + E('noBackend') + '</p>'; return; }
