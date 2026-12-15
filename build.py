@@ -47,9 +47,9 @@ if A.fetch:
     if not os.environ.get('SUPABASE_URL') or not os.environ.get('SUPABASE_ANON_KEY'):
         sys.exit('--fetch richiede le variabili SUPABASE_URL e SUPABASE_ANON_KEY')
     nmax = max(1, A.max_previews)
-    PREV_EXPS = [x for x in api_all('experiences?select=*,profiles(username,photo_url,country)&order=created_at.desc')
+    PREV_EXPS = [x for x in api_all('experiences?select=*,profiles!user_id(username,photo_url,country)&order=created_at.desc')
                  if UUID.match(str(x.get('id', ''))) and not x.get('hidden')][:nmax]
-    PREV_DIAS = [d for d in api_all('diaries?select=*,profiles(username,photo_url,country)&order=created_at.desc')
+    PREV_DIAS = [d for d in api_all('diaries?select=*,profiles!user_id(username,photo_url,country)&order=created_at.desc')
                  if UUID.match(str(d.get('id', ''))) and d.get('vis') == 'public' and not d.get('hidden')][:nmax]
     for i in range(0, len(PREV_DIAS), 20):
         ids = ','.join(d['id'] for d in PREV_DIAS[i:i + 20])

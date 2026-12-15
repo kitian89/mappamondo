@@ -188,7 +188,7 @@
       (th ? '<img class="th" alt="" src="' + esc(th) + '">' : '') + '</a>';
   }
   async function feed(el, o) {
-    var q = sb.from('experiences').select('*, profiles(username,photo_url)').order('created_at', { ascending: false }).limit(o.limit || 50);
+    var q = sb.from('experiences').select('*, profiles!user_id(username,photo_url)').order('created_at', { ascending: false }).limit(o.limit || 50);
     if (o.city) q = q.eq('city_id', o.city);
     if (o.user) q = q.eq('user_id', o.user);
     if (o.users) q = q.in('user_id', o.users);
@@ -289,7 +289,7 @@
   }
   async function expPage(el) {
     var id = new URLSearchParams(location.search).get('id'), x = null;
-    if (id) { var r = await sb.from('experiences').select('*, profiles(username,photo_url,country)').eq('id', id).maybeSingle(); x = r.data; }
+    if (id) { var r = await sb.from('experiences').select('*, profiles!user_id(username,photo_url,country)').eq('id', id).maybeSingle(); x = r.data; }
     if (!x) { el.innerHTML = backLink(url('community')) + '<p class="note">' + E('nf') + '</p>'; return; }
     var p = x.profiles || {}, c = city(x.city_id), mine = !!(ME && x.user_id === ME.id);
     var h = backLink(c ? c.u : url('community'), c ? c.n : '') + '<h1 class="ah">' + avatar(p, 44) + '<a href="' + userUrl(p.username) + '" style="color:inherit">' + esc(p.username) + '</a></h1>' +
@@ -323,7 +323,7 @@
   }
   var replyTo = null;
   async function loadComments(x) {
-    var box = $('#cm'), r = await sb.from('comments').select('*, profiles(username,photo_url)').eq('experience_id', x.id).order('created_at', { ascending: true });
+    var box = $('#cm'), r = await sb.from('comments').select('*, profiles!user_id(username,photo_url)').eq('experience_id', x.id).order('created_at', { ascending: true });
     var cm = r.data || [], top = cm.filter(function (c) { return !c.parent_id; });
     function one(c, sub) {
       var p = c.profiles || {}, d = c.created_at ? new Date(c.created_at).toLocaleDateString(L) : '';
@@ -545,10 +545,10 @@
     order.forEach(function (k) { (groups[k].type === 'experience' ? expIds : groups[k].type === 'diary' ? diaIds : groups[k].type === 'diary_comment' ? dcIds : comIds).push(groups[k].id); });
     reps.forEach(function (q) { who[q.reporter_id] = 1; });
     var tg = {};
-    if (expIds.length) { var a = await sb.from('experiences').select('id,story,hidden,user_id,city_id,profiles(username)').in('id', expIds); (a.data || []).forEach(function (x) { tg['experience:' + x.id] = x; }); }
-    if (comIds.length) { var b = await sb.from('comments').select('id,body,hidden,user_id,experience_id,profiles(username)').in('id', comIds); (b.data || []).forEach(function (x) { tg['comment:' + x.id] = x; }); }
-    if (dcIds.length) { var d2 = await sb.from('diary_comments').select('id,body,hidden,user_id,diary_id,profiles(username)').in('id', dcIds); (d2.data || []).forEach(function (x) { tg['diary_comment:' + x.id] = x; }); }
-    if (diaIds.length) { var dd = await sb.from('diaries').select('id,title,summary,hidden,user_id,profiles(username)').in('id', diaIds); (dd.data || []).forEach(function (x) { tg['diary:' + x.id] = x; }); }
+    if (expIds.length) { var a = await sb.from('experiences').select('id,story,hidden,user_id,city_id,profiles!user_id(username)').in('id', expIds); (a.data || []).forEach(function (x) { tg['experience:' + x.id] = x; }); }
+    if (comIds.length) { var b = await sb.from('comments').select('id,body,hidden,user_id,experience_id,profiles!user_id(username)').in('id', comIds); (b.data || []).forEach(function (x) { tg['comment:' + x.id] = x; }); }
+    if (dcIds.length) { var d2 = await sb.from('diary_comments').select('id,body,hidden,user_id,diary_id,profiles!user_id(username)').in('id', dcIds); (d2.data || []).forEach(function (x) { tg['diary_comment:' + x.id] = x; }); }
+    if (diaIds.length) { var dd = await sb.from('diaries').select('id,title,summary,hidden,user_id,profiles!user_id(username)').in('id', diaIds); (dd.data || []).forEach(function (x) { tg['diary:' + x.id] = x; }); }
     var rp = {}, ridList = Object.keys(who);
     if (ridList.length) { var c = await sb.from('profiles').select('id,username').in('id', ridList); (c.data || []).forEach(function (x) { rp[x.id] = x.username; }); }
     var h = '<h1>' + E('modT') + '</h1><p class="sub">' + E('modOpen') + ': ' + order.length + '</p>';

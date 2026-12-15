@@ -44,7 +44,7 @@
   }
   function dmini(d) { return '<a class="dc" href="' + dUrl(d.id) + '">' + dcover(d) + '<div class="db"><div class="meta">' + pill(d) + '</div><b>' + esc(d.title) + '</b><div class="meta">' + esc(drange(d)) + '</div></div></a>'; }
   async function fetchDiaries(limit, userId) {
-    var q = sb().from('diaries').select('*, profiles(username,photo_url)').order('created_at', { ascending: false }).limit(limit);
+    var q = sb().from('diaries').select('*, profiles!user_id(username,photo_url)').order('created_at', { ascending: false }).limit(limit);
     if (Array.isArray(userId)) q = q.in('user_id', userId); else if (userId) q = q.eq('user_id', userId);
     var r = await q; if (r.error) throw r.error;
     var rows = (r.data || []).map(nd), st = {};
@@ -247,7 +247,7 @@
     async function load() {
       var D = null, ES = [], LK = [];
       if (id) {
-        var r = await sb().from('diaries').select('*, profiles(username,photo_url)').eq('id', id).maybeSingle();
+        var r = await sb().from('diaries').select('*, profiles!user_id(username,photo_url)').eq('id', id).maybeSingle();
         if (r.data) {
           D = nd(r.data);
           var e = await sb().from('diary_entries').select('*').eq('diary_id', id).order('entry_date', { ascending: true }); ES = (e.data || []).map(ne);
@@ -338,7 +338,7 @@
   var dReply = null;
   async function dComments(D) {
     var box = $('#dcm'); if (!box) return;
-    var r = await sb().from('diary_comments').select('*, profiles(username,photo_url)').eq('diary_id', D.id).order('created_at', { ascending: true });
+    var r = await sb().from('diary_comments').select('*, profiles!user_id(username,photo_url)').eq('diary_id', D.id).order('created_at', { ascending: true });
     var cm = r.data || [], top = cm.filter(function (c) { return !c.parent_id; });
     function one(c, sub) {
       var p = c.profiles || {}, dt = c.created_at ? new Date(c.created_at).toLocaleDateString(L) : '';
