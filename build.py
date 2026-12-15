@@ -11,6 +11,17 @@ e scrive tutte le pagine nella cartella public/.
 import argparse, datetime, html, json, os, re, shutil, sys, unicodedata, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+
+# identificativo della versione: cambia quando cambia un file del sito, cosi' il browser non usa copie vecchie in cache
+import hashlib
+_h = hashlib.sha1()
+for _root in (os.path.join(HERE, 'src'),):
+    for _n in sorted(os.listdir(_root)):
+        _h.update(open(os.path.join(_root, _n), 'rb').read())
+for _f in ('data.json', 'build.py', 'config.js'):
+    if os.path.exists(os.path.join(HERE, _f)):
+        _h.update(open(os.path.join(HERE, _f), 'rb').read())
+BUILD = _h.hexdigest()[:10]
 ap = argparse.ArgumentParser()
 ap.add_argument('--site', default='https://example.com', help='URL pubblico del sito, senza / finale')
 ap.add_argument('--base', default='', help='prefisso del percorso se il sito sta in una sottocartella, es. /mappamondo')
@@ -190,6 +201,8 @@ pages_for_sitemap = []  # lista di dict lang->path
 def write(rel, content):
     full = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(full), exist_ok=True)
+    if rel.endswith('.html'):
+        content = re.sub(r'(assets/[A-Za-z0-9._-]+\.(?:js|css))"', r'\1?v=' + BUILD + '"', content)
     with open(full, 'w', encoding='utf-8') as f:
         f.write(content)
 
@@ -242,7 +255,7 @@ def layout(l, sec, title, desc, body, alts, jsonld=None, scripts='', noindex=Fal
 <div><h4>{e(t['countries'])}</h4>{foot_c}</div>
 <div><h4>{e(t['info'])}</h4><a href="{path(l, 'about')}">{e(t['mAbout'])}</a><a href="{path(l, 'privacy')}">{e(t['priv'])}</a><a href="{path(l, 'terms')}">{e(t['terms'])}</a><a href="{path(l, 'rules')}">{e(t['rulesT'])}</a></div>
 </div><div class="cp">© {datetime.date.today().year} Mappamondo · {e(t['rights'])}</div></footer>
-<script>window.SITE_CFG={jsj({'lang': l, 'search': f'{BASE}/assets/search-{l}.json', 'none': t['none'], 'base': BASE, 'sw': f'{BASE}/sw.js', 'saveB': NEW[l]['saveB'], 'savedB': NEW[l]['savedB']})}</script>
+<script>window.SITE_CFG={jsj({'lang': l, 'search': f'{BASE}/assets/search-{l}.json?v={BUILD}', 'none': t['none'], 'base': BASE, 'sw': f'{BASE}/sw.js', 'saveB': NEW[l]['saveB'], 'savedB': NEW[l]['savedB']})}</script>
 <script src="{BASE}/assets/site.js" defer></script>
 <script src="{BASE}/assets/config.js"></script>
 <script>window.APP_CFG=Object.assign(window.APP_CFG||{{}},{jsj({'lang': l, 'base': BASE})})</script>
@@ -722,7 +735,7 @@ self.addEventListener('fetch', e => {
   e.respondWith(fetch(r).then(res => { if (res.ok) { const c = res.clone(); caches.open(V).then(k => k.put(r, c)); } return res; })
     .catch(() => caches.match(r).then(m => m || caches.match('%s/404.html'))));
 });
-""" % (TODAY, BASE))
+""" % (BUILD, BASE))
 
 
 n_pages = len(pages_for_sitemap) * len(LANGS)
