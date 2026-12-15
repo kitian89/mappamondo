@@ -695,18 +695,9 @@ for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'd
     shutil.copy(os.path.join(HERE, 'src', f), os.path.join(OUT, 'assets', f))
 
 # ---------------------------------------------------------------- app installabile (PWA)
-from PIL import Image, ImageDraw
-def make_icon(px):
-    im = Image.new('RGB', (px, px), '#0E7C86')
-    d = ImageDraw.Draw(im)
-    m, w = px * .16, max(2, round(px * .045))
-    d.ellipse([m, m, px - m, px - m], outline='white', width=w)
-    c = px / 2
-    d.polygon([(c, px * .24), (c + px * .09, c), (c, px * .76), (c - px * .09, c)], fill='white')
-    d.ellipse([c - px * .045, c - px * .045, c + px * .045, c + px * .045], fill='#0E7C86')
-    return im
+# le icone sono gia' pronte in src/ (niente Pillow: sul server di GitHub non c'e')
 for px in (192, 512):
-    make_icon(px).save(os.path.join(OUT, 'assets', f'icon-{px}.png'))
+    shutil.copy(os.path.join(HERE, 'src', f'icon-{px}.png'), os.path.join(OUT, 'assets', f'icon-{px}.png'))
 write('manifest.webmanifest', json.dumps({
     'name': 'Mappamondo', 'short_name': 'Mappamondo', 'start_url': f'{BASE}/it/', 'scope': f'{BASE}/', 'display': 'standalone',
     'background_color': '#0A1522', 'theme_color': '#0E7C86', 'description': T['it']['tag'],

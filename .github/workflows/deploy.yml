@@ -38,10 +38,9 @@ jobs:
           fi
       - name: Build
         run: |
-          SITE="${SITE_URL:-https://example.com}"
-          ARGS="--site $SITE --base ${BASE_PATH:-}"
-          if [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_ANON_KEY" ]; then ARGS="$ARGS --fetch"; fi
-          python3 build.py $ARGS
+          ARGS=(--site="${SITE_URL:-https://example.com}" --base="${BASE_PATH:-}")
+          if [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_ANON_KEY" ]; then ARGS+=(--fetch); fi
+          python3 build.py "${ARGS[@]}"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
