@@ -572,7 +572,7 @@
     var h = '<div class="ph">' + (p.photo_url ? '<img class="av" alt="" src="' + esc(p.photo_url) + '">' : '<div class="av">' + esc((p.username || '?').charAt(0).toUpperCase()) + '</div>') +
       '<div><h1 style="margin:0">' + esc(p.username) + rb(p) + '</h1><div class="meta">' + flag(p.country) + ' ' + esc(cname(p.country)) + '</div></div></div>';
     if (own) h += '<p><label class="ic" style="cursor:pointer;display:inline-block">📷 ' + E('chPhoto') + '<input type="file" id="pfile" accept="image/*" hidden></label> <button type="button" class="ic" id="lo">' + E('logout') + '</button>' +
-      (isMod() ? ' <a class="ic" href="' + url('moderation') + '">🛡️ ' + E('modT') + '</a>' : '') + '</p>';
+      (isAdmin() ? ' <a class="ic" href="' + url('team') + '">👥 ' + E('teamLink') + '</a>' : '') + (isMod() ? ' <a class="ic" href="' + url('moderation') + '">🛡️ ' + E('modT') + '</a>' : '') + '</p>';
     else if (ME && PROFILE) h += '<p><button type="button" id="fb">' + E(isF ? 'unfollow' : 'follow') + '</button></p>';
     h += '<div class="box"><b>' + E('bT') + '</b>' + ['rev', 'lik', 'com'].map(function (k) {
       var v = st[k], lbl = { rev: 'bRev', lik: 'bLik', com: 'bCom' }[k];
@@ -581,7 +581,6 @@
     h += '<h2>' + E('revs') + ' (' + mine.length + ')</h2><div id="pfeed"></div><div id="pdia"></div>';
     h += '<h2>' + E('fwg') + ' (' + following.length + ')</h2>' + ulist(following) + '<h2>' + E(own ? 'fwr' : 'fwr2') + ' (' + followers.length + ')</h2>' + ulist(followers);
     h += '<h2>' + E('visitedL') + '</h2>' + (visited.length ? '<p class="meta">📍 ' + visited.join(' · ') + '</p>' : '<p class="note">' + E('noneY') + '</p>');
-    if (own && isAdmin()) h += '<p><a class="ic" href="' + url('team') + '" style="text-decoration:none">🛡️ ' + E('teamLink') + '</a>' + ' <a class="ic" href="' + url('moderation') + '" style="text-decoration:none">' + E('modT') + '</a></p>';
     if (own) h += '<h2>' + E('privT') + '</h2><p class="note">' + E('privD') + '</p><p><button type="button" class="ic" id="dx">⬇ ' + E('exportB') + '</button> ' + '<button type="button" class="ic" id="dd" style="color:#b3261e">' + E('delB') + '</button></p>';
     el.innerHTML = h;
     if (own) { $('#dx').onclick = function () { exportData().catch(function (e) { console.error(e); alert(E('errGeneric')); }); }; $('#dd').onclick = deleteAccountModal; }
