@@ -1,3 +1,4 @@
+-- ATTENZIONE: se riesegui questo file, riesegui poi anche social.sql (ripristina la funzione auto_hide per i commenti dei diari).
 -- =====================================================================
 -- Mappamondo - database per Supabase (Postgres)
 -- Come usarlo: Supabase -> SQL Editor -> New query -> incolla tutto -> Run.
@@ -82,7 +83,7 @@ create index if not exists reports_status_idx on public.reports (status, created
 
 -- Se avevi gia' eseguito la versione precedente dello script, queste due righe aggiungono i diari alle segnalazioni.
 alter table public.reports drop constraint if exists reports_target_type_check;
-alter table public.reports add constraint reports_target_type_check check (target_type in ('experience', 'comment', 'diary'));
+alter table public.reports add constraint reports_target_type_check check (target_type in ('experience', 'comment', 'diary', 'diary_comment'));
 
 -- ---------------------------------------------------------------- DIARI DI VIAGGIO
 
