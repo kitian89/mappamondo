@@ -51,6 +51,17 @@
   function utm(u) { return u + (u.indexOf('?') > -1 ? '&' : '?') + 'utm_source=share&utm_medium=social'; }
   function tagOf(n) { return '#' + String(n || '').replace(/[^\p{L}\p{N}]/gu, ''); }
   function excerpt(x, n) { x = String(x || '').replace(/\s+/g, ' ').trim(); return x.length > n ? x.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : x; }
+  function videoExp(x) {
+    if (!window.MMVideo) return;
+    var c = city(x.city_id) || {}, p = x.profiles || {}, link = utm(location.origin + url('e', x.id)), sl = [];
+    (x.photos || []).slice(0, 6).forEach(function (ph, i) { sl.push({ k: 'photo', u: ph.u, c: ph.c || '', s: i === 0 && c.n ? c.n : '' }); });
+    sl.push({ k: 'text', b: excerpt(x.story, 380), h: p.username ? '— ' + p.username : '' });
+    var pl = (x.places || []).concat(x.eat || []).map(function (e) { return typeof e === 'string' ? e : (e && (e.n || e.name)) || ''; }).filter(Boolean);
+    if (pl.length) sl.push({ k: 'list', h: t('vidPl'), items: pl.slice(0, 6) });
+    MMVideo.open({ kicker: t('shKickE') + ' · ' + '★★★★★'.slice(0, Math.max(1, Math.min(5, +x.rating || 5))), title: c.n ? c.n + ', ' + c.c : (p.username || ''),
+      sub: range(x) || '', slides: sl, url: link, name: 'mappamondo-' + (c.n || 'viaggio').toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+      caption: (c.n || '') + ' — ' + excerpt(x.story, 120) + ' ' + link + ' #Mappamondo' + (c.n ? ' ' + tagOf(c.n) : '') }, { t: t, esc: esc });
+  }
   function shareExp(x) {
     if (!window.MMShare) return;
     var c = city(x.city_id) || {}, p = x.profiles || {}, link = utm(location.origin + url('e', x.id));      // pagina di anteprima (letta da Facebook, WhatsApp...)
@@ -363,6 +374,7 @@
     var h = '<button type="button" id="lb" class="ic"' + (mine ? ' disabled' : '') + '>' + (liked ? '♥' : '♡') + ' ' + E('like') + ' · ' + rows.length + '</button>';
     if (!mine) h += ' <button type="button" id="rpb" class="ic">🚩 ' + E('rpBtn') + '</button>';
     if (!x.hidden) h += ' <button type="button" id="shb" class="ic">↗ ' + E('shT') + '</button>';
+    if (mine && (x.photos || []).length) h += ' <button type="button" id="vdb" class="ic">🎬 ' + E('vidB') + '</button>';
     if (isMod()) h += ' <button type="button" id="hb" class="ic">' + E(x.hidden ? 'modRestore' : 'modHide') + '</button>';
     box.innerHTML = h;
     var lb = $('#lb');
@@ -375,6 +387,7 @@
     };
     var rp = $('#rpb'); if (rp) rp.onclick = function () { openReport('experience', x.id); };
     var sh = $('#shb'); if (sh) sh.onclick = function () { shareExp(x); };
+    var vb = $('#vdb'); if (vb) vb.onclick = function () { videoExp(x); };
     var hb = $('#hb'); if (hb) hb.onclick = async function () { await setHidden('experiences', x.id, !x.hidden); location.reload(); };
   }
   var replyTo = null;

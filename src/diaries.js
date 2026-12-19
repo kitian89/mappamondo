@@ -170,6 +170,19 @@
       { t: t, esc: esc });
   }
 
+  function videoDiary(d, es) {
+    if (!window.MMVideo) return;
+    var u = A.utm(location.origin + url('d', d.id)), cs = d.cities.map(cityName).filter(Boolean), sl = [], n = 0;
+    var sorted = es.slice().sort(function (a, b) { return a.date > b.date ? 1 : -1; });
+    if (d.cover) { sl.push({ k: 'photo', u: d.cover, c: '', s: '' }); n++; }
+    sorted.forEach(function (x) { x.photos.forEach(function (ph, i) { if (n < 8 && i < 2) { sl.push({ k: 'photo', u: ph.u, c: ph.c || x.title || '', s: fd(x.date) + (x.city ? ' · ' + cityName(x.city) : '') }); n++; } }); });
+    if (d.summary) sl.push({ k: 'text', b: A.excerpt(d.summary, 380), h: '— ' + d.author });
+    var pl = []; sorted.forEach(function (x) { (x.places || []).forEach(function (p) { if (p && pl.indexOf(p) < 0) pl.push(p); }); });
+    if (pl.length) sl.push({ k: 'list', h: t('vidPl'), items: pl.slice(0, 6) });
+    MMVideo.open({ kicker: t('shKickD'), title: d.title, sub: drange(d) + (cs.length ? ' · ' + cs.join(', ') : ''), slides: sl, url: u,
+      name: 'mappamondo-' + d.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 30), caption: '📖 ' + d.title + ' ' + u + ' #Mappamondo' }, { t: t, esc: esc });
+  }
+
   /* ------------------------------------------------------------ pagina di un diario */
   var S = null, listeners = false;       // stato della pagina corrente
   var COVERS = ['#7a2e2e', '#1f4e5f', '#3b5b3a', '#2f3e6b', '#8a5a2b', '#5a2e6b'];
@@ -280,9 +293,10 @@
       if (cc && !book) h += '<p style="display:flex;gap:6px;flex-wrap:wrap;margin:10px 0">' + cc + '</p>';
       if (D.summary && !book) h += '<p style="white-space:pre-wrap">' + esc(D.summary) + '</p>';
       if (!book) h += '<div class="ds"><div><b>' + ES.length + '</b><span>' + E('diDays') + '</span></div><div><b>' + s.ph + '</b><span>' + E('lPh') + '</span></div><div><b>' + s.np + '</b><span>' + E('diPlaces') + '</span></div>' + (s.tot ? '<div><b>' + esc(s.tot) + '</b><span>' + E('diTot') + '</span></div>' : '') + '</div>';
+      var hasPh = !!(D.cover || ES.some(function (x) { return x.photos.length; }));
       var shareBtn = D.vis === 'public' && !D.hidden ? '<button type="button" class="ic" id="dsh">↗ ' + E('shT') + '</button>' : '';
       if (mine) {
-        h += '<p class="dact"><button type="button" id="da">＋ ' + E('diAdd') + '</button><button type="button" class="ic" id="de">' + E('diEdit') + '</button>' + (st !== 'done' ? '<button type="button" class="ic" id="df">' + E('diFin') + '</button>' : '') + '<button type="button" class="ic" id="dd">' + E('diDel') + '</button>' + shareBtn + '</p>';
+        h += '<p class="dact"><button type="button" id="da">＋ ' + E('diAdd') + '</button><button type="button" class="ic" id="de">' + E('diEdit') + '</button>' + (st !== 'done' ? '<button type="button" class="ic" id="df">' + E('diFin') + '</button>' : '') + '<button type="button" class="ic" id="dd">' + E('diDel') + '</button>' + shareBtn + (hasPh ? '<button type="button" class="ic" id="dvb">🎬 ' + E('vidB') + '</button>' : '') + '</p>';
         if (st !== 'done' && D.vis !== 'private') h += '<p class="note">' + E('diSafe') + '</p>';
       } else {
         var liked = !!(me() && S.LK.some(function (l) { return l.user_id === me().id; }));
@@ -311,6 +325,7 @@
       Array.prototype.forEach.call(el.querySelectorAll('[data-v]'), function (b) { b.onclick = function () { S.view = b.getAttribute('data-v'); draw(); }; });
       Array.prototype.forEach.call(el.querySelectorAll('[data-o]'), function (b) { b.onclick = function () { S.order = b.getAttribute('data-o'); draw(); }; });
       if (book) renderBook();
+      var vb = q('#dvb'); if (vb) vb.onclick = function () { videoDiary(D, ES); };
       var sh = q('#dsh'); if (sh) sh.onclick = function () { shareDiary(D, ES); };
       if (mine) {
         q('#da').onclick = function () { openEntry(D, null); };

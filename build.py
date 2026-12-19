@@ -97,6 +97,12 @@ SEO = {
 
 SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'
 
+VID = {
+    'it': dict(vidB='Crea video', vidT='Il video del tuo viaggio', vidMaking='Sto creando il video… tieni aperta questa pagina ({p}%)', vidDl='Scarica il video', vidShare='Condividi', vidAgain='Rifai', vidNoSup='Questo browser non può creare video. Prova con una versione aggiornata di Chrome, Edge, Firefox o Safari.', vidNoPh='Servono almeno una foto per creare il video.', vidErr='Non sono riuscito a creare il video, riprova.', vidHint='Il video è senza musica: aggiungila nell’app social (Instagram, TikTok…) quando lo pubblichi. Viene creato sul tuo dispositivo, non viene caricato sul sito.', vidEnd='Scopri le guide e le esperienze dei viaggiatori', vidPl='Posti da non perdere'),
+    'en': dict(vidB='Create video', vidT='Your trip video', vidMaking='Creating the video… keep this page open ({p}%)', vidDl='Download video', vidShare='Share', vidAgain='Redo', vidNoSup='This browser cannot create videos. Try an up-to-date Chrome, Edge, Firefox or Safari.', vidNoPh='At least one photo is needed to create the video.', vidErr='Could not create the video, please try again.', vidHint='The video has no music: add it in the social app (Instagram, TikTok…) when you post it. It is made on your device and is not uploaded to the site.', vidEnd='Discover travel guides and travellers’ stories', vidPl='Places not to miss'),
+    'es': dict(vidB='Crear vídeo', vidT='El vídeo de tu viaje', vidMaking='Creando el vídeo… mantén esta página abierta ({p}%)', vidDl='Descargar vídeo', vidShare='Compartir', vidAgain='Rehacer', vidNoSup='Este navegador no puede crear vídeos. Prueba con una versión actualizada de Chrome, Edge, Firefox o Safari.', vidNoPh='Hace falta al menos una foto para crear el vídeo.', vidErr='No se pudo crear el vídeo, inténtalo de nuevo.', vidHint='El vídeo no tiene música: añádela en la app social (Instagram, TikTok…) al publicarlo. Se crea en tu dispositivo y no se sube al sitio.', vidEnd='Descubre guías y experiencias de viajeros', vidPl='Lugares imprescindibles'),
+    'fr': dict(vidB='Créer une vidéo', vidT='La vidéo de ton voyage', vidMaking='Création de la vidéo… garde cette page ouverte ({p} %)', vidDl='Télécharger la vidéo', vidShare='Partager', vidAgain='Refaire', vidNoSup='Ce navigateur ne peut pas créer de vidéos. Essaie une version récente de Chrome, Edge, Firefox ou Safari.', vidNoPh='Il faut au moins une photo pour créer la vidéo.', vidErr='Impossible de créer la vidéo, réessaie.', vidHint='La vidéo est sans musique : ajoute-la dans l’appli sociale (Instagram, TikTok…) en la publiant. Elle est créée sur ton appareil et n’est pas envoyée au site.', vidEnd='Découvre des guides et des récits de voyageurs', vidPl='Lieux incontournables'),
+}
 EXTRA_I18N = {
     'it': dict(teamT='Team', teamD='Gestisci chi è admin o moderatore. Solo gli admin vedono questa pagina.', teamNo='Solo gli admin possono vedere questa pagina.', teamAdm='Admin', teamMod='Moderatori', teamNoMod='Nessun moderatore.', teamYou='(tu)', teamToMod='Rendi moderatore', teamToAdmin='Rendi admin', teamRm='Rimuovi dal team', teamAdd='Aggiungi al team', teamRMod='Moderatore', teamRAdm='Admin', teamBtn='Aggiungi', teamReg='La persona deve essersi già registrata sul sito.', teamLog='Ultime modifiche', teamNoLog='Nessuna modifica ancora.', teamConf='Cambiare il ruolo di {u}?', teamConfRm='Togliere il ruolo a {u}? Tornerà un utente normale.', teamLink='Gestione team', tNf='Nessun utente con questo nome.', tSelf='Non puoi cambiare il tuo ruolo.', tForb='Solo gli admin possono farlo.', cancel='Annulla',
                cAuto='Paese suggerito in base al tuo dispositivo: puoi cambiarlo.',
@@ -263,7 +269,8 @@ def layout(l, sec, title, desc, body, alts, jsonld=None, scripts='', noindex=Fal
 <script src="{BASE}/assets/i18n-{l}.js" defer></script><script src="{BASE}/assets/cities-{l}.js" defer></script>
 <script src="{BASE}/assets/share.js" defer></script>
 <script src="{BASE}/assets/app.js" defer></script>
-<script src="{BASE}/assets/diaries.js" defer></script>{scripts}
+<script src="{BASE}/assets/diaries.js" defer></script>
+<script src="{BASE}/assets/video.js" defer></script>{scripts}
 </body></html>'''
 
 
@@ -708,12 +715,12 @@ for l in LANGS:
 
 os.makedirs(os.path.join(OUT, 'assets'), exist_ok=True)
 for l in LANGS:
-    i18n = dict(T[l]); i18n.update(EXTRA_I18N[l])
+    i18n = dict(T[l]); i18n.update(EXTRA_I18N[l]); i18n.update(VID[l])
     write(f'assets/i18n-{l}.js', 'window.I18N=' + json.dumps(i18n, ensure_ascii=False) + ';')
     cities = {ci['id']: {'n': ci['n'][l], 'c': c['n'][l], 'u': city_path(l, c, ci)} for c in D for ci in c['c']}
     write(f'assets/cities-{l}.js', 'window.CITIES=' + json.dumps(cities, ensure_ascii=False) + ';')
 shutil.copy(os.path.join(HERE, 'config.js'), os.path.join(OUT, 'assets', 'config.js'))
-for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'diaries.js', 'og-default.png'):
+for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'diaries.js', 'video.js', 'og-default.png'):
     shutil.copy(os.path.join(HERE, 'src', f), os.path.join(OUT, 'assets', f))
 
 # ---------------------------------------------------------------- app installabile (PWA)
