@@ -105,3 +105,10 @@ Le modifiche passano da una funzione del database che controlla che chi chiama s
 Come ultimo file, dopo `schema.sql`, `delete_account.sql`, `social.sql` e `roles.sql`, esegui `supabase/hardening.sql` (si può rieseguire, non cancella dati).
 Alla fine mostra una tabella di controllo: tutte le righe devono dire `ok`.
 Se cambi progetto Supabase o usi un dominio tuo per i file, aggiorna l'indirizzo nella funzione `media_base()`.
+
+## Blocca utente e sospendi account (`blocks.sql`)
+
+Dopo `hardening.sql`, esegui `supabase/blocks.sql` (si può rieseguire). Finché non lo esegui, i pulsanti nuovi restano nascosti.
+- **Blocca** (sul profilo di una persona): non ne vedi più i contenuti e non potete interagire. I blocchi si gestiscono dal proprio profilo.
+- **Sospendi** (moderatori e admin): 1, 7, 30 giorni o senza scadenza, con motivo. Elenco e storico nella pagina Moderazione.
+  Un admin può sospendere un moderatore, che perde anche il ruolo. Nessuno può sospendere un admin: togligli prima il ruolo dalla pagina Team.

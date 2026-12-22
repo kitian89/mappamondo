@@ -6,6 +6,7 @@
   var CFG = window.APP_CFG || {}, I = window.I18N || {}, CITIES = window.CITIES || {};
   var L = CFG.lang || 'it', BASE = CFG.base || '';
   var LOADERR = false;                                     // il profilo non si e' potuto leggere (rete): non e' come "non registrato"
+  var BLK = null, SUSP = null;                             // BLK: persone che ho bloccato (null = funzione non ancora attiva sul database); SUSP: la mia sospensione in corso
   var sb = null, ME = null, PROFILE;                       // PROFILE: undefined = non caricato, null = non registrato
   var TIERS = { rev: [1, 5, 10], lik: [5, 25, 100], com: [3, 15, 50] };
   var CC = 'AD AE AF AG AI AL AM AO AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GT GU GW GY HK HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW'.split(' ');
@@ -41,6 +42,9 @@
     if (/TOO_MANY_LINKS/.test(m)) return t('errLinks');
     if (/RATE_REPORTS/.test(m)) return t('errRpRate');
     if (/BAD_IMAGE/.test(m)) return t('errImg');
+    if (/BLOCKED/.test(m)) return t('errBlk');
+    if (/SUSPENDED/.test(m)) return t('errSusp');
+    if (SUSP && /row-level security/.test(m)) return t('errSusp');            // caricamento di una foto
     return t('errGeneric');
   }
   function modal(inner) {
@@ -56,6 +60,33 @@
     d.firstChild.focus();
     return { el: d, close: close, $: function (s) { return d.querySelector(s); } };
   }
+  function say(msg) { modal('<p style="margin:0 40px 0 0">' + esc(msg) + '</p>'); }
+  function isBlk(id) { return !!(BLK && BLK[id]); }
+  function blkIds() { return BLK ? Object.keys(BLK) : []; }
+  function untilTxt(s) { return s.until ? t('suUntil').replace('{d}', new Date(s.until).toLocaleDateString(L, { day: 'numeric', month: 'long', year: 'numeric' })) : t('suForever'); }
+  function active(s) { return !s.lifted_at && (!s.until || Date.parse(s.until) > Date.now()); }
+  // blocchi e sospensioni: se il file blocks.sql non e' ancora stato eseguito le funzioni restano semplicemente nascoste
+  async function loadSafety() {
+    BLK = null; SUSP = null;
+    if (!ME || !PROFILE) return;
+    var r = await Promise.all([sb.from('blocks').select('blocked_id').eq('blocker_id', ME.id),
+      sb.from('suspensions').select('*').eq('user_id', ME.id).order('created_at', { ascending: false }).limit(5)]);
+    if (!r[0].error) { BLK = {}; (r[0].data || []).forEach(function (x) { BLK[x.blocked_id] = 1; }); }
+    if (!r[1].error) SUSP = (r[1].data || []).filter(active)[0] || null;
+  }
+  async function setBlock(id, on) {
+    var r = on ? await sb.from('blocks').insert({ blocker_id: ME.id, blocked_id: id }) : await sb.from('blocks').delete().eq('blocker_id', ME.id).eq('blocked_id', id);
+    if (r.error && r.error.code !== '23505') throw r.error;
+    await loadSafety();
+  }
+  function blockedNote(name, id) {                          // al posto del contenuto di una persona bloccata
+    return '<p class="note">🚫 ' + E('blNote') + ' <b>' + esc(name) + '</b>.</p><p><button type="button" class="ic" data-unblock="' + esc(id) + '">' + E('blUn') + '</button></p>';
+  }
+  document.addEventListener('click', async function (ev) {
+    var b = ev.target.closest && ev.target.closest('[data-unblock]'); if (!b) return;
+    b.disabled = true;
+    try { await setBlock(b.getAttribute('data-unblock'), false); mount(); } catch (e) { console.error(e); b.disabled = false; say(errMsg(e)); }
+  });
   function utm(u) { return u + (u.indexOf('?') > -1 ? '&' : '?') + 'utm_source=share&utm_medium=social'; }
   function tagOf(n) { return '#' + String(n || '').replace(/[^\p{L}\p{N}]/gu, ''); }
   function excerpt(x, n) { x = String(x || '').replace(/\s+/g, ' ').trim(); return x.length > n ? x.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : x; }
@@ -155,7 +186,7 @@
       try {
         var r = await sb.auth.getSession();
         ME = r.data && r.data.session ? r.data.session.user : null;
-        PROFILE = ME ? await getProfile(ME.id) : null; LOADERR = false;
+        PROFILE = ME ? await getProfile(ME.id) : null; LOADERR = false; await loadSafety();
       } catch (e) { console.error(e); PROFILE = null; LOADERR = true; }
     }
     header(); mount();
@@ -165,7 +196,7 @@
   function isAdmin() { return !!(PROFILE && PROFILE.role === 'admin'); }
   function teamErr(e) {
     var m = (e && e.message) || '';
-    return m.indexOf('USER_NOT_FOUND') > -1 ? t('tNf') : m.indexOf('SELF_CHANGE') > -1 ? t('tSelf') : m.indexOf('FORBIDDEN') > -1 ? t('tForb') : t('errGeneric');
+    return m.indexOf('USER_NOT_FOUND') > -1 ? t('tNf') : m.indexOf('SELF_CHANGE') > -1 ? t('tSelf') : m.indexOf('FORBIDDEN') > -1 ? t('tForb') : m.indexOf('TARGET_SUSPENDED') > -1 ? t('tSusp') : t('errGeneric');
   }
   async function teamPage(el) {
     if (!ME || !PROFILE) { el.innerHTML = loginNote(E('teamT')); return; }
@@ -279,6 +310,7 @@
     if (o.city) q = q.eq('city_id', o.city);
     if (o.user) q = q.eq('user_id', o.user);
     if (o.users) q = q.in('user_id', o.users);
+    if (!o.user && blkIds().length) q = q.not('user_id', 'in', '(' + blkIds().join(',') + ')');
     var r = await q;
     if (r.error) throw r.error;
     var rows = r.data || [];
@@ -381,6 +413,7 @@
     if (id) { var r = await sb.from('experiences').select('*, profiles!user_id(username,photo_url,role,country)').eq('id', id).maybeSingle(); x = r.data; }
     if (!x) { el.innerHTML = backLink(url('community')) + '<p class="note">' + E('nf') + '</p>'; return; }
     var p = x.profiles || {}, c = city(x.city_id), mine = !!(ME && x.user_id === ME.id);
+    if (isBlk(x.user_id) && !isMod()) { el.innerHTML = backLink(url('community')) + blockedNote(p.username, x.user_id); return; }
     var h = backLink(c ? c.u : url('community'), c ? c.n : '') + '<h1 class="ah">' + avatar(p, 44) + '<a href="' + userUrl(p.username) + '" style="color:inherit">' + esc(p.username) + '</a>' + rb(p) + '</h1>' +
       '<div class="meta">' + stars(x.rating) + (c ? ' · ' + esc(c.n) + ', ' + esc(c.c) : '') + (range(x) ? ' · ' + esc(range(x)) : '') + (x.hidden ? ' <span class="lbl">' + E('hiddenL') + '</span>' : '') + '</div>' +
       '<div class="box"><b>' + E('lTrip') + '</b><div style="white-space:pre-wrap;margin-top:6px">' + esc(x.story) + '</div>' + trb() + '</div>';
@@ -405,7 +438,7 @@
       if (!ME || !PROFILE) { location.href = url('account'); return; }
       lb.disabled = true;
       var q = liked ? await sb.from('likes').delete().eq('experience_id', x.id).eq('user_id', ME.id) : await sb.from('likes').insert({ experience_id: x.id, user_id: ME.id });
-      if (q.error) console.error(q.error);
+      if (q.error) { console.error(q.error); say(errMsg(q.error)); }
       loadLikes(x, mine);
     };
     var rp = $('#rpb'); if (rp) rp.onclick = function () { openReport('experience', x.id); };
@@ -431,7 +464,7 @@
   var replyTo = null;
   async function loadComments(x) {
     var box = $('#cm'), r = await sb.from('comments').select('*, profiles!user_id(username,photo_url,role)').eq('experience_id', x.id).order('created_at', { ascending: true });
-    var cm = r.data || [], top = cm.filter(function (c) { return !c.parent_id; });
+    var cm = (r.data || []).filter(function (c) { return isMod() || !isBlk(c.user_id); }), top = cm.filter(function (c) { return !c.parent_id; });
     function one(c, sub) {
       var p = c.profiles || {}, d = c.created_at ? new Date(c.created_at).toLocaleDateString(L) : '';
       return '<div class="cm' + (sub ? ' rp' : '') + '"><div class="meta">' + avatar(p, 22) + '<b>' + esc(p.username || '?') + '</b>' + rb(p) + (d ? ' · ' + esc(d) : '') + (c.hidden ? ' <span class="lbl">' + E('hiddenL') + '</span>' : '') + '</div>' +
@@ -477,7 +510,7 @@
       ['likes', 'likes', 'user_id', ME.id], ['following', 'follows', 'follower_id', ME.id], ['followers', 'follows', 'followee_id', ME.id],
       ['reports_made', 'reports', 'reporter_id', ME.id], ['diaries', 'diaries', 'user_id', ME.id], ['diary_entries', 'diary_entries', 'user_id', ME.id],
       ['diary_likes', 'diary_likes', 'user_id', ME.id], ['diary_comments', 'diary_comments', 'user_id', ME.id],
-      ['notifications', 'notifications', 'user_id', ME.id]];
+      ['notifications', 'notifications', 'user_id', ME.id], ['blocked_people', 'blocks', 'blocker_id', ME.id], ['suspensions', 'suspensions', 'user_id', ME.id]];
     for (var i = 0; i < q.length; i++) {
       var r = await sb.from(q[i][1]).select('*').eq(q[i][2], q[i][3]);
       out[q[i][0]] = r.error ? { error: r.error.message } : r.data;
@@ -592,8 +625,8 @@
     rf.onsubmit = async function (e) {
       e.preventDefault(); var m = $('#rm'), b = rf.querySelector('button[type=submit]'); m.textContent = ''; b.disabled = true;
       var r = await sb.from('profiles').insert({ id: ME.id, username: rf.u.value.trim(), country: rf.c.value, over14: true });
-      if (r.error) { m.textContent = r.error.code === '23505' || /RESERVED_NAME/.test(r.error.message) ? t('errUser') : t('errGeneric'); b.disabled = false; return; }
-      PROFILE = await getProfile(ME.id); header(); mount();
+      if (r.error) { m.textContent = r.error.code === '23505' || /RESERVED_NAME/.test(r.error.message) ? t('errUser') : /SUSPENDED/.test(r.error.message) ? t('errSuspReg') : t('errGeneric'); b.disabled = false; return; }
+      PROFILE = await getProfile(ME.id); await loadSafety(); header(); mount();
     };
   }
   async function userPage(el) {
@@ -603,7 +636,7 @@
     await profileView(el, p);
   }
   async function profileView(el, p) {
-    var own = !!(ME && ME.id === p.id), uid = p.id;
+    var own = !!(ME && ME.id === p.id), uid = p.id, sus = null, canSus = false, blkd = isBlk(uid);
     var r1 = await sb.from('experiences').select('id,city_id').eq('user_id', uid);
     var mine = r1.data || [], ids = mine.map(function (x) { return x.id; });
     var likes = 0;
@@ -615,6 +648,14 @@
     var others = {}; following.concat(followers).forEach(function (i) { others[i] = 1; });
     var pm = {}, oid = Object.keys(others);
     if (oid.length) { var r4 = await sb.from('profiles').select('id,username,photo_url,country,role').in('id', oid); (r4.data || []).forEach(function (q) { pm[q.id] = q; }); }
+    if (own) sus = SUSP;
+    else if (isMod() && BLK) {                              // BLK diverso da null = blocks.sql eseguito
+      canSus = p.role !== 'admin' && (p.role !== 'moderator' || isAdmin());
+      var rs = await sb.from('suspensions').select('*').eq('user_id', uid).order('created_at', { ascending: false }).limit(20);
+      sus = (rs.data || []).filter(active)[0] || null;
+    }
+    var bl = [];
+    if (own && blkIds().length) { var r5 = await sb.from('profiles').select('id,username,photo_url,country,role').in('id', blkIds()); bl = r5.data || []; }
     var isF = !!(ME && followers.indexOf(ME.id) > -1);
     var st = { rev: mine.length, lik: likes, com: r3.count || 0 };
     function ulist(a) {
@@ -627,7 +668,12 @@
       '<div><h1 style="margin:0">' + esc(p.username) + rb(p) + '</h1><div class="meta">' + flag(p.country) + ' ' + esc(cname(p.country)) + '</div></div></div>';
     if (own) h += '<p><label class="ic" style="cursor:pointer;display:inline-block">📷 ' + E('chPhoto') + '<input type="file" id="pfile" accept="image/*" hidden></label> <button type="button" class="ic" id="lo">' + E('logout') + '</button>' +
       (isAdmin() ? ' <a class="ic" href="' + url('team') + '">👥 ' + E('teamLink') + '</a>' : '') + (isMod() ? ' <a class="ic" href="' + url('moderation') + '">🛡️ ' + E('modT') + '</a>' : '') + '</p>';
-    else if (ME && PROFILE) h += '<p><button type="button" id="fb">' + E(isF ? 'unfollow' : 'follow') + '</button></p>';
+    else if (ME && PROFILE) h += '<p>' + (blkd ? '' : '<button type="button" id="fb">' + E(isF ? 'unfollow' : 'follow') + '</button>') +
+      (BLK && !blkd ? ' <button type="button" class="ic" id="blk">🚫 ' + E('blB') + '</button>' : '') +
+      (canSus ? ' <button type="button" class="ic" id="sus">⛔ ' + E(sus ? 'suEdit' : 'suB') + '</button>' + (sus ? ' <button type="button" class="ic" id="uns">' + E('suLift') + '</button>' : '') : '') + '</p>';
+    if (sus) h += '<div class="box susp"><b>⛔ ' + E(own ? 'suMine' : 'suIs') + '</b> · ' + esc(untilTxt(sus)) + '<br>' + E('suWhy') + ': ' + esc(sus.reason) + (own ? '<p class="note" style="margin:8px 0 0">' + E('suCan') + '</p>' : '') + '</div>';
+    if (blkd) h += blockedNote(p.username, uid);
+    if (blkd && !isMod()) { el.innerHTML = h; return; }
     h += '<div class="box"><b>' + E('bT') + '</b>' + ['rev', 'lik', 'com'].map(function (k) {
       var v = st[k], lbl = { rev: 'bRev', lik: 'bLik', com: 'bCom' }[k];
       return '<div class="st"><span>' + E(lbl) + ': <b>' + v + '</b></span><span>' + TIERS[k].map(function (n, i) { return '<span class="bd' + (v >= n ? ' on' : '') + '" title="' + n + '">' + ['🥉', '🥈', '🥇'][i] + '</span>'; }).join(' ') + '</span></div>';
@@ -635,6 +681,7 @@
     h += '<h2>' + E('revs') + ' (' + mine.length + ')</h2><div id="pfeed"></div><div id="pdia"></div>';
     h += '<h2>' + E('fwg') + ' (' + following.length + ')</h2>' + ulist(following) + '<h2>' + E(own ? 'fwr' : 'fwr2') + ' (' + followers.length + ')</h2>' + ulist(followers);
     h += '<h2>' + E('visitedL') + '</h2>' + (visited.length ? '<p class="meta">📍 ' + visited.join(' · ') + '</p>' : '<p class="note">' + E('noneY') + '</p>');
+    if (own && bl.length) h += '<h2>' + E('blList') + ' (' + bl.length + ')</h2><ul class="rl">' + bl.map(function (q) { return '<li><span>' + avatar(q, 22) + ' ' + esc(q.username) + '</span><button type="button" class="ic" data-unblock="' + esc(q.id) + '">' + E('blUn') + '</button></li>'; }).join('') + '</ul>';
     if (own) h += '<h2>' + E('privT') + '</h2><p class="note">' + E('privD') + '</p><p><button type="button" class="ic" id="dx">⬇ ' + E('exportB') + '</button> ' + '<button type="button" class="ic" id="dd" style="color:#b3261e">' + E('delB') + '</button></p>';
     el.innerHTML = h;
     if (own) { $('#dx').onclick = function () { exportData().catch(function (e) { console.error(e); alert(t('errGeneric')); }); }; $('#dd').onclick = deleteAccountModal; }
@@ -652,17 +699,64 @@
         PROFILE = await getProfile(ME.id); header(); profileView(el, PROFILE);
       } catch (e) { console.error(e); alert(errMsg(e)); }
     };
+    var bk = $('#blk'); if (bk) bk.onclick = function () {
+      var m = modal('<b>' + E('blAsk').replace('{u}', esc(p.username)) + '</b><p class="note" style="margin:0">' + E('blD') + '</p><p style="display:flex;gap:8px;margin:0;align-items:center"><button type="button" id="cy">' + E('blB') + '</button><button type="button" class="ic" id="cn">' + E('cancel') + '</button><span class="note" id="ce"></span></p>');
+      m.$('#cn').onclick = m.close;
+      m.$('#cy').onclick = async function () { this.disabled = true; try { await setBlock(uid, true); m.close(); profileView(el, p); } catch (e) { console.error(e); m.$('#ce').textContent = errMsg(e); this.disabled = false; } };
+    };
+    var su = $('#sus'); if (su) su.onclick = function () { suspendForm(p.username, function () { mount(); }); };
+    var un = $('#uns'); if (un) un.onclick = function () { lift(p.username, un, function () { mount(); }); };
     var fb = $('#fb');
     if (fb) fb.onclick = async function () {
       fb.disabled = true;
       var q = isF ? await sb.from('follows').delete().eq('follower_id', ME.id).eq('followee_id', uid) : await sb.from('follows').insert({ follower_id: ME.id, followee_id: uid });
-      if (q.error) console.error(q.error);
+      if (q.error) { console.error(q.error); say(errMsg(q.error)); }
       profileView(el, p);
     };
   }
 
+  /* ------------------------------------------------------------ sospensioni (moderatori e admin) */
+  function suErr(e) { return /BAD_REASON/.test((e && e.message) || '') ? t('suNeed') : teamErr(e); }
+  function suspendForm(name, done) {
+    var m = modal('<b>' + E('suT').replace('{u}', esc(name)) + '</b><form><label class="note">' + E('suFor') + '<select name="d">' +
+      [['1', 'su1'], ['7', 'su7'], ['30', 'su30'], ['', 'suForever']].map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === '7' ? ' selected' : '') + '>' + E(x[1]) + '</option>'; }).join('') + '</select></label>' +
+      '<label class="note">' + E('suWhyF') + '<textarea name="r" rows="3" required minlength="3" maxlength="300"></textarea></label>' +
+      '<label class="note" style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" name="h" style="width:auto;margin-top:3px"> <span>' + E('suHide') + '</span></label>' +
+      '<button type="submit">' + E('suB') + '</button><span class="note" id="sum"></span></form>');
+    m.$('form').onsubmit = async function (e) {
+      e.preventDefault(); var f = e.target, b = f.querySelector('button[type=submit]'); b.disabled = true; m.$('#sum').textContent = '';
+      var r = await sb.rpc('suspend_user', { target: name, days: f.d.value ? +f.d.value : null, reason: f.r.value.trim(), hide_content: f.h.checked });
+      if (r.error) { console.error(r.error); m.$('#sum').textContent = suErr(r.error); b.disabled = false; return; }
+      m.close(); done();
+    };
+  }
+  async function lift(name, btn, done) {
+    btn.disabled = true;
+    var r = await sb.rpc('unsuspend_user', { target: name });
+    if (r.error) { console.error(r.error); btn.disabled = false; say(suErr(r.error)); return; }
+    done();
+  }
+  async function suspList(el) {
+    var r = await sb.from('suspensions').select('*, who:profiles!suspensions_user_id_fkey(username), by:profiles!suspensions_by_id_fkey(username)').order('created_at', { ascending: false }).limit(50);
+    if (r.error) return;                                    // blocks.sql non ancora eseguito
+    var a = r.data || [], on = a.filter(active), off = a.filter(function (x) { return !active(x); }).slice(0, 15);
+    function row(x) {
+      var n = x.who && x.who.username;
+      return '<li><span>' + (n ? '<a href="' + userUrl(n) + '"><b>' + esc(n) + '</b></a>' : '<i>' + E('suGone') + '</i>') + ' · ' + esc(active(x) ? untilTxt(x) : t('suEnded')) + ' — ' + esc(x.reason) +
+        '<br><small class="note">' + esc(new Date(x.created_at).toLocaleDateString(L)) + ' · ' + esc((x.by && x.by.username) || '?') + '</small></span>' +
+        (active(x) && n ? '<button type="button" class="ic" data-lift="' + esc(n) + '">' + E('suLift') + '</button>' : '') + '</li>';
+    }
+    var d = document.createElement('div'); d.id = 'slist';
+    d.innerHTML = '<h2>' + E('suList') + ' (' + on.length + ')</h2>' + (on.length ? '<ul class="rl">' + on.map(row).join('') + '</ul>' : '<p class="note">' + E('suNone') + '</p>') +
+      (off.length ? '<h2>' + E('suPast') + '</h2><ul class="rl">' + off.map(row).join('') + '</ul>' : '');
+    var old = $('#slist', el); if (old) old.remove();
+    el.appendChild(d);
+    d.onclick = function (e) { var b = e.target.closest('[data-lift]'); if (b) lift(b.getAttribute('data-lift'), b, function () { suspList(el); }); };
+  }
+
   /* ------------------------------------------------------------ moderazione */
-  async function modPage(el) {
+  async function modPage(el) { await modReports(el); if (isMod()) await suspList(el); }
+  async function modReports(el) {
     if (!isMod()) { el.innerHTML = '<h1>' + E('modT') + '</h1><p class="note">' + E('modNo') + '</p>'; return; }
     var r = await sb.from('reports').select('*').eq('status', 'open').order('created_at', { ascending: true });
     var reps = r.data || [], groups = {}, order = [];
@@ -682,7 +776,7 @@
     order.forEach(function (k) {
       var g = groups[k], x = tg[k], text = x ? (x.story || x.body || (x.title + (x.summary ? ' — ' + x.summary : ''))) : '—', author = x && x.profiles ? x.profiles.username : '?';
       var link = x ? (g.type === 'experience' ? expUrl(x.id) : g.type === 'diary' ? url('diary') + '?id=' + encodeURIComponent(x.id) : g.type === 'diary_comment' ? url('diary') + '?id=' + encodeURIComponent(x.diary_id) : expUrl(x.experience_id)) : '#';
-      h += '<div class="box" data-k="' + esc(k) + '"><div class="meta"><b>' + E(g.type === 'experience' ? 'modExp' : g.type === 'diary' ? 'shKickD' : 'modCom') + '</b> · ' + esc(author) + (x && x.hidden ? ' · <span class="lbl">' + E('hiddenL') + '</span>' : '') + ' · <a href="' + link + '">' + E('modOpenPost') + '</a></div>' +
+      h += '<div class="box" data-k="' + esc(k) + '"><div class="meta"><b>' + E(g.type === 'experience' ? 'modExp' : g.type === 'diary' ? 'shKickD' : 'modCom') + '</b> · ' + (author === '?' ? '?' : '<a href="' + userUrl(author) + '">' + esc(author) + '</a>') + (x && x.hidden ? ' · <span class="lbl">' + E('hiddenL') + '</span>' : '') + ' · <a href="' + link + '">' + E('modOpenPost') + '</a></div>' +
         '<p style="white-space:pre-wrap;margin:8px 0">' + esc(String(text).slice(0, 400)) + '</p><ul class="rl">' +
         g.list.map(function (q) { return '<li><span>' + E('rp_' + q.reason) + (q.note ? ' — ' + esc(q.note) : '') + '</span><span class="tag">' + esc(rp[q.reporter_id] || '?') + '</span></li>'; }).join('') + '</ul>' +
         '<p style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0"><button type="button" data-a="' + (x && x.hidden ? 'show' : 'hide') + '">' + E(x && x.hidden ? 'modRestore' : 'modHide') + '</button><button type="button" class="ic" data-a="dismiss">' + E('modDismiss') + '</button></p></div>';
@@ -702,7 +796,13 @@
   }
 
   /* ------------------------------------------------------------ montaggio */
+  function banner() {
+    var o = $('#suspb'); if (o) o.remove();
+    var mn = $('#main'); if (!SUSP || !mn) return;
+    mn.insertAdjacentHTML('beforebegin', '<div id="suspb" role="status">⛔ ' + E('suMine') + ' · ' + esc(untilTxt(SUSP)) + ' <a href="' + url('account') + '">' + E('suMore') + '</a></div>');
+  }
   function mount() {
+    banner();
     [['#page-account', accountPage], ['#page-user', userPage], ['#page-exp', expPage], ['#page-mod', modPage], ['#page-feed', feedPage], ['#page-team', teamPage], ['#page-notif', notifPage],
      ['#exp-share', shareBlock], ['#exp-city', cityFeed], ['#exp-latest', latestFeed], ['#exp-community', communityFeed]].concat(MM.mounts).forEach(function (m) {
       var el = $(m[0]); if (!el) return;
@@ -711,7 +811,7 @@
     });
   }
   Object.assign(MM, {
-    lang: L, t: t, E: E, esc: esc, url: url, avatar: avatar, city: city, modal: modal, upload: upload, shrink: shrink, dropFiles: dropFiles, setHidden: setHidden, askDelete: askDelete, errMsg: errMsg, trb: trb, rb: rb,
+    lang: L, t: t, E: E, esc: esc, url: url, avatar: avatar, city: city, modal: modal, upload: upload, shrink: shrink, dropFiles: dropFiles, setHidden: setHidden, askDelete: askDelete, say: say, isBlk: isBlk, blkIds: blkIds, blockedNote: blockedNote, errMsg: errMsg, trb: trb, rb: rb,
     openReport: openReport, stars: stars, fmt: fmt, flag: flag, isMod: isMod, uuid: uuid, utm: utm, tagOf: tagOf, excerpt: excerpt, prow: prow,
     backLink: backLink, cities: CITIES, mount: function () { mount(); },
     sb: function () { return sb; }, ME: function () { return ME; }, PROFILE: function () { return PROFILE; }

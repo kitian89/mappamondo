@@ -46,6 +46,7 @@
   async function fetchDiaries(limit, userId) {
     var q = sb().from('diaries').select('*, profiles!user_id(username,photo_url,role)').order('created_at', { ascending: false }).limit(limit);
     if (Array.isArray(userId)) q = q.in('user_id', userId); else if (userId) q = q.eq('user_id', userId);
+    if ((!userId || Array.isArray(userId)) && A.blkIds().length) q = q.not('user_id', 'in', '(' + A.blkIds().join(',') + ')');
     var r = await q; if (r.error) throw r.error;
     var rows = (r.data || []).map(nd), st = {};
     if (rows.length) {
@@ -286,6 +287,7 @@
       var D = S.D, ES = S.ES;
       var mine = !!(D && me() && D.uid === me().id);
       if (!D) { el.innerHTML = A.backLink(url('diaries')) + '<p class="note">' + E('diNf') + '</p>'; return; }
+      if (A.isBlk(D.uid) && !A.isMod()) { el.innerHTML = A.backLink(url('diaries')) + A.blockedNote(D.author, D.uid); return; }
       var st = dstatus(D), book = (st === 'done' && S.view === 'book' && ES.length > 0), es = sortedES();
       if (S.order === 'desc') es.reverse();
       var s = sumStats(), prog = '';
@@ -335,7 +337,7 @@
         q('#da').onclick = function () { openEntry(D, null); };
         q('#de').onclick = function () { openDiaryForm(D); };
         var df = q('#df');
-        if (df) df.onclick = async function () { var t0 = today(); var r = await sb().from('diaries').update({ done: true, end_date: t0 > D.start ? t0 : D.start }).eq('id', D.id); if (r.error) console.error(r.error); refresh(); };
+        if (df) df.onclick = async function () { var t0 = today(); var r = await sb().from('diaries').update({ done: true, end_date: t0 > D.start ? t0 : D.start }).eq('id', D.id); if (r.error) { console.error(r.error); A.say(A.errMsg(r.error)); } refresh(); };
         q('#dd').onclick = function () { confirmBox(t('diConf'), async function () { var r = await sb().from('diaries').delete().eq('id', D.id); if (r.error) { console.error(r.error); return; }
           await A.dropFiles('photos', [D.cover].concat.apply([D.cover], ES.map(function (x) { return x.photos.map(function (p) { return p.u; }); }))); location.href = url('diaries'); }); };
         Array.prototype.forEach.call(el.querySelectorAll('[data-ed]'), function (b) { b.onclick = function () { confirmBox(t('diConf'), async function () { var id = b.getAttribute('data-ed'), r = await sb().from('diary_entries').delete().eq('id', id); if (r.error) console.error(r.error); else ES.forEach(function (x) { if (x.id === id) A.dropFiles('photos', x.photos.map(function (p) { return p.u; })); }); refresh(); }); }; });
@@ -346,7 +348,7 @@
           if (!canWrite()) { location.href = url('account'); return; }
           dl.disabled = true;
           var r = liked ? await sb().from('diary_likes').delete().eq('diary_id', D.id).eq('user_id', me().id) : await sb().from('diary_likes').insert({ diary_id: D.id, user_id: me().id });
-          if (r.error) console.error(r.error); refresh();
+          if (r.error) { console.error(r.error); A.say(A.errMsg(r.error)); } refresh();
         };
         var dr = q('#dr'); if (dr) dr.onclick = function () { A.openReport('diary', D.id); };
         var dh = q('#dh'); if (dh) dh.onclick = async function () { try { await A.setHidden('diaries', D.id, !D.hidden); } catch (er) { console.error(er); } refresh(); };
@@ -359,7 +361,7 @@
   async function dComments(D) {
     var box = $('#dcm'); if (!box) return;
     var r = await sb().from('diary_comments').select('*, profiles!user_id(username,photo_url,role)').eq('diary_id', D.id).order('created_at', { ascending: true });
-    var cm = r.data || [], top = cm.filter(function (c) { return !c.parent_id; });
+    var cm = (r.data || []).filter(function (c) { return A.isMod() || !A.isBlk(c.user_id); }), top = cm.filter(function (c) { return !c.parent_id; });
     function one(c, sub) {
       var p = c.profiles || {}, dt = c.created_at ? new Date(c.created_at).toLocaleDateString(L) : '';
       return '<div class="cm' + (sub ? ' rp' : '') + '"><div class="meta">' + A.avatar(p, 22) + '<b>' + esc(p.username || '?') + '</b>' + A.rb(p) + (dt ? ' · ' + esc(dt) : '') + (c.hidden ? ' <span class="lbl">' + E('hiddenL') + '</span>' : '') + '</div>' +
