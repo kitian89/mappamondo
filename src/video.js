@@ -18,7 +18,9 @@
     return new Promise(function (res) {
       if (!src) return res(null);
       var im = new Image(); im.crossOrigin = 'anonymous';
-      im.onload = function () { res(im); }; im.onerror = function () { res(null); };
+      im.onload = function () { res(im); };
+      // la copia in cache puo' essere stata scaricata senza permesso CORS: si riprova una volta con un indirizzo diverso
+      im.onerror = function () { if (im._r || /^(data|blob):/.test(src)) return res(null); im._r = 1; im.src = src + (src.indexOf('?') > -1 ? '&' : '?') + 'cors=1'; };
       im.src = src;
     });
   }
@@ -69,18 +71,19 @@
 
   function para(c, lines, x, y, lh) { lines.forEach(function (l, i) { c.fillText(l, x, y + i * lh); }); }
 
+  var F = 1;                             // dissolvenza della scena corrente
   var draw = {
     title: function (c, s, p, o) {
       mark(c, 56, 70);
       c.textBaseline = 'alphabetic'; c.textAlign = 'left';
       var a = ease(p * 3);
-      c.globalAlpha = a; c.fillStyle = '#7fd8dd'; c.font = '600 28px ' + HEAD;
+      c.globalAlpha = a * F; c.fillStyle = '#7fd8dd'; c.font = '600 28px ' + HEAD;
       if (o.kicker) c.fillText(String(o.kicker).toUpperCase(), 56, 520 + (1 - a) * 24);
       c.fillStyle = '#fff'; c.font = '800 76px ' + HEAD;
       var tl = wrap(c, o.title, W - 112, 4); para(c, tl, 56, 610 + (1 - a) * 24, 88);
       c.fillStyle = 'rgba(255,255,255,.82)'; c.font = '500 32px ' + HEAD;
       para(c, wrap(c, o.sub, W - 112, 3), 56, 610 + tl.length * 88 + 20, 44);
-      c.globalAlpha = 1;
+      c.globalAlpha = F;
     },
     photo: function (c, s, p, o) {
       var im = s._im;
@@ -94,21 +97,21 @@
       c.restore();
       c.textAlign = 'left'; c.textBaseline = 'alphabetic';
       var a = ease((p - 0.1) * 4), y = by + bh + 56;
-      c.globalAlpha = a;
+      c.globalAlpha = a * F;
       if (s.s) { c.fillStyle = '#7fd8dd'; c.font = '600 26px ' + HEAD; c.fillText(String(s.s).toUpperCase(), 56, y); y += 12; }
       if (s.c) { c.fillStyle = '#fff'; c.font = '600 38px ' + HEAD; para(c, wrap(c, s.c, W - 112, 2), 56, y + 44, 48); }
-      c.globalAlpha = 1;
+      c.globalAlpha = F;
     },
     text: function (c, s, p) {
       mark(c, 56, 70);
       c.textAlign = 'left'; c.textBaseline = 'alphabetic';
       var a = ease(p * 3);
-      c.globalAlpha = a;
+      c.globalAlpha = a * F;
       c.fillStyle = '#7fd8dd'; c.font = '700 120px ' + HEAD; c.fillText('\u201C', 50, 330);
       c.fillStyle = '#fff'; c.font = '600 46px ' + HEAD;
       var ls = wrap(c, s.b, W - 112, 14); para(c, ls, 56, 420 + (1 - a) * 20, 62);
       if (s.h) { c.fillStyle = 'rgba(255,255,255,.7)'; c.font = '500 30px ' + HEAD; c.fillText(s.h, 56, 420 + ls.length * 62 + 30); }
-      c.globalAlpha = 1;
+      c.globalAlpha = F;
     },
     list: function (c, s, p) {
       mark(c, 56, 70);
@@ -118,26 +121,29 @@
       var y = 410;
       (s.items || []).slice(0, 8).forEach(function (it, i) {
         var a = ease(p * 5 - i * 0.35);
-        c.globalAlpha = a; c.fillStyle = '#7fd8dd'; c.fillText('\u2022', 56, y + (1 - a) * 18);
+        c.globalAlpha = a * F; c.fillStyle = '#7fd8dd'; c.fillText('\u2022', 56, y + (1 - a) * 18);
         c.fillStyle = '#fff'; c.fillText(wrap(c, it, W - 150, 1)[0] || '', 100, y + (1 - a) * 18);
         y += 74;
       });
-      c.globalAlpha = 1;
+      c.globalAlpha = F;
     },
     end: function (c, s, p, o) {
       var a = ease(p * 3);
-      c.globalAlpha = a; c.textAlign = 'center'; c.textBaseline = 'alphabetic';
+      c.globalAlpha = a * F; c.textAlign = 'center'; c.textBaseline = 'alphabetic';
       c.strokeStyle = '#7fd8dd'; c.lineWidth = 5; c.beginPath(); c.arc(W / 2, 470, 52, 0, 7); c.stroke();
       c.fillStyle = '#7fd8dd'; c.beginPath(); c.moveTo(W / 2, 436); c.lineTo(W / 2 + 17, 470); c.lineTo(W / 2, 504); c.lineTo(W / 2 - 17, 470); c.closePath(); c.fill();
       c.fillStyle = '#fff'; c.font = '800 64px ' + HEAD; c.fillText('Mappamondo', W / 2, 640);
-      c.fillStyle = 'rgba(255,255,255,.85)'; c.font = '500 32px ' + HEAD; c.fillText(o.endText || '', W / 2, 706);
-      c.fillStyle = '#7fd8dd'; c.font = '600 30px ' + HEAD; c.fillText(o.shortUrl || '', W / 2, 770);
-      c.textAlign = 'left'; c.globalAlpha = 1;
+      c.fillStyle = 'rgba(255,255,255,.85)'; var es = 32; do { c.font = '500 ' + es + 'px ' + HEAD; es -= 1; } while (es > 14 && c.measureText(o.endText || '').width > W - 112);
+      c.fillText(o.endText || '', W / 2, 706);
+      c.fillStyle = '#7fd8dd'; var fs = 34; do { c.font = '600 ' + fs + 'px ' + HEAD; fs -= 2; } while (fs > 14 && c.measureText(o.shortUrl || '').width > W - 80);
+      c.fillText(o.shortUrl || '', W / 2, 772);
+      c.textAlign = 'left'; c.globalAlpha = F;
     }
   };
 
   function shortUrl(u) {
-    try { var x = new URL(u, location.href); return x.host + (x.pathname.length > 1 ? x.pathname.replace(/\/$/, '') : ''); } catch (e) { return ''; }
+    // solo l'indirizzo del sito: quello della singola pagina ha un codice di 36 caratteri che nessuno puo' copiare da un video
+    try { var x = new URL(u, location.href); return x.host + x.pathname.replace(/\/(it|en|es|fr)(\/.*)?$/, '').replace(/\/$/, ''); } catch (e) { return ''; }
   }
 
   async function prepare(o) {
@@ -159,28 +165,30 @@
     c.globalAlpha = 1; c.fillStyle = '#0b1e33'; c.fillRect(0, 0, W, H);
     background(c, t);
     var f = Math.min(ease(lt / FADE), ease((s._d - lt) / FADE));
-    c.save(); c.globalAlpha = Math.max(0, f); draw[s.k](c, s, p, o); c.restore();
+    F = Math.max(0, f); c.save(); c.globalAlpha = F; draw[s.k](c, s, p, o); c.restore();
     // barra di avanzamento sottile
     c.fillStyle = 'rgba(255,255,255,.18)'; c.fillRect(0, H - 8, W, 8);
     c.fillStyle = '#7fd8dd'; c.fillRect(0, H - 8, W * Math.min(1, t / plan.total), 8);
   }
 
   function open(o, Hh) {
-    var t = Hh.t, esc = Hh.esc, token = 0, cancelled = false, url = null, file = null, mime = pickMime();
+    var t = Hh.t, esc = Hh.esc, token = 0, url = null, file = null, mime = pickMime();
     var d = document.createElement('div'); d.className = 'md';
-    d.innerHTML = '<div class="mc"><button type="button" class="ic x" aria-label="Close">\u2715</button><b>' + esc(t('vidT')) + '</b>' +
+    d.innerHTML = '<div class="mc" role="dialog" aria-modal="true"><button type="button" class="ic x" aria-label="Close">\u2715</button><b>' + esc(t('vidT')) + '</b>' +
       '<p class="note vd-st"></p><div class="vd-box" style="text-align:center"></div>' +
       '<p class="dact vd-ac" hidden style="margin:10px 0 0"><button type="button" class="vd-dl">' + esc(t('vidDl')) + '</button>' +
       '<button type="button" class="ic vd-sh" hidden>' + esc(t('vidShare')) + '</button><button type="button" class="ic vd-again">' + esc(t('vidAgain')) + '</button></p>' +
       '<p class="note vd-hint" hidden>' + esc(t('vidHint')) + '</p></div>';
     document.body.appendChild(d);
     var q = function (s) { return d.querySelector(s); }, st = q('.vd-st'), box = q('.vd-box');
-    function close() { cancelled = true; token++; if (url) URL.revokeObjectURL(url); d.remove(); }
+    function key(e) { if (e.key === 'Escape') close(); }
+    document.addEventListener('keydown', key);
+    function close() { document.removeEventListener('keydown', key); token++; if (url) URL.revokeObjectURL(url); d.remove(); }
     q('.x').onclick = close; d.onclick = function (e) { if (e.target === d) close(); };
     if (!mime) { st.textContent = t('vidNoSup'); return; }
 
     async function run() {
-      var my = ++token; cancelled = false;
+      var my = ++token;
       q('.vd-ac').hidden = true; q('.vd-hint').hidden = true; box.innerHTML = '';
       if (url) { URL.revokeObjectURL(url); url = null; }
       st.textContent = t('vidMaking').replace('{p}', '0');
@@ -196,11 +204,15 @@
       catch (e) { try { rec = new MediaRecorder(cv.captureStream(FPS)); } catch (e2) { st.textContent = t('vidNoSup'); return; } }
       rec.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
       var done = new Promise(function (res) { rec.onstop = res; });
-      var start = performance.now(); frame(c, plan, o, 0); rec.start(250);
+      // se la pagina va in secondo piano il browser rallenta tutto: si mette in pausa e si riprende da li'
+      var tt = 0, last = performance.now(); frame(c, plan, o, 0); rec.start(250);
       await new Promise(function (res) {
         (function tick() {
           if (my !== token) { res(); return; }
-          var tt = (performance.now() - start) / 1000;
+          var now = performance.now();
+          if (document.hidden) { if (rec.state === 'recording') rec.pause(); last = now; setTimeout(tick, 300); return; }
+          if (rec.state === 'paused') { rec.resume(); last = now; }
+          tt += (now - last) / 1000; last = now;
           if (tt >= plan.total) { frame(c, plan, o, plan.total - 0.001); res(); return; }
           frame(c, plan, o, tt);
           st.textContent = t('vidMaking').replace('{p}', Math.round(100 * tt / plan.total));

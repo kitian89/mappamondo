@@ -32,6 +32,10 @@ ap.add_argument('--fetch', action='store_true', help='legge da Supabase esperien
 ap.add_argument('--max-previews', type=int, default=500, help='massimo di esperienze e di diari per cui creare l\'anteprima')
 A = ap.parse_args()
 SITE, BASE, OUT = A.site.rstrip('/'), A.base.rstrip('/'), A.out
+if BASE and not BASE.startswith('/'):
+    BASE = '/' + BASE
+if BASE and SITE.endswith(BASE):            # SITE_URL scritto gia' con la sottocartella: senza questo gli indirizzi avrebbero /mappamondo due volte
+    SITE = SITE[:-len(BASE)]
 UUID = re.compile(r'^[0-9a-fA-F-]{36}$')
 
 
@@ -67,6 +71,30 @@ if A.fetch:
         for z in api_all(f'diary_entries?select=*&diary_id=in.({ids})&order=entry_date.asc'):
             PREV_ENTS.setdefault(z['diary_id'], []).append(z)
 
+
+# Un contenuto scritto male (saltando il sito) non deve poter bloccare la pubblicazione di tutto il sito.
+def _photos(a):
+    return [{'u': p['u'], 'c': str(p.get('c') or '')} for p in (a if isinstance(a, list) else []) if isinstance(p, dict) and str(p.get('u') or '').startswith('https://')]
+
+
+def _rated(a):
+    out = []
+    for p in (a if isinstance(a, list) else []):
+        if isinstance(p, dict) and p.get('n'):
+            r = str(p.get('r') or 5)
+            out.append({'n': str(p['n']), 'r': int(r) if r in '12345' else 5})
+    return out
+
+
+for _x in PREV_EXPS:
+    _x['photos'] = _photos(_x.get('photos'))
+    for _k in ('places', 'eat', 'stay'):
+        _x[_k] = _rated(_x.get(_k))
+for _es in PREV_ENTS.values():
+    for _z in _es:
+        _z['photos'] = _photos(_z.get('photos'))
+        _z['places'] = [str(p) for p in (_z.get('places') if isinstance(_z.get('places'), list) else []) if isinstance(p, str) and p]
+
 shutil.rmtree(OUT, ignore_errors=True)      # si rigenera sempre tutto: i contenuti rimossi spariscono
 
 data = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))
@@ -98,10 +126,10 @@ SEO = {
 SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'
 
 VID = {
-    'it': dict(vidB='Crea video', vidT='Il video del tuo viaggio', vidMaking='Sto creando il video… tieni aperta questa pagina ({p}%)', vidDl='Scarica il video', vidShare='Condividi', vidAgain='Rifai', vidNoSup='Questo browser non può creare video. Prova con una versione aggiornata di Chrome, Edge, Firefox o Safari.', vidNoPh='Servono almeno una foto per creare il video.', vidErr='Non sono riuscito a creare il video, riprova.', vidHint='Il video è senza musica: aggiungila nell’app social (Instagram, TikTok…) quando lo pubblichi. Viene creato sul tuo dispositivo, non viene caricato sul sito.', vidEnd='Scopri le guide e le esperienze dei viaggiatori', vidPl='Posti da non perdere'),
-    'en': dict(vidB='Create video', vidT='Your trip video', vidMaking='Creating the video… keep this page open ({p}%)', vidDl='Download video', vidShare='Share', vidAgain='Redo', vidNoSup='This browser cannot create videos. Try an up-to-date Chrome, Edge, Firefox or Safari.', vidNoPh='At least one photo is needed to create the video.', vidErr='Could not create the video, please try again.', vidHint='The video has no music: add it in the social app (Instagram, TikTok…) when you post it. It is made on your device and is not uploaded to the site.', vidEnd='Discover travel guides and travellers’ stories', vidPl='Places not to miss'),
-    'es': dict(vidB='Crear vídeo', vidT='El vídeo de tu viaje', vidMaking='Creando el vídeo… mantén esta página abierta ({p}%)', vidDl='Descargar vídeo', vidShare='Compartir', vidAgain='Rehacer', vidNoSup='Este navegador no puede crear vídeos. Prueba con una versión actualizada de Chrome, Edge, Firefox o Safari.', vidNoPh='Hace falta al menos una foto para crear el vídeo.', vidErr='No se pudo crear el vídeo, inténtalo de nuevo.', vidHint='El vídeo no tiene música: añádela en la app social (Instagram, TikTok…) al publicarlo. Se crea en tu dispositivo y no se sube al sitio.', vidEnd='Descubre guías y experiencias de viajeros', vidPl='Lugares imprescindibles'),
-    'fr': dict(vidB='Créer une vidéo', vidT='La vidéo de ton voyage', vidMaking='Création de la vidéo… garde cette page ouverte ({p} %)', vidDl='Télécharger la vidéo', vidShare='Partager', vidAgain='Refaire', vidNoSup='Ce navigateur ne peut pas créer de vidéos. Essaie une version récente de Chrome, Edge, Firefox ou Safari.', vidNoPh='Il faut au moins une photo pour créer la vidéo.', vidErr='Impossible de créer la vidéo, réessaie.', vidHint='La vidéo est sans musique : ajoute-la dans l’appli sociale (Instagram, TikTok…) en la publiant. Elle est créée sur ton appareil et n’est pas envoyée au site.', vidEnd='Découvre des guides et des récits de voyageurs', vidPl='Lieux incontournables'),
+    'it': dict(errRpRate='Hai inviato molte segnalazioni oggi, riprova domani.', errImg='Questa foto non si può leggere o è troppo grande. Prova con un JPG o PNG.', diRmPh='Togli questa foto', vidB='Crea video', vidT='Il video del tuo viaggio', vidMaking='Sto creando il video… tieni aperta questa pagina ({p}%)', vidDl='Scarica il video', vidShare='Condividi', vidAgain='Rifai', vidNoSup='Questo browser non può creare video. Prova con una versione aggiornata di Chrome, Edge, Firefox o Safari.', vidNoPh='Serve almeno una foto per creare il video.', vidErr='Non sono riuscito a creare il video, riprova.', vidHint='Il video è senza musica: aggiungila nell’app social (Instagram, TikTok…) quando lo pubblichi. Viene creato sul tuo dispositivo, non viene caricato sul sito.', vidEnd='Scopri le guide e le esperienze dei viaggiatori', vidPl='Posti da non perdere'),
+    'en': dict(errRpRate='You have sent many reports today, try again tomorrow.', errImg='This photo cannot be read or is too large. Try a JPG or PNG.', diRmPh='Remove this photo', vidB='Create video', vidT='Your trip video', vidMaking='Creating the video… keep this page open ({p}%)', vidDl='Download video', vidShare='Share', vidAgain='Redo', vidNoSup='This browser cannot create videos. Try an up-to-date Chrome, Edge, Firefox or Safari.', vidNoPh='At least one photo is needed to create the video.', vidErr='Could not create the video, please try again.', vidHint='The video has no music: add it in the social app (Instagram, TikTok…) when you post it. It is made on your device and is not uploaded to the site.', vidEnd='Discover travel guides and travellers’ stories', vidPl='Places not to miss'),
+    'es': dict(errRpRate='Has enviado muchas denuncias hoy, inténtalo mañana.', errImg='No se puede leer esta foto o es demasiado grande. Prueba con un JPG o PNG.', diRmPh='Quitar esta foto', vidB='Crear vídeo', vidT='El vídeo de tu viaje', vidMaking='Creando el vídeo… mantén esta página abierta ({p}%)', vidDl='Descargar vídeo', vidShare='Compartir', vidAgain='Rehacer', vidNoSup='Este navegador no puede crear vídeos. Prueba con una versión actualizada de Chrome, Edge, Firefox o Safari.', vidNoPh='Hace falta al menos una foto para crear el vídeo.', vidErr='No se pudo crear el vídeo, inténtalo de nuevo.', vidHint='El vídeo no tiene música: añádela en la app social (Instagram, TikTok…) al publicarlo. Se crea en tu dispositivo y no se sube al sitio.', vidEnd='Descubre guías y experiencias de viajeros', vidPl='Lugares imprescindibles'),
+    'fr': dict(errRpRate='Tu as envoyé beaucoup de signalements aujourd’hui, réessaie demain.', errImg='Cette photo est illisible ou trop lourde. Essaie un JPG ou un PNG.', diRmPh='Retirer cette photo', vidB='Créer une vidéo', vidT='La vidéo de ton voyage', vidMaking='Création de la vidéo… garde cette page ouverte ({p} %)', vidDl='Télécharger la vidéo', vidShare='Partager', vidAgain='Refaire', vidNoSup='Ce navigateur ne peut pas créer de vidéos. Essaie une version récente de Chrome, Edge, Firefox ou Safari.', vidNoPh='Il faut au moins une photo pour créer la vidéo.', vidErr='Impossible de créer la vidéo, réessaie.', vidHint='La vidéo est sans musique : ajoute-la dans l’appli sociale (Instagram, TikTok…) en la publiant. Elle est créée sur ton appareil et n’est pas envoyée au site.', vidEnd='Découvre des guides et des récits de voyageurs', vidPl='Lieux incontournables'),
 }
 EXTRA_I18N = {
     'it': dict(teamT='Team', teamD='Gestisci chi è admin o moderatore. Solo gli admin vedono questa pagina.', teamNo='Solo gli admin possono vedere questa pagina.', teamAdm='Admin', teamMod='Moderatori', teamNoMod='Nessun moderatore.', teamYou='(tu)', teamToMod='Rendi moderatore', teamToAdmin='Rendi admin', teamRm='Rimuovi dal team', teamAdd='Aggiungi al team', teamRMod='Moderatore', teamRAdm='Admin', teamBtn='Aggiungi', teamReg='La persona deve essersi già registrata sul sito.', teamLog='Ultime modifiche', teamNoLog='Nessuna modifica ancora.', teamConf='Cambiare il ruolo di {u}?', teamConfRm='Togliere il ruolo a {u}? Tornerà un utente normale.', teamLink='Gestione team', tNf='Nessun utente con questo nome.', tSelf='Non puoi cambiare il tuo ruolo.', tForb='Solo gli admin possono farlo.', cancel='Annulla',
@@ -274,11 +302,11 @@ def layout(l, sec, title, desc, body, alts, jsonld=None, scripts='', noindex=Fal
 </body></html>'''
 
 
-def emit(key_parts, builder, index=True):
+def emit(key_parts, builder, index=True, lastmod=None):
     """Crea la stessa pagina nelle 4 lingue. key_parts(l) -> lista di segmenti dell'indirizzo."""
     alts = {l: path(l, *key_parts(l)) for l in LANGS}
     if index:
-        pages_for_sitemap.append(alts)
+        pages_for_sitemap.append((alts, lastmod))
     for l in LANGS:
         title, desc, sec, body, extra = builder(l, alts)
         html_ = layout(l, sec, title, desc, body, alts, **extra)
@@ -674,9 +702,9 @@ def dia_preview(d, entries):
 
 n_prev = {'e': 0, 'd': 0}
 for x in PREV_EXPS:
-    emit(lambda l, x=x: ['e', x['id']], exp_preview(x)); n_prev['e'] += 1
+    emit(lambda l, x=x: ['e', x['id']], exp_preview(x), lastmod=str(x.get('created_at') or '')[:10]); n_prev['e'] += 1
 for d in PREV_DIAS:
-    emit(lambda l, d=d: ['d', d['id']], dia_preview(d, PREV_ENTS.get(d['id'], []))); n_prev['d'] += 1
+    emit(lambda l, d=d: ['d', d['id']], dia_preview(d, PREV_ENTS.get(d['id'], [])), lastmod=max([str(d.get('created_at') or '')[:10]] + [str(z.get('created_at') or '')[:10] for z in PREV_ENTS.get(d['id'], [])])); n_prev['d'] += 1
 
 # ---------------------------------------------------------------- root, 404, sitemap, robots, search index
 alts_root = {l: path(l) for l in LANGS}
@@ -695,9 +723,10 @@ write('404.html', f'''<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"
 <p>{''.join(f'<a class="btn" style="margin-right:8px" href="{alts_root[k]}">{LANGNAME[k]}</a>' for k in LANGS)}</p></main></body></html>''')
 
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-for alts in pages_for_sitemap:
+for alts, lastmod in pages_for_sitemap:
     for l in LANGS:
-        sm.append(f'<url><loc>{SITE}{alts[l]}</loc><lastmod>{TODAY}</lastmod>'
+        sm.append(f'<url><loc>{SITE}{alts[l]}</loc>' + (f'<lastmod>{lastmod}</lastmod>' if lastmod else '')   # solo date vere: con "oggi" ovunque Google le ignora
+                 
                   + ''.join(f'<xhtml:link rel="alternate" hreflang="{k}" href="{SITE}{alts[k]}"/>' for k in LANGS)
                   + f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{alts["it"]}"/></url>')
 sm.append('</urlset>')
@@ -728,21 +757,21 @@ for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'd
 for px in (192, 512):
     shutil.copy(os.path.join(HERE, 'src', f'icon-{px}.png'), os.path.join(OUT, 'assets', f'icon-{px}.png'))
 write('manifest.webmanifest', json.dumps({
-    'name': 'Mappamondo', 'short_name': 'Mappamondo', 'start_url': f'{BASE}/it/', 'scope': f'{BASE}/', 'display': 'standalone',
+    'name': 'Mappamondo', 'short_name': 'Mappamondo', 'start_url': f'{BASE}/', 'scope': f'{BASE}/', 'display': 'standalone',
     'background_color': '#0A1522', 'theme_color': '#0E7C86', 'description': T['it']['tag'],
     'icons': [{'src': f'{BASE}/assets/icon-192.png', 'sizes': '192x192', 'type': 'image/png'},
               {'src': f'{BASE}/assets/icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}]}, ensure_ascii=False))
 write('sw.js', """// cache semplice: pagine e risorse visitate restano disponibili offline; i dati (Supabase) non vengono mai messi in cache
 const V = 'mm-%s';
-self.addEventListener('install', e => self.skipWaiting());
+self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(k => k.add('%s/404.html')).catch(() => {})); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET' || u.origin !== location.origin) return;
   e.respondWith(fetch(r).then(res => { if (res.ok) { const c = res.clone(); caches.open(V).then(k => k.put(r, c)); } return res; })
-    .catch(() => caches.match(r).then(m => m || caches.match('%s/404.html'))));
+    .catch(() => caches.match(r).then(m => m || (r.mode === 'navigate' ? caches.match('%s/404.html') : null) || Response.error())));
 });
-""" % (BUILD, BASE))
+""" % (BUILD, BASE, BASE))
 
 
 n_pages = len(pages_for_sitemap) * len(LANGS)

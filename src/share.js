@@ -26,7 +26,9 @@
     return new Promise(function (res) {
       if (!src) return res(null);
       var im = new Image(); im.crossOrigin = 'anonymous';
-      im.onload = function () { res(im); }; im.onerror = function () { res(null); };
+      im.onload = function () { res(im); };
+      // la copia in cache puo' essere stata scaricata senza permesso CORS: si riprova una volta con un indirizzo diverso
+      im.onerror = function () { if (im._r || /^(data|blob):/.test(src)) return res(null); im._r = 1; im.src = src + (src.indexOf('?') > -1 ? '&' : '?') + 'cors=1'; };
       im.src = src;
     });
   }
@@ -132,7 +134,7 @@
   function open(o, H) {
     var t = H.t, esc = H.esc, fmt = 'post', blob = null, token = 0;
     var d = document.createElement('div'); d.className = 'md';
-    d.innerHTML = '<div class="mc"><button type="button" class="ic x" aria-label="Close">✕</button><b>' + esc(t('shT')) + '</b>' +
+    d.innerHTML = '<div class="mc" role="dialog" aria-modal="true"><button type="button" class="ic x" aria-label="Close">✕</button><b>' + esc(t('shT')) + '</b>' +
       '<div class="shg">' +
       '<a class="ic sh-fb" style="background:#1877F2;color:#fff;border-color:#1877F2" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=' + enc(o.url) + '">f&nbsp; ' + esc(t('shFb')) + '</a>' +
       '<button type="button" class="ic sh-ig" style="background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);color:#fff;border-color:transparent">◎&nbsp; ' + esc(t('shIg')) + '</button>' +
@@ -148,7 +150,9 @@
     document.body.appendChild(d);
     var q = function (s) { return d.querySelector(s); }, cap = q('.shcap'), msg = q('.sh-m');
     cap.value = o.caption;
-    function close() { d.remove(); }
+    function close() { document.removeEventListener('keydown', key); d.remove(); }
+    function key(e) { if (e.key === 'Escape') close(); }
+    document.addEventListener('keydown', key);
     q('.x').onclick = close; d.onclick = function (e) { if (e.target === d) close(); };
     function say(k) { msg.textContent = t(k); setTimeout(function () { if (msg.textContent === t(k)) msg.textContent = ''; }, 2500); }
     q('.sh-cp').onclick = function () { copyText(o.url).then(function () { say('shCopied'); }); };

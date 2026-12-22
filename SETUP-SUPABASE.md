@@ -99,3 +99,9 @@ Il **primo admin** lo crei ancora a mano con `update public.profiles set role = 
 Da quel momento, nel tuo profilo compare "Gestione team": elenco di admin e moderatori, form per aggiungerne (la persona deve essersi gia' registrata),
 pulsanti per cambiare o togliere il ruolo e un registro delle ultime 10 modifiche. Non puoi cambiare il tuo stesso ruolo.
 Le modifiche passano da una funzione del database che controlla che chi chiama sia admin: non si puo' aggirare dal browser.
+
+## Correzioni di sicurezza (`hardening.sql`)
+
+Come ultimo file, dopo `schema.sql`, `delete_account.sql`, `social.sql` e `roles.sql`, esegui `supabase/hardening.sql` (si può rieseguire, non cancella dati).
+Alla fine mostra una tabella di controllo: tutte le righe devono dire `ok`.
+Se cambi progetto Supabase o usi un dominio tuo per i file, aggiorna l'indirizzo nella funzione `media_base()`.

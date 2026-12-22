@@ -1,4 +1,4 @@
--- ATTENZIONE: se riesegui questo file, riesegui poi anche social.sql (ripristina la funzione auto_hide per i commenti dei diari).
+-- Ordine: schema.sql, delete_account.sql, social.sql, roles.sql, hardening.sql
 -- =====================================================================
 -- Mappamondo - database per Supabase (Postgres)
 -- Come usarlo: Supabase -> SQL Editor -> New query -> incolla tutto -> Run.
@@ -221,6 +221,8 @@ begin
       update public.experiences set hidden = true where id = new.target_id;
     elsif new.target_type = 'comment' then
       update public.comments set hidden = true where id = new.target_id;
+    elsif new.target_type = 'diary_comment' then          -- tabella creata da social.sql
+      update public.diary_comments set hidden = true where id = new.target_id;
     else
       update public.diaries set hidden = true where id = new.target_id;
     end if;
@@ -385,7 +387,7 @@ create policy follows_delete on public.follows for delete to authenticated using
 
 -- segnalazioni: le crea chi e' loggato; le leggono e gestiscono solo i moderatori (chi segnala vede le proprie)
 drop policy if exists reports_insert on public.reports;
-create policy reports_insert on public.reports for insert to authenticated with check (reporter_id = auth.uid());
+create policy reports_insert on public.reports for insert to authenticated with check (reporter_id = auth.uid() and status = 'open');
 drop policy if exists reports_read on public.reports;
 create policy reports_read on public.reports for select using (reporter_id = auth.uid() or public.is_moderator());
 drop policy if exists reports_update on public.reports;
@@ -441,7 +443,9 @@ on conflict (id) do update
   set public = excluded.public, file_size_limit = excluded.file_size_limit, allowed_mime_types = excluded.allowed_mime_types;
 
 drop policy if exists media_read on storage.objects;
-create policy media_read on storage.objects for select using (bucket_id in ('avatars', 'photos'));
+-- i file si aprono comunque dal loro indirizzo pubblico; questa regola decide solo chi puo' ELENCARLI (ognuno i propri)
+create policy media_read on storage.objects for select to authenticated
+  using (bucket_id in ('avatars', 'photos') and ((storage.foldername(name))[1] = auth.uid()::text or public.is_moderator()));
 drop policy if exists media_insert_own on storage.objects;
 create policy media_insert_own on storage.objects for insert to authenticated
   with check (bucket_id in ('avatars', 'photos') and (storage.foldername(name))[1] = auth.uid()::text);

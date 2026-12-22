@@ -106,24 +106,25 @@
       '<label class="note">' + E('diCover') + '<input type="file" name="f" accept="image/*"></label>' +
       '<button type="submit">' + E('diSave') + '</button><span class="note" id="dfe"></span></form>');
     m.$('#dfm').onsubmit = async function (e) {
-      e.preventDefault(); var f = e.target, b = f.querySelector('button[type=submit]'), er = m.$('#dfe'); b.disabled = true; er.textContent = '';
+      e.preventDefault(); var f = e.target, b = f.querySelector('button[type=submit]'), er = m.$('#dfe'), up = ''; b.disabled = true; er.textContent = '';
       var st = f.s.value, en = f.e.value || null; if (en && en < st) { var x = st; st = en; en = x; }
       try {
         var row = { title: f.t.value.trim(), start_date: st, end_date: en, summary: f.u.value.trim() || null, vis: f.v.value,
           cities: Array.prototype.filter.call(f.querySelectorAll('[name=c]'), function (i) { return i.checked; }).map(function (i) { return i.value; }) };
-        var fl = f.f.files[0]; if (fl) row.cover_url = await A.upload('photos', await A.shrink(fl));
+        var fl = f.f.files[0]; if (fl) row.cover_url = up = await A.upload('photos', await A.shrink(fl));
         var r, id;
         if (edit) { id = d.id; r = await sb().from('diaries').update(row).eq('id', id); }
         else { id = A.uuid(); row.id = id; row.user_id = me().id; r = await sb().from('diaries').insert(row); }
         if (r.error) throw r.error;
+        if (edit && up && d.cover) A.dropFiles('photos', [d.cover]);
         m.close();
         if (edit) A.mount(); else location.href = dUrl(id);
-      } catch (err) { console.error(err); er.textContent = A.errMsg(err); b.disabled = false; }
+      } catch (err) { console.error(err); if (up) A.dropFiles('photos', [up]); er.textContent = A.errMsg(err); b.disabled = false; }
     };
   }
   function openEntry(d, e) {
     if (!canWrite()) { location.href = url('account'); return; }
-    var edit = !!e, cs = d.cities.map(function (id) { return { id: id, n: cityName(id) }; });
+    var edit = !!e, cs = d.cities.concat(edit && e.city && d.cities.indexOf(e.city) < 0 ? [e.city] : []).map(function (id) { return { id: id, n: cityName(id) || id }; });
     var n0 = today(), dflt = edit ? e.date : (n0 < d.start ? d.start : (d.end && n0 > d.end ? d.end : n0));
     var m = A.modal('<b>' + E(edit ? 'diEdit' : 'diAdd') + '</b><form id="efm">' +
       '<div class="row"><label class="note">' + E('diDate') + '<input type="date" name="d" required value="' + esc(dflt) + '"></label><label class="note">' + E('diCity') + '<select name="c"><option value="">' + E('diOther') + '</option>' + cs.map(function (c) { return '<option value="' + esc(c.id) + '"' + (edit && e.city === c.id ? ' selected' : '') + '>' + esc(c.n) + '</option>'; }).join('') + '</select></label></div>' +
@@ -131,20 +132,22 @@
       '<input name="t" maxlength="80" placeholder="' + E('diEntryT') + '" value="' + esc(edit ? e.title : '') + '">' +
       '<textarea name="x" rows="6" required maxlength="4000" placeholder="' + E('diText') + '">' + esc(edit ? e.text : '') + '</textarea>' +
       '<fieldset class="fs"><legend>' + E('diPlaces') + '</legend><div id="d-pl">' + (edit && e.places.length ? e.places.map(dprow).join('') : dprow('')) + '</div><button type="button" class="ic" data-add="d-pl">' + E('add1') + '</button></fieldset>' +
-      '<fieldset class="fs"><legend>' + E('lPh') + '</legend><div id="d-ph">' + A.prow() + '</div><button type="button" class="ic" data-add="d-ph">' + E('add1') + '</button></fieldset>' + (edit && e.photos.length ? '<p class="note">' + E('diKeepPh') + '</p>' : '') +
+      '<fieldset class="fs"><legend>' + E('lPh') + '</legend><div id="d-ph">' + A.prow() + '</div><button type="button" class="ic" data-add="d-ph">' + E('add1') + '</button></fieldset>' + (edit && e.photos.length ? '<div class="phk">' + e.photos.map(function (p, i) { return '<label><img alt="' + esc(p.c || '') + '" src="' + esc(p.u) + '"><span><input type="checkbox" data-kp="' + i + '"> ' + E('diRmPh') + '</span></label>'; }).join('') + '</div><p class="note">' + E('diKeepPh') + '</p>' : '') +
       '<div class="row"><label class="note">' + E('diSpent') + '<input type="number" name="b" min="0" step="any" value="' + esc(edit && e.spent ? e.spent.a : '') + '"></label><label class="note">&nbsp;<select name="u">' + ['€', '$', '£'].map(function (c) { return '<option' + (edit && e.spent && e.spent.c === c ? ' selected' : '') + '>' + c + '</option>'; }).join('') + '</select></label></div>' +
       '<button type="submit">' + E('diSave') + '</button><span class="note" id="efe"></span></form>');
     rowsWire(m);
     m.$('#efm').onsubmit = async function (ev) {
-      ev.preventDefault(); var f = ev.target, b = f.querySelector('button[type=submit]'), er = m.$('#efe'); b.disabled = true; er.textContent = '';
+      ev.preventDefault(); var f = ev.target, b = f.querySelector('button[type=submit]'), er = m.$('#efe'), up = []; b.disabled = true; er.textContent = '';
       var tx = f.x.value.trim();
       if (tx.length < 10) { er.textContent = t('diShort'); b.disabled = false; return; }
       if ((tx.match(/https?:\/\/|www\./gi) || []).length > 2) { er.textContent = t('errLinks'); b.disabled = false; return; }
       try {
-        var photos = edit ? e.photos.slice() : [], pr = m.el.querySelectorAll('#d-ph .rw');
+        var gone = edit ? e.photos.filter(function (p, i) { return m.$('[data-kp="' + i + '"]').checked; }) : [];
+        var photos = edit ? e.photos.filter(function (p) { return gone.indexOf(p) < 0; }) : [], pr = m.el.querySelectorAll('#d-ph .rw');
         for (var i = 0; i < pr.length && photos.length < 4; i++) {
           var fl = pr[i].querySelector('.pf').files[0]; if (!fl) continue;
-          photos.push({ u: await A.upload('photos', await A.shrink(fl)), c: pr[i].querySelector('.pc').value.trim() });
+          var pu = await A.upload('photos', await A.shrink(fl)); up.push(pu);
+          photos.push({ u: pu, c: pr[i].querySelector('.pc').value.trim() });
         }
         var row = { entry_date: f.d.value, city_id: f.c.value || null, title: f.t.value.trim() || null, body: tx, mood: f.m.value,
           places: Array.prototype.map.call(m.el.querySelectorAll('#d-pl .rn'), function (x) { return x.value.trim(); }).filter(Boolean).slice(0, 15), photos: photos,
@@ -153,8 +156,9 @@
         if (edit) r = await sb().from('diary_entries').update(row).eq('id', e.id);
         else { row.id = A.uuid(); row.diary_id = d.id; row.user_id = me().id; r = await sb().from('diary_entries').insert(row); }
         if (r.error) throw r.error;
+        A.dropFiles('photos', gone.map(function (p) { return p.u; }));
         m.close(); A.mount();
-      } catch (err) { console.error(err); er.textContent = A.errMsg(err); b.disabled = false; }
+      } catch (err) { console.error(err); A.dropFiles('photos', up); er.textContent = A.errMsg(err); b.disabled = false; }
     };
   }
 
@@ -179,8 +183,8 @@
     if (d.summary) sl.push({ k: 'text', b: A.excerpt(d.summary, 380), h: '— ' + d.author });
     var pl = []; sorted.forEach(function (x) { (x.places || []).forEach(function (p) { if (p && pl.indexOf(p) < 0) pl.push(p); }); });
     if (pl.length) sl.push({ k: 'list', h: t('vidPl'), items: pl.slice(0, 6) });
-    MMVideo.open({ kicker: t('shKickD'), title: d.title, sub: drange(d) + (cs.length ? ' · ' + cs.join(', ') : ''), slides: sl, url: u,
-      name: 'mappamondo-' + d.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 30), caption: '📖 ' + d.title + ' ' + u + ' #Mappamondo' }, { t: t, esc: esc });
+    MMVideo.open({ kicker: t('shKickD'), title: d.title, sub: drange(d) + (cs.length ? ' · ' + cs.join(', ') : ''), slides: sl, url: d.vis === 'public' && !d.hidden ? u : location.origin + url(),
+      name: 'mappamondo-' + d.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 30), caption: '📖 ' + d.title + (d.vis === 'public' && !d.hidden ? ' ' + u : '') + ' #Mappamondo' }, { t: t, esc: esc });
   }
 
   /* ------------------------------------------------------------ pagina di un diario */
@@ -332,8 +336,9 @@
         q('#de').onclick = function () { openDiaryForm(D); };
         var df = q('#df');
         if (df) df.onclick = async function () { var t0 = today(); var r = await sb().from('diaries').update({ done: true, end_date: t0 > D.start ? t0 : D.start }).eq('id', D.id); if (r.error) console.error(r.error); refresh(); };
-        q('#dd').onclick = function () { confirmBox(t('diConf'), async function () { var r = await sb().from('diaries').delete().eq('id', D.id); if (r.error) { console.error(r.error); return; } location.href = url('diaries'); }); };
-        Array.prototype.forEach.call(el.querySelectorAll('[data-ed]'), function (b) { b.onclick = function () { confirmBox(t('diConf'), async function () { var r = await sb().from('diary_entries').delete().eq('id', b.getAttribute('data-ed')); if (r.error) console.error(r.error); refresh(); }); }; });
+        q('#dd').onclick = function () { confirmBox(t('diConf'), async function () { var r = await sb().from('diaries').delete().eq('id', D.id); if (r.error) { console.error(r.error); return; }
+          await A.dropFiles('photos', [D.cover].concat.apply([D.cover], ES.map(function (x) { return x.photos.map(function (p) { return p.u; }); }))); location.href = url('diaries'); }); };
+        Array.prototype.forEach.call(el.querySelectorAll('[data-ed]'), function (b) { b.onclick = function () { confirmBox(t('diConf'), async function () { var id = b.getAttribute('data-ed'), r = await sb().from('diary_entries').delete().eq('id', id); if (r.error) console.error(r.error); else ES.forEach(function (x) { if (x.id === id) A.dropFiles('photos', x.photos.map(function (p) { return p.u; })); }); refresh(); }); }; });
         Array.prototype.forEach.call(el.querySelectorAll('[data-ee]'), function (b) { if (!b.closest('#bw')) b.onclick = function () { openEntry(D, ES.filter(function (x) { return x.id === b.getAttribute('data-ee'); })[0]); }; });
       } else {
         var dl = q('#dl');
@@ -344,7 +349,7 @@
           if (r.error) console.error(r.error); refresh();
         };
         var dr = q('#dr'); if (dr) dr.onclick = function () { A.openReport('diary', D.id); };
-        var dh = q('#dh'); if (dh) dh.onclick = async function () { var r = await sb().from('diaries').update({ hidden: !D.hidden }).eq('id', D.id); if (r.error) console.error(r.error); refresh(); };
+        var dh = q('#dh'); if (dh) dh.onclick = async function () { try { await A.setHidden('diaries', D.id, !D.hidden); } catch (er) { console.error(er); } refresh(); };
       }
     }
   }
@@ -368,8 +373,8 @@
     box.onclick = async function (e) {
       var b = e.target.closest('button'); if (!b) return;
       if (b.getAttribute('data-rp')) { A.openReport('diary_comment', b.getAttribute('data-rp')); return; }
-      if (b.getAttribute('data-hc')) { var rr = await sb().from('diary_comments').update({ hidden: b.getAttribute('data-h') === '1' }).eq('id', b.getAttribute('data-hc')); if (rr.error) console.error(rr.error); dComments(D); return; }
-      if (b.getAttribute('data-dc')) { var rd = await sb().from('diary_comments').delete().eq('id', b.getAttribute('data-dc')); if (rd.error) console.error(rd.error); dComments(D); return; }
+      if (b.getAttribute('data-hc')) { try { await A.setHidden('diary_comments', b.getAttribute('data-hc'), b.getAttribute('data-h') === '1'); } catch (er) { console.error(er); } dComments(D); return; }
+      if (b.getAttribute('data-dc')) { A.askDelete(async function () { var rd = await sb().from('diary_comments').delete().eq('id', b.getAttribute('data-dc')); if (rd.error) throw rd.error; dComments(D); }); return; }
       if (b.getAttribute('data-r')) {
         dReply = { id: b.getAttribute('data-r'), n: b.getAttribute('data-n') };
         var rt = $('#drt'); if (rt) { rt.hidden = false; rt.innerHTML = '↪ ' + E('reply') + ' ' + esc(dReply.n) + ' <button type="button" class="ic" id="drx">✕</button>'; $('#drx').onclick = function () { dReply = null; rt.hidden = true; }; }

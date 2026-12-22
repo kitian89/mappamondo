@@ -178,3 +178,5 @@ footer a{display:block;color:#cfdbe5;text-decoration:none;padding:3px 0}footer a
 .rbg.mod{background:var(--wash);color:var(--ink);border:1px solid var(--line)}
 
 .tl2 li{flex-wrap:wrap;gap:8px}.tact{display:flex;gap:6px;flex-wrap:wrap}
+
+.phk{display:flex;flex-wrap:wrap;gap:10px}.phk label{font-size:.85rem;cursor:pointer}.phk img{display:block;width:110px;height:80px;object-fit:cover;border-radius:8px;margin-bottom:4px}.phk input{width:auto}
