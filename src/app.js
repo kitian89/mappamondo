@@ -324,7 +324,65 @@
     el.innerHTML = rows.map(function (x) { return card(x, st[x.id], o.showCity); }).join('');
     return rows;
   }
-  async function cityFeed(el) { await feed(el, { city: el.getAttribute('data-city') }); }
+  async function cityFeed(el) {
+    var id = el.getAttribute('data-city');
+    citySummary(id).catch(function (e) { console.error(e); });       // il riepilogo e' facoltativo: se fallisce l'elenco resta
+    await feed(el, { city: id });
+  }
+  /* riepilogo della citta': voto, spesa, durata, periodo e posti piu' consigliati, calcolati dalle esperienze pubblicate */
+  function median(a) { a = a.slice().sort(function (x, y) { return x - y; }); var m = a.length >> 1; return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2; }
+  function most(o) { return Object.keys(o).sort(function (a, b) { return o[b] - o[a]; })[0]; }
+  // la grafia piu' usata; a parita' quella con maiuscole e minuscole ("Colosseo", non "COLOSSEO" o "colosseo")
+  function bestName(o) {
+    function nice(n) { return n !== n.toUpperCase() && n !== n.toLowerCase() ? 1 : 0; }
+    return Object.keys(o).sort(function (a, b) { return o[b] - o[a] || nice(b) - nice(a); })[0];
+  }
+  function placeKey(n) {                                    // "Il Colosseo", "colosseo " e "COLOSSEO" sono lo stesso posto
+    var k = String(n).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    return k.replace(/^(il|lo|la|i|gli|le|l|the|el|los|las|les) (?=.)/, '');
+  }
+  function topPlaces(rows, f) {
+    var g = {};
+    rows.forEach(function (x) {
+      (Array.isArray(x[f]) ? x[f] : []).forEach(function (p) {
+        var k = p && p.n ? placeKey(p.n) : ''; if (!k) return;
+        var o = g[k] || (g[k] = { who: {}, names: {} }), r = Math.max(1, Math.min(5, +p.r || 5)), nm = String(p.n).trim();
+        (o.who[x.user_id] = o.who[x.user_id] || []).push(r); o.names[nm] = (o.names[nm] || 0) + 1;
+      });
+    });
+    return Object.keys(g).map(function (k) {
+      // ogni persona conta una volta sola, anche se ha scritto piu' esperienze
+      var rs = Object.keys(g[k].who).map(function (u) { var a = g[k].who[u]; return a.reduce(function (s, v) { return s + v; }, 0) / a.length; }), sum = rs.reduce(function (s, v) { return s + v; }, 0);
+      return { n: bestName(g[k].names), c: rs.length, r: sum / rs.length, s: (sum + 6) / (rs.length + 2) };     // un solo 5 non supera tanti 4,5
+    }).filter(function (p) { return p.r >= 3; }).sort(function (a, b) { return b.s - a.s || b.c - a.c || a.n.localeCompare(b.n, L); }).slice(0, 5);
+  }
+  async function citySummary(id) {
+    var el = $('#city-sum'); if (!el) return;
+    var q = sb.from('experiences').select('user_id,rating,budget_amount,budget_currency,trip_start,trip_end,places,eat,stay').eq('city_id', id).eq('hidden', false).order('created_at', { ascending: false }).limit(500);
+    if (blkIds().length) q = q.not('user_id', 'in', '(' + blkIds().join(',') + ')');
+    var r = await q; if (r.error) throw r.error;
+    var rows = r.data || []; if (!rows.length) { el.innerHTML = ''; return; }
+    function num(v, d) { return v.toLocaleString(L, { maximumFractionDigits: d }); }
+    function ppl(n) { return t(n === 1 ? 'csP1' : 'csPn').replace('{n}', n); }
+    var avg = rows.reduce(function (s, x) { return s + x.rating; }, 0) / rows.length, cur = {}, mon = {}, days = [], nm = 0, st = [];
+    st.push(['★ ' + num(avg, 1), 'csRate']);
+    rows.forEach(function (x) {
+      if (+x.budget_amount > 0 && x.budget_currency) cur[x.budget_currency] = (cur[x.budget_currency] || 0) + 1;
+      if (!x.trip_start) return;
+      var m = +x.trip_start.slice(5, 7) - 1; mon[m] = (mon[m] || 0) + 1; nm++;
+      if (x.trip_end) days.push(Math.round((Date.parse(x.trip_end) - Date.parse(x.trip_start)) / 864e5) + 1);
+    });
+    var cc = most(cur);                                     // valute diverse non si sommano: si usa la piu' frequente
+    if (cc) st.push([num(median(rows.filter(function (x) { return +x.budget_amount > 0 && x.budget_currency === cc; }).map(function (x) { return +x.budget_amount; })), 0) + ' ' + cc, 'csBud']);
+    if (days.length) { var dd = Math.round(median(days)); st.push([dd + ' ' + t(dd === 1 ? 'csD1' : 'csDn'), 'csDur']); }
+    if (nm >= 3) st.push([new Date(2024, +most(mon), 15).toLocaleDateString(L, { month: 'long' }), 'csWhen']);
+    var h = '<h2>' + E('csT') + '</h2><div class="ds dss">' + st.map(function (x) { return '<div><b>' + esc(x[0]) + '</b><span>' + E(x[1]) + '</span></div>'; }).join('') + '</div>';
+    var ls = [['places', '📍', 'lPl'], ['eat', '🍽️', 'lEat'], ['stay', '🛏️', 'lStay']].map(function (a) {
+      var tp = topPlaces(rows, a[0]); if (!tp.length) return '';
+      return '<div class="box"><b>' + a[1] + ' ' + E(a[2]) + '</b><ol>' + tp.map(function (p) { return '<li><span>' + esc(p.n) + '</span><small class="note">★ ' + num(p.r, 1) + ' · ' + esc(ppl(p.c)) + '</small></li>'; }).join('') + '</ol></div>';
+    }).join('');
+    el.innerHTML = h + (ls ? '<div class="cs">' + ls + '</div>' : '') + '<p class="note">' + E(rows.length === 1 ? 'csN1' : 'csNn').replace('{n}', rows.length) + '</p>';
+  }
   async function latestFeed(el) { await feed(el, { limit: +el.getAttribute('data-n') || 4, showCity: true }); }
   async function communityFeed(el) { await feed(el, { limit: 30, showCity: true }); }
 

@@ -131,6 +131,13 @@ VID = {
     'es': dict(errRpRate='Has enviado muchas denuncias hoy, inténtalo mañana.', errImg='No se puede leer esta foto o es demasiado grande. Prueba con un JPG o PNG.', diRmPh='Quitar esta foto', vidB='Crear vídeo', vidT='El vídeo de tu viaje', vidMaking='Creando el vídeo… mantén esta página abierta ({p}%)', vidDl='Descargar vídeo', vidShare='Compartir', vidAgain='Rehacer', vidNoSup='Este navegador no puede crear vídeos. Prueba con una versión actualizada de Chrome, Edge, Firefox o Safari.', vidNoPh='Hace falta al menos una foto para crear el vídeo.', vidErr='No se pudo crear el vídeo, inténtalo de nuevo.', vidHint='El vídeo no tiene música: añádela en la app social (Instagram, TikTok…) al publicarlo. Se crea en tu dispositivo y no se sube al sitio.', vidEnd='Descubre guías y experiencias de viajeros', vidPl='Lugares imprescindibles'),
     'fr': dict(errRpRate='Tu as envoyé beaucoup de signalements aujourd’hui, réessaie demain.', errImg='Cette photo est illisible ou trop lourde. Essaie un JPG ou un PNG.', diRmPh='Retirer cette photo', vidB='Créer une vidéo', vidT='La vidéo de ton voyage', vidMaking='Création de la vidéo… garde cette page ouverte ({p} %)', vidDl='Télécharger la vidéo', vidShare='Partager', vidAgain='Refaire', vidNoSup='Ce navigateur ne peut pas créer de vidéos. Essaie une version récente de Chrome, Edge, Firefox ou Safari.', vidNoPh='Il faut au moins une photo pour créer la vidéo.', vidErr='Impossible de créer la vidéo, réessaie.', vidHint='La vidéo est sans musique : ajoute-la dans l’appli sociale (Instagram, TikTok…) en la publiant. Elle est créée sur ton appareil et n’est pas envoyée au site.', vidEnd='Découvre des guides et des récits de voyageurs', vidPl='Lieux incontournables'),
 }
+# riepilogo della citta' calcolato dalle esperienze
+CSUM = {
+    'it': dict(csT='Secondo i viaggiatori', csRate='Voto medio', csBud='Spesa tipica a viaggio', csDur='Durata tipica', csWhen='Mese più scelto', csD1='giorno', csDn='giorni', csP1='1 persona', csPn='{n} persone', csN1='Calcolato su 1 esperienza.', csNn='Calcolato su {n} esperienze.'),
+    'en': dict(csT='According to travellers', csRate='Average rating', csBud='Typical trip spend', csDur='Typical stay', csWhen='Most popular month', csD1='day', csDn='days', csP1='1 person', csPn='{n} people', csN1='Based on 1 experience.', csNn='Based on {n} experiences.'),
+    'es': dict(csT='Según los viajeros', csRate='Nota media', csBud='Gasto típico por viaje', csDur='Duración típica', csWhen='Mes más elegido', csD1='día', csDn='días', csP1='1 persona', csPn='{n} personas', csN1='Calculado con 1 experiencia.', csNn='Calculado con {n} experiencias.'),
+    'fr': dict(csT='Selon les voyageurs', csRate='Note moyenne', csBud='Dépense typique par voyage', csDur='Durée typique', csWhen='Mois le plus choisi', csD1='jour', csDn='jours', csP1='1 personne', csPn='{n} personnes', csN1='Calculé sur 1 expérience.', csNn='Calculé sur {n} expériences.'),
+}
 # blocca utente e sospendi account
 SAFE = {
     'it': dict(errBlk='Non puoi interagire con questa persona.', errSusp='Il tuo account è sospeso: puoi leggere, ma non pubblicare. Trovi motivo e scadenza nel tuo profilo.', errSuspReg='Non puoi registrarti: questo indirizzo email appartiene a un account sospeso.', tSusp='Questa persona è sospesa: togli prima la sospensione.', blB='Blocca', blUn='Sblocca', blNote='Hai bloccato', blAsk='Bloccare {u}?', blD='Non vedrai più le sue esperienze, i suoi diari e i suoi commenti. Non vi seguirete più e non potrete commentarvi o mettervi mi piace. Non riceverà nessun avviso.', blList='Persone bloccate', suB='Sospendi', suEdit='Modifica sospensione', suLift='Togli sospensione', suIs='Account sospeso', suMine='Il tuo account è sospeso', suUntil='fino al {d}', suForever='Senza scadenza', suWhy='Motivo', suWhyF='Motivo (lo vedrà anche la persona sospesa)', suNeed='Scrivi il motivo (almeno 3 caratteri).', suCan='Puoi continuare a leggere, scaricare i tuoi dati ed eliminare i tuoi contenuti o l’account.', suT='Sospendere {u}?', suFor='Durata', su1='1 giorno', su7='7 giorni', su30='30 giorni', suHide='Nascondi anche tutti i suoi contenuti pubblici (togliendo la sospensione non tornano visibili da soli)', suList='Account sospesi', suNone='Nessun account sospeso.', suPast='Sospensioni passate', suEnded='terminata', suGone='account eliminato', suMore='Dettagli'),
@@ -396,7 +403,7 @@ for c in D:
             places = ''.join(f'<div class="place"><span>📍 {e(p)}</span></div>' for p in ci['p'])
             body = (f'<a class="back" href="{country_path(l, c)}">{e(t["back"])} {e(cn)}</a><h1>{e(n)}</h1><p>{e(d)}</p>'
                     f'<p><button type="button" class="ic" id="sharebtn" data-title="{e(n + ", " + cn)}" data-quote="{e(d)}">↗ {e(t["shT"])}</button> <button type="button" class="ic" id="fav" data-id="{e(ci["id"])}">{e(NEW[l]["saveB"])}</button></p>'
-                    f'<div class="box"><b>{e(t["must"])}</b> <span class="lbl">{e(t["lEd"])}</span>{places}</div>'
+                    f'<div class="box"><b>{e(t["must"])}</b> <span class="lbl">{e(t["lEd"])}</span>{places}</div><div id="city-sum"></div>'
                     f'<div id="exp-share" data-city="{e(ci["id"])}"></div><h2>{e(t["comm"])}</h2><div id="exp-city" data-city="{e(ci["id"])}"></div>')
             ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
                       {'@type': 'ListItem', 'position': 1, 'name': 'Mappamondo', 'item': SITE + path(l)},
@@ -751,7 +758,7 @@ for l in LANGS:
 
 os.makedirs(os.path.join(OUT, 'assets'), exist_ok=True)
 for l in LANGS:
-    i18n = dict(T[l]); i18n.update(EXTRA_I18N[l]); i18n.update(VID[l]); i18n.update(SAFE[l])
+    i18n = dict(T[l]); i18n.update(EXTRA_I18N[l]); i18n.update(VID[l]); i18n.update(SAFE[l]); i18n.update(CSUM[l])
     write(f'assets/i18n-{l}.js', 'window.I18N=' + json.dumps(i18n, ensure_ascii=False) + ';')
     cities = {ci['id']: {'n': ci['n'][l], 'c': c['n'][l], 'u': city_path(l, c, ci)} for c in D for ci in c['c']}
     write(f'assets/cities-{l}.js', 'window.CITIES=' + json.dumps(cities, ensure_ascii=False) + ';')
