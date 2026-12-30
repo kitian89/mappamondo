@@ -73,7 +73,7 @@
       try{history.replaceState(null,'',f?'#'+f:location.pathname+location.search)}catch(e){}
     };
     chips.forEach(function(c){c.onclick=function(){apply(c.getAttribute('data-f'))}});
-    var h=location.hash.slice(1);if(h&&document.querySelector('.chip[data-f="'+h+'"]'))apply(h);
+    var h=location.hash.slice(1);if(h&&[].some.call(chips,function(c){return c.getAttribute('data-f')===h}))apply(h);
   }
 
   /* ---------- torna su ---------- */

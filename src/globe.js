@@ -32,6 +32,7 @@ function loadGeo(){
   if(GL.loading)return;GL.loading=true;
   var sc=document.createElement('script');
   sc.src='https://cdn.jsdelivr.net/npm/@amcharts/amcharts5-geodata@5.2.0/dist/worldLow.js';
+  sc.integrity='sha384-7udAdX0QNdSWKzd/xNft6Ktl2KT5SQAsTEOXz5ajkkXZux3R5naETk9emwUhgWPP';sc.crossOrigin='anonymous';      // se il file sul CDN venisse alterato, il browser lo rifiuta
   sc.onload=function(){try{var g=window.am5geodata_worldLow,r=g?parseGeo(g):[];if(r.length>20){GL.rings=r;GL.real=true}}catch(e){console.error(e)}};
   sc.onerror=function(){console.error('geodata not loaded')};
   document.head.appendChild(sc);

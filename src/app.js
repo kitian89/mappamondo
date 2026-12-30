@@ -13,7 +13,7 @@
 
   /* ------------------------------------------------------------ utilita' */
   function $(s, r) { return (r || document).querySelector(s); }
-  function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML.replace(/"/g, '&quot;'); }
+  function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML.replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
   function t(k) { return I[k] != null ? I[k] : k; }
   function E(k) { return esc(t(k)); }
   function url() { return BASE + '/' + L + '/' + Array.prototype.slice.call(arguments).map(function (x) { return x + '/'; }).join(''); }
@@ -41,6 +41,7 @@
     if (/RATE_ENTRIES/.test(m)) return t('errRateE');
     if (/TOO_MANY_LINKS/.test(m)) return t('errLinks');
     if (/RATE_REPORTS/.test(m)) return t('errRpRate');
+    if (/RATE_ACTIONS/.test(m)) return t('errActs');
     if (/BAD_IMAGE/.test(m)) return t('errImg');
     if (/BLOCKED/.test(m)) return t('errBlk');
     if (/SUSPENDED/.test(m)) return t('errSusp');

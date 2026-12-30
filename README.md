@@ -86,4 +86,5 @@ Gli indirizzi si ricavano dai nomi: se cambi un nome, cambia anche l'indirizzo. 
 - Privacy e Termini sono vuoti: servono testi veri, meglio se rivisti da un professionista.
 - Le descrizioni delle città le ho scritte io da conoscenze generali, senza fonti: vanno riviste.
 - L'immagine di anteprima dei contenuti è la loro prima foto; senza foto si usa `src/og-default.png`, un'immagine generica da sostituire con la tua grafica.
-- Il globo carica i confini dei paesi da jsDelivr e il sito carica la libreria di Supabase da jsDelivr; i font vengono da Google Fonts.
+- Il globo carica i confini dei paesi da jsDelivr (con impronta di controllo); la libreria di Supabase è in `src/supabase.js`; i font vengono da Google Fonts.
+- Ogni pagina ha una Content-Security-Policy generata da `build.py`: se aggiungi un servizio esterno va aggiunto in `with_csp()`.

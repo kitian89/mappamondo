@@ -9,6 +9,7 @@ Legge data.json (stati, città, nomi nelle 4 lingue, descrizioni, tag del quiz)
 e scrive tutte le pagine nella cartella public/.
 """
 import argparse, datetime, html, json, os, re, shutil, sys, unicodedata, urllib.request
+import base64
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -123,13 +124,13 @@ SEO = {
                exp_t='{c} : l’expérience de voyage de {u}', dia_t='{t} : le carnet de voyage de {u}', open_e='Ouvrir l’expérience : j’aime et commentaires', open_d='Ouvrir le carnet : j’aime et vue livre', guide='Guide de {c}'),
 }
 
-SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'
+SUPABASE_JS = BASE + '/assets/supabase.js'        # copia locale in src/: nessun codice esterno con accesso alle sessioni
 
 VID = {
-    'it': dict(errRpRate='Hai inviato molte segnalazioni oggi, riprova domani.', errImg='Questa foto non si può leggere o è troppo grande. Prova con un JPG o PNG.', diRmPh='Togli questa foto', vidB='Crea video', vidT='Il video del tuo viaggio', vidMaking='Sto creando il video… tieni aperta questa pagina ({p}%)', vidDl='Scarica il video', vidShare='Condividi', vidAgain='Rifai', vidNoSup='Questo browser non può creare video. Prova con una versione aggiornata di Chrome, Edge, Firefox o Safari.', vidNoPh='Serve almeno una foto per creare il video.', vidErr='Non sono riuscito a creare il video, riprova.', vidHint='Il video è senza musica: aggiungila nell’app social (Instagram, TikTok…) quando lo pubblichi. Viene creato sul tuo dispositivo, non viene caricato sul sito.', vidEnd='Scopri le guide e le esperienze dei viaggiatori', vidPl='Posti da non perdere'),
-    'en': dict(errRpRate='You have sent many reports today, try again tomorrow.', errImg='This photo cannot be read or is too large. Try a JPG or PNG.', diRmPh='Remove this photo', vidB='Create video', vidT='Your trip video', vidMaking='Creating the video… keep this page open ({p}%)', vidDl='Download video', vidShare='Share', vidAgain='Redo', vidNoSup='This browser cannot create videos. Try an up-to-date Chrome, Edge, Firefox or Safari.', vidNoPh='At least one photo is needed to create the video.', vidErr='Could not create the video, please try again.', vidHint='The video has no music: add it in the social app (Instagram, TikTok…) when you post it. It is made on your device and is not uploaded to the site.', vidEnd='Discover travel guides and travellers’ stories', vidPl='Places not to miss'),
-    'es': dict(errRpRate='Has enviado muchas denuncias hoy, inténtalo mañana.', errImg='No se puede leer esta foto o es demasiado grande. Prueba con un JPG o PNG.', diRmPh='Quitar esta foto', vidB='Crear vídeo', vidT='El vídeo de tu viaje', vidMaking='Creando el vídeo… mantén esta página abierta ({p}%)', vidDl='Descargar vídeo', vidShare='Compartir', vidAgain='Rehacer', vidNoSup='Este navegador no puede crear vídeos. Prueba con una versión actualizada de Chrome, Edge, Firefox o Safari.', vidNoPh='Hace falta al menos una foto para crear el vídeo.', vidErr='No se pudo crear el vídeo, inténtalo de nuevo.', vidHint='El vídeo no tiene música: añádela en la app social (Instagram, TikTok…) al publicarlo. Se crea en tu dispositivo y no se sube al sitio.', vidEnd='Descubre guías y experiencias de viajeros', vidPl='Lugares imprescindibles'),
-    'fr': dict(errRpRate='Tu as envoyé beaucoup de signalements aujourd’hui, réessaie demain.', errImg='Cette photo est illisible ou trop lourde. Essaie un JPG ou un PNG.', diRmPh='Retirer cette photo', vidB='Créer une vidéo', vidT='La vidéo de ton voyage', vidMaking='Création de la vidéo… garde cette page ouverte ({p} %)', vidDl='Télécharger la vidéo', vidShare='Partager', vidAgain='Refaire', vidNoSup='Ce navigateur ne peut pas créer de vidéos. Essaie une version récente de Chrome, Edge, Firefox ou Safari.', vidNoPh='Il faut au moins une photo pour créer la vidéo.', vidErr='Impossible de créer la vidéo, réessaie.', vidHint='La vidéo est sans musique : ajoute-la dans l’appli sociale (Instagram, TikTok…) en la publiant. Elle est créée sur ton appareil et n’est pas envoyée au site.', vidEnd='Découvre des guides et des récits de voyageurs', vidPl='Lieux incontournables'),
+    'it': dict(errActs='Hai fatto troppe azioni oggi, riprova domani.', errRpRate='Hai inviato molte segnalazioni oggi, riprova domani.', errImg='Questa foto non si può leggere o è troppo grande. Prova con un JPG o PNG.', diRmPh='Togli questa foto', vidB='Crea video', vidT='Il video del tuo viaggio', vidMaking='Sto creando il video… tieni aperta questa pagina ({p}%)', vidDl='Scarica il video', vidShare='Condividi', vidAgain='Rifai', vidNoSup='Questo browser non può creare video. Prova con una versione aggiornata di Chrome, Edge, Firefox o Safari.', vidNoPh='Serve almeno una foto per creare il video.', vidErr='Non sono riuscito a creare il video, riprova.', vidHint='Il video è senza musica: aggiungila nell’app social (Instagram, TikTok…) quando lo pubblichi. Viene creato sul tuo dispositivo, non viene caricato sul sito.', vidEnd='Scopri le guide e le esperienze dei viaggiatori', vidPl='Posti da non perdere'),
+    'en': dict(errActs='Too many actions today, try again tomorrow.', errRpRate='You have sent many reports today, try again tomorrow.', errImg='This photo cannot be read or is too large. Try a JPG or PNG.', diRmPh='Remove this photo', vidB='Create video', vidT='Your trip video', vidMaking='Creating the video… keep this page open ({p}%)', vidDl='Download video', vidShare='Share', vidAgain='Redo', vidNoSup='This browser cannot create videos. Try an up-to-date Chrome, Edge, Firefox or Safari.', vidNoPh='At least one photo is needed to create the video.', vidErr='Could not create the video, please try again.', vidHint='The video has no music: add it in the social app (Instagram, TikTok…) when you post it. It is made on your device and is not uploaded to the site.', vidEnd='Discover travel guides and travellers’ stories', vidPl='Places not to miss'),
+    'es': dict(errActs='Demasiadas acciones hoy, inténtalo mañana.', errRpRate='Has enviado muchas denuncias hoy, inténtalo mañana.', errImg='No se puede leer esta foto o es demasiado grande. Prueba con un JPG o PNG.', diRmPh='Quitar esta foto', vidB='Crear vídeo', vidT='El vídeo de tu viaje', vidMaking='Creando el vídeo… mantén esta página abierta ({p}%)', vidDl='Descargar vídeo', vidShare='Compartir', vidAgain='Rehacer', vidNoSup='Este navegador no puede crear vídeos. Prueba con una versión actualizada de Chrome, Edge, Firefox o Safari.', vidNoPh='Hace falta al menos una foto para crear el vídeo.', vidErr='No se pudo crear el vídeo, inténtalo de nuevo.', vidHint='El vídeo no tiene música: añádela en la app social (Instagram, TikTok…) al publicarlo. Se crea en tu dispositivo y no se sube al sitio.', vidEnd='Descubre guías y experiencias de viajeros', vidPl='Lugares imprescindibles'),
+    'fr': dict(errActs='Trop d’actions aujourd’hui, réessaie demain.', errRpRate='Tu as envoyé beaucoup de signalements aujourd’hui, réessaie demain.', errImg='Cette photo est illisible ou trop lourde. Essaie un JPG ou un PNG.', diRmPh='Retirer cette photo', vidB='Créer une vidéo', vidT='La vidéo de ton voyage', vidMaking='Création de la vidéo… garde cette page ouverte ({p} %)', vidDl='Télécharger la vidéo', vidShare='Partager', vidAgain='Refaire', vidNoSup='Ce navigateur ne peut pas créer de vidéos. Essaie une version récente de Chrome, Edge, Firefox ou Safari.', vidNoPh='Il faut au moins une photo pour créer la vidéo.', vidErr='Impossible de créer la vidéo, réessaie.', vidHint='La vidéo est sans musique : ajoute-la dans l’appli sociale (Instagram, TikTok…) en la publiant. Elle est créée sur ton appareil et n’est pas envoyée au site.', vidEnd='Découvre des guides et des récits de voyageurs', vidPl='Lieux incontournables'),
 }
 # riepilogo della citta' calcolato dalle esperienze
 CSUM = {
@@ -246,11 +247,41 @@ def city_path(l, c, ci):
 pages_for_sitemap = []  # lista di dict lang->path
 
 
+# ---------------------------------------------------------------- Content-Security-Policy
+# Se un giorno un testo malevolo finisse in pagina, il browser rifiuterebbe comunque di eseguirlo: sono ammessi solo i file
+# del sito e gli script in linea scritti qui (riconosciuti dalla loro impronta). GitHub Pages non permette intestazioni HTTP: si usa un <meta>.
+def supabase_origin():
+    u = os.environ.get('SUPABASE_URL', '')
+    if not u:
+        m = re.search(r"url\s*:\s*'(https?://[^']+)'", open(os.path.join(HERE, 'config.js'), encoding='utf-8').read())
+        u = m.group(1) if m else ''
+    m = re.match(r'https?://[A-Za-z0-9.:-]+', u)
+    return m.group(0) if m else ''
+
+
+SUPA = supabase_origin()
+
+
+def with_csp(html_):
+    hs = sorted({"'sha256-" + base64.b64encode(hashlib.sha256(s.encode('utf-8')).digest()).decode() + "'"
+                 for s in re.findall(r'<script>(.*?)</script>', html_, re.S)})
+    csp = '; '.join(["default-src 'none'", "script-src 'self' https://cdn.jsdelivr.net/npm/@amcharts/amcharts5-geodata@5.2.0/dist/worldLow.js " + ' '.join(hs),
+                     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com", 'font-src https://fonts.gstatic.com',
+                     f"img-src 'self' data: blob: {SUPA}", 'media-src blob:', f"connect-src 'self' {SUPA} {SUPA.replace('http', 'ws', 1)}",
+                     "manifest-src 'self'", "worker-src 'self'", "base-uri 'none'", "form-action 'self'", "object-src 'none'", "frame-src 'none'"])
+    return re.sub(r'(<meta charset="utf-8">)', lambda m: m.group(1) + f'<meta http-equiv="Content-Security-Policy" content="{e(csp)}"><meta name="referrer" content="strict-origin-when-cross-origin">', html_, count=1)
+
+
+# il sito non deve poter essere aperto dentro la pagina di un altro (clic rubati su "Elimina account", "Segui"...)
+NOFRAME = "if(self!==top){document.documentElement.style.display='none';try{top.location=self.location}catch(e){}}"
+
+
 def write(rel, content):
     full = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     if rel.endswith('.html'):
         content = re.sub(r'(assets/[A-Za-z0-9._-]+\.(?:js|css))"', r'\1?v=' + BUILD + '"', content)
+        content = with_csp(content)
     with open(full, 'w', encoding='utf-8') as f:
         f.write(content)
 
@@ -285,6 +316,7 @@ def layout(l, sec, title, desc, body, alts, jsonld=None, scripts='', noindex=Fal
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&display=swap">
 <link rel="manifest" href="{BASE}/manifest.webmanifest"><meta name="theme-color" content="#0E7C86"><link rel="apple-touch-icon" href="{BASE}/assets/icon-192.png">
 <link rel="stylesheet" href="{BASE}/assets/site.css">
+<script>{NOFRAME}</script>
 <script>try{{var th=localStorage.getItem('theme');if(th)document.documentElement.setAttribute('data-theme',th)}}catch(e){{}}</script>
 {ld}</head>
 <body>
@@ -763,7 +795,7 @@ for l in LANGS:
     cities = {ci['id']: {'n': ci['n'][l], 'c': c['n'][l], 'u': city_path(l, c, ci)} for c in D for ci in c['c']}
     write(f'assets/cities-{l}.js', 'window.CITIES=' + json.dumps(cities, ensure_ascii=False) + ';')
 shutil.copy(os.path.join(HERE, 'config.js'), os.path.join(OUT, 'assets', 'config.js'))
-for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'diaries.js', 'video.js', 'og-default.png'):
+for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'diaries.js', 'video.js', 'supabase.js', 'og-default.png'):
     shutil.copy(os.path.join(HERE, 'src', f), os.path.join(OUT, 'assets', f))
 
 # ---------------------------------------------------------------- app installabile (PWA)
@@ -778,7 +810,7 @@ write('manifest.webmanifest', json.dumps({
 write('sw.js', """// cache semplice: pagine e risorse visitate restano disponibili offline; i dati (Supabase) non vengono mai messi in cache
 const V = 'mm-%s';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(k => k.add('%s/404.html')).catch(() => {})); });
-self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('mm-') && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET' || u.origin !== location.origin) return;
