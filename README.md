@@ -88,7 +88,7 @@ Il blocco `quiz` di ogni guida raccoglie i dati per il questionario "Dove vado?"
 
 Itinerari: `itin` elenca le tappe di ogni giornata, `plans` quali giornate formano ogni durata (oggi 1, 3 e 5 giorni), `stops` le tappe senza scheda propria.
 - I dati comuni (indirizzi, clima, tappe) stanno in cima al file, i testi nei blocchi `it`, `en`, `es`, `fr`, sempre nello stesso ordine. Dopo ogni controllo di prezzi e orari aggiorna `checked`.
-- Le foto vanno in `guides/img/<id>/<posto>.webp`, con autore, licenza, link e misure in `credits.json`: senza crediti una foto non viene pubblicata.
+- Le foto vanno in `guides/img/<id>/<posto>.webp`, con autore, licenza, link e misure in `credits.json`: senza crediti una foto non viene pubblicata. Si salvano già rimpicciolite, larghe 640 px (sul computer la pagina le mostra larghe circa 380 px: il margine serve agli schermi ad alta densità).
 
 ## Cosa NON c'è ancora
 - Non ho potuto provare il sito con un Supabase vero né il login Google vero: il codice è stato provato con un Supabase simulato.

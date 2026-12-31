@@ -458,7 +458,7 @@ for c in D:
                   {'@context': 'https://schema.org', '@type': 'TouristDestination', 'name': n, 'description': d, 'url': SITE + alts[l],
                    'inLanguage': l, 'containedInPlace': {'@type': 'Country', 'name': cn},
                    'geo': {'@type': 'GeoCoordinates', 'latitude': ci['ll'][1], 'longitude': ci['ll'][0]},
-                   'touristType': [], 'includesAttraction': [{'@type': 'TouristAttraction', 'name': p} for p in ([x['n'] for x in g['places']] if g else ci['p'])]}]
+                   'touristType': [], 'includesAttraction': [{'@type': 'TouristAttraction', 'name': p} for p in ([x['n'] for x in guide_page.places(g, l)] if g else ci['p'])]}]
             ld[1].pop('touristType')
             return SEO[l]['city_t'].format(n=n, c=cn), d, 'destinations', body, dict(jsonld=ld)
 
@@ -802,8 +802,8 @@ for l in LANGS:
             idx.append({'n': f'{ci["n"][l]}, {c["n"][l]}', 'u': city_path(l, c, ci), 'k': ' '.join(norm(ci['n'][k]) for k in LANGS)})
     for c in D:                                                 # i posti delle guide complete, dopo stati e citta'
         for ci in c['c']:
-            for p in GUIDES.get(ci['id'], {}).get('places', []):
-                idx.append({'n': f'{p["n"]}, {ci["n"][l]}', 'u': f'{city_path(l, c, ci)}#p-{p["id"]}', 'k': norm(p['n'] + ' ' + p.get('q', '')).replace(' · ', ' ')})
+            for p, *alt in zip(*(guide_page.places(GUIDES[ci['id']], k) for k in [l] + LANGS)) if ci['id'] in GUIDES else []:
+                idx.append({'n': f'{p["n"]}, {ci["n"][l]}', 'u': f'{city_path(l, c, ci)}#p-{p["id"]}', 'k': ' '.join(dict.fromkeys(norm(' '.join([x['n'] for x in alt] + [p.get('q', '')])).replace(' · ', ' ').split()))})
     write(f'assets/search-{l}.json', json.dumps(idx, ensure_ascii=False))
 
 os.makedirs(os.path.join(OUT, 'assets'), exist_ok=True)

@@ -74,6 +74,11 @@ def card(cid, g, l, href, name, base):
     return f'<a class="ctile" href="{href}">{img}<span><b>{e(name)}</b><span>{e(g[l]["teaser"])}</span><em>{e(L[l]["full"])} →</em></span></a>'
 
 
+def places(g, l):
+    """Posti con il nome nella lingua l: `n` puo' essere un testo unico o un dizionario per lingua (per la mappa vale `q`)."""
+    return [{**p, 'n': p['n'][l] if isinstance(p['n'], dict) else p['n']} for p in g['places']]
+
+
 def maps(p, city):
     return 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': f'{p.get("q", p["n"])}, {p["a"]}' + ('' if p.get('out') else f', {city}')})
 
@@ -125,17 +130,18 @@ def weather(g, t, tx, l):
             f'<div class="box"><h3>{e(t["rain"])}</h3><ol class="wc wcr">{rains}</ol></div>'
             f'<details class="box"><summary>{e(t["table"])}</summary><div class="wtb"><table><thead><tr><th scope="col">{e(t["month"])}</th><th scope="col">{e(t["mn"])}</th><th scope="col">{e(t["mx"])}</th>'
             f'<th scope="col">mm</th><th scope="col">{e(t["rd"])}</th><th scope="col">{e(t["sun"])}</th><th scope="col">{e(t["sea"])}</th></tr></thead><tbody>{rows}</tbody></table></div></details>'
-            f'<p class="note">{e(t["src"])}</p>')
+            f'<p class="note">{e(tx.get("src", t["src"]))}</p>')
 
 
 def render(cid, g, l, city, base):
     """Restituisce (indice, sezioni) in HTML."""
     t, tx = L[l], g[l]
-    by = {p['id']: p for p in g['places']}
+    ps = places(g, l)
+    by = {p['id']: p for p in ps}
     sec = []
 
     out = ''
-    for p in g['places']:
+    for p in ps:
         d, tip, short, more = tx['places'][p['id']]
         cr, fig, th = g['credits'].get(p['id']), '', ''
         if cr:

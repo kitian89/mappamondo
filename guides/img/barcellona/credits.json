@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:141_Bas%C3%ADlica_de_la_Sagrada_Fam%C3%ADlia_(Barcelona),_fa%C3%A7ana_de_la_Nativitat,_des_de_l%27av._Gaud%C3%AD.jpg",
-  "w": 816,
-  "h": 960,
+  "w": 640,
+  "h": 753,
   "edited": true
  },
  "guell": {
@@ -13,16 +13,16 @@
   "license": "CC0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Terrace_of_Parc_G%C3%BCell,_Barcelona,_Spain.jpg",
-  "w": 960,
-  "h": 640
+  "w": 640,
+  "h": 427
  },
  "batllo": {
   "author": "Mattsjc",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Facade_of_Casa_Batll%C3%B3.jpg",
-  "w": 660,
-  "h": 800,
+  "w": 627,
+  "h": 760,
   "edited": true
  },
  "pedrera": {
@@ -30,64 +30,64 @@
   "license": "CC BY-SA 3.0 es",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:La_Pedrera_-_Casa_Mil%C3%A1.jpg",
-  "w": 960,
-  "h": 720
+  "w": 640,
+  "h": 480
  },
  "gotic": {
   "author": "Nan Palmero from San Antonio, TX, USA",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_(53594051370).jpg",
-  "w": 960,
-  "h": 540
+  "w": 640,
+  "h": 360
  },
  "boqueria": {
   "author": "Nikos Roussos",
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Las_Ramblas,_Barcelona.jpg",
-  "w": 960,
-  "h": 643
+  "w": 640,
+  "h": 429
  },
  "palau": {
   "author": "Jiuguang Wang",
   "license": "CC BY-SA 3.0 es",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Palau_de_la_M%C3%BAsica_Catalana,_the_Catalan_Concert_Hall.jpg",
-  "w": 960,
-  "h": 640
+  "w": 640,
+  "h": 427
  },
  "born": {
   "author": "Kent Wang",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Mar,_Barcelona_05.jpg",
-  "w": 833,
-  "h": 960
+  "w": 640,
+  "h": 738
  },
  "picasso": {
   "author": "Enric",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:062_Casa_Finestres,_Museu_Picasso,_c._Montcada_23_(Barcelona),_pati.jpg",
-  "w": 960,
-  "h": 720
+  "w": 640,
+  "h": 480
  },
  "montjuic": {
   "author": "Juanedc from Zaragoza, España",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Palau_Nacional,_Barcelona.jpg",
-  "w": 960,
-  "h": 640
+  "w": 640,
+  "h": 427
  },
  "barceloneta": {
   "author": "Tetiana Stepanets",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Barceloneta_beach_and_breakwater_under_streaky_clouds,_Barcelona_-_September_2026.jpg",
-  "w": 960,
-  "h": 530,
+  "w": 640,
+  "h": 353,
   "edited": true
  },
  "bunkers": {
@@ -95,23 +95,23 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_Rovira.jpg",
-  "w": 960,
-  "h": 720
+  "w": 640,
+  "h": 480
  },
  "santpau": {
   "author": "Thomas Ledl",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Hospital_Sant_Pau,_main_facade.jpg",
-  "w": 960,
-  "h": 593
+  "w": 640,
+  "h": 395
  },
  "montserrat": {
   "author": "Imaginepascal",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Montserrat_Overview_(2025).jpg",
-  "w": 960,
-  "h": 640
+  "w": 640,
+  "h": 427
  }
 }
