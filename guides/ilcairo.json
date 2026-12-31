@@ -1,0 +1,1368 @@
+{
+ "checked": "2026-12-31",
+ "climate": {
+  "max": [
+   18.9,
+   20.5,
+   23.8,
+   28.1,
+   32.2,
+   34.6,
+   35.0,
+   34.9,
+   33.4,
+   30.0,
+   24.9,
+   20.5
+  ],
+  "min": [
+   10.1,
+   11.0,
+   13.2,
+   15.9,
+   19.3,
+   22.2,
+   23.8,
+   24.3,
+   22.7,
+   20.0,
+   15.6,
+   11.7
+  ],
+  "rain": [
+   4.8,
+   3.8,
+   6.3,
+   1.3,
+   0.2,
+   0,
+   0,
+   0,
+   0,
+   0.7,
+   4.3,
+   3.4
+  ],
+  "days": [
+   1.3,
+   2.0,
+   1.2,
+   1.3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.1,
+   0.6,
+   0.8
+  ],
+  "sun": [
+   213,
+   234,
+   269,
+   291,
+   324,
+   357,
+   363,
+   351,
+   311,
+   292,
+   248,
+   198
+  ]
+ },
+ "when_months": [
+  [
+   10,
+   11
+  ],
+  [
+   12,
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ ],
+ "when_stars": [
+  3,
+  3,
+  2,
+  1
+ ],
+ "places": [
+  {
+   "id": "giza",
+   "n": {
+    "it": "Piramidi di Giza e Sfinge",
+    "en": "Pyramids of Giza and the Sphinx",
+    "es": "Pirámides de Guiza y la Esfinge",
+    "fr": "Pyramides de Gizeh et le Sphinx"
+   },
+   "q": "Giza Pyramids Visitor Center",
+   "a": "Fayoum Desert Road, Giza",
+   "u": "https://egymonuments.gov.eg/"
+  },
+  {
+   "id": "gem",
+   "n": {
+    "it": "Grande Museo Egizio (GEM)",
+    "en": "Grand Egyptian Museum (GEM)",
+    "es": "Gran Museo Egipcio (GEM)",
+    "fr": "Grand Musée égyptien (GEM)"
+   },
+   "q": "Grand Egyptian Museum",
+   "a": "Alexandria Desert Road, Giza",
+   "u": "https://visit-gem.com/"
+  },
+  {
+   "id": "tahrir",
+   "n": {
+    "it": "Museo Egizio di piazza Tahrir",
+    "en": "Egyptian Museum, Tahrir Square",
+    "es": "Museo Egipcio de la plaza Tahrir",
+    "fr": "Musée égyptien de la place Tahrir"
+   },
+   "q": "Egyptian Museum Cairo",
+   "a": "Tahrir Square",
+   "u": "https://egyptianmuseumcairo.eg/"
+  },
+  {
+   "id": "nmec",
+   "n": {
+    "it": "Museo della Civiltà e mummie reali",
+    "en": "Museum of Civilization and the royal mummies",
+    "es": "Museo de la Civilización y momias reales",
+    "fr": "Musée de la Civilisation et momies royales"
+   },
+   "q": "National Museum of Egyptian Civilization",
+   "a": "Al Fustat, Old Cairo",
+   "u": "https://nmec.gov.eg/"
+  },
+  {
+   "id": "cittadella",
+   "n": {
+    "it": "Cittadella e moschea di Muhammad Ali",
+    "en": "Citadel and Muhammad Ali Mosque",
+    "es": "Ciudadela y mezquita de Muhammad Ali",
+    "fr": "Citadelle et mosquée de Méhémet Ali"
+   },
+   "q": "Mosque of Muhammad Ali",
+   "a": "Salah Salem Street, El Khalifa",
+   "u": "https://egymonuments.gov.eg/"
+  },
+  {
+   "id": "hassan",
+   "n": {
+    "it": "Moschee del Sultano Hassan e al-Rifai",
+    "en": "Sultan Hassan and al-Rifa’i mosques",
+    "es": "Mezquitas del Sultán Hassan y al-Rifai",
+    "fr": "Mosquées du Sultan Hassan et al-Rifaï"
+   },
+   "q": "Mosque-Madrasa of Sultan Hassan",
+   "a": "Salah al-Din Square, El Khalifa",
+   "u": ""
+  },
+  {
+   "id": "ibntulun",
+   "n": {
+    "it": "Moschea di Ibn Tulun",
+    "en": "Mosque of Ibn Tulun",
+    "es": "Mezquita de Ibn Tulun",
+    "fr": "Mosquée d’Ibn Touloun"
+   },
+   "q": "Mosque of Ibn Tulun",
+   "a": "Ahmed Ibn Tolon Square",
+   "u": ""
+  },
+  {
+   "id": "khan",
+   "n": "Khan el-Khalili",
+   "a": "El-Gamaleya, Il Cairo",
+   "u": ""
+  },
+  {
+   "id": "muizz",
+   "n": {
+    "it": "Via al-Muizz e Bab Zuweila",
+    "en": "Al-Muizz Street and Bab Zuweila",
+    "es": "Calle al-Muizz y Bab Zuweila",
+    "fr": "Rue al-Muizz et Bab Zuweila"
+   },
+   "q": "Al-Muizz Street",
+   "a": "Al-Muizz li-Din Allah Street",
+   "u": ""
+  },
+  {
+   "id": "azhar",
+   "n": {
+    "it": "Parco al-Azhar",
+    "en": "Al-Azhar Park",
+    "es": "Parque al-Azhar",
+    "fr": "Parc al-Azhar"
+   },
+   "q": "Al-Azhar Park",
+   "a": "Salah Salem Street, El-Darb El-Ahmar",
+   "u": "https://www.azharpark.com/"
+  },
+  {
+   "id": "copto",
+   "n": {
+    "it": "Cairo copto",
+    "en": "Coptic Cairo",
+    "es": "El Cairo copto",
+    "fr": "Le Caire copte"
+   },
+   "q": "Hanging Church Cairo",
+   "a": "Mar Girgis Street, Old Cairo",
+   "u": ""
+  },
+  {
+   "id": "torre",
+   "n": {
+    "it": "Zamalek, Torre del Cairo e Nilo",
+    "en": "Zamalek, Cairo Tower and the Nile",
+    "es": "Zamalek, Torre de El Cairo y el Nilo",
+    "fr": "Zamalek, Tour du Caire et le Nil"
+   },
+   "q": "Cairo Tower",
+   "a": "Gezira Island, Zamalek",
+   "u": ""
+  },
+  {
+   "id": "saqqara",
+   "n": {
+    "it": "Saqqara",
+    "en": "Saqqara",
+    "es": "Saqqara",
+    "fr": "Saqqarah"
+   },
+   "q": "Pyramid of Djoser, Saqqara",
+   "a": "Saqqara, Giza",
+   "u": "https://egymonuments.gov.eg/",
+   "out": true
+  },
+  {
+   "id": "dahshur",
+   "n": {
+    "it": "Dahshur",
+    "en": "Dahshur",
+    "es": "Dahshur",
+    "fr": "Dahchour"
+   },
+   "q": "Bent Pyramid, Dahshur",
+   "a": "Dahshur, Giza",
+   "u": "https://egymonuments.gov.eg/",
+   "out": true
+  }
+ ],
+ "itin": [
+  [
+   "giza",
+   "gem",
+   "khan"
+  ],
+  [
+   "giza",
+   "gem"
+  ],
+  [
+   "cittadella",
+   "hassan",
+   "ibntulun",
+   "azhar"
+  ],
+  [
+   "tahrir",
+   "torre"
+  ],
+  [
+   "copto",
+   "nmec",
+   "muizz",
+   "khan"
+  ],
+  [
+   "saqqara",
+   "dahshur"
+  ]
+ ],
+ "plans": [
+  [
+   0
+  ],
+  [
+   1,
+   2,
+   4
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "stops": {},
+ "zones": [
+  "Zamalek",
+  "Downtown · Tahrir",
+  "Garden City",
+  "Giza",
+  "Islamic Cairo",
+  "Heliopolis · New Cairo"
+ ],
+ "food": [
+  "Koshari",
+  "Ful medames",
+  "Ta’ameya",
+  "Hawawshi",
+  "Hamam mahshi",
+  "Molokhia",
+  "Om Ali",
+  "Karkadè"
+ ],
+ "quiz": {
+  "days": [
+   3,
+   5
+  ],
+  "cost_day": {
+   "low": 35,
+   "mid": 90,
+   "high": 230
+  },
+  "interests": {
+   "art": 3,
+   "food": 2,
+   "relax": 0,
+   "fun": 1
+  },
+  "company": {
+   "solo": 2,
+   "couple": 3,
+   "friends": 3,
+   "family": 2
+  },
+  "pace": "lively",
+  "size": "big",
+  "sea": false,
+  "walkable": 1,
+  "crowds": 3,
+  "day_trips": [
+   "Saqqara",
+   "Dahshur",
+   "Alessandria"
+  ],
+  "months": {
+   "10": 3,
+   "11": 3,
+   "12": 3,
+   "1": 3,
+   "2": 3,
+   "3": 2,
+   "4": 2,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1
+  }
+ },
+ "far": "driving",
+ "it": {
+  "intro": [
+   "Il Cairo non ti accoglie, ti travolge: venti milioni di persone, clacson, minareti, polvere e una gentilezza che non ti aspetti. Poi giri l’angolo e c’è una piramide.",
+   "Non si visita di corsa. In tre giorni vedi Giza, il nuovo museo e il centro storico; con cinque aggiungi le chiese copte, il Nilo e le piramidi di Saqqara e Dahshur, dove sei quasi solo. Un consiglio: una cosa grande al mattino, una piccola la sera, e in mezzo riposo."
+  ],
+  "when": [
+   [
+    "Ottobre e novembre",
+    "Il periodo migliore: 25-30 gradi, sere piacevoli e quasi mai pioggia. Le piramidi si visitano bene anche a metà giornata."
+   ],
+   [
+    "Da dicembre a febbraio",
+    "Giornate limpide sui 20 gradi e notti fresche. È l’alta stagione: a Natale e Capodanno prenota presto. Nel 2027 il Ramadan comincia intorno all’8 febbraio."
+   ],
+   [
+    "Marzo e aprile",
+    "Caldo gradevole, ma può arrivare il khamsin, il vento del deserto che riempie l’aria di sabbia per un giorno o due."
+   ],
+   [
+    "Da maggio a settembre",
+    "Molto caldo, spesso sopra i 35 gradi. Prezzi bassi e poca gente: si può fare, uscendo alle 7 e dopo le 17."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera (mar–mag)",
+    "Da mite a molto calda in poche settimane. Occhiali e foulard per la sabbia."
+   ],
+   [
+    "Estate (giu–ago)",
+    "Secca e rovente. Acqua, cappello e musei nelle ore centrali."
+   ],
+   [
+    "Autunno (set–nov)",
+    "Il caldo cala piano. Abiti leggeri e una maglia per la sera a novembre."
+   ],
+   [
+    "Inverno (dic–feb)",
+    "Sole di giorno, 10-12 gradi la notte: porta una giacca, il riscaldamento è raro."
+   ]
+  ],
+  "itin": [
+   [
+    "Il meglio in una giornata",
+    "Piramidi alle 7, Sfinge, poi il Grande Museo Egizio, che è lì accanto. Riposo in hotel e la sera Khan el-Khalili, con cena e tè alla menta."
+   ],
+   [
+    "Giza",
+    "Alle 7 al centro visitatori, prima dei pullman. Pranzo al museo nuovo e pomeriggio con Tutankhamon. La sera niente programmi: sarai stanco, e felice."
+   ],
+   [
+    "Fortezza e moschee",
+    "Cittadella all’apertura, poi a piedi alle moschee del Sultano Hassan e al-Rifai. Dopo pranzo Ibn Tulun e la casa accanto, e il tramonto al parco al-Azhar."
+   ],
+   [
+    "Centro e Nilo",
+    "Il museo di piazza Tahrir con calma, pranzo a Zamalek fra gli alberi, la Torre del Cairo e un’ora di feluca al tramonto."
+   ],
+   [
+    "Copti, faraoni e califfi",
+    "Metro fino a Mar Girgis per le chiese, taxi al Museo della Civiltà per le mummie. Verso le 16 via al-Muizz dall’alto in basso, e cena al Khan el-Khalili."
+   ],
+   [
+    "Le altre piramidi",
+    "Con un autista: Saqqara all’apertura, un pranzo nei campi e Dahshur nel pomeriggio, entrando nella Piramide Rossa."
+   ]
+  ],
+  "zones": [
+   "L’isola verde sul Nilo, con caffè e ristoranti: la scelta più riposante per la prima volta.",
+   "Palazzi eleganti e un po’ malandati, prezzi bassi e metro sotto casa. Rumoroso.",
+   "Tranquillo e centrale, con i grandi hotel affacciati sul fiume.",
+   "Per svegliarsi davanti alle piramidi. Una notte sì; per tutto il viaggio sei lontano dal resto.",
+   "Dentro la città antica, fra moschee e mercato. Atmosfera unica, poche comodità.",
+   "Vicino all’aeroporto, moderno. Comodo solo per un volo presto."
+  ],
+  "food": [
+   "Riso, pasta, lenticchie, ceci, pomodoro piccante e cipolla fritta, tutto insieme. Il piatto nazionale, e costa pochissimo.",
+   "Fave cotte per ore, con olio, cumino e limone. La colazione di tutti, da mangiare con il pane.",
+   "Il falafel egiziano: si fa con le fave invece dei ceci, è verde dentro e più leggero.",
+   "Pane ripieno di carne speziata e cotto in forno finché non è croccante.",
+   "Piccione ripieno di riso o di grano. Un piatto della festa, da mangiare con le mani.",
+   "Zuppa verde e densa di foglie, aglio e coriandolo. Strana la prima volta, poi ti manca.",
+   "Pane sfogliato, latte, noci e uvetta, caldo di forno. Si dice venga da una regina del Duecento.",
+   "L’infuso rosso di ibisco: freddo d’estate, caldo d’inverno."
+  ],
+  "foodtip": "Bevi solo acqua in bottiglia sigillata, e all’inizio evita ghiaccio e insalate crude nei posti più semplici. Mangia dove c’è fila di gente del posto. Il conto ha spesso già il servizio, ma si lascia comunque qualcosa in contanti. L’alcol si trova negli hotel e in alcuni ristoranti.",
+  "move": [
+   [
+    "Dall’aeroporto",
+    "La metro non ci arriva. Usa Uber o Careem, con il prezzo fissato prima, o un’auto mandata dall’hotel: da 30 a 90 minuti secondo il traffico. Ignora chi ti offre un taxi dentro il terminal."
+   ],
+   [
+    "Uber e Careem",
+    "Il modo più semplice per girare: costano poco, niente trattative e il percorso resta registrato. Serve internet: prendi una SIM o una eSIM."
+   ],
+   [
+    "Metro",
+    "Economica e veloce: da 10 a 20 sterline, meno di 40 centesimi. Comoda per piazza Tahrir (Sadat) e per il Cairo copto (Mar Girgis). Ci sono vagoni riservati alle donne. Non arriva alle piramidi."
+   ],
+   [
+    "Con autista",
+    "Per Saqqara e Dahshur conviene un’auto per mezza giornata o per tutto il giorno: concorda prima prezzo, soste e orario."
+   ],
+   [
+    "Attraversare la strada",
+    "È una prova di coraggio: cammina piano e con passo costante, le auto ti girano intorno. Oppure affiancati a chi vive qui."
+   ]
+  ],
+  "costs": [
+   [
+    "Economica",
+    "circa 35 €",
+    "Ostello in centro, koshari e ful, metro e un sito a pagamento al giorno."
+   ],
+   [
+    "Media",
+    "circa 90 €",
+    "Buon hotel, ristoranti, Uber, i musei principali e un autista per le gite."
+   ],
+   [
+    "Alta",
+    "da 230 €",
+    "Hotel sul Nilo o con vista piramidi, guida privata e cene eleganti."
+   ]
+  ],
+  "costnote": "Stime a persona al giorno, volo escluso, con un euro a circa 58 sterline egiziane (dicembre 2026). I prezzi dei monumenti cambiano spesso: ricontrollali sul sito ufficiale prima di partire.",
+  "tips": [
+   [
+    "Visto",
+    "Si fa all’arrivo in aeroporto o online prima di partire, sul sito ufficiale visa2egypt.gov.eg. Dal 1° gennaio 2027 il visto da un ingresso passa a 33 dollari, più qualche dollaro di commissioni. Il passaporto deve valere almeno sei mesi."
+   ],
+   [
+    "Chi ti ferma per strada",
+    "«Oggi è chiuso», «vieni dal mio amico», «è un regalo»: vicino ai monumenti è quasi sempre un modo per venderti qualcosa. Sorridi, di’ «la, shukran» (no, grazie) e continua a camminare. Non è pericoloso, solo insistente."
+   ],
+   [
+    "Carte e mance",
+    "Nei siti e nei musei si paga quasi solo con carta; nei mercati, nei taxi e per le mance servono contanti. Tieni sempre banconote piccole: la mancia, il baksheesh, fa parte della vita di tutti i giorni."
+   ],
+   [
+    "Come vestirsi",
+    "Abiti comodi che coprano spalle e ginocchia, per tutti. Nelle moschee si tolgono le scarpe e le donne si coprono i capelli."
+   ],
+   [
+    "Venerdì e Ramadan",
+    "Il venerdì mattina la città dorme e le moschee chiudono ai visitatori durante la preghiera. Durante il Ramadan i siti chiudono prima, ma le sere sono bellissime."
+   ],
+   [
+    "Sicurezza ed emergenze",
+    "Le zone turistiche sono molto sorvegliate. Prima di partire leggi comunque Viaggiare Sicuri. Polizia turistica 126, ambulanza 123. Prese come in Europa."
+   ]
+  ],
+  "teaser": "Piramidi, minareti e un traffico leggendario: cinquemila anni di storia che suonano il clacson.",
+  "facts": [
+   "3–5 giorni",
+   "ottobre–febbraio",
+   "circa 90 € al giorno"
+  ],
+  "src": "Medie 1991–2020 dell’aeroporto del Cairo; ore di sole riferite a un periodo precedente.",
+  "places": {
+   "giza": [
+    "Le hai viste in foto mille volte, e dal vivo sono comunque più grandi di come te le aspetti.",
+    "Tutti i giorni dalle 7, ultimo ingresso alle 16. Biglietto 700 sterline egiziane (12 €), 1.500 in più per entrare nella Grande Piramide. Si entra dal centro visitatori, con navette gratuite fra le soste.",
+    "L’ultima meraviglia del mondo antico in piedi",
+    "La Grande Piramide fu costruita per il faraone Cheope intorno al 2600 avanti Cristo: 146 metri d’altezza e circa 2,3 milioni di blocchi. È rimasta l’edificio più alto del mondo per oltre 3.700 anni. In origine era rivestita di calcare bianco e lucido, che poi finì in buona parte nei palazzi del Cairo; in cima a quella di Chefren ne resta ancora un pezzo. Vieni all’apertura, prima dei pullman, e scendi al belvedere per vederle tutte insieme. L’interno di Cheope è un corridoio stretto, ripido e caldo, con una stanza vuota in fondo: emozionante, ma non per chi soffre di claustrofobia. Finisci dalla Sfinge."
+   ],
+   "gem": [
+    "Il museo nuovo accanto alle piramidi: il tesoro di Tutankhamon tutto insieme, in sale enormi e luminose.",
+    "Gallerie tutti i giorni 9-18; mercoledì e sabato fino alle 21. Da novembre 2026 costa 35 dollari, circa 33 €. Compra online il giorno e l’ora. Servono almeno tre ore.",
+    "Tutankhamon e tutto il suo tesoro",
+    "Ci sono voluti più di vent’anni: il concorso è del 2002, l’inaugurazione completa del novembre 2025. Ti accoglie una statua di Ramses II alta 11 metri, che per mezzo secolo è rimasta in mezzo al traffico davanti alla stazione dei treni. Sali la grande scalinata fra decine di statue di re e dei: in cima c’è una vetrata con le piramidi dietro. Poi le sale di Tutankhamon: la sua tomba, trovata quasi intatta nel 1922, conteneva più di cinquemila oggetti, e qui li vedi per la prima volta riuniti, dalla maschera d’oro ai sandali. Vai prima lì, poi torna indietro con calma. Il mercoledì e il sabato sera c’è meno gente."
+   ],
+   "tahrir": [
+    "Il museo storico, un palazzo rosa del 1902 pieno di vetrine di legno, dove l’Egitto si guarda come cent’anni fa.",
+    "Di solito 9-17, 550 sterline (circa 9,50 €). Metro Sadat, linee 1 e 2. Tutankhamon e le mummie dei re non sono più qui.",
+    "Il museo rosa, come cent’anni fa",
+    "Quando i pezzi più famosi sono partiti, molti hanno pensato che non valesse più la pena. È il contrario: c’è meno folla e lo spazio per guardare. Fermati nella grande sala centrale davanti alle statue giganti di Amenhotep III e della regina Tiye, poi cerca la stanza di Akhenaton, il faraone che cambiò religione e si fece ritrarre con il viso lungo e i fianchi larghi. L’edificio, disegnato da un architetto francese e costruito da un’impresa italiana, è un pezzo da museo anche lui. Fuori c’è piazza Tahrir, dove nel 2011 milioni di persone chiesero la fine del regime di Mubarak."
+   ],
+   "nmec": [
+    "Un museo moderno con tutta la storia d’Egitto in una sala, e sotto, al buio, i faraoni in persona.",
+    "Di solito 9-17, 550 sterline (circa 9,50 €); un aumento è previsto da aprile 2027. In taxi sono 10 minuti dalle chiese copte. Nella sala delle mummie non si fanno foto.",
+    "Faccia a faccia con Ramses II",
+    "Il 3 aprile 2021 la città si fermò: ventidue re e regine attraversarono il Cairo di notte, ognuno sul suo carro dorato, dal vecchio museo a questo. Oggi riposano in una galleria scura fatta come una tomba, in teche a temperatura controllata. Vedi i capelli di Ramses II, le mani di Seti I, il viso della regina Hatshepsut: hanno più di tremila anni e sembrano dormire. Parla piano, sono persone. Al piano di sopra una sola grande sala racconta il Paese dalla preistoria a oggi, con pochi oggetti scelti bene. Si vede tutto in un’ora e mezza, ed è il museo più facile con i bambini."
+   ],
+   "cittadella": [
+    "La fortezza di Saladino, con una moschea dalle cupole d’argento e tutto il Cairo sotto, fino alle piramidi.",
+    "Tutti i giorni 8-17 circa, 550 sterline (circa 9,50 €), moschea compresa. Vai presto: l’aria è più limpida. Il venerdì a mezzogiorno la moschea chiude per la preghiera.",
+    "La fortezza di Saladino sopra la città",
+    "Saladino la cominciò nel 1176 per difendersi dai crociati, e per quasi settecento anni chi comandava l’Egitto comandava da qui. La moschea che vedi da tutta la città è molto più recente: la volle nell’Ottocento Muhammad Ali, imitando quelle di Istanbul, con le pareti rivestite di alabastro. Era un uomo deciso: nel 1811 invitò a una festa i capi mamelucchi, suoi rivali, e li fece uccidere mentre uscivano. Nel cortile c’è un orologio regalato dalla Francia in cambio dell’obelisco che oggi sta in Place de la Concorde: qui si scherza dicendo che non ha quasi mai funzionato. Poi vai alla terrazza: nei giorni chiari si vedono le piramidi."
+   ],
+   "hassan": [
+    "Due moschee giganti una di fronte all’altra, ai piedi della Cittadella: una del Trecento, l’altra di sei secoli dopo.",
+    "Tutti i giorni di giorno, 220 sterline (circa 4 €) per entrambe; il venerdì mattina è chiuso ai visitatori. Togli le scarpe, copri spalle e ginocchia; alle donne serve un foulard.",
+    "Il cortile più solenne del Cairo",
+    "Il sultano Hassan la cominciò nel 1356, in piena peste nera, anche con i beni di chi era morto senza eredi. Voleva stupire: il portale è alto 38 metri. Nel 1361 un minareto crollò e uccise circa trecento persone, molte delle quali bambini della scuola; poco dopo il sultano fu assassinato, il suo corpo non si trovò mai e la tomba è rimasta senza di lui. Passa dal corridoio buio ed esci nel cortile: quattro archi enormi, uno per ogni scuola di diritto, e un silenzio che in questa città sembra impossibile. La moschea di fronte, al-Rifai, custodisce le tombe degli ultimi re d’Egitto e dello scià di Persia."
+   ],
+   "ibntulun": [
+    "Un cortile immenso e quasi vuoto, archi tutti uguali e una scala che gira all’esterno del minareto.",
+    "Gratis, tutti i giorni di giorno; una piccola mancia a chi ti dà i copriscarpe. Accanto c’è la casa-museo Gayer-Anderson, 100 sterline, meno di 2 €: non saltarla.",
+    "La moschea più antica e più silenziosa",
+    "Fu finita nell’879 da un governatore venuto dall’Iraq, che voleva una città tutta sua: quella città fu rasa al suolo, la moschea no, ed è oggi la più antica del Cairo rimasta com’era. È di mattoni e stucco, senza ori. Gli abitanti raccontano che su questa collina si fermò l’arca di Noè, e che la forma del minareto nacque quando Ibn Tulun, distratto in riunione, si arrotolò un foglio attorno al dito. Sali: si vedono i tetti, le parabole e i minareti fino alla Cittadella. La casa accanto, due palazzi uniti da un ponticello, era di un maggiore inglese collezionista, ed è comparsa in un film di James Bond."
+   ],
+   "khan": [
+    "Il grande mercato, un labirinto di lampade, spezie, argento e venditori che ti salutano in cinque lingue.",
+    "Gratis; i negozi aprono verso le 10 e vanno avanti fino a sera. La domenica molti sono chiusi. Meglio dopo il tramonto, quando fa fresco e si accendono le lampade.",
+    "Lampade, spezie e tè alla menta",
+    "Nacque nel 1382 come locanda per le carovane, costruita dall’emiro al-Khalili: i mercanti dormivano sopra e vendevano sotto. Nelle vie principali si trovano soprattutto ricordi; infilati nei vicoli dietro, dove si lavora ancora il rame e l’argento e la gente del posto compra stoffe e spezie. Contrattare fa parte del gioco: offri la metà, sorridi, e se non ti convince vai via, spesso ti richiamano. Poi siediti al Fishawi, il caffè degli specchi, aperto da più di due secoli: ci veniva a scrivere Naguib Mahfouz, il premio Nobel. Ordina un tè alla menta e guarda passare il Cairo."
+   ],
+   "muizz": [
+    "Un chilometro di moschee, fontane e palazzi medievali in fila: la via principale del Cairo di mille anni fa.",
+    "La strada è gratis e in parte pedonale; un solo biglietto da 220 sterline (circa 4 €) apre i monumenti principali. Vieni nel tardo pomeriggio e resta quando si illumina.",
+    "Mille anni di storia in una sola strada",
+    "Porta il nome del califfo fatimide che nel 973 fece del Cairo la sua capitale. Comincia dalla porta nord, Bab al-Futuh, e scendi. Il complesso del sultano Qalawun, del 1285, è la sosta da non perdere: aveva un ospedale che curava chiunque gratis, anche con la musica, e un mausoleo con vetri colorati e marmi che toglie il fiato. Poco lontano la casa al-Suhaymi mostra come vivevano i ricchi mercanti, con le finestre di legno traforato. Oltre il Khan el-Khalili arrivi a Bab Zuweila, la porta sud: lì si esponevano le teste dei condannati, oggi si sale sui minareti per la vista più bella del quartiere."
+   ],
+   "azhar": [
+    "Prati, palme e fontane su una collina, con le moschee del centro storico tutte davanti: il respiro che il Cairo ti fa desiderare.",
+    "Aperto fino a tarda sera, biglietto di poche decine di sterline. Arriva un’ora prima del tramonto. Il venerdì è pieno di famiglie. Ci si va in taxi.",
+    "Il tramonto migliore, su una vecchia discarica",
+    "Per secoli questa collina è stata la discarica della città: sotto l’erba c’erano fino a quaranta metri di macerie. Nel 1984 l’Aga Khan, che voleva regalare un parco al Cairo, scelse proprio questo posto, e ci vollero più di vent’anni e trenta milioni di dollari per farlo diventare così. Scavando venne fuori un tratto di mura del tempo di Saladino, lungo un chilometro e mezzo, che nessuno vedeva da secoli. Oggi ci vengono coppie, studenti e famiglie con il picnic. Prendi un tavolo al ristorante sulla collina e aspetta il tramonto: quando dai minareti partono i richiami alla preghiera, uno dopo l’altro, capisci dove sei."
+   ],
+   "copto": [
+    "Le chiese più antiche della città, chiuse dentro una fortezza romana: vicoli puliti, incenso e silenzio.",
+    "Le chiese sono gratis, di solito 9-16; il Museo Copto costa 280 sterline (circa 5 €). Metro linea 1, fermata Mar Girgis, proprio davanti. La domenica mattina c’è la messa.",
+    "Chiese sospese e una sinagoga segreta",
+    "I copti sono i cristiani d’Egitto, e c’erano molto prima dell’islam. La Chiesa Sospesa si chiama così perché sta in aria, costruita sopra una porta della fortezza romana di Babilonia: da un vetro nel pavimento vedi il vuoto sotto. Il soffitto di legno ricorda una barca rovesciata. A pochi passi, sotto la chiesa di San Sergio, c’è la grotta dove secondo la tradizione si fermò la Sacra Famiglia in fuga da Erode. Poi la sinagoga Ben Ezra: a fine Ottocento in un ripostiglio si trovarono circa trecentomila fogli medievali, lettere, contratti, liste della spesa, che hanno raccontato la vita di un intero mondo."
+   ],
+   "torre": [
+    "L’isola verde in mezzo al fiume: caffè, gallerie, una torre a forma di loto e le barche a vela al tramonto.",
+    "La torre è aperta fino a tarda sera. Per una feluca, la barca a vela, vai sulla riva della Corniche verso le 17 e concorda il prezzo per l’intera barca prima di salire.",
+    "In feluca sul Nilo al tramonto",
+    "La torre, alta 187 metri, è del 1961 e sembra un fiore di loto di cemento. La storia che si racconta è da film di spie: gli americani avrebbero dato al presidente Nasser qualche milione di dollari per averlo dalla loro parte, e lui li avrebbe spesi per costruire una torre inutile e ben visibile. Dalla terrazza, a 143 metri, si vede il deserto che comincia dove finisce la città. Zamalek, sotto, è il quartiere degli alberi e delle ambasciate, perfetto per un pranzo tranquillo. Poi scendi sul fiume: una feluca scivola senza motore, il traffico diventa un rumore lontano e per un’ora il Cairo è un posto silenzioso."
+   ],
+   "saqqara": [
+    "La piramide a gradoni, la prima di tutte, e tombe con scene di vita quotidiana ancora colorate.",
+    "Tutti i giorni dalle 8, ultimo ingresso alle 16. Zona e museo 600 sterline (circa 10 €), altre 280 per entrare nella piramide. Un’ora di auto dal centro: prendi un autista per mezza giornata.",
+    "La prima piramide della storia",
+    "Tutto comincia qui, circa un secolo prima di Giza: l’architetto Imhotep provò a impilare sei tombe piatte una sull’altra per il faraone Djoser, e inventò la piramide. Fu così ammirato che secoli dopo lo adorarono come un dio. È la più antica grande costruzione in pietra d’Egitto. Il bello però è attorno: nelle tombe dei funzionari, come quella di Mereruka, vedi pescatori, ippopotami, ballerine, uno che munge una mucca, scolpiti più di quattromila anni fa. Se ti piace il mistero aggiungi il Serapeo, una galleria sotto terra con le enormi bare di granito dei tori sacri. E a differenza di Giza spesso sei quasi solo."
+   ],
+   "dahshur": [
+    "Due piramidi enormi nel deserto e quasi nessuno attorno: una è storta, nell’altra si entra gratis.",
+    "Tutti i giorni dalle 8, ultimo ingresso alle 16; 200 sterline (circa 3,50 €). Abbinala a Saqqara con lo stesso autista. Porta acqua: non ci sono negozi.",
+    "Le piramidi senza la folla",
+    "Sono le prove generali di Giza, e le fece tutte e due lo stesso faraone, Snefru, il padre di Cheope. La prima, la Romboidale, cominciò troppo ripida: a metà lavori cambiarono l’inclinazione, ed è rimasta con quella piega strana. È anche quella che ha conservato meglio il rivestimento liscio originale. Con la seconda, la Piramide Rossa, trovarono l’angolo giusto: è la prima vera piramide a facce lisce della storia. Qui l’ingresso è compreso nel biglietto: sali al foro sul fianco, scendi per un corridoio lungo e basso e arrivi in stanze con il soffitto a gradoni. Fa caldo e l’aria è pesante, ma ci sei solo tu e quattromilaseicento anni."
+   ]
+  }
+ },
+ "en": {
+  "intro": [
+   "Cairo does not welcome you, it sweeps you away: twenty million people, car horns, minarets, dust and a kindness you do not expect. Then you turn a corner and there is a pyramid.",
+   "It cannot be rushed. In three days you see Giza, the new museum and the old town; with five you add the Coptic churches, the Nile and the pyramids of Saqqara and Dahshur, where you are almost alone. One tip: something big in the morning, something small in the evening, and rest in between."
+  ],
+  "when": [
+   [
+    "October and November",
+    "The best time: 25-30 °C, pleasant evenings and almost never any rain. You can visit the pyramids comfortably even at midday."
+   ],
+   [
+    "December to February",
+    "Clear days around 20 °C and cool nights. This is high season: book early for Christmas and New Year. In 2027 Ramadan begins around 8 February."
+   ],
+   [
+    "March and April",
+    "Pleasant warmth, but the khamsin may come, the desert wind that fills the air with sand for a day or two."
+   ],
+   [
+    "May to September",
+    "Very hot, often above 35 °C. Low prices and few people: it can be done, going out at 7:00 and after 17:00."
+   ]
+  ],
+  "seasons": [
+   [
+    "Spring (Mar–May)",
+    "From mild to very hot in a few weeks. Sunglasses and a scarf for the sand."
+   ],
+   [
+    "Summer (Jun–Aug)",
+    "Dry and scorching. Water, a hat and museums in the middle of the day."
+   ],
+   [
+    "Autumn (Sep–Nov)",
+    "The heat fades slowly. Light clothes, and a jumper for November evenings."
+   ],
+   [
+    "Winter (Dec–Feb)",
+    "Sun by day, 10-12 °C at night: bring a jacket, heating is rare."
+   ]
+  ],
+  "itin": [
+   [
+    "The highlights in a day",
+    "Pyramids at 7:00, the Sphinx, then the Grand Egyptian Museum right next door. Rest at the hotel, and in the evening Khan el-Khalili, with dinner and mint tea."
+   ],
+   [
+    "Giza",
+    "At the visitor centre at 7:00, before the coaches. Lunch at the new museum and an afternoon with Tutankhamun. No plans for the evening: you will be tired, and happy."
+   ],
+   [
+    "Fortress and mosques",
+    "The Citadel at opening time, then on foot to the Sultan Hassan and al-Rifa’i mosques. After lunch Ibn Tulun and the house next door, and sunset in al-Azhar Park."
+   ],
+   [
+    "Centre and Nile",
+    "The Tahrir museum at an easy pace, lunch in Zamalek among the trees, Cairo Tower and an hour by felucca at sunset."
+   ],
+   [
+    "Copts, pharaohs and caliphs",
+    "Metro to Mar Girgis for the churches, a taxi to the Museum of Civilization for the mummies. Around 16:00 al-Muizz Street from top to bottom, and dinner at Khan el-Khalili."
+   ],
+   [
+    "The other pyramids",
+    "With a driver: Saqqara at opening time, lunch among the fields and Dahshur in the afternoon, going inside the Red Pyramid."
+   ]
+  ],
+  "zones": [
+   "The green island on the Nile, with cafés and restaurants: the most restful choice for a first visit.",
+   "Elegant, slightly battered buildings, low prices and the metro at your door. Noisy.",
+   "Quiet and central, with the big hotels along the river.",
+   "For waking up in front of the pyramids. One night, yes; for the whole trip you are far from everything else.",
+   "Inside the old city, among mosques and market. Unique atmosphere, few comforts.",
+   "Near the airport, modern. Handy only for an early flight."
+  ],
+  "food": [
+   "Rice, pasta, lentils, chickpeas, spicy tomato and fried onion, all together. The national dish, and it costs next to nothing.",
+   "Broad beans cooked for hours, with oil, cumin and lemon. Everybody’s breakfast, eaten with bread.",
+   "Egyptian falafel: made with broad beans instead of chickpeas, green inside and lighter.",
+   "Bread stuffed with spiced meat and baked until crisp.",
+   "Pigeon stuffed with rice or wheat. A festive dish, to eat with your hands.",
+   "A thick green soup of leaves, garlic and coriander. Strange the first time, then you miss it.",
+   "Flaky bread, milk, nuts and raisins, hot from the oven. It is said to come from a 13th-century queen.",
+   "Red hibiscus infusion: cold in summer, hot in winter."
+  ],
+  "foodtip": "Drink only sealed bottled water, and at first avoid ice and raw salads in simpler places. Eat where locals are queuing. The bill often includes service, but people still leave something in cash. Alcohol is available in hotels and some restaurants.",
+  "move": [
+   [
+    "From the airport",
+    "The metro does not reach it. Use Uber or Careem, with the price fixed beforehand, or a car sent by your hotel: 30 to 90 minutes depending on traffic. Ignore anyone offering a taxi inside the terminal."
+   ],
+   [
+    "Uber and Careem",
+    "The easiest way to get around: cheap, no haggling, and the route is recorded. You need internet: get a SIM or an eSIM."
+   ],
+   [
+    "Metro",
+    "Cheap and fast: 10 to 20 pounds, under 40 cents. Handy for Tahrir Square (Sadat) and Coptic Cairo (Mar Girgis). There are carriages reserved for women. It does not reach the pyramids."
+   ],
+   [
+    "With a driver",
+    "For Saqqara and Dahshur a car for half a day or a full day is best: agree the price, stops and times first."
+   ],
+   [
+    "Crossing the road",
+    "It takes courage: walk slowly and at a steady pace, and the cars go around you. Or cross alongside someone who lives here."
+   ]
+  ],
+  "costs": [
+   [
+    "Budget",
+    "about €35",
+    "Hostel in the centre, koshari and ful, metro and one paid sight a day."
+   ],
+   [
+    "Mid-range",
+    "about €90",
+    "Good hotel, restaurants, Uber, the main museums and a driver for the trips."
+   ],
+   [
+    "High-end",
+    "from €230",
+    "Hotel on the Nile or with a pyramid view, private guide and elegant dinners."
+   ]
+  ],
+  "costnote": "Estimates per person per day, excluding flights, at about 58 Egyptian pounds to the euro (December 2026). Monument prices change often: check the official site before you leave.",
+  "tips": [
+   [
+    "Visa",
+    "You get it on arrival at the airport or online beforehand, on the official site visa2egypt.gov.eg. From 1 January 2027 the single-entry visa goes up to 33 dollars, plus a few dollars in fees. Check that your nationality is eligible; your passport must be valid for at least six months."
+   ],
+   [
+    "People who stop you",
+    "“It is closed today”, “come to my friend’s”, “it is a gift”: near the monuments it is almost always a way to sell you something. Smile, say “la, shukran” (no, thank you) and keep walking. It is not dangerous, just persistent."
+   ],
+   [
+    "Cards and tips",
+    "At sites and museums you pay almost only by card; in markets, taxis and for tips you need cash. Always keep small notes: the tip, baksheesh, is part of everyday life."
+   ],
+   [
+    "What to wear",
+    "Comfortable clothes that cover shoulders and knees, for everyone. In mosques shoes come off and women cover their hair."
+   ],
+   [
+    "Fridays and Ramadan",
+    "On Friday mornings the city sleeps and mosques close to visitors during prayers. During Ramadan sites close earlier, but the evenings are wonderful."
+   ],
+   [
+    "Safety and emergencies",
+    "Tourist areas are heavily guarded. Still, read your government’s travel advice before you go. Tourist police 126, ambulance 123. European-style sockets."
+   ]
+  ],
+  "teaser": "Pyramids, minarets and legendary traffic: five thousand years of history, honking its horn.",
+  "facts": [
+   "3–5 days",
+   "October–February",
+   "about €90 a day"
+  ],
+  "src": "1991–2020 averages from Cairo airport; sunshine hours refer to an earlier period.",
+  "places": {
+   "giza": [
+    "You have seen them in photos a thousand times, and in real life they are still bigger than you expect.",
+    "Daily from 7:00, last entry at 16:00. Ticket 700 Egyptian pounds (€12), 1,500 more to go inside the Great Pyramid. You enter through the visitor centre, with free shuttles between stops.",
+    "The last ancient wonder still standing",
+    "The Great Pyramid was built for the pharaoh Khufu around 2600 BC: 146 metres high and about 2.3 million blocks. It remained the tallest building in the world for over 3,700 years. It was originally clad in smooth white limestone, much of which later ended up in Cairo’s palaces; a piece still survives at the top of Khafre’s. Come at opening time, before the coaches, and get off at the panorama stop to see them all together. The inside of Khufu’s is a narrow, steep, hot passage with an empty room at the end: exciting, but not if you are claustrophobic. Finish at the Sphinx."
+   ],
+   "gem": [
+    "The new museum beside the pyramids: Tutankhamun’s treasure all together, in huge bright halls.",
+    "Galleries daily 9:00-18:00; Wednesday and Saturday until 21:00. Since November 2026 it costs 35 dollars, about €33. Buy a day and time online. Allow at least three hours.",
+    "Tutankhamun and all his treasure",
+    "It took more than twenty years: the competition was in 2002, the full opening in November 2025. You are greeted by an 11-metre statue of Ramesses II, which for half a century stood in the traffic outside the railway station. Climb the grand staircase among dozens of statues of kings and gods: at the top is a glass wall with the pyramids behind it. Then come the Tutankhamun galleries: his tomb, found almost intact in 1922, held over five thousand objects, and here you see them together for the first time, from the gold mask to the sandals. Go there first, then work your way back slowly. Wednesday and Saturday evenings are quieter."
+   ],
+   "tahrir": [
+    "The historic museum, a pink palace of 1902 full of wooden cases, where you look at Egypt the way people did a century ago.",
+    "Usually 9:00-17:00, 550 pounds (about €9.50). Metro Sadat, lines 1 and 2. Tutankhamun and the royal mummies are no longer here.",
+    "The pink museum, as it was a century ago",
+    "When the most famous pieces left, many thought it was no longer worth it. The opposite is true: there are fewer people and room to look. Stop in the great central hall in front of the giant statues of Amenhotep III and Queen Tiye, then look for the room of Akhenaten, the pharaoh who changed religion and had himself portrayed with a long face and wide hips. The building, designed by a French architect and put up by an Italian firm, is a museum piece itself. Outside is Tahrir Square, where in 2011 huge crowds demanded the end of the Mubarak regime."
+   ],
+   "nmec": [
+    "A modern museum with the whole of Egypt’s history in one hall and, below in the dark, the pharaohs in person.",
+    "Usually 9:00-17:00, 550 pounds (about €9.50); a rise is planned from April 2027. It is 10 minutes by taxi from the Coptic churches. No photos in the mummies’ hall.",
+    "Face to face with Ramesses II",
+    "On 3 April 2021 the city came to a halt: twenty-two kings and queens crossed Cairo by night, each on a golden float, from the old museum to this one. Today they lie in a dark gallery built like a tomb, in climate-controlled cases. You see the hair of Ramesses II, the hands of Seti I, the face of Queen Hatshepsut: they are over three thousand years old and seem asleep. Speak softly, they are people. Upstairs a single great hall tells the country’s story from prehistory to today, with a few well-chosen objects. You can see it all in an hour and a half, and it is the easiest museum with children."
+   ],
+   "cittadella": [
+    "Saladin’s fortress, with a silver-domed mosque and the whole of Cairo below, as far as the pyramids.",
+    "Daily about 8:00-17:00, 550 pounds (about €9.50), mosque included. Go early: the air is clearer. On Fridays at midday the mosque closes for prayer.",
+    "Saladin’s fortress above the city",
+    "Saladin began it in 1176 as a defence against the crusaders, and for almost seven hundred years whoever ruled Egypt ruled from here. The mosque you see from all over the city is much more recent: Muhammad Ali had it built in the 19th century, in imitation of those in Istanbul, with walls clad in alabaster. He was a determined man: in 1811 he invited his rivals, the Mamluk leaders, to a celebration and had them killed on their way out. In the courtyard is a clock given by France in return for the obelisk now in Place de la Concorde: the local joke is that it has hardly ever worked. Then go to the terrace: on clear days you can see the pyramids."
+   ],
+   "hassan": [
+    "Two giant mosques face to face at the foot of the Citadel: one from the 14th century, the other six hundred years younger.",
+    "Open daily in daytime, 220 pounds (about €4) for both; closed to visitors on Friday mornings. Take off your shoes, cover shoulders and knees; women need a headscarf.",
+    "Cairo’s most solemn courtyard",
+    "Sultan Hassan began it in 1356, in the time of the Black Death, partly with the goods of people who had died without heirs. He wanted to astonish: the portal is 38 metres high. In 1361 a minaret collapsed and killed about three hundred people, many of them children at the school; soon after the sultan was murdered, his body was never found and the tomb has remained without him. Go through the dark corridor and come out into the courtyard: four enormous arches, one for each school of law, and a silence that seems impossible in this city. The mosque opposite, al-Rifa’i, holds the tombs of Egypt’s last kings and of the Shah of Iran."
+   ],
+   "ibntulun": [
+    "An immense, almost empty courtyard, identical arches and a staircase that winds around the outside of the minaret.",
+    "Free, daily in daytime; a small tip for the person who gives you shoe covers. Next door is the Gayer-Anderson house museum, 100 pounds, under €2: do not skip it.",
+    "The oldest and quietest mosque",
+    "It was finished in 879 by a governor from Iraq who wanted a city all his own: that city was razed, the mosque was not, and it is now the oldest in Cairo to survive in its original form. It is brick and stucco, with no gold. Locals say Noah’s ark came to rest on this hill, and that the minaret’s shape was born when Ibn Tulun, distracted in a meeting, rolled a sheet of paper around his finger. Climb it: you see roofs, satellite dishes and minarets as far as the Citadel. The house next door, two mansions joined by a little bridge, belonged to an English major and collector, and appeared in a James Bond film."
+   ],
+   "khan": [
+    "The great market, a maze of lamps, spices, silver and sellers who greet you in five languages.",
+    "Free; shops open around 10:00 and go on into the evening. On Sundays many are closed. Better after sunset, when it is cool and the lamps come on.",
+    "Lamps, spices and mint tea",
+    "It began in 1382 as an inn for caravans, built by the emir al-Khalili: merchants slept upstairs and sold downstairs. The main lanes have mostly souvenirs; slip into the alleys behind, where copper and silver are still worked and locals buy cloth and spices. Haggling is part of the game: offer half, smile, and if you are not convinced walk away, they will often call you back. Then sit down at El Fishawi, the café of mirrors, open for more than two centuries: Naguib Mahfouz, the Nobel laureate, came here to write. Order mint tea and watch Cairo go by."
+   ],
+   "muizz": [
+    "A kilometre of medieval mosques, fountains and palaces in a row: the high street of Cairo a thousand years ago.",
+    "The street is free and partly pedestrian; a single 220-pound ticket (about €4) opens the main monuments. Come in late afternoon and stay for the lights.",
+    "A thousand years of history in one street",
+    "It is named after the Fatimid caliph who made Cairo his capital in 973. Start at the northern gate, Bab al-Futuh, and walk down. The complex of Sultan Qalawun, from 1285, is the stop not to miss: it had a hospital that treated anyone for free, even with music, and a mausoleum of coloured glass and marble that takes your breath away. Nearby the al-Suhaymi house shows how rich merchants lived, with carved wooden lattice windows. Beyond Khan el-Khalili you reach Bab Zuweila, the southern gate: the heads of the condemned were displayed there, and today you climb its minarets for the finest view of the district."
+   ],
+   "azhar": [
+    "Lawns, palms and fountains on a hill, with the old town’s mosques all laid out in front: the breath of air Cairo makes you long for.",
+    "Open until late evening, a ticket of a few dozen pounds. Arrive an hour before sunset. On Fridays it is full of families. Get there by taxi.",
+    "The best sunset, on an old rubbish tip",
+    "For centuries this hill was the city’s dump: beneath the grass lay up to forty metres of rubble. In 1984 the Aga Khan, who wanted to give Cairo a park, chose this very spot, and it took over twenty years and thirty million dollars to make it what it is. Digging revealed a stretch of wall from Saladin’s time, a kilometre and a half long, unseen for centuries. Today couples, students and families with picnics come here. Take a table at the hilltop restaurant and wait for sunset: when the calls to prayer rise from the minarets, one after another, you know where you are."
+   ],
+   "copto": [
+    "The city’s oldest churches, enclosed in a Roman fortress: clean lanes, incense and silence.",
+    "The churches are free, usually 9:00-16:00; the Coptic Museum costs 280 pounds (about €5). Metro line 1, Mar Girgis station, right in front. Mass is on Sunday morning.",
+    "Hanging churches and a secret synagogue",
+    "The Copts are Egypt’s Christians, and they were here long before Islam. The Hanging Church is so called because it stands in mid-air, built above a gate of the Roman fortress of Babylon: through glass in the floor you see the drop below. The wooden ceiling recalls an upturned boat. A few steps away, beneath the church of St Sergius, is the cave where tradition says the Holy Family stopped as they fled from Herod. Then the Ben Ezra synagogue: in the late 19th century about three hundred thousand medieval sheets were found in a storeroom, letters, contracts, shopping lists, which told the life of a whole world."
+   ],
+   "torre": [
+    "The green island in the middle of the river: cafés, galleries, a lotus-shaped tower and sailing boats at sunset.",
+    "The tower is open until late evening. For a felucca, the sailing boat, go to the Corniche around 17:00 and agree the price for the whole boat before boarding.",
+    "By felucca on the Nile at sunset",
+    "The tower, 187 metres high, dates from 1961 and looks like a concrete lotus flower. The story told about it belongs in a spy film: the Americans supposedly gave President Nasser a few million dollars to win him over, and he supposedly spent it on a useless and highly visible tower. From the terrace, at 143 metres, you see the desert begin where the city ends. Zamalek, below, is the district of trees and embassies, perfect for a quiet lunch. Then go down to the river: a felucca glides along without an engine, the traffic becomes a distant noise and for an hour Cairo is a silent place."
+   ],
+   "saqqara": [
+    "The step pyramid, the first of all, and tombs with scenes of daily life that still have their colours.",
+    "Daily from 8:00, last entry at 16:00. Site and museum 600 pounds (about €10), another 280 to go inside the pyramid. An hour by car from the centre: hire a driver for half a day.",
+    "The first pyramid in history",
+    "It all begins here, about a century before Giza: the architect Imhotep tried stacking six flat tombs one on top of another for the pharaoh Djoser, and invented the pyramid. He was so admired that centuries later he was worshipped as a god. It is the oldest large stone building in Egypt. But the best is around it: in the officials’ tombs, such as Mereruka’s, you see fishermen, hippos, dancers, a man milking a cow, carved more than four thousand years ago. If you like mystery add the Serapeum, an underground gallery with the enormous granite coffins of the sacred bulls. And unlike Giza, you are often almost alone."
+   ],
+   "dahshur": [
+    "Two enormous pyramids in the desert with almost nobody around: one is crooked, the other you can enter for free.",
+    "Daily from 8:00, last entry at 16:00; 200 pounds (about €3.50). Combine it with Saqqara and the same driver. Bring water: there are no shops.",
+    "The pyramids without the crowds",
+    "These are the dress rehearsals for Giza, and the same pharaoh built both: Sneferu, Khufu’s father. The first, the Bent Pyramid, started off too steep: halfway through they changed the slope, and it kept that strange kink. It is also the one that has best preserved its smooth original casing. With the second, the Red Pyramid, they found the right angle: it is the first true smooth-sided pyramid in history. Here going inside is included in the ticket: climb to the hole in its flank, go down a long low passage and you reach rooms with stepped ceilings. It is hot and the air is heavy, but there is only you and four thousand six hundred years."
+   ]
+  }
+ },
+ "es": {
+  "intro": [
+   "El Cairo no te recibe, te arrolla: veinte millones de personas, bocinas, minaretes, polvo y una amabilidad que no esperas. Luego doblas la esquina y hay una pirámide.",
+   "No se visita con prisa. En tres días ves Guiza, el museo nuevo y el centro histórico; con cinco añades las iglesias coptas, el Nilo y las pirámides de Saqqara y Dahshur, donde estás casi solo. Un consejo: algo grande por la mañana, algo pequeño por la tarde, y en medio descanso."
+  ],
+  "when": [
+   [
+    "Octubre y noviembre",
+    "La mejor época: 25-30 grados, noches agradables y casi nunca lluvia. Las pirámides se visitan bien incluso a mediodía."
+   ],
+   [
+    "De diciembre a febrero",
+    "Días claros de unos 20 grados y noches frescas. Es temporada alta: en Navidad y Año Nuevo reserva pronto. En 2027 el Ramadán empieza hacia el 8 de febrero."
+   ],
+   [
+    "Marzo y abril",
+    "Calor agradable, pero puede llegar el jamsin, el viento del desierto que llena el aire de arena un día o dos."
+   ],
+   [
+    "De mayo a septiembre",
+    "Mucho calor, a menudo más de 35 grados. Precios bajos y poca gente: se puede, saliendo a las 7 y después de las 17."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera (mar–may)",
+    "De suave a muy calurosa en pocas semanas. Gafas y pañuelo para la arena."
+   ],
+   [
+    "Verano (jun–ago)",
+    "Seco y abrasador. Agua, gorra y museos en las horas centrales."
+   ],
+   [
+    "Otoño (sep–nov)",
+    "El calor baja poco a poco. Ropa ligera y un jersey para las noches de noviembre."
+   ],
+   [
+    "Invierno (dic–feb)",
+    "Sol de día, 10-12 grados de noche: lleva chaqueta, la calefacción es rara."
+   ]
+  ],
+  "itin": [
+   [
+    "Lo mejor en un día",
+    "Pirámides a las 7, la Esfinge y luego el Gran Museo Egipcio, que está al lado. Descanso en el hotel y por la noche Khan el-Khalili, con cena y té con menta."
+   ],
+   [
+    "Guiza",
+    "A las 7 en el centro de visitantes, antes que los autocares. Comida en el museo nuevo y tarde con Tutankamón. Por la noche ningún plan: estarás cansado, y feliz."
+   ],
+   [
+    "Fortaleza y mezquitas",
+    "Ciudadela al abrir, luego a pie a las mezquitas del Sultán Hassan y al-Rifai. Después de comer Ibn Tulun y la casa de al lado, y el atardecer en el parque al-Azhar."
+   ],
+   [
+    "Centro y Nilo",
+    "El museo de Tahrir con calma, comida en Zamalek entre árboles, la Torre de El Cairo y una hora de faluca al atardecer."
+   ],
+   [
+    "Coptos, faraones y califas",
+    "Metro a Mar Girgis para las iglesias, taxi al Museo de la Civilización para las momias. Hacia las 16 la calle al-Muizz de arriba abajo, y cena en el Khan el-Khalili."
+   ],
+   [
+    "Las otras pirámides",
+    "Con chófer: Saqqara al abrir, una comida entre campos y Dahshur por la tarde, entrando en la Pirámide Roja."
+   ]
+  ],
+  "zones": [
+   "La isla verde en el Nilo, con cafés y restaurantes: la opción más tranquila para la primera vez.",
+   "Edificios elegantes y algo gastados, precios bajos y metro en la puerta. Ruidoso.",
+   "Tranquilo y céntrico, con los grandes hoteles frente al río.",
+   "Para despertar ante las pirámides. Una noche sí; para todo el viaje estás lejos del resto.",
+   "Dentro de la ciudad antigua, entre mezquitas y mercado. Ambiente único, pocas comodidades.",
+   "Cerca del aeropuerto, moderno. Práctico solo para un vuelo temprano."
+  ],
+  "food": [
+   "Arroz, pasta, lentejas, garbanzos, tomate picante y cebolla frita, todo junto. El plato nacional, y cuesta poquísimo.",
+   "Habas cocidas durante horas, con aceite, comino y limón. El desayuno de todos, con pan.",
+   "El falafel egipcio: se hace con habas en vez de garbanzos, es verde por dentro y más ligero.",
+   "Pan relleno de carne especiada y horneado hasta que cruje.",
+   "Pichón relleno de arroz o trigo. Un plato de fiesta, para comer con las manos.",
+   "Sopa verde y espesa de hojas, ajo y cilantro. Rara la primera vez, luego la echas de menos.",
+   "Pan hojaldrado, leche, frutos secos y pasas, caliente del horno. Se dice que viene de una reina del siglo XIII.",
+   "La infusión roja de hibisco: fría en verano, caliente en invierno."
+  ],
+  "foodtip": "Bebe solo agua embotellada y precintada, y al principio evita el hielo y las ensaladas crudas en los sitios más sencillos. Come donde haga cola la gente del lugar. La cuenta suele incluir el servicio, pero aun así se deja algo en efectivo. El alcohol se encuentra en hoteles y algunos restaurantes.",
+  "move": [
+   [
+    "Desde el aeropuerto",
+    "El metro no llega. Usa Uber o Careem, con el precio fijado antes, o un coche enviado por el hotel: de 30 a 90 minutos según el tráfico. Ignora a quien te ofrezca taxi dentro de la terminal."
+   ],
+   [
+    "Uber y Careem",
+    "La forma más fácil de moverse: cuestan poco, sin regateos y el trayecto queda registrado. Hace falta internet: compra una SIM o una eSIM."
+   ],
+   [
+    "Metro",
+    "Barato y rápido: de 10 a 20 libras, menos de 40 céntimos. Cómodo para la plaza Tahrir (Sadat) y El Cairo copto (Mar Girgis). Hay vagones reservados a mujeres. No llega a las pirámides."
+   ],
+   [
+    "Con chófer",
+    "Para Saqqara y Dahshur conviene un coche medio día o el día entero: acuerda antes precio, paradas y horario."
+   ],
+   [
+    "Cruzar la calle",
+    "Es una prueba de valor: camina despacio y a paso constante, los coches te rodean. O ponte al lado de alguien que viva aquí."
+   ]
+  ],
+  "costs": [
+   [
+    "Económica",
+    "unos 35 €",
+    "Hostal en el centro, koshari y ful, metro y un sitio de pago al día."
+   ],
+   [
+    "Media",
+    "unos 90 €",
+    "Buen hotel, restaurantes, Uber, los museos principales y un chófer para las excursiones."
+   ],
+   [
+    "Alta",
+    "desde 230 €",
+    "Hotel en el Nilo o con vista a las pirámides, guía privado y cenas elegantes."
+   ]
+  ],
+  "costnote": "Estimaciones por persona y día, sin el vuelo, con el euro a unas 58 libras egipcias (diciembre de 2026). Los precios de los monumentos cambian a menudo: compruébalos en la web oficial antes de salir.",
+  "tips": [
+   [
+    "Visado",
+    "Se saca al llegar al aeropuerto o antes en internet, en la web oficial visa2egypt.gov.eg. Desde el 1 de enero de 2027 el visado de una entrada sube a 33 dólares, más unos dólares de comisiones. El pasaporte debe valer al menos seis meses."
+   ],
+   [
+    "Quien te para por la calle",
+    "«Hoy está cerrado», «ven donde mi amigo», «es un regalo»: cerca de los monumentos casi siempre es una forma de venderte algo. Sonríe, di «la, shukran» (no, gracias) y sigue andando. No es peligroso, solo insistente."
+   ],
+   [
+    "Tarjetas y propinas",
+    "En sitios y museos se paga casi solo con tarjeta; en mercados, taxis y propinas hace falta efectivo. Lleva siempre billetes pequeños: la propina, el baksheesh, es parte de la vida diaria."
+   ],
+   [
+    "Cómo vestirse",
+    "Ropa cómoda que cubra hombros y rodillas, para todos. En las mezquitas se quitan los zapatos y las mujeres se cubren el pelo."
+   ],
+   [
+    "Viernes y Ramadán",
+    "El viernes por la mañana la ciudad duerme y las mezquitas cierran a los visitantes durante la oración. En Ramadán los sitios cierran antes, pero las noches son preciosas."
+   ],
+   [
+    "Seguridad y emergencias",
+    "Las zonas turísticas están muy vigiladas. Aun así, lee las recomendaciones de tu ministerio antes de salir. Policía turística 126, ambulancia 123. Enchufes como en Europa."
+   ]
+  ],
+  "teaser": "Pirámides, minaretes y un tráfico legendario: cinco mil años de historia tocando la bocina.",
+  "facts": [
+   "3–5 días",
+   "octubre–febrero",
+   "unos 90 € al día"
+  ],
+  "src": "Medias 1991–2020 del aeropuerto de El Cairo; las horas de sol son de un periodo anterior.",
+  "places": {
+   "giza": [
+    "Las has visto mil veces en fotos, y en persona siguen siendo más grandes de lo que esperas.",
+    "Todos los días desde las 7, última entrada a las 16. Entrada 700 libras egipcias (12 €), 1.500 más para entrar en la Gran Pirámide. Se entra por el centro de visitantes, con lanzaderas gratuitas entre paradas.",
+    "La última maravilla antigua que sigue en pie",
+    "La Gran Pirámide se construyó para el faraón Keops hacia el 2600 antes de Cristo: 146 metros de altura y unos 2,3 millones de bloques. Fue el edificio más alto del mundo durante más de 3.700 años. Al principio estaba revestida de caliza blanca y lisa, que luego acabó en buena parte en los palacios de El Cairo; en lo alto de la de Kefrén aún queda un trozo. Ven a la hora de abrir, antes que los autocares, y baja en el mirador para verlas todas juntas. El interior de la de Keops es un pasillo estrecho, empinado y caluroso, con una sala vacía al fondo: emocionante, pero no si tienes claustrofobia. Termina en la Esfinge."
+   ],
+   "gem": [
+    "El museo nuevo junto a las pirámides: el tesoro de Tutankamón todo junto, en salas enormes y luminosas.",
+    "Galerías todos los días 9-18; miércoles y sábado hasta las 21. Desde noviembre de 2026 cuesta 35 dólares, unos 33 €. Compra en la web el día y la hora. Calcula al menos tres horas.",
+    "Tutankamón y todo su tesoro",
+    "Costó más de veinte años: el concurso es de 2002 y la inauguración completa, de noviembre de 2025. Te recibe una estatua de Ramsés II de 11 metros, que durante medio siglo estuvo entre el tráfico frente a la estación de tren. Sube la gran escalinata entre decenas de estatuas de reyes y dioses: arriba hay un ventanal con las pirámides detrás. Luego las salas de Tutankamón: su tumba, hallada casi intacta en 1922, guardaba más de cinco mil objetos, y aquí los ves reunidos por primera vez, de la máscara de oro a las sandalias. Ve primero allí y luego vuelve atrás con calma. Los miércoles y sábados por la noche hay menos gente."
+   ],
+   "tahrir": [
+    "El museo histórico, un palacio rosa de 1902 lleno de vitrinas de madera, donde Egipto se mira como hace cien años.",
+    "Normalmente 9-17, 550 libras (unos 9,50 €). Metro Sadat, líneas 1 y 2. Tutankamón y las momias de los reyes ya no están aquí.",
+    "El museo rosa, como hace cien años",
+    "Cuando se fueron las piezas más famosas, muchos pensaron que ya no valía la pena. Es lo contrario: hay menos gente y sitio para mirar. Párate en la gran sala central ante las estatuas gigantes de Amenhotep III y la reina Tiye, y luego busca la sala de Akenatón, el faraón que cambió de religión y se hizo retratar con la cara alargada y las caderas anchas. El edificio, diseñado por un arquitecto francés y construido por una empresa italiana, es también pieza de museo. Fuera está la plaza Tahrir, donde en 2011 una multitud pidió el fin del régimen de Mubarak."
+   ],
+   "nmec": [
+    "Un museo moderno con toda la historia de Egipto en una sala y, abajo, a oscuras, los faraones en persona.",
+    "Normalmente 9-17, 550 libras (unos 9,50 €); se prevé una subida desde abril de 2027. En taxi son 10 minutos desde las iglesias coptas. En la sala de las momias no se hacen fotos.",
+    "Cara a cara con Ramsés II",
+    "El 3 de abril de 2021 la ciudad se paró: veintidós reyes y reinas cruzaron El Cairo de noche, cada uno en su carroza dorada, del museo viejo a este. Hoy descansan en una galería oscura hecha como una tumba, en vitrinas climatizadas. Ves el pelo de Ramsés II, las manos de Seti I, la cara de la reina Hatshepsut: tienen más de tres mil años y parecen dormir. Habla bajo, son personas. Arriba, una sola sala grande cuenta el país de la prehistoria a hoy, con pocos objetos bien elegidos. Se ve todo en hora y media, y es el museo más fácil con niños."
+   ],
+   "cittadella": [
+    "La fortaleza de Saladino, con una mezquita de cúpulas plateadas y todo El Cairo a sus pies, hasta las pirámides.",
+    "Todos los días 8-17 aproximadamente, 550 libras (unos 9,50 €), mezquita incluida. Ve temprano: el aire está más limpio. Los viernes a mediodía la mezquita cierra por la oración.",
+    "La fortaleza de Saladino sobre la ciudad",
+    "Saladino la empezó en 1176 para defenderse de los cruzados, y durante casi setecientos años quien mandaba en Egipto mandaba desde aquí. La mezquita que ves desde toda la ciudad es mucho más reciente: la quiso en el siglo XIX Muhammad Ali, imitando las de Estambul, con paredes revestidas de alabastro. Era un hombre decidido: en 1811 invitó a una fiesta a los jefes mamelucos, sus rivales, y los hizo matar a la salida. En el patio hay un reloj regalado por Francia a cambio del obelisco que hoy está en la Place de la Concorde: aquí se bromea con que casi nunca ha funcionado. Luego ve a la terraza: en días claros se ven las pirámides."
+   ],
+   "hassan": [
+    "Dos mezquitas gigantes frente a frente, al pie de la Ciudadela: una del siglo XIV, la otra seis siglos más joven.",
+    "Todos los días en horario diurno, 220 libras (unos 4 €) por las dos; los viernes por la mañana cierra a los visitantes. Quítate los zapatos, cubre hombros y rodillas; las mujeres necesitan pañuelo.",
+    "El patio más solemne de El Cairo",
+    "El sultán Hassan la empezó en 1356, en plena peste negra, en parte con los bienes de quienes habían muerto sin herederos. Quería asombrar: la portada mide 38 metros. En 1361 un minarete se derrumbó y mató a unas trescientas personas, muchas de ellas niños de la escuela; poco después el sultán fue asesinado, su cuerpo nunca apareció y la tumba se quedó sin él. Pasa por el corredor oscuro y sal al patio: cuatro arcos enormes, uno por cada escuela de derecho, y un silencio que en esta ciudad parece imposible. La mezquita de enfrente, al-Rifai, guarda las tumbas de los últimos reyes de Egipto y del sah de Persia."
+   ],
+   "ibntulun": [
+    "Un patio inmenso y casi vacío, arcos todos iguales y una escalera que gira por fuera del minarete.",
+    "Gratis, todos los días en horario diurno; una pequeña propina a quien te da los cubrezapatos. Al lado está la casa museo Gayer-Anderson, 100 libras, menos de 2 €: no te la saltes.",
+    "La mezquita más antigua y silenciosa",
+    "La terminó en 879 un gobernador venido de Irak que quería una ciudad para él solo: esa ciudad fue arrasada, la mezquita no, y hoy es la más antigua de El Cairo que conserva su forma. Es de ladrillo y estuco, sin oro. Los vecinos cuentan que en esta colina se detuvo el arca de Noé, y que la forma del minarete nació cuando Ibn Tulun, distraído en una reunión, se enrolló un papel en el dedo. Sube: se ven tejados, antenas y minaretes hasta la Ciudadela. La casa de al lado, dos palacetes unidos por un puentecillo, era de un comandante inglés coleccionista, y salió en una película de James Bond."
+   ],
+   "khan": [
+    "El gran mercado, un laberinto de lámparas, especias, plata y vendedores que te saludan en cinco idiomas.",
+    "Gratis; las tiendas abren hacia las 10 y siguen hasta la noche. Los domingos muchas cierran. Mejor tras el atardecer, cuando refresca y se encienden las lámparas.",
+    "Lámparas, especias y té con menta",
+    "Nació en 1382 como posada para las caravanas, construida por el emir al-Khalili: los mercaderes dormían arriba y vendían abajo. En las calles principales hay sobre todo recuerdos; métete por los callejones de detrás, donde aún se trabajan el cobre y la plata y los vecinos compran telas y especias. Regatear es parte del juego: ofrece la mitad, sonríe, y si no te convence vete, a menudo te llaman. Luego siéntate en El Fishawi, el café de los espejos, abierto desde hace más de dos siglos: aquí venía a escribir Naguib Mahfuz, el premio Nobel. Pide un té con menta y mira pasar El Cairo."
+   ],
+   "muizz": [
+    "Un kilómetro de mezquitas, fuentes y palacios medievales en fila: la calle mayor de El Cairo de hace mil años.",
+    "La calle es gratis y en parte peatonal; una sola entrada de 220 libras (unos 4 €) abre los monumentos principales. Ven a última hora de la tarde y quédate cuando se ilumina.",
+    "Mil años de historia en una sola calle",
+    "Lleva el nombre del califa fatimí que en 973 hizo de El Cairo su capital. Empieza por la puerta norte, Bab al-Futuh, y baja. El complejo del sultán Qalawun, de 1285, es la parada imprescindible: tenía un hospital que curaba gratis a cualquiera, incluso con música, y un mausoleo de vidrios de colores y mármoles que quita el aliento. Cerca, la casa al-Suhaymi enseña cómo vivían los mercaderes ricos, con sus ventanas de madera calada. Más allá del Khan el-Khalili llegas a Bab Zuweila, la puerta sur: allí se exponían las cabezas de los condenados, y hoy se sube a los minaretes por la mejor vista del barrio."
+   ],
+   "azhar": [
+    "Césped, palmeras y fuentes en una colina, con las mezquitas del centro histórico delante: el respiro que El Cairo te hace desear.",
+    "Abierto hasta la noche, entrada de unas decenas de libras. Llega una hora antes del atardecer. Los viernes se llena de familias. Se va en taxi.",
+    "El mejor atardecer, sobre un viejo vertedero",
+    "Durante siglos esta colina fue el vertedero de la ciudad: bajo la hierba había hasta cuarenta metros de escombros. En 1984 el Aga Khan, que quería regalar un parque a El Cairo, eligió precisamente este lugar, y hicieron falta más de veinte años y treinta millones de dólares para dejarlo así. Al excavar apareció un tramo de muralla de la época de Saladino, de kilómetro y medio, que nadie veía desde hacía siglos. Hoy vienen parejas, estudiantes y familias con la comida. Coge mesa en el restaurante de la colina y espera el atardecer: cuando de los minaretes salen las llamadas a la oración, una tras otra, entiendes dónde estás."
+   ],
+   "copto": [
+    "Las iglesias más antiguas de la ciudad, dentro de una fortaleza romana: callejones limpios, incienso y silencio.",
+    "Las iglesias son gratis, normalmente 9-16; el Museo Copto cuesta 280 libras (unos 5 €). Metro línea 1, parada Mar Girgis, justo delante. El domingo por la mañana hay misa.",
+    "Iglesias colgantes y una sinagoga secreta",
+    "Los coptos son los cristianos de Egipto, y estaban aquí mucho antes del islam. La Iglesia Colgante se llama así porque está en el aire, construida sobre una puerta de la fortaleza romana de Babilonia: por un cristal en el suelo ves el vacío. El techo de madera recuerda una barca al revés. A pocos pasos, bajo la iglesia de San Sergio, está la cueva donde según la tradición se detuvo la Sagrada Familia huyendo de Herodes. Luego la sinagoga Ben Ezra: a finales del siglo XIX aparecieron en un trastero unas trescientas mil hojas medievales, cartas, contratos, listas de la compra, que contaron la vida de todo un mundo."
+   ],
+   "torre": [
+    "La isla verde en medio del río: cafés, galerías, una torre en forma de loto y barcos de vela al atardecer.",
+    "La torre abre hasta la noche. Para una faluca, el barco de vela, ve a la Corniche hacia las 17 y acuerda el precio del barco entero antes de subir.",
+    "En faluca por el Nilo al atardecer",
+    "La torre, de 187 metros, es de 1961 y parece una flor de loto de hormigón. La historia que se cuenta es de película de espías: los americanos habrían dado al presidente Nasser unos millones de dólares para ganárselo, y él los habría gastado en construir una torre inútil y bien visible. Desde la terraza, a 143 metros, se ve el desierto que empieza donde acaba la ciudad. Zamalek, abajo, es el barrio de los árboles y las embajadas, perfecto para comer tranquilo. Luego baja al río: una faluca se desliza sin motor, el tráfico se vuelve un ruido lejano y durante una hora El Cairo es un lugar silencioso."
+   ],
+   "saqqara": [
+    "La pirámide escalonada, la primera de todas, y tumbas con escenas de la vida diaria que aún conservan el color.",
+    "Todos los días desde las 8, última entrada a las 16. Recinto y museo 600 libras (unos 10 €), otras 280 para entrar en la pirámide. A una hora en coche del centro: contrata un chófer medio día.",
+    "La primera pirámide de la historia",
+    "Todo empieza aquí, alrededor de un siglo antes de Guiza: el arquitecto Imhotep probó a apilar seis tumbas planas una sobre otra para el faraón Zoser, e inventó la pirámide. Lo admiraron tanto que siglos después lo adoraban como a un dios. Es la gran construcción de piedra más antigua de Egipto. Pero lo mejor está alrededor: en las tumbas de los funcionarios, como la de Mereruka, ves pescadores, hipopótamos, bailarinas, uno que ordeña una vaca, esculpidos hace más de cuatro mil años. Si te gusta el misterio añade el Serapeum, una galería subterránea con los enormes ataúdes de granito de los toros sagrados. Y, a diferencia de Guiza, a menudo estás casi solo."
+   ],
+   "dahshur": [
+    "Dos pirámides enormes en el desierto y casi nadie alrededor: una está torcida, en la otra se entra gratis.",
+    "Todos los días desde las 8, última entrada a las 16; 200 libras (unos 3,50 €). Combínala con Saqqara y el mismo chófer. Lleva agua: no hay tiendas.",
+    "Las pirámides sin multitudes",
+    "Son los ensayos generales de Guiza, y las dos las hizo el mismo faraón, Snefru, el padre de Keops. La primera, la Acodada, empezó demasiado empinada: a mitad de obra cambiaron la inclinación, y se quedó con ese extraño quiebro. Es también la que mejor conserva el revestimiento liso original. Con la segunda, la Pirámide Roja, encontraron el ángulo justo: es la primera pirámide de caras lisas de la historia. Aquí la entrada al interior va incluida: subes al agujero del costado, bajas por un pasillo largo y bajo y llegas a salas con techo escalonado. Hace calor y el aire pesa, pero estáis solo tú y cuatro mil seiscientos años."
+   ]
+  }
+ },
+ "fr": {
+  "intro": [
+   "Le Caire ne vous accueille pas, il vous emporte : vingt millions d’habitants, des klaxons, des minarets, de la poussière et une gentillesse inattendue. Puis on tourne au coin, et il y a une pyramide.",
+   "Il ne se visite pas au pas de course. En trois jours, on voit Gizeh, le nouveau musée et la vieille ville ; avec cinq, on ajoute les églises coptes, le Nil et les pyramides de Saqqarah et Dahchour, où l’on est presque seul. Un conseil : une grande chose le matin, une petite le soir, et du repos entre les deux."
+  ],
+  "when": [
+   [
+    "Octobre et novembre",
+    "La meilleure période : 25-30 degrés, soirées agréables et presque jamais de pluie. Les pyramides se visitent bien même en milieu de journée."
+   ],
+   [
+    "De décembre à février",
+    "Journées claires autour de 20 degrés et nuits fraîches. C’est la haute saison : réservez tôt pour Noël et le Nouvel An. En 2027, le ramadan commence vers le 8 février."
+   ],
+   [
+    "Mars et avril",
+    "Chaleur agréable, mais le khamsin peut souffler, ce vent du désert qui remplit l’air de sable un jour ou deux."
+   ],
+   [
+    "De mai à septembre",
+    "Très chaud, souvent plus de 35 degrés. Prix bas et peu de monde : c’est faisable, en sortant à 7 h et après 17 h."
+   ]
+  ],
+  "seasons": [
+   [
+    "Printemps (mars–mai)",
+    "De doux à très chaud en quelques semaines. Lunettes et foulard contre le sable."
+   ],
+   [
+    "Été (juin–août)",
+    "Sec et brûlant. De l’eau, un chapeau et des musées aux heures centrales."
+   ],
+   [
+    "Automne (sept–nov)",
+    "La chaleur baisse doucement. Vêtements légers et un pull pour les soirs de novembre."
+   ],
+   [
+    "Hiver (déc–févr)",
+    "Soleil le jour, 10-12 degrés la nuit : prenez une veste, le chauffage est rare."
+   ]
+  ],
+  "itin": [
+   [
+    "Le meilleur en une journée",
+    "Les pyramides à 7 h, le Sphinx, puis le Grand Musée égyptien, juste à côté. Repos à l’hôtel et, le soir, Khan el-Khalili, avec dîner et thé à la menthe."
+   ],
+   [
+    "Gizeh",
+    "À 7 h au centre des visiteurs, avant les cars. Déjeuner au nouveau musée et après-midi avec Toutânkhamon. Rien le soir : vous serez fatigué, et heureux."
+   ],
+   [
+    "Forteresse et mosquées",
+    "La Citadelle à l’ouverture, puis à pied aux mosquées du Sultan Hassan et al-Rifaï. Après le déjeuner, Ibn Touloun et la maison voisine, et le couchant au parc al-Azhar."
+   ],
+   [
+    "Centre et Nil",
+    "Le musée de la place Tahrir tranquillement, déjeuner à Zamalek parmi les arbres, la Tour du Caire et une heure de felouque au couchant."
+   ],
+   [
+    "Coptes, pharaons et califes",
+    "Métro jusqu’à Mar Girgis pour les églises, taxi pour le Musée de la Civilisation et ses momies. Vers 16 h, la rue al-Muizz de haut en bas, et dîner au Khan el-Khalili."
+   ],
+   [
+    "Les autres pyramides",
+    "Avec un chauffeur : Saqqarah à l’ouverture, un déjeuner au milieu des champs et Dahchour l’après-midi, en entrant dans la Pyramide rouge."
+   ]
+  ],
+  "zones": [
+   "L’île verte sur le Nil, avec cafés et restaurants : le choix le plus reposant pour une première fois.",
+   "Immeubles élégants un peu fatigués, prix bas et métro en bas de chez vous. Bruyant.",
+   "Calme et central, avec les grands hôtels au bord du fleuve.",
+   "Pour se réveiller face aux pyramides. Une nuit, oui ; pour tout le séjour, on est loin du reste.",
+   "Dans la vieille ville, entre mosquées et marché. Ambiance unique, peu de confort.",
+   "Près de l’aéroport, moderne. Pratique seulement pour un vol matinal."
+  ],
+  "food": [
+   "Riz, pâtes, lentilles, pois chiches, tomate épicée et oignon frit, tout ensemble. Le plat national, pour presque rien.",
+   "Des fèves cuites pendant des heures, avec huile, cumin et citron. Le petit déjeuner de tous, avec du pain.",
+   "Le falafel égyptien : fait de fèves au lieu de pois chiches, vert à l’intérieur et plus léger.",
+   "Du pain farci de viande épicée, cuit au four jusqu’à ce qu’il croustille.",
+   "Pigeon farci au riz ou au blé. Un plat de fête, à manger avec les mains.",
+   "Soupe verte et épaisse de feuilles, d’ail et de coriandre. Étrange la première fois, puis elle vous manque.",
+   "Pain feuilleté, lait, noix et raisins secs, chaud du four. On dit qu’il vient d’une reine du XIIIe siècle.",
+   "L’infusion rouge d’hibiscus : froide l’été, chaude l’hiver."
+  ],
+  "foodtip": "Ne buvez que de l’eau en bouteille scellée et, au début, évitez glaçons et crudités dans les lieux les plus simples. Mangez là où les habitants font la queue. L’addition comprend souvent le service, mais on laisse quand même quelque chose en espèces. L’alcool se trouve dans les hôtels et certains restaurants.",
+  "move": [
+   [
+    "Depuis l’aéroport",
+    "Le métro n’y va pas. Prenez Uber ou Careem, au prix fixé d’avance, ou une voiture envoyée par l’hôtel : de 30 à 90 minutes selon la circulation. Ignorez ceux qui proposent un taxi dans le terminal."
+   ],
+   [
+    "Uber et Careem",
+    "Le plus simple pour circuler : pas cher, sans marchandage, et le trajet est enregistré. Il faut internet : prenez une SIM ou une eSIM."
+   ],
+   [
+    "Métro",
+    "Bon marché et rapide : de 10 à 20 livres, moins de 40 centimes. Pratique pour la place Tahrir (Sadat) et Le Caire copte (Mar Girgis). Des voitures sont réservées aux femmes. Il ne va pas aux pyramides."
+   ],
+   [
+    "Avec chauffeur",
+    "Pour Saqqarah et Dahchour, mieux vaut une voiture à la demi-journée ou à la journée : convenez d’abord du prix, des arrêts et des horaires."
+   ],
+   [
+    "Traverser la rue",
+    "Il faut du courage : marchez lentement, d’un pas régulier, les voitures vous contournent. Ou traversez à côté d’un habitant."
+   ]
+  ],
+  "costs": [
+   [
+    "Économique",
+    "environ 35 €",
+    "Auberge au centre, koshari et foul, métro et un site payant par jour."
+   ],
+   [
+    "Moyenne",
+    "environ 90 €",
+    "Bon hôtel, restaurants, Uber, les principaux musées et un chauffeur pour les excursions."
+   ],
+   [
+    "Haute",
+    "dès 230 €",
+    "Hôtel sur le Nil ou avec vue sur les pyramides, guide privé et dîners élégants."
+   ]
+  ],
+  "costnote": "Estimations par personne et par jour, hors vol, avec un euro à environ 58 livres égyptiennes (décembre 2026). Les prix des monuments changent souvent : vérifiez-les sur le site officiel avant de partir.",
+  "tips": [
+   [
+    "Visa",
+    "On l’obtient à l’arrivée à l’aéroport ou en ligne avant le départ, sur le site officiel visa2egypt.gov.eg. À partir du 1er janvier 2027, le visa à une entrée passe à 33 dollars, plus quelques dollars de frais. Le passeport doit être valable au moins six mois."
+   ],
+   [
+    "Ceux qui vous abordent",
+    "« C’est fermé aujourd’hui », « venez chez mon ami », « c’est un cadeau » : près des monuments, c’est presque toujours pour vous vendre quelque chose. Souriez, dites « la, shukran » (non, merci) et continuez. Ce n’est pas dangereux, juste insistant."
+   ],
+   [
+    "Cartes et pourboires",
+    "Sur les sites et dans les musées, on paie presque uniquement par carte ; aux marchés, dans les taxis et pour les pourboires, il faut des espèces. Gardez toujours de petits billets : le pourboire, le bakchich, fait partie du quotidien."
+   ],
+   [
+    "Comment s’habiller",
+    "Des vêtements confortables couvrant épaules et genoux, pour tous. Dans les mosquées, on ôte ses chaussures et les femmes se couvrent les cheveux."
+   ],
+   [
+    "Vendredi et ramadan",
+    "Le vendredi matin, la ville dort et les mosquées ferment aux visiteurs pendant la prière. Pendant le ramadan, les sites ferment plus tôt, mais les soirées sont magnifiques."
+   ],
+   [
+    "Sécurité et urgences",
+    "Les zones touristiques sont très surveillées. Lisez tout de même les conseils aux voyageurs avant de partir. Police touristique 126, ambulance 123. Prises comme en Europe."
+   ]
+  ],
+  "teaser": "Pyramides, minarets et une circulation légendaire : cinq mille ans d’histoire qui klaxonnent.",
+  "facts": [
+   "3–5 jours",
+   "octobre–février",
+   "environ 90 € par jour"
+  ],
+  "src": "Moyennes 1991–2020 de l’aéroport du Caire ; les heures de soleil datent d’une période antérieure.",
+  "places": {
+   "giza": [
+    "On les a vues mille fois en photo, et en vrai elles sont encore plus grandes qu’on ne l’imagine.",
+    "Tous les jours dès 7 h, dernière entrée à 16 h. Billet 700 livres égyptiennes (12 €), 1 500 de plus pour entrer dans la Grande Pyramide. On entre par le centre des visiteurs, avec navettes gratuites entre les arrêts.",
+    "La dernière merveille antique encore debout",
+    "La Grande Pyramide fut bâtie pour le pharaon Khéops vers 2600 avant Jésus-Christ : 146 mètres de haut et environ 2,3 millions de blocs. Elle resta l’édifice le plus haut du monde pendant plus de 3 700 ans. À l’origine, elle était revêtue de calcaire blanc et lisse, dont une bonne part finit dans les palais du Caire ; au sommet de celle de Khéphren, il en reste un morceau. Venez à l’ouverture, avant les cars, et descendez au belvédère pour les voir toutes ensemble. L’intérieur de Khéops est un couloir étroit, raide et chaud, avec une salle vide au bout : émouvant, mais pas pour les claustrophobes. Terminez par le Sphinx."
+   ],
+   "gem": [
+    "Le nouveau musée près des pyramides : tout le trésor de Toutânkhamon réuni, dans des salles immenses et lumineuses.",
+    "Galeries tous les jours 9 h-18 h ; mercredi et samedi jusqu’à 21 h. Depuis novembre 2026, 35 dollars, environ 33 €. Achetez en ligne le jour et l’heure. Comptez au moins trois heures.",
+    "Toutânkhamon et tout son trésor",
+    "Il a fallu plus de vingt ans : le concours date de 2002, l’ouverture complète de novembre 2025. Une statue de Ramsès II de 11 mètres vous accueille ; pendant un demi-siècle, elle est restée au milieu des voitures devant la gare. Montez le grand escalier parmi des dizaines de statues de rois et de dieux : en haut, une baie vitrée avec les pyramides derrière. Puis les salles de Toutânkhamon : sa tombe, trouvée presque intacte en 1922, contenait plus de cinq mille objets, réunis ici pour la première fois, du masque d’or aux sandales. Commencez par là, puis revenez sur vos pas tranquillement. Le mercredi et le samedi soir, il y a moins de monde."
+   ],
+   "tahrir": [
+    "Le musée historique, un palais rose de 1902 plein de vitrines en bois, où l’on regarde l’Égypte comme il y a cent ans.",
+    "En général 9 h-17 h, 550 livres (environ 9,50 €). Métro Sadat, lignes 1 et 2. Toutânkhamon et les momies royales n’y sont plus.",
+    "Le musée rose, comme il y a cent ans",
+    "Quand les pièces les plus célèbres sont parties, beaucoup ont cru que cela n’en valait plus la peine. C’est l’inverse : moins de foule, et la place pour regarder. Arrêtez-vous dans la grande salle centrale devant les statues géantes d’Amenhotep III et de la reine Tiyi, puis cherchez la salle d’Akhenaton, le pharaon qui changea de religion et se fit représenter le visage allongé et les hanches larges. Le bâtiment, dessiné par un architecte français et construit par une entreprise italienne, est lui-même une pièce de musée. Dehors, la place Tahrir, où une foule immense réclama en 2011 la fin du régime de Moubarak."
+   ],
+   "nmec": [
+    "Un musée moderne avec toute l’histoire de l’Égypte dans une salle et, en dessous, dans le noir, les pharaons en personne.",
+    "En général 9 h-17 h, 550 livres (environ 9,50 €) ; une hausse est prévue en avril 2027. À 10 minutes de taxi des églises coptes. Pas de photos dans la salle des momies.",
+    "Face à face avec Ramsès II",
+    "Le 3 avril 2021, la ville s’arrêta : vingt-deux rois et reines traversèrent Le Caire de nuit, chacun sur son char doré, de l’ancien musée à celui-ci. Ils reposent aujourd’hui dans une galerie sombre conçue comme une tombe, dans des vitrines climatisées. On voit les cheveux de Ramsès II, les mains de Séthi Ier, le visage de la reine Hatchepsout : ils ont plus de trois mille ans et semblent dormir. Parlez bas, ce sont des personnes. À l’étage, une seule grande salle raconte le pays de la préhistoire à nos jours, avec peu d’objets bien choisis. On voit tout en une heure et demie, et c’est le musée le plus facile avec des enfants."
+   ],
+   "cittadella": [
+    "La forteresse de Saladin, avec une mosquée aux coupoles d’argent et tout Le Caire à ses pieds, jusqu’aux pyramides.",
+    "Tous les jours 8 h-17 h environ, 550 livres (environ 9,50 €), mosquée comprise. Allez-y tôt : l’air est plus clair. Le vendredi à midi, la mosquée ferme pour la prière.",
+    "La forteresse de Saladin sur la ville",
+    "Saladin la commença en 1176 pour se défendre des croisés, et pendant près de sept cents ans, qui gouvernait l’Égypte gouvernait d’ici. La mosquée que l’on voit de toute la ville est bien plus récente : Méhémet Ali la voulut au XIXe siècle, à l’image de celles d’Istanbul, avec des murs revêtus d’albâtre. C’était un homme résolu : en 1811, il invita à une fête les chefs mamelouks, ses rivaux, et les fit tuer à la sortie. Dans la cour, une horloge offerte par la France en échange de l’obélisque de la place de la Concorde : on plaisante ici en disant qu’elle n’a presque jamais marché. Allez ensuite à la terrasse : par temps clair, on voit les pyramides."
+   ],
+   "hassan": [
+    "Deux mosquées géantes face à face, au pied de la Citadelle : l’une du XIVe siècle, l’autre de six siècles plus jeune.",
+    "Tous les jours en journée, 220 livres (environ 4 €) pour les deux ; fermé aux visiteurs le vendredi matin. Ôtez vos chaussures, couvrez épaules et genoux ; un foulard pour les femmes.",
+    "La cour la plus solennelle du Caire",
+    "Le sultan Hassan la commença en 1356, en pleine peste noire, en partie avec les biens de ceux qui étaient morts sans héritiers. Il voulait stupéfier : le portail mesure 38 mètres. En 1361, un minaret s’effondra et tua environ trois cents personnes, dont beaucoup d’enfants de l’école ; peu après, le sultan fut assassiné, son corps ne fut jamais retrouvé et le tombeau resta sans lui. Passez par le couloir sombre et débouchez dans la cour : quatre arcs énormes, un par école de droit, et un silence qui semble impossible dans cette ville. La mosquée d’en face, al-Rifaï, abrite les tombes des derniers rois d’Égypte et du chah d’Iran."
+   ],
+   "ibntulun": [
+    "Une cour immense et presque vide, des arcs tous pareils et un escalier qui tourne autour du minaret.",
+    "Gratuit, tous les jours en journée ; un petit pourboire à qui vous donne les surchaussures. À côté, la maison-musée Gayer-Anderson, 100 livres, moins de 2 € : ne la manquez pas.",
+    "La mosquée la plus ancienne et silencieuse",
+    "Elle fut achevée en 879 par un gouverneur venu d’Irak, qui voulait une ville à lui : cette ville fut rasée, pas la mosquée, aujourd’hui la plus ancienne du Caire à avoir gardé sa forme. Elle est de brique et de stuc, sans or. Les habitants racontent que l’arche de Noé s’arrêta sur cette colline, et que la forme du minaret naquit quand Ibn Touloun, distrait en réunion, enroula une feuille autour de son doigt. Montez : on voit les toits, les paraboles et les minarets jusqu’à la Citadelle. La maison voisine, deux demeures reliées par un petit pont, appartenait à un major anglais collectionneur, et apparaît dans un James Bond."
+   ],
+   "khan": [
+    "Le grand marché, un labyrinthe de lampes, d’épices, d’argent et de vendeurs qui vous saluent en cinq langues.",
+    "Gratuit ; les boutiques ouvrent vers 10 h et restent jusqu’au soir. Le dimanche, beaucoup sont fermées. Mieux après le coucher du soleil, quand il fait frais et que les lampes s’allument.",
+    "Lampes, épices et thé à la menthe",
+    "Il naquit en 1382 comme auberge pour les caravanes, bâtie par l’émir al-Khalili : les marchands dormaient en haut et vendaient en bas. Les rues principales offrent surtout des souvenirs ; glissez-vous dans les ruelles derrière, où l’on travaille encore le cuivre et l’argent et où les habitants achètent tissus et épices. Marchander fait partie du jeu : proposez la moitié, souriez, et si le prix ne va pas, partez, on vous rappelle souvent. Puis asseyez-vous au Fishawi, le café aux miroirs, ouvert depuis plus de deux siècles : Naguib Mahfouz, le prix Nobel, y venait écrire. Un thé à la menthe, et regardez passer Le Caire."
+   ],
+   "muizz": [
+    "Un kilomètre de mosquées, de fontaines et de palais médiévaux alignés : la grand-rue du Caire d’il y a mille ans.",
+    "La rue est gratuite et en partie piétonne ; un seul billet de 220 livres (environ 4 €) ouvre les principaux monuments. Venez en fin d’après-midi et restez quand elle s’illumine.",
+    "Mille ans d’histoire dans une seule rue",
+    "Elle porte le nom du calife fatimide qui, en 973, fit du Caire sa capitale. Partez de la porte nord, Bab al-Futuh, et descendez. Le complexe du sultan Qalawun, de 1285, est l’arrêt à ne pas manquer : son hôpital soignait gratuitement tout le monde, même en musique, et son mausolée de verres colorés et de marbres coupe le souffle. Tout près, la maison al-Suhaymi montre comment vivaient les riches marchands, avec ses fenêtres de bois ajouré. Au-delà du Khan el-Khalili, on arrive à Bab Zuweila, la porte sud : on y exposait les têtes des condamnés, on monte aujourd’hui sur ses minarets pour la plus belle vue du quartier."
+   ],
+   "azhar": [
+    "Pelouses, palmiers et fontaines sur une colline, face aux mosquées de la vieille ville : la respiration que Le Caire vous fait désirer.",
+    "Ouvert jusque tard le soir, billet de quelques dizaines de livres. Arrivez une heure avant le coucher du soleil. Le vendredi, c’est plein de familles. On y va en taxi.",
+    "Le plus beau couchant, sur une décharge",
+    "Pendant des siècles, cette colline fut la décharge de la ville : sous l’herbe, il y avait jusqu’à quarante mètres de gravats. En 1984, l’Aga Khan, qui voulait offrir un parc au Caire, choisit cet endroit précis, et il fallut plus de vingt ans et trente millions de dollars pour en arriver là. En creusant, on trouva un pan de muraille du temps de Saladin, long d’un kilomètre et demi, que personne ne voyait depuis des siècles. On y croise aujourd’hui couples, étudiants et familles en pique-nique. Prenez une table au restaurant de la colline et attendez le couchant : quand les appels à la prière montent des minarets, l’un après l’autre, vous savez où vous êtes."
+   ],
+   "copto": [
+    "Les plus anciennes églises de la ville, enfermées dans une forteresse romaine : ruelles propres, encens et silence.",
+    "Les églises sont gratuites, en général 9 h-16 h ; le Musée copte coûte 280 livres (environ 5 €). Métro ligne 1, station Mar Girgis, juste devant. Messe le dimanche matin.",
+    "Églises suspendues et synagogue secrète",
+    "Les coptes sont les chrétiens d’Égypte, et ils étaient là bien avant l’islam. L’Église suspendue porte ce nom parce qu’elle est en l’air, bâtie au-dessus d’une porte de la forteresse romaine de Babylone : par une vitre au sol, on voit le vide. Le plafond de bois rappelle une barque renversée. À quelques pas, sous l’église Saint-Serge, la grotte où, selon la tradition, la Sainte Famille s’arrêta en fuyant Hérode. Puis la synagogue Ben Ezra : à la fin du XIXe siècle, on trouva dans un réduit environ trois cent mille feuillets médiévaux, lettres, contrats, listes de courses, qui ont raconté la vie de tout un monde."
+   ],
+   "torre": [
+    "L’île verte au milieu du fleuve : cafés, galeries, une tour en forme de lotus et des voiliers au couchant.",
+    "La tour est ouverte jusque tard le soir. Pour une felouque, le bateau à voile, allez sur la Corniche vers 17 h et convenez du prix du bateau entier avant de monter.",
+    "En felouque sur le Nil au couchant",
+    "La tour, haute de 187 mètres, date de 1961 et ressemble à une fleur de lotus en béton. L’histoire que l’on raconte est digne d’un film d’espionnage : les Américains auraient donné au président Nasser quelques millions de dollars pour se le concilier, et il les aurait dépensés dans une tour inutile et bien visible. De la terrasse, à 143 mètres, on voit le désert commencer là où finit la ville. Zamalek, en bas, est le quartier des arbres et des ambassades, parfait pour déjeuner au calme. Puis descendez au fleuve : une felouque glisse sans moteur, la circulation devient un bruit lointain et, pendant une heure, Le Caire est un lieu silencieux."
+   ],
+   "saqqara": [
+    "La pyramide à degrés, la première de toutes, et des tombes aux scènes de vie quotidienne encore colorées.",
+    "Tous les jours dès 8 h, dernière entrée à 16 h. Site et musée 600 livres (environ 10 €), 280 de plus pour entrer dans la pyramide. À une heure de voiture du centre : prenez un chauffeur pour une demi-journée.",
+    "La première pyramide de l’histoire",
+    "Tout commence ici, environ un siècle avant Gizeh : l’architecte Imhotep essaya d’empiler six tombes plates l’une sur l’autre pour le pharaon Djéser, et inventa la pyramide. On l’admira tant que, des siècles plus tard, on l’adorait comme un dieu. C’est la plus ancienne grande construction de pierre d’Égypte. Mais le plus beau est autour : dans les tombes des dignitaires, comme celle de Mérérouka, on voit des pêcheurs, des hippopotames, des danseuses, un homme qui trait une vache, sculptés il y a plus de quatre mille ans. Si vous aimez le mystère, ajoutez le Sérapéum, galerie souterraine aux énormes cercueils de granit des taureaux sacrés. Et, contrairement à Gizeh, on y est souvent presque seul."
+   ],
+   "dahshur": [
+    "Deux pyramides énormes dans le désert et presque personne autour : l’une est tordue, dans l’autre on entre gratuitement.",
+    "Tous les jours dès 8 h, dernière entrée à 16 h ; 200 livres (environ 3,50 €). À combiner avec Saqqarah et le même chauffeur. Prenez de l’eau : il n’y a pas de boutiques.",
+    "Les pyramides sans la foule",
+    "Ce sont les répétitions générales de Gizeh, et le même pharaon fit les deux : Snéfrou, le père de Khéops. La première, la Rhomboïdale, commença trop raide : à mi-chantier on changea la pente, et elle garda cette étrange cassure. C’est aussi celle qui a le mieux conservé son revêtement lisse d’origine. Avec la seconde, la Pyramide rouge, on trouva le bon angle : c’est la première vraie pyramide à faces lisses de l’histoire. Ici, l’entrée à l’intérieur est comprise : on monte jusqu’au trou dans le flanc, on descend un couloir long et bas, et l’on arrive dans des salles au plafond à degrés. Il fait chaud et l’air est lourd, mais il n’y a que vous et quatre mille six cents ans."
+   ]
+  }
+ }
+}

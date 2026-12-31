@@ -1,0 +1,117 @@
+{
+ "giza": {
+  "author": "M1chu",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Khafre_and_Sphinx,_Giza,_Greater_Cairo,_Egypt.jpg",
+  "w": 640,
+  "h": 425,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "gem": {
+  "author": "Slyronit",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Ramesses_II_at_the_Grand_Egyptian_Museum.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "edited": true
+ },
+ "tahrir": {
+  "author": "Christophe Badoux",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Egyptian_museum_cairo.JPG",
+  "w": 640,
+  "h": 465,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "nmec": {
+  "author": "Roland Unger",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:NMEC-MainEntrance.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "cittadella": {
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cairo,_Cairo_Citadel,_Muhammad_Ali_Mosque,_Egypt.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "hassan": {
+  "author": "Chris Karman",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cairo-Moskee_Sultan_Hassan_-_Moskee_ar-Rifai.jpg",
+  "w": 640,
+  "h": 407,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "ibntulun": {
+  "author": "Berthold Werner",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_7.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "edited": true
+ },
+ "khan": {
+  "author": "Joelsuganth",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Khan_el_khalili.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "edited": true
+ },
+ "muizz": {
+  "author": "Mohamed abdelzaher",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Qalawun_Complex_morning.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "azhar": {
+  "author": "Synaps commons",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Azhar_Park_in_Cairo,_Egypt.jpg",
+  "w": 640,
+  "h": 360,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "copto": {
+  "author": "Radosław Botev",
+  "license": "CC BY 3.0 PL",
+  "source": "https://commons.wikimedia.org/wiki/File:Hanging_Church_Cairo.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by/3.0/pl"
+ },
+ "torre": {
+  "author": "Shivani Singh04",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cairo_Tower_on_Nile.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "saqqara": {
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Saqqara,_Pyramid_of_Djoser,_Ancient_Egypt.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "dahshur": {
+  "author": "Hispalois",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:BentPyramid_general.JPG",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ }
+}
