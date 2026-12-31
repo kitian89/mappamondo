@@ -100,6 +100,7 @@
   2,
   2
  ],
+ "must": 5,
  "places": [
   {
    "id": "opera",
@@ -121,61 +122,6 @@
    "u": "https://www.bridgeclimb.com/"
   },
   {
-   "id": "rocks",
-   "n": "The Rocks",
-   "q": "The Rocks, Sydney",
-   "a": "George Street e Playfair Street",
-   "u": ""
-  },
-  {
-   "id": "botanic",
-   "n": {
-    "it": "Giardino botanico e Mrs Macquarie’s Chair",
-    "en": "Royal Botanic Garden and Mrs Macquarie’s Chair",
-    "es": "Jardín Botánico y Mrs Macquarie’s Chair",
-    "fr": "Jardin botanique et Mrs Macquarie’s Chair"
-   },
-   "q": "Mrs Macquarie’s Chair",
-   "a": "Mrs Macquaries Road",
-   "u": "https://www.botanicgardens.org.au/"
-  },
-  {
-   "id": "artgallery",
-   "n": "Art Gallery of New South Wales",
-   "a": "Art Gallery Road, The Domain",
-   "u": "https://www.artgallery.nsw.gov.au/"
-  },
-  {
-   "id": "barracks",
-   "n": {
-    "it": "Hyde Park Barracks e Hyde Park",
-    "en": "Hyde Park Barracks and Hyde Park",
-    "es": "Hyde Park Barracks y Hyde Park",
-    "fr": "Hyde Park Barracks et Hyde Park"
-   },
-   "q": "Hyde Park Barracks Museum",
-   "a": "Macquarie Street, Queens Square",
-   "u": "https://mhnsw.au/visit-us/hyde-park-barracks/"
-  },
-  {
-   "id": "qvb",
-   "n": "Queen Victoria Building",
-   "a": "455 George Street",
-   "u": "https://www.qvb.com.au/"
-  },
-  {
-   "id": "darling",
-   "n": {
-    "it": "Darling Harbour e Barangaroo",
-    "en": "Darling Harbour and Barangaroo",
-    "es": "Darling Harbour y Barangaroo",
-    "fr": "Darling Harbour et Barangaroo"
-   },
-   "q": "Darling Harbour",
-   "a": "Pyrmont Bridge, Cockle Bay",
-   "u": ""
-  },
-  {
    "id": "bondi",
    "n": {
     "it": "Bondi e la passeggiata per Coogee",
@@ -185,6 +131,13 @@
    },
    "q": "Bondi Beach",
    "a": "Campbell Parade, Bondi Beach",
+   "u": ""
+  },
+  {
+   "id": "rocks",
+   "n": "The Rocks",
+   "q": "The Rocks, Sydney",
+   "a": "George Street e Playfair Street",
    "u": ""
   },
   {
@@ -200,6 +153,62 @@
    "u": ""
   },
   {
+   "id": "bluemountains",
+   "n": {
+    "it": "Blue Mountains",
+    "en": "Blue Mountains",
+    "es": "Montañas Azules",
+    "fr": "Montagnes Bleues"
+   },
+   "q": "Echo Point Lookout, Katoomba",
+   "a": "Echo Point Road, Katoomba",
+   "u": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/blue-mountains-national-park",
+   "out": true
+  },
+  {
+   "id": "darling",
+   "n": {
+    "it": "Darling Harbour e Barangaroo",
+    "en": "Darling Harbour and Barangaroo",
+    "es": "Darling Harbour y Barangaroo",
+    "fr": "Darling Harbour et Barangaroo"
+   },
+   "q": "Darling Harbour",
+   "a": "Pyrmont Bridge, Cockle Bay",
+   "u": ""
+  },
+  {
+   "id": "botanic",
+   "n": {
+    "it": "Giardino botanico e Mrs Macquarie’s Chair",
+    "en": "Royal Botanic Garden and Mrs Macquarie’s Chair",
+    "es": "Jardín Botánico y Mrs Macquarie’s Chair",
+    "fr": "Jardin botanique et Mrs Macquarie’s Chair"
+   },
+   "q": "Mrs Macquarie’s Chair",
+   "a": "Mrs Macquaries Road",
+   "u": "https://www.botanicgardens.org.au/"
+  },
+  {
+   "id": "taronga",
+   "n": "Taronga Zoo",
+   "q": "Taronga Zoo Sydney",
+   "a": "Bradleys Head Road, Mosman",
+   "u": "https://www.taronga.org.au/sydney-zoo"
+  },
+  {
+   "id": "artgallery",
+   "n": "Art Gallery of New South Wales",
+   "a": "Art Gallery Road, The Domain",
+   "u": "https://www.artgallery.nsw.gov.au/"
+  },
+  {
+   "id": "qvb",
+   "n": "Queen Victoria Building",
+   "a": "455 George Street",
+   "u": "https://www.qvb.com.au/"
+  },
+  {
    "id": "watsons",
    "n": {
     "it": "Watsons Bay e South Head",
@@ -212,11 +221,16 @@
    "u": ""
   },
   {
-   "id": "taronga",
-   "n": "Taronga Zoo",
-   "q": "Taronga Zoo Sydney",
-   "a": "Bradleys Head Road, Mosman",
-   "u": "https://www.taronga.org.au/sydney-zoo"
+   "id": "barracks",
+   "n": {
+    "it": "Hyde Park Barracks e Hyde Park",
+    "en": "Hyde Park Barracks and Hyde Park",
+    "es": "Hyde Park Barracks y Hyde Park",
+    "fr": "Hyde Park Barracks et Hyde Park"
+   },
+   "q": "Hyde Park Barracks Museum",
+   "a": "Macquarie Street, Queens Square",
+   "u": "https://mhnsw.au/visit-us/hyde-park-barracks/"
   },
   {
    "id": "newtown",
@@ -229,19 +243,6 @@
    "q": "King Street, Newtown",
    "a": "King Street, Newtown",
    "u": ""
-  },
-  {
-   "id": "bluemountains",
-   "n": {
-    "it": "Blue Mountains",
-    "en": "Blue Mountains",
-    "es": "Montañas Azules",
-    "fr": "Montagnes Bleues"
-   },
-   "q": "Echo Point Lookout, Katoomba",
-   "a": "Echo Point Road, Katoomba",
-   "u": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/blue-mountains-national-park",
-   "out": true
   }
  ],
  "itin": [

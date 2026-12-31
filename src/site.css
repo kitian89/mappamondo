@@ -204,6 +204,7 @@ footer a{display:block;color:#cfdbe5;text-decoration:none;padding:3px 0}footer a
 .gl2{display:flex;flex-wrap:wrap;gap:0 18px;font-weight:600;font-size:.94rem}.gl2 a,.iday p>a{display:inline-block;padding:9px 0}
 .g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}.g2 .box{margin:0}.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.g2+.box{margin-top:12px}
 .pill.best{background:var(--acc);color:var(--onacc)}.g2 .pill{margin-bottom:8px}
+em.pill{font-style:normal;margin-bottom:4px;font-size:.74rem;padding:1px 9px}.gb2 h3 .pill{display:table;margin-bottom:8px}
 .wn{font:700 1.4rem "Bricolage Grotesque",system-ui,sans-serif}
 .wc{--b:#C77700;list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}.wcr{--b:#0E7C86}
 :root[data-theme="dark"] .wc{--b:#C98312}:root[data-theme="dark"] .wcr{--b:#1C9FB0}

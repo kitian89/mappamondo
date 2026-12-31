@@ -100,6 +100,7 @@
   2,
   2
  ],
+ "must": 4,
  "places": [
   {
    "id": "apartheid",
@@ -114,12 +115,6 @@
    "u": "https://www.apartheidmuseum.org/"
   },
   {
-   "id": "consthill",
-   "n": "Constitution Hill",
-   "a": "11 Kotze Street, Braamfontein",
-   "u": "https://www.constitutionhill.org.za/"
-  },
-  {
    "id": "mandela",
    "n": {
     "it": "Casa di Mandela e Vilakazi Street",
@@ -130,6 +125,25 @@
    "q": "Mandela House",
    "a": "8115 Vilakazi Street, Orlando West, Soweto",
    "u": "https://www.mandelahouse.com/"
+  },
+  {
+   "id": "consthill",
+   "n": "Constitution Hill",
+   "a": "11 Kotze Street, Braamfontein",
+   "u": "https://www.constitutionhill.org.za/"
+  },
+  {
+   "id": "cradle",
+   "n": {
+    "it": "Culla dell’Umanità",
+    "en": "Cradle of Humankind",
+    "es": "Cuna de la Humanidad",
+    "fr": "Berceau de l’humanité"
+   },
+   "q": "Maropeng Visitor Centre",
+   "a": "R400, Mogale City",
+   "u": "https://www.maropeng.co.za/",
+   "out": true
   },
   {
    "id": "pieterson",
@@ -144,11 +158,43 @@
    "u": ""
   },
   {
+   "id": "pilanesberg",
+   "n": {
+    "it": "Safari al Pilanesberg",
+    "en": "Pilanesberg safari",
+    "es": "Safari en Pilanesberg",
+    "fr": "Safari au Pilanesberg"
+   },
+   "q": "Pilanesberg National Park",
+   "a": "Mogwase, North West",
+   "u": "https://www.pilanesbergnationalpark.org/",
+   "out": true
+  },
+  {
+   "id": "goldreef",
+   "n": "Gold Reef City",
+   "q": "Gold Reef City Theme Park",
+   "a": "Northern Parkway, Ormonde",
+   "u": "https://www.goldreefcity.co.za/"
+  },
+  {
    "id": "towers",
    "n": "Orlando Towers",
    "q": "Orlando Towers, Soweto",
    "a": "Chris Hani Road, Orlando, Soweto",
    "u": "https://sowetotowers.co.za/"
+  },
+  {
+   "id": "sandton",
+   "n": {
+    "it": "Sandton e Nelson Mandela Square",
+    "en": "Sandton and Nelson Mandela Square",
+    "es": "Sandton y Nelson Mandela Square",
+    "fr": "Sandton et Nelson Mandela Square"
+   },
+   "q": "Nelson Mandela Square, Sandton",
+   "a": "West Street e Maude Street, Sandton",
+   "u": ""
   },
   {
    "id": "braam",
@@ -165,25 +211,6 @@
    "u": ""
   },
   {
-   "id": "sandton",
-   "n": {
-    "it": "Sandton e Nelson Mandela Square",
-    "en": "Sandton and Nelson Mandela Square",
-    "es": "Sandton y Nelson Mandela Square",
-    "fr": "Sandton et Nelson Mandela Square"
-   },
-   "q": "Nelson Mandela Square, Sandton",
-   "a": "West Street e Maude Street, Sandton",
-   "u": ""
-  },
-  {
-   "id": "goldreef",
-   "n": "Gold Reef City",
-   "q": "Gold Reef City Theme Park",
-   "a": "Northern Parkway, Ormonde",
-   "u": "https://www.goldreefcity.co.za/"
-  },
-  {
    "id": "sisulu",
    "n": {
     "it": "Giardino botanico Walter Sisulu",
@@ -194,32 +221,6 @@
    "q": "Walter Sisulu National Botanical Garden",
    "a": "Malcolm Road, Poortview, Roodepoort",
    "u": "https://www.sanbi.org/gardens/walter-sisulu/"
-  },
-  {
-   "id": "cradle",
-   "n": {
-    "it": "Culla dell’Umanità",
-    "en": "Cradle of Humankind",
-    "es": "Cuna de la Humanidad",
-    "fr": "Berceau de l’humanité"
-   },
-   "q": "Maropeng Visitor Centre",
-   "a": "R400, Mogale City",
-   "u": "https://www.maropeng.co.za/",
-   "out": true
-  },
-  {
-   "id": "pilanesberg",
-   "n": {
-    "it": "Safari al Pilanesberg",
-    "en": "Pilanesberg safari",
-    "es": "Safari en Pilanesberg",
-    "fr": "Safari au Pilanesberg"
-   },
-   "q": "Pilanesberg National Park",
-   "a": "Mogwase, North West",
-   "u": "https://www.pilanesbergnationalpark.org/",
-   "out": true
   }
  ],
  "itin": [

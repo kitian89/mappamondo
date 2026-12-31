@@ -114,6 +114,7 @@
   1,
   2
  ],
+ "must": 5,
  "places": [
   {
    "id": "sagrada",
@@ -128,6 +129,20 @@
    "u": "https://parkguell.barcelona/"
   },
   {
+   "id": "boqueria",
+   "n": "La Rambla · La Boqueria",
+   "q": "Mercat de la Boqueria",
+   "a": "La Rambla, 91",
+   "u": "https://www.boqueria.barcelona/"
+  },
+  {
+   "id": "gotic",
+   "n": "Barri Gòtic",
+   "q": "Catedral de Barcelona",
+   "a": "Pla de la Seu, 3",
+   "u": "https://catedralbcn.org/"
+  },
+  {
    "id": "batllo",
    "n": "Casa Batlló",
    "a": "Passeig de Gràcia, 43",
@@ -138,33 +153,6 @@
    "n": "La Pedrera (Casa Milà)",
    "a": "Passeig de Gràcia, 92",
    "u": "https://www.lapedrera.com/"
-  },
-  {
-   "id": "gotic",
-   "n": "Barri Gòtic",
-   "q": "Catedral de Barcelona",
-   "a": "Pla de la Seu, 3",
-   "u": "https://catedralbcn.org/"
-  },
-  {
-   "id": "boqueria",
-   "n": "La Rambla · La Boqueria",
-   "q": "Mercat de la Boqueria",
-   "a": "La Rambla, 91",
-   "u": "https://www.boqueria.barcelona/"
-  },
-  {
-   "id": "palau",
-   "n": "Palau de la Música Catalana",
-   "a": "Carrer Palau de la Música, 4-6",
-   "u": "https://www.palaumusica.cat/"
-  },
-  {
-   "id": "born",
-   "n": "El Born · Santa Maria del Mar",
-   "q": "Basílica de Santa Maria del Mar",
-   "a": "Plaça de Santa Maria, 1",
-   "u": ""
   },
   {
    "id": "picasso",
@@ -180,17 +168,31 @@
    "u": "https://www.museunacional.cat/"
   },
   {
+   "id": "montserrat",
+   "n": "Montserrat",
+   "q": "Monestir de Montserrat",
+   "a": "08199 Montserrat",
+   "u": "https://www.montserratvisita.com/",
+   "out": true
+  },
+  {
+   "id": "born",
+   "n": "El Born · Santa Maria del Mar",
+   "q": "Basílica de Santa Maria del Mar",
+   "a": "Plaça de Santa Maria, 1",
+   "u": ""
+  },
+  {
+   "id": "palau",
+   "n": "Palau de la Música Catalana",
+   "a": "Carrer Palau de la Música, 4-6",
+   "u": "https://www.palaumusica.cat/"
+  },
+  {
    "id": "barceloneta",
    "n": "La Barceloneta",
    "q": "Platja de la Barceloneta",
    "a": "Passeig Marítim de la Barceloneta",
-   "u": ""
-  },
-  {
-   "id": "bunkers",
-   "n": "Bunkers del Carmel (Turó de la Rovira)",
-   "q": "Turó de la Rovira",
-   "a": "Carrer de Marià Labèrnia, s/n",
    "u": ""
   },
   {
@@ -200,12 +202,11 @@
    "u": "https://santpaubarcelona.org/"
   },
   {
-   "id": "montserrat",
-   "n": "Montserrat",
-   "q": "Monestir de Montserrat",
-   "a": "08199 Montserrat",
-   "u": "https://www.montserratvisita.com/",
-   "out": true
+   "id": "bunkers",
+   "n": "Bunkers del Carmel (Turó de la Rovira)",
+   "q": "Turó de la Rovira",
+   "a": "Carrer de Marià Labèrnia, s/n",
+   "u": ""
   }
  ],
  "itin": [

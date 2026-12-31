@@ -82,6 +82,8 @@ Gli indirizzi si ricavano dai nomi: se cambi un nome, cambia anche l'indirizzo. 
 ## Guide complete delle città (`guides/`)
 Una città con il file `guides/<id>.json` ha la pagina completa (posti, quando andare, meteo, itinerari, dove dormire, cibo, trasporti, costi, consigli); le altre restano nella versione breve.
 
+`places` è in ordine di importanza; i primi `must` posti hanno l’etichetta «Da non perdere».
+
 Campi facoltativi: `notice` in ogni lingua (titolo, testi, link) mostra un avviso datato sopra la guida, per i paesi sconsigliati; `far: "driving"` fa partire in auto i percorsi delle gite. A sud dell’equatore le `seasons` cominciano dalla primavera di settembre.
 
 Le sezioni sono quattro tab, con il meteo richiuso dentro Quando; Consigli ne contiene altre cinque (dormire, mangiare, muoversi, costi, pratici). In ogni lingua `teaser` è la riga per la scheda e per Google, `facts` il riepilogo in alto, e ogni posto ha descrizione, consiglio, riga breve e approfondimento. Le miniature quadrate da 192 px stanno in `guides/img/<id>/s/`.

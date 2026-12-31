@@ -10,25 +10,25 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 e = lambda s: html.escape(str(s), quote=True)
 
 L = {
-    'it': dict(next='Avanti', more='Leggi tutto', less='Mostra meno', full='Guida completa', facts='Durata consigliata|Periodo migliore|Spesa media a persona', days1='1 giorno', daysN='{n} giorni', dayN='Giorno {n}', places='Da vedere', when='Quando andare', weather='Meteo durante l’anno', itin='Itinerari pronti', zones='Dove dormire', food='Cosa mangiare', move='Arrivare e muoversi',
+    'it': dict(must='Da non perdere', next='Avanti', more='Leggi tutto', less='Mostra meno', full='Guida completa', facts='Durata consigliata|Periodo migliore|Spesa media a persona', days1='1 giorno', daysN='{n} giorni', dayN='Giorno {n}', places='Da vedere', when='Quando andare', weather='Meteo durante l’anno', itin='Itinerari pronti', zones='Dove dormire', food='Cosa mangiare', move='Arrivare e muoversi',
                costs='Quanto costa', tips='Consigli pratici', map='Apri in Google Maps', route='Percorso su Google Maps', site='Sito ufficiale', tip='Consiglio', toc='In questa guida',
                temp='Temperature medie (°C)', tempS='Minima della notte e massima del giorno', rain='Pioggia (mm al mese)', table='Tutti i dati, mese per mese', month='Mese', mn='Min °C', mx='Max °C',
                rd='Giorni di pioggia', sun='Ore di sole', sea='Mare °C', season='Stagione', src='Medie 1991–2020 della stazione dell’aeroporto. Temperatura del mare indicativa.', perday='a persona al giorno',
                checked='Prezzi, orari e biglietti controllati il {d}. Possono cambiare: verifica sul sito ufficiale prima di partire.', photo='Foto', cut='ritagliata', stars=['Possibile', 'Buono', 'Ideale'],
                m='gen feb mar apr mag giu lug ago set ott nov dic'),
-    'en': dict(next='Next', more='Read more', less='Show less', full='Full guide', facts='Suggested stay|Best time|Average cost per person', days1='1 day', daysN='{n} days', dayN='Day {n}', places='What to see', when='When to go', weather='Weather through the year', itin='Ready-made itineraries', zones='Where to stay', food='What to eat', move='Getting there and around',
+    'en': dict(must='Must-see', next='Next', more='Read more', less='Show less', full='Full guide', facts='Suggested stay|Best time|Average cost per person', days1='1 day', daysN='{n} days', dayN='Day {n}', places='What to see', when='When to go', weather='Weather through the year', itin='Ready-made itineraries', zones='Where to stay', food='What to eat', move='Getting there and around',
                costs='What it costs', tips='Practical tips', map='Open in Google Maps', route='Route on Google Maps', site='Official site', tip='Tip', toc='In this guide',
                temp='Average temperatures (°C)', tempS='Night-time low and daytime high', rain='Rainfall (mm per month)', table='All the data, month by month', month='Month', mn='Low °C', mx='High °C',
                rd='Rainy days', sun='Hours of sun', sea='Sea °C', season='Season', src='1991–2020 averages from the airport weather station. Sea temperatures are approximate.', perday='per person per day',
                checked='Prices, hours and tickets checked on {d}. They can change: check the official site before you go.', photo='Photo', cut='cropped', stars=['Possible', 'Good', 'Ideal'],
                m='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'),
-    'es': dict(next='Siguiente', more='Leer más', less='Mostrar menos', full='Guía completa', facts='Estancia recomendada|Mejor época|Gasto medio por persona', days1='1 día', daysN='{n} días', dayN='Día {n}', places='Qué ver', when='Cuándo ir', weather='El tiempo durante el año', itin='Itinerarios listos', zones='Dónde dormir', food='Qué comer', move='Llegar y moverse',
+    'es': dict(must='Imprescindible', next='Siguiente', more='Leer más', less='Mostrar menos', full='Guía completa', facts='Estancia recomendada|Mejor época|Gasto medio por persona', days1='1 día', daysN='{n} días', dayN='Día {n}', places='Qué ver', when='Cuándo ir', weather='El tiempo durante el año', itin='Itinerarios listos', zones='Dónde dormir', food='Qué comer', move='Llegar y moverse',
                costs='Cuánto cuesta', tips='Consejos prácticos', map='Abrir en Google Maps', route='Ruta en Google Maps', site='Web oficial', tip='Consejo', toc='En esta guía',
                temp='Temperaturas medias (°C)', tempS='Mínima de la noche y máxima del día', rain='Lluvia (mm al mes)', table='Todos los datos, mes a mes', month='Mes', mn='Mín. °C', mx='Máx. °C',
                rd='Días de lluvia', sun='Horas de sol', sea='Mar °C', season='Estación', src='Medias 1991–2020 de la estación del aeropuerto. Temperatura del mar orientativa.', perday='por persona y día',
                checked='Precios, horarios y billetes comprobados el {d}. Pueden cambiar: consulta la web oficial antes de viajar.', photo='Foto', cut='recortada', stars=['Posible', 'Bueno', 'Ideal'],
                m='ene feb mar abr may jun jul ago sep oct nov dic'),
-    'fr': dict(next='Suivant', more='Lire la suite', less='Réduire', full='Guide complet', facts='Durée conseillée|Meilleure période|Budget moyen par personne', days1='1 jour', daysN='{n} jours', dayN='Jour {n}', places='À voir', when='Quand partir', weather='La météo au fil de l’année', itin='Itinéraires tout prêts', zones='Où dormir', food='Que manger', move='Arriver et se déplacer',
+    'fr': dict(must='Incontournable', next='Suivant', more='Lire la suite', less='Réduire', full='Guide complet', facts='Durée conseillée|Meilleure période|Budget moyen par personne', days1='1 jour', daysN='{n} jours', dayN='Jour {n}', places='À voir', when='Quand partir', weather='La météo au fil de l’année', itin='Itinéraires tout prêts', zones='Où dormir', food='Que manger', move='Arriver et se déplacer',
                costs='Combien ça coûte', tips='Conseils pratiques', map='Ouvrir dans Google Maps', route='Trajet sur Google Maps', site='Site officiel', tip='Conseil', toc='Dans ce guide',
                temp='Températures moyennes (°C)', tempS='Minimale de la nuit et maximale du jour', rain='Pluie (mm par mois)', table='Toutes les données, mois par mois', month='Mois', mn='Min °C', mx='Max °C',
                rd='Jours de pluie', sun='Heures de soleil', sea='Mer °C', season='Saison', src='Moyennes 1991–2020 de la station de l’aéroport. Température de la mer indicative.', perday='par personne et par jour',
@@ -150,7 +150,8 @@ def render(cid, g, l, city, base):
     sec = []
 
     out = ''
-    for p in ps:
+    for i, p in enumerate(ps):   # in ordine di importanza; i primi `must` hanno l'etichetta
+        best = f'<em class="pill best">{e(t["must"])}</em>' if i < g.get('must', 0) else ''
         d, tip, short, more = tx['places'][p['id']]
         cr, fig, th = g['credits'].get(p['id']), '', ''
         if cr:
@@ -160,7 +161,7 @@ def render(cid, g, l, city, base):
         if cr:
             th = f'<img src="{base}/assets/guides/{cid}/s/{p["id"]}.webp" alt="" width="192" height="192" loading="lazy" decoding="async">'
         site = f'<a href="{e(p["u"])}" rel="noopener" target="_blank">{e(t["site"])}</a>' if p['u'] else ''
-        out += (f'<article class="gp" id="p-{p["id"]}"><button type="button" class="gph" aria-expanded="false">{th}<span><b>{e(p["n"])}</b><small>{e(short)}</small></span></button>{fig}<div class="gb2"><h3>{e(p["n"])}</h3><p>{e(d)}</p><p>{e(more)}</p><p class="gt"><b>{e(t["tip"])}.</b> {e(tip)}</p>'
+        out += (f'<article class="gp" id="p-{p["id"]}"><button type="button" class="gph" aria-expanded="false">{th}<span>{best}<b>{e(p["n"])}</b><small>{e(short)}</small></span></button>{fig}<div class="gb2"><h3>{best}{e(p["n"])}</h3><p>{e(d)}</p><p>{e(more)}</p><p class="gt"><b>{e(t["tip"])}.</b> {e(tip)}</p>'
                 f'<p class="ga">📍 {e(p["a"])}</p><p class="gl2"><a href="{e(maps(p, city))}" rel="noopener" target="_blank">{e(t["map"])}</a>{site}</p></div></article>')
     sec.append(('places', f'<div class="gps">{out}</div>'))
 

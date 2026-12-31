@@ -100,6 +100,7 @@
   2,
   1
  ],
+ "must": 5,
  "places": [
   {
    "id": "fushimi",
@@ -120,25 +121,6 @@
    "u": "https://www.kiyomizudera.or.jp/en/"
   },
   {
-   "id": "higashiyama",
-   "n": {
-    "it": "Higashiyama e la pagoda Yasaka",
-    "en": "Higashiyama and Yasaka Pagoda",
-    "es": "Higashiyama y la pagoda Yasaka",
-    "fr": "Higashiyama et la pagode Yasaka"
-   },
-   "q": "Hokan-ji Temple Yasaka Pagoda",
-   "a": "Yasakakamimachi, Higashiyama",
-   "u": ""
-  },
-  {
-   "id": "gion",
-   "n": "Gion",
-   "q": "Gion Shirakawa",
-   "a": "Gion, Higashiyama",
-   "u": ""
-  },
-  {
    "id": "kinkakuji",
    "n": {
     "it": "Kinkaku-ji, il Padiglione d’oro",
@@ -149,24 +131,6 @@
    "q": "Kinkaku-ji",
    "a": "1 Kinkakujicho, Kita",
    "u": "https://www.shokoku-ji.jp/en/kinkakuji/"
-  },
-  {
-   "id": "ryoanji",
-   "n": "Ryoan-ji",
-   "a": "13 Ryoanji Goryonoshitacho, Ukyo",
-   "u": "http://www.ryoanji.jp/smph/eng/"
-  },
-  {
-   "id": "ginkakuji",
-   "n": {
-    "it": "Ginkaku-ji e Sentiero del Filosofo",
-    "en": "Ginkaku-ji and Philosopher’s Path",
-    "es": "Ginkaku-ji y Paseo del Filósofo",
-    "fr": "Ginkaku-ji et chemin de la Philosophie"
-   },
-   "q": "Ginkaku-ji",
-   "a": "2 Ginkakujicho, Sakyo",
-   "u": "https://www.shokoku-ji.jp/en/ginkakuji/"
   },
   {
    "id": "arashiyama",
@@ -181,10 +145,31 @@
    "u": ""
   },
   {
-   "id": "tenryuji",
-   "n": "Tenryu-ji",
-   "a": "68 Sagatenryuji Susukinobabacho, Ukyo",
-   "u": "https://www.tenryuji.com/en/"
+   "id": "gion",
+   "n": "Gion",
+   "q": "Gion Shirakawa",
+   "a": "Gion, Higashiyama",
+   "u": ""
+  },
+  {
+   "id": "higashiyama",
+   "n": {
+    "it": "Higashiyama e la pagoda Yasaka",
+    "en": "Higashiyama and Yasaka Pagoda",
+    "es": "Higashiyama y la pagoda Yasaka",
+    "fr": "Higashiyama et la pagode Yasaka"
+   },
+   "q": "Hokan-ji Temple Yasaka Pagoda",
+   "a": "Yasakakamimachi, Higashiyama",
+   "u": ""
+  },
+  {
+   "id": "nara",
+   "n": "Nara",
+   "q": "Todai-ji, Nara",
+   "a": "Todai-ji, Zoshicho, Nara",
+   "u": "https://www.todaiji.or.jp/en/",
+   "out": true
   },
   {
    "id": "nijo",
@@ -211,6 +196,18 @@
    "u": ""
   },
   {
+   "id": "ginkakuji",
+   "n": {
+    "it": "Ginkaku-ji e Sentiero del Filosofo",
+    "en": "Ginkaku-ji and Philosopher’s Path",
+    "es": "Ginkaku-ji y Paseo del Filósofo",
+    "fr": "Ginkaku-ji et chemin de la Philosophie"
+   },
+   "q": "Ginkaku-ji",
+   "a": "2 Ginkakujicho, Sakyo",
+   "u": "https://www.shokoku-ji.jp/en/ginkakuji/"
+  },
+  {
    "id": "pontocho",
    "n": {
     "it": "Pontocho e il fiume Kamo",
@@ -223,18 +220,22 @@
    "u": ""
   },
   {
+   "id": "tenryuji",
+   "n": "Tenryu-ji",
+   "a": "68 Sagatenryuji Susukinobabacho, Ukyo",
+   "u": "https://www.tenryuji.com/en/"
+  },
+  {
+   "id": "ryoanji",
+   "n": "Ryoan-ji",
+   "a": "13 Ryoanji Goryonoshitacho, Ukyo",
+   "u": "http://www.ryoanji.jp/smph/eng/"
+  },
+  {
    "id": "tofukuji",
    "n": "Tofuku-ji",
    "a": "15-778 Honmachi, Higashiyama",
    "u": "https://tofukuji.jp/en/"
-  },
-  {
-   "id": "nara",
-   "n": "Nara",
-   "q": "Todai-ji, Nara",
-   "a": "Todai-ji, Zoshicho, Nara",
-   "u": "https://www.todaiji.or.jp/en/",
-   "out": true
   }
  ],
  "itin": [

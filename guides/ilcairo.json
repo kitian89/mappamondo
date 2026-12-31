@@ -100,6 +100,7 @@
   2,
   1
  ],
+ "must": 5,
  "places": [
   {
    "id": "giza",
@@ -126,28 +127,10 @@
    "u": "https://visit-gem.com/"
   },
   {
-   "id": "tahrir",
-   "n": {
-    "it": "Museo Egizio di piazza Tahrir",
-    "en": "Egyptian Museum, Tahrir Square",
-    "es": "Museo Egipcio de la plaza Tahrir",
-    "fr": "Musée égyptien de la place Tahrir"
-   },
-   "q": "Egyptian Museum Cairo",
-   "a": "Tahrir Square",
-   "u": "https://egyptianmuseumcairo.eg/"
-  },
-  {
-   "id": "nmec",
-   "n": {
-    "it": "Museo della Civiltà e mummie reali",
-    "en": "Museum of Civilization and the royal mummies",
-    "es": "Museo de la Civilización y momias reales",
-    "fr": "Musée de la Civilisation et momies royales"
-   },
-   "q": "National Museum of Egyptian Civilization",
-   "a": "Al Fustat, Old Cairo",
-   "u": "https://nmec.gov.eg/"
+   "id": "khan",
+   "n": "Khan el-Khalili",
+   "a": "El-Gamaleya, Il Cairo",
+   "u": ""
   },
   {
    "id": "cittadella",
@@ -162,82 +145,16 @@
    "u": "https://egymonuments.gov.eg/"
   },
   {
-   "id": "hassan",
+   "id": "tahrir",
    "n": {
-    "it": "Moschee del Sultano Hassan e al-Rifai",
-    "en": "Sultan Hassan and al-Rifa’i mosques",
-    "es": "Mezquitas del Sultán Hassan y al-Rifai",
-    "fr": "Mosquées du Sultan Hassan et al-Rifaï"
+    "it": "Museo Egizio di piazza Tahrir",
+    "en": "Egyptian Museum, Tahrir Square",
+    "es": "Museo Egipcio de la plaza Tahrir",
+    "fr": "Musée égyptien de la place Tahrir"
    },
-   "q": "Mosque-Madrasa of Sultan Hassan",
-   "a": "Salah al-Din Square, El Khalifa",
-   "u": ""
-  },
-  {
-   "id": "ibntulun",
-   "n": {
-    "it": "Moschea di Ibn Tulun",
-    "en": "Mosque of Ibn Tulun",
-    "es": "Mezquita de Ibn Tulun",
-    "fr": "Mosquée d’Ibn Touloun"
-   },
-   "q": "Mosque of Ibn Tulun",
-   "a": "Ahmed Ibn Tolon Square",
-   "u": ""
-  },
-  {
-   "id": "khan",
-   "n": "Khan el-Khalili",
-   "a": "El-Gamaleya, Il Cairo",
-   "u": ""
-  },
-  {
-   "id": "muizz",
-   "n": {
-    "it": "Via al-Muizz e Bab Zuweila",
-    "en": "Al-Muizz Street and Bab Zuweila",
-    "es": "Calle al-Muizz y Bab Zuweila",
-    "fr": "Rue al-Muizz et Bab Zuweila"
-   },
-   "q": "Al-Muizz Street",
-   "a": "Al-Muizz li-Din Allah Street",
-   "u": ""
-  },
-  {
-   "id": "azhar",
-   "n": {
-    "it": "Parco al-Azhar",
-    "en": "Al-Azhar Park",
-    "es": "Parque al-Azhar",
-    "fr": "Parc al-Azhar"
-   },
-   "q": "Al-Azhar Park",
-   "a": "Salah Salem Street, El-Darb El-Ahmar",
-   "u": "https://www.azharpark.com/"
-  },
-  {
-   "id": "copto",
-   "n": {
-    "it": "Cairo copto",
-    "en": "Coptic Cairo",
-    "es": "El Cairo copto",
-    "fr": "Le Caire copte"
-   },
-   "q": "Hanging Church Cairo",
-   "a": "Mar Girgis Street, Old Cairo",
-   "u": ""
-  },
-  {
-   "id": "torre",
-   "n": {
-    "it": "Zamalek, Torre del Cairo e Nilo",
-    "en": "Zamalek, Cairo Tower and the Nile",
-    "es": "Zamalek, Torre de El Cairo y el Nilo",
-    "fr": "Zamalek, Tour du Caire et le Nil"
-   },
-   "q": "Cairo Tower",
-   "a": "Gezira Island, Zamalek",
-   "u": ""
+   "q": "Egyptian Museum Cairo",
+   "a": "Tahrir Square",
+   "u": "https://egyptianmuseumcairo.eg/"
   },
   {
    "id": "saqqara",
@@ -253,6 +170,54 @@
    "out": true
   },
   {
+   "id": "copto",
+   "n": {
+    "it": "Cairo copto",
+    "en": "Coptic Cairo",
+    "es": "El Cairo copto",
+    "fr": "Le Caire copte"
+   },
+   "q": "Hanging Church Cairo",
+   "a": "Mar Girgis Street, Old Cairo",
+   "u": ""
+  },
+  {
+   "id": "muizz",
+   "n": {
+    "it": "Via al-Muizz e Bab Zuweila",
+    "en": "Al-Muizz Street and Bab Zuweila",
+    "es": "Calle al-Muizz y Bab Zuweila",
+    "fr": "Rue al-Muizz et Bab Zuweila"
+   },
+   "q": "Al-Muizz Street",
+   "a": "Al-Muizz li-Din Allah Street",
+   "u": ""
+  },
+  {
+   "id": "nmec",
+   "n": {
+    "it": "Museo della Civiltà e mummie reali",
+    "en": "Museum of Civilization and the royal mummies",
+    "es": "Museo de la Civilización y momias reales",
+    "fr": "Musée de la Civilisation et momies royales"
+   },
+   "q": "National Museum of Egyptian Civilization",
+   "a": "Al Fustat, Old Cairo",
+   "u": "https://nmec.gov.eg/"
+  },
+  {
+   "id": "hassan",
+   "n": {
+    "it": "Moschee del Sultano Hassan e al-Rifai",
+    "en": "Sultan Hassan and al-Rifa’i mosques",
+    "es": "Mezquitas del Sultán Hassan y al-Rifai",
+    "fr": "Mosquées du Sultan Hassan et al-Rifaï"
+   },
+   "q": "Mosque-Madrasa of Sultan Hassan",
+   "a": "Salah al-Din Square, El Khalifa",
+   "u": ""
+  },
+  {
    "id": "dahshur",
    "n": {
     "it": "Dahshur",
@@ -264,6 +229,42 @@
    "a": "Dahshur, Giza",
    "u": "https://egymonuments.gov.eg/",
    "out": true
+  },
+  {
+   "id": "torre",
+   "n": {
+    "it": "Zamalek, Torre del Cairo e Nilo",
+    "en": "Zamalek, Cairo Tower and the Nile",
+    "es": "Zamalek, Torre de El Cairo y el Nilo",
+    "fr": "Zamalek, Tour du Caire et le Nil"
+   },
+   "q": "Cairo Tower",
+   "a": "Gezira Island, Zamalek",
+   "u": ""
+  },
+  {
+   "id": "ibntulun",
+   "n": {
+    "it": "Moschea di Ibn Tulun",
+    "en": "Mosque of Ibn Tulun",
+    "es": "Mezquita de Ibn Tulun",
+    "fr": "Mosquée d’Ibn Touloun"
+   },
+   "q": "Mosque of Ibn Tulun",
+   "a": "Ahmed Ibn Tolon Square",
+   "u": ""
+  },
+  {
+   "id": "azhar",
+   "n": {
+    "it": "Parco al-Azhar",
+    "en": "Al-Azhar Park",
+    "es": "Parque al-Azhar",
+    "fr": "Parc al-Azhar"
+   },
+   "q": "Al-Azhar Park",
+   "a": "Salah Salem Street, El-Darb El-Ahmar",
+   "u": "https://www.azharpark.com/"
   }
  ],
  "itin": [

@@ -96,6 +96,7 @@
   2,
   2
  ],
+ "must": 5,
  "places": [
   {
    "id": "stbasil",
@@ -134,6 +135,18 @@
    "u": ""
   },
   {
+   "id": "tretyakov",
+   "n": {
+    "it": "Galleria Tret’jakov",
+    "en": "Tretyakov Gallery",
+    "es": "Galería Tretiakov",
+    "fr": "Galerie Tretiakov"
+   },
+   "q": "State Tretyakov Gallery, Moscow",
+   "a": "Lavrushinsky pereulok 10",
+   "u": "https://www.tretyakovgallery.ru/en/"
+  },
+  {
    "id": "bolshoi",
    "n": {
     "it": "Teatro Bol’šoj",
@@ -158,16 +171,28 @@
    "u": "https://www.zaryadyepark.ru/en/"
   },
   {
-   "id": "tretyakov",
+   "id": "vdnkh",
    "n": {
-    "it": "Galleria Tret’jakov",
-    "en": "Tretyakov Gallery",
-    "es": "Galería Tretiakov",
-    "fr": "Galerie Tretiakov"
+    "it": "VDNKh e il museo dello spazio",
+    "en": "VDNKh and the space museum",
+    "es": "VDNKh y el museo del espacio",
+    "fr": "VDNKh et le musée de l’Espace"
    },
-   "q": "State Tretyakov Gallery, Moscow",
-   "a": "Lavrushinsky pereulok 10",
-   "u": "https://www.tretyakovgallery.ru/en/"
+   "q": "VDNKh, Moscow",
+   "a": "Prospekt Mira 119",
+   "u": "https://vdnh.ru/en/"
+  },
+  {
+   "id": "gorky",
+   "n": {
+    "it": "Parco Gor’kij",
+    "en": "Gorky Park",
+    "es": "Parque Gorki",
+    "fr": "Parc Gorki"
+   },
+   "q": "Gorky Park, Moscow",
+   "a": "Krymsky Val 9",
+   "u": ""
   },
   {
    "id": "pushkin",
@@ -204,30 +229,6 @@
    "q": "Novodevichy Convent, Moscow",
    "a": "Novodevichy proezd 1",
    "u": ""
-  },
-  {
-   "id": "gorky",
-   "n": {
-    "it": "Parco Gor’kij",
-    "en": "Gorky Park",
-    "es": "Parque Gorki",
-    "fr": "Parc Gorki"
-   },
-   "q": "Gorky Park, Moscow",
-   "a": "Krymsky Val 9",
-   "u": ""
-  },
-  {
-   "id": "vdnkh",
-   "n": {
-    "it": "VDNKh e il museo dello spazio",
-    "en": "VDNKh and the space museum",
-    "es": "VDNKh y el museo del espacio",
-    "fr": "VDNKh et le musée de l’Espace"
-   },
-   "q": "VDNKh, Moscow",
-   "a": "Prospekt Mira 119",
-   "u": "https://vdnh.ru/en/"
   },
   {
    "id": "kolomenskoye",

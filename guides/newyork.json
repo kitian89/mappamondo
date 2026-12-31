@@ -103,6 +103,7 @@
   1,
   1
  ],
+ "must": 5,
  "places": [
   {
    "id": "liberty",
@@ -117,58 +118,11 @@
    "u": "https://www.nps.gov/stli/"
   },
   {
-   "id": "wtc",
-   "n": {
-    "it": "Memoriale dell’11 settembre",
-    "en": "9/11 Memorial and Museum",
-    "es": "Memorial del 11-S",
-    "fr": "Mémorial du 11-Septembre"
-   },
-   "q": "9/11 Memorial & Museum",
-   "a": "180 Greenwich Street",
-   "u": "https://www.911memorial.org/"
-  },
-  {
-   "id": "bridge",
-   "n": {
-    "it": "Ponte di Brooklyn e DUMBO",
-    "en": "Brooklyn Bridge and DUMBO",
-    "es": "Puente de Brooklyn y DUMBO",
-    "fr": "Pont de Brooklyn et DUMBO"
-   },
-   "q": "Brooklyn Bridge",
-   "a": "Brooklyn Bridge (Washington St, DUMBO)",
-   "u": ""
-  },
-  {
-   "id": "village",
-   "n": {
-    "it": "Greenwich Village",
-    "en": "Greenwich Village",
-    "es": "Greenwich Village",
-    "fr": "Greenwich Village"
-   },
-   "q": "Washington Square Park",
-   "a": "Washington Square Park, Greenwich Village",
-   "u": ""
-  },
-  {
-   "id": "highline",
-   "n": {
-    "it": "High Line e Chelsea",
-    "en": "The High Line and Chelsea",
-    "es": "High Line y Chelsea",
-    "fr": "High Line et Chelsea"
-   },
-   "q": "The High Line",
-   "a": "Gansevoort Street – 34th Street",
-   "u": "https://www.thehighline.org/"
-  },
-  {
-   "id": "empire",
-   "n": "Empire State Building",
-   "a": "20 West 34th Street",
-   "u": "https://www.esbnyc.com/"
+   "id": "centralpark",
+   "n": "Central Park",
+   "q": "Bow Bridge, Central Park",
+   "a": "59th – 110th Street",
+   "u": "https://www.centralparknyc.org/"
   },
   {
    "id": "times",
@@ -183,29 +137,34 @@
    "u": ""
   },
   {
-   "id": "grandcentral",
-   "n": "Grand Central Terminal",
-   "a": "89 East 42nd Street",
-   "u": "https://www.grandcentralterminal.com/"
-  },
-  {
-   "id": "moma",
+   "id": "bridge",
    "n": {
-    "it": "MoMA, il museo d’arte moderna",
-    "en": "MoMA, the Museum of Modern Art",
-    "es": "MoMA, el museo de arte moderno",
-    "fr": "MoMA, le musée d’art moderne"
+    "it": "Ponte di Brooklyn e DUMBO",
+    "en": "Brooklyn Bridge and DUMBO",
+    "es": "Puente de Brooklyn y DUMBO",
+    "fr": "Pont de Brooklyn et DUMBO"
    },
-   "q": "Museum of Modern Art",
-   "a": "11 West 53rd Street",
-   "u": "https://www.moma.org/visit/"
+   "q": "Brooklyn Bridge",
+   "a": "Brooklyn Bridge (Washington St, DUMBO)",
+   "u": ""
   },
   {
-   "id": "centralpark",
-   "n": "Central Park",
-   "q": "Bow Bridge, Central Park",
-   "a": "59th – 110th Street",
-   "u": "https://www.centralparknyc.org/"
+   "id": "wtc",
+   "n": {
+    "it": "Memoriale dell’11 settembre",
+    "en": "9/11 Memorial and Museum",
+    "es": "Memorial del 11-S",
+    "fr": "Mémorial du 11-Septembre"
+   },
+   "q": "9/11 Memorial & Museum",
+   "a": "180 Greenwich Street",
+   "u": "https://www.911memorial.org/"
+  },
+  {
+   "id": "empire",
+   "n": "Empire State Building",
+   "a": "20 West 34th Street",
+   "u": "https://www.esbnyc.com/"
   },
   {
    "id": "met",
@@ -220,6 +179,36 @@
    "u": "https://www.metmuseum.org/plan-your-visit"
   },
   {
+   "id": "highline",
+   "n": {
+    "it": "High Line e Chelsea",
+    "en": "The High Line and Chelsea",
+    "es": "High Line y Chelsea",
+    "fr": "High Line et Chelsea"
+   },
+   "q": "The High Line",
+   "a": "Gansevoort Street – 34th Street",
+   "u": "https://www.thehighline.org/"
+  },
+  {
+   "id": "moma",
+   "n": {
+    "it": "MoMA, il museo d’arte moderna",
+    "en": "MoMA, the Museum of Modern Art",
+    "es": "MoMA, el museo de arte moderno",
+    "fr": "MoMA, le musée d’art moderne"
+   },
+   "q": "Museum of Modern Art",
+   "a": "11 West 53rd Street",
+   "u": "https://www.moma.org/visit/"
+  },
+  {
+   "id": "grandcentral",
+   "n": "Grand Central Terminal",
+   "a": "89 East 42nd Street",
+   "u": "https://www.grandcentralterminal.com/"
+  },
+  {
    "id": "amnh",
    "n": {
     "it": "Museo di storia naturale",
@@ -230,6 +219,18 @@
    "q": "American Museum of Natural History",
    "a": "200 Central Park West",
    "u": "https://www.amnh.org/"
+  },
+  {
+   "id": "village",
+   "n": {
+    "it": "Greenwich Village",
+    "en": "Greenwich Village",
+    "es": "Greenwich Village",
+    "fr": "Greenwich Village"
+   },
+   "q": "Washington Square Park",
+   "a": "Washington Square Park, Greenwich Village",
+   "u": ""
   },
   {
    "id": "harlem",

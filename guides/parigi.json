@@ -100,6 +100,7 @@
   2,
   2
  ],
+ "must": 5,
  "places": [
   {
    "id": "eiffel",
@@ -138,34 +139,16 @@
    "u": "https://www.notredamedeparis.fr/"
   },
   {
-   "id": "saintechapelle",
-   "n": "Sainte-Chapelle",
-   "a": "10 Boulevard du Palais, 1er",
-   "u": "https://www.sainte-chapelle.fr/"
-  },
-  {
-   "id": "orsay",
+   "id": "montmartre",
    "n": {
-    "it": "Museo d’Orsay",
-    "en": "Musée d’Orsay",
-    "es": "Museo de Orsay",
-    "fr": "Musée d’Orsay"
+    "it": "Montmartre e Sacré-Cœur",
+    "en": "Montmartre and Sacré-Cœur",
+    "es": "Montmartre y Sacré-Cœur",
+    "fr": "Montmartre et Sacré-Cœur"
    },
-   "q": "Musée d'Orsay",
-   "a": "Esplanade Valéry Giscard d’Estaing, 7e",
-   "u": "https://www.musee-orsay.fr/"
-  },
-  {
-   "id": "orangerie",
-   "n": {
-    "it": "Orangerie e Tuileries",
-    "en": "Orangerie and Tuileries",
-    "es": "Orangerie y Tullerías",
-    "fr": "Orangerie et Tuileries"
-   },
-   "q": "Musée de l'Orangerie",
-   "a": "Jardin des Tuileries, 1er",
-   "u": "https://www.musee-orangerie.fr/"
+   "q": "Basilique du Sacré-Cœur de Montmartre",
+   "a": "35 Rue du Chevalier-de-la-Barre, 18e",
+   "u": "https://www.sacre-coeur-montmartre.com/"
   },
   {
    "id": "arc",
@@ -180,16 +163,35 @@
    "u": "https://www.paris-arc-de-triomphe.fr/"
   },
   {
-   "id": "montmartre",
+   "id": "versailles",
    "n": {
-    "it": "Montmartre e Sacré-Cœur",
-    "en": "Montmartre and Sacré-Cœur",
-    "es": "Montmartre y Sacré-Cœur",
-    "fr": "Montmartre et Sacré-Cœur"
+    "it": "Reggia di Versailles",
+    "en": "Palace of Versailles",
+    "es": "Palacio de Versalles",
+    "fr": "Château de Versailles"
    },
-   "q": "Basilique du Sacré-Cœur de Montmartre",
-   "a": "35 Rue du Chevalier-de-la-Barre, 18e",
-   "u": "https://www.sacre-coeur-montmartre.com/"
+   "q": "Château de Versailles",
+   "a": "Place d’Armes, Versailles",
+   "u": "https://www.chateauversailles.fr/",
+   "out": true
+  },
+  {
+   "id": "orsay",
+   "n": {
+    "it": "Museo d’Orsay",
+    "en": "Musée d’Orsay",
+    "es": "Museo de Orsay",
+    "fr": "Musée d’Orsay"
+   },
+   "q": "Musée d'Orsay",
+   "a": "Esplanade Valéry Giscard d’Estaing, 7e",
+   "u": "https://www.musee-orsay.fr/"
+  },
+  {
+   "id": "saintechapelle",
+   "n": "Sainte-Chapelle",
+   "a": "10 Boulevard du Palais, 1er",
+   "u": "https://www.sainte-chapelle.fr/"
   },
   {
    "id": "marais",
@@ -204,16 +206,16 @@
    "u": ""
   },
   {
-   "id": "luxembourg",
+   "id": "orangerie",
    "n": {
-    "it": "Giardini del Lussemburgo",
-    "en": "Luxembourg Gardens",
-    "es": "Jardines de Luxemburgo",
-    "fr": "Jardin du Luxembourg"
+    "it": "Orangerie e Tuileries",
+    "en": "Orangerie and Tuileries",
+    "es": "Orangerie y Tullerías",
+    "fr": "Orangerie et Tuileries"
    },
-   "q": "Jardin du Luxembourg",
-   "a": "Rue de Médicis, 6e",
-   "u": ""
+   "q": "Musée de l'Orangerie",
+   "a": "Jardin des Tuileries, 1er",
+   "u": "https://www.musee-orangerie.fr/"
   },
   {
    "id": "latino",
@@ -228,9 +230,15 @@
    "u": "https://www.paris-pantheon.fr/"
   },
   {
-   "id": "canal",
-   "n": "Canal Saint-Martin",
-   "a": "Quai de Valmy, 10e",
+   "id": "luxembourg",
+   "n": {
+    "it": "Giardini del Lussemburgo",
+    "en": "Luxembourg Gardens",
+    "es": "Jardines de Luxemburgo",
+    "fr": "Jardin du Luxembourg"
+   },
+   "q": "Jardin du Luxembourg",
+   "a": "Rue de Médicis, 6e",
    "u": ""
   },
   {
@@ -241,17 +249,10 @@
    "u": ""
   },
   {
-   "id": "versailles",
-   "n": {
-    "it": "Reggia di Versailles",
-    "en": "Palace of Versailles",
-    "es": "Palacio de Versalles",
-    "fr": "Château de Versailles"
-   },
-   "q": "Château de Versailles",
-   "a": "Place d’Armes, Versailles",
-   "u": "https://www.chateauversailles.fr/",
-   "out": true
+   "id": "canal",
+   "n": "Canal Saint-Martin",
+   "a": "Quai de Valmy, 10e",
+   "u": ""
   }
  ],
  "itin": [
