@@ -112,3 +112,7 @@ Dopo `hardening.sql`, esegui `supabase/blocks.sql` (si può rieseguire). Finché
 - **Blocca** (sul profilo di una persona): non ne vedi più i contenuti e non potete interagire. I blocchi si gestiscono dal proprio profilo.
 - **Sospendi** (moderatori e admin): 1, 7, 30 giorni o senza scadenza, con motivo. Elenco e storico nella pagina Moderazione.
   Un admin può sospendere un moderatore, che perde anche il ruolo. Nessuno può sospendere un admin: togligli prima il ruolo dalla pagina Team.
+
+## Limiti e permessi (`security2.sql`)
+
+Dopo `blocks.sql`, esegui `supabase/security2.sql` (si può rieseguire e non cancella contenuti). Date decise dal server, limiti giornalieri che non si azzerano cancellando, tetto ai file caricati e permessi minimi. Alla fine ogni riga deve dire `ok`. Se riesegui un file precedente, riesegui poi anche questo.
