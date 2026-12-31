@@ -1,0 +1,1351 @@
+{
+ "checked": "2026-12-31",
+ "climate": {
+  "max": [
+   27.0,
+   26.8,
+   25.7,
+   23.6,
+   20.9,
+   18.3,
+   17.9,
+   19.3,
+   21.6,
+   23.2,
+   24.2,
+   25.7
+  ],
+  "min": [
+   20.0,
+   19.9,
+   18.4,
+   15.3,
+   12.3,
+   10.0,
+   8.9,
+   9.7,
+   12.3,
+   14.6,
+   16.6,
+   18.4
+  ],
+  "rain": [
+   91.1,
+   131.5,
+   117.5,
+   114.1,
+   100.8,
+   142.0,
+   80.3,
+   75.1,
+   63.4,
+   67.7,
+   90.6,
+   73.0
+  ],
+  "days": [
+   8.2,
+   9.0,
+   10.1,
+   7.9,
+   7.9,
+   9.3,
+   7.2,
+   5.6,
+   5.8,
+   7.6,
+   8.7,
+   7.9
+  ],
+  "sun": [
+   232.5,
+   205.9,
+   210.8,
+   213.0,
+   204.6,
+   171.0,
+   207.7,
+   248.0,
+   243.0,
+   244.9,
+   222.0,
+   235.6
+  ]
+ },
+ "when_months": [
+  [
+   9,
+   10,
+   11
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   12,
+   1,
+   2
+  ],
+  [
+   6,
+   7,
+   8
+  ]
+ ],
+ "when_stars": [
+  3,
+  3,
+  2,
+  2
+ ],
+ "places": [
+  {
+   "id": "opera",
+   "n": {
+    "it": "Opera House",
+    "en": "Sydney Opera House",
+    "es": "Ópera de Sídney",
+    "fr": "Opéra de Sydney"
+   },
+   "q": "Sydney Opera House",
+   "a": "Bennelong Point",
+   "u": "https://www.sydneyoperahouse.com/"
+  },
+  {
+   "id": "bridge",
+   "n": "Harbour Bridge",
+   "q": "Sydney Harbour Bridge",
+   "a": "Cumberland Street, The Rocks",
+   "u": "https://www.bridgeclimb.com/"
+  },
+  {
+   "id": "rocks",
+   "n": "The Rocks",
+   "q": "The Rocks, Sydney",
+   "a": "George Street e Playfair Street",
+   "u": ""
+  },
+  {
+   "id": "botanic",
+   "n": {
+    "it": "Giardino botanico e Mrs Macquarie’s Chair",
+    "en": "Royal Botanic Garden and Mrs Macquarie’s Chair",
+    "es": "Jardín Botánico y Mrs Macquarie’s Chair",
+    "fr": "Jardin botanique et Mrs Macquarie’s Chair"
+   },
+   "q": "Mrs Macquarie’s Chair",
+   "a": "Mrs Macquaries Road",
+   "u": "https://www.botanicgardens.org.au/"
+  },
+  {
+   "id": "artgallery",
+   "n": "Art Gallery of New South Wales",
+   "a": "Art Gallery Road, The Domain",
+   "u": "https://www.artgallery.nsw.gov.au/"
+  },
+  {
+   "id": "barracks",
+   "n": {
+    "it": "Hyde Park Barracks e Hyde Park",
+    "en": "Hyde Park Barracks and Hyde Park",
+    "es": "Hyde Park Barracks y Hyde Park",
+    "fr": "Hyde Park Barracks et Hyde Park"
+   },
+   "q": "Hyde Park Barracks Museum",
+   "a": "Macquarie Street, Queens Square",
+   "u": "https://mhnsw.au/visit-us/hyde-park-barracks/"
+  },
+  {
+   "id": "qvb",
+   "n": "Queen Victoria Building",
+   "a": "455 George Street",
+   "u": "https://www.qvb.com.au/"
+  },
+  {
+   "id": "darling",
+   "n": {
+    "it": "Darling Harbour e Barangaroo",
+    "en": "Darling Harbour and Barangaroo",
+    "es": "Darling Harbour y Barangaroo",
+    "fr": "Darling Harbour et Barangaroo"
+   },
+   "q": "Darling Harbour",
+   "a": "Pyrmont Bridge, Cockle Bay",
+   "u": ""
+  },
+  {
+   "id": "bondi",
+   "n": {
+    "it": "Bondi e la passeggiata per Coogee",
+    "en": "Bondi and the coastal walk to Coogee",
+    "es": "Bondi y el paseo hasta Coogee",
+    "fr": "Bondi et la promenade vers Coogee"
+   },
+   "q": "Bondi Beach",
+   "a": "Campbell Parade, Bondi Beach",
+   "u": ""
+  },
+  {
+   "id": "manly",
+   "n": {
+    "it": "Manly e il traghetto",
+    "en": "Manly and the ferry",
+    "es": "Manly y el ferry",
+    "fr": "Manly et le ferry"
+   },
+   "q": "Manly Beach",
+   "a": "Circular Quay, Wharf 3",
+   "u": ""
+  },
+  {
+   "id": "watsons",
+   "n": {
+    "it": "Watsons Bay e South Head",
+    "en": "Watsons Bay and South Head",
+    "es": "Watsons Bay y South Head",
+    "fr": "Watsons Bay et South Head"
+   },
+   "q": "Hornby Lighthouse",
+   "a": "Military Road, Watsons Bay",
+   "u": ""
+  },
+  {
+   "id": "taronga",
+   "n": "Taronga Zoo",
+   "q": "Taronga Zoo Sydney",
+   "a": "Bradleys Head Road, Mosman",
+   "u": "https://www.taronga.org.au/sydney-zoo"
+  },
+  {
+   "id": "newtown",
+   "n": {
+    "it": "Newtown e King Street",
+    "en": "Newtown and King Street",
+    "es": "Newtown y King Street",
+    "fr": "Newtown et King Street"
+   },
+   "q": "King Street, Newtown",
+   "a": "King Street, Newtown",
+   "u": ""
+  },
+  {
+   "id": "bluemountains",
+   "n": {
+    "it": "Blue Mountains",
+    "en": "Blue Mountains",
+    "es": "Montañas Azules",
+    "fr": "Montagnes Bleues"
+   },
+   "q": "Echo Point Lookout, Katoomba",
+   "a": "Echo Point Road, Katoomba",
+   "u": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/blue-mountains-national-park",
+   "out": true
+  }
+ ],
+ "itin": [
+  [
+   "opera",
+   "botanic",
+   "rocks",
+   "bridge"
+  ],
+  [
+   "rocks",
+   "bridge",
+   "opera",
+   "botanic"
+  ],
+  [
+   "bondi",
+   "newtown"
+  ],
+  [
+   "manly",
+   "qvb",
+   "darling"
+  ],
+  [
+   "barracks",
+   "artgallery",
+   "taronga",
+   "watsons"
+  ],
+  [
+   "central",
+   "bluemountains"
+  ]
+ ],
+ "plans": [
+  [
+   0
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "stops": {
+  "central": {
+   "n": "Central Station",
+   "q": "Central Station, Sydney"
+  }
+ },
+ "zones": [
+  "The Rocks · Circular Quay",
+  "CBD · Town Hall",
+  "Surry Hills · Darlinghurst",
+  "Bondi",
+  "Newtown",
+  "Manly"
+ ],
+ "food": [
+  "Flat white",
+  "Smashed avo",
+  "Fish and chips",
+  "Sydney rock oysters",
+  "Barramundi",
+  "Meat pie",
+  "Lamington",
+  "Pavlova"
+ ],
+ "quiz": {
+  "days": [
+   4,
+   6
+  ],
+  "cost_day": {
+   "low": 75,
+   "mid": 180,
+   "high": 380
+  },
+  "interests": {
+   "art": 1,
+   "food": 2,
+   "relax": 3,
+   "fun": 3
+  },
+  "company": {
+   "solo": 2,
+   "couple": 3,
+   "friends": 3,
+   "family": 3
+  },
+  "pace": "mixed",
+  "size": "big",
+  "sea": true,
+  "walkable": 2,
+  "crowds": 2,
+  "day_trips": [
+   "Blue Mountains",
+   "Hunter Valley"
+  ],
+  "months": {
+   "9": 3,
+   "10": 3,
+   "11": 3,
+   "3": 3,
+   "4": 3,
+   "5": 3,
+   "12": 2,
+   "1": 2,
+   "2": 2,
+   "6": 2,
+   "7": 2,
+   "8": 2
+  }
+ },
+ "it": {
+  "intro": [
+   "A Sydney il centro non è una piazza, è l’acqua. La baia entra dappertutto, la gente va al lavoro in traghetto e a fine giornata si tuffa nell’oceano prima di cena.",
+   "È lontana, quindi dalle il tempo che merita: tre giorni per la baia e le spiagge, cinque per aggiungere i musei e le Blue Mountains. Le stagioni sono al contrario delle nostre: a Natale si fa il bagno."
+  ],
+  "when": [
+   [
+    "Da settembre a novembre",
+    "La primavera: 22-24 gradi, poca pioggia e tanto sole. A fine ottobre fioriscono le jacarande, e fino a novembre passano le balene."
+   ],
+   [
+    "Da marzo a maggio",
+    "L’autunno: il mare è ancora caldo e la folla se n’è andata. Può piovere forte, ma di solito a sprazzi."
+   ],
+   [
+    "Da dicembre a febbraio",
+    "Estate piena, spiagge e feste. A Capodanno i fuochi sul ponte sono famosi nel mondo, ma alberghi carissimi e da prenotare mesi prima."
+   ],
+   [
+    "Da giugno ad agosto",
+    "Inverno mite, 18 gradi di giorno e cielo spesso limpido: bene per camminare, non per il bagno. A inizio stagione c’è Vivid, il festival delle luci."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera (set–nov)",
+    "Mite e soleggiata. Il mare è ancora fresco, la sera serve una giacca."
+   ],
+   [
+    "Estate (dic–feb)",
+    "Calda ma con il vento dal mare. Sole fortissimo: crema 50, cappello e acqua."
+   ],
+   [
+    "Autunno (mar–mag)",
+    "Caldo dolce e mare tiepido. Porta un ombrello, è un periodo piovoso."
+   ],
+   [
+    "Inverno (giu–ago)",
+    "Fresco e luminoso; di notte si scende sotto i 10 gradi e molte case sono poco riscaldate."
+   ]
+  ],
+  "itin": [
+   [
+    "Il meglio in una giornata",
+    "Opera House appena sveglio, poi il giardino botanico fino alla punta. Pranzo a The Rocks e a piedi sul ponte. Al tramonto prendi il traghetto per Manly, anche solo andata e ritorno."
+   ],
+   [
+    "La baia",
+    "The Rocks la mattina, il ponte a piedi e il treno per tornare. Dopo pranzo la visita all’Opera House, e il tramonto dalla Mrs Macquarie’s Chair."
+   ],
+   [
+    "Oceano e quartieri",
+    "Bondi presto, un bagno all’Icebergs e la passeggiata fino a Coogee. Doccia, riposo, e la sera a Newtown per cena e un concerto."
+   ],
+   [
+    "Manly e il centro",
+    "Traghetto per Manly e spiaggia la mattina. Nel pomeriggio il Queen Victoria Building, poi a piedi fino a Darling Harbour e a Barangaroo per il tramonto."
+   ],
+   [
+    "Musei, animali e scogliere",
+    "Hyde Park Barracks e la galleria d’arte, tutte e due gratis. Poi scegli: lo zoo di Taronga, che vuole mezza giornata, o Watsons Bay con il suo faro."
+   ],
+   [
+    "Le Blue Mountains",
+    "Treno verso le 7, belvedere di Echo Point prima dei pullman, un sentiero e il paese di Leura. Ritorno per cena."
+   ]
+  ],
+  "zones": [
+   "Accanto a tutto: Opera House, ponte, traghetti. La vista si paga, e parecchio.",
+   "Pratico e ben collegato, con hotel per tutti i prezzi. La sera è un po’ spento.",
+   "Caffè, ristoranti e case vittoriane, a piedi dal centro. La scelta migliore per chi ama mangiare bene.",
+   "Per svegliarsi sulla spiaggia. In centro ci metti 35-40 minuti di mezzi.",
+   "Giovane e più economico, con musica dal vivo e cucine da tutto il mondo. Dieci minuti di treno.",
+   "Spirito da vacanza e traghetto per andare in città. Perfetto con i bambini."
+  ],
+  "food": [
+   "Il caffè con il latte cremoso che qui prendono molto sul serio. Vale come presentazione della città.",
+   "Pane tostato con avocado schiacciato, uovo e limone: la colazione tipica, da fare con calma il sabato.",
+   "Pesce fritto e patatine, da mangiare sulla spiaggia tenendo d’occhio i gabbiani.",
+   "Ostriche piccole e intense, allevate lungo questa costa. Al mercato del pesce le aprono davanti a te.",
+   "Pesce bianco e delicato delle acque tropicali, di solito alla griglia con la pelle croccante.",
+   "Tortino caldo ripieno di carne e salsa. Si mangia con le mani, allo stadio o in panetteria.",
+   "Cubo di pan di Spagna con cioccolato e cocco. Lo trovi in ogni forno.",
+   "Meringa morbida dentro, con panna e frutta. I neozelandesi dicono che è loro: non aprire il discorso."
+  ],
+  "foodtip": "Si cena presto: molte cucine chiudono alle 21. La mancia non è dovuta, ma nei giorni festivi e la domenica diversi locali aggiungono un supplemento, scritto sul menù. Dove leggi BYO puoi portare il tuo vino. L’acqua del rubinetto è buona e gratis.",
+  "move": [
+   [
+    "Dall’aeroporto",
+    "Il treno ci mette circa 13 minuti fino al centro e costa intorno a 22 dollari (13 €), quasi tutti per la tassa della stazione. Dalla fila ufficiale il taxi per il centro ha un prezzo fisso di 60 dollari, circa 37 €: è una prova in corso, chiedi conferma prima di salire."
+   ],
+   [
+    "Paga con la tua carta",
+    "Su treni, metro, bus, tram e traghetti appoggi la carta di credito o il telefono all’inizio e alla fine. Usa sempre la stessa carta, anche per i limiti di spesa."
+   ],
+   [
+    "I limiti convengono",
+    "Non paghi mai più di 50 dollari a settimana, circa 30 €. Dal venerdì alla domenica e nei festivi il massimo è 9,65 dollari al giorno: i giorni giusti per Manly e le Blue Mountains. La tassa dell’aeroporto è a parte."
+   ],
+   [
+    "Traghetti",
+    "Sono mezzi pubblici come gli altri, e la vista è la stessa delle crociere. Partono da Circular Quay."
+   ],
+   [
+    "A piedi",
+    "Il centro è compatto, ma in salita e discesa. Guarda prima a destra: qui si guida a sinistra."
+   ]
+  ],
+  "costs": [
+   [
+    "Economica",
+    "circa 75 €",
+    "Letto in ostello, colazioni al forno, spiagge, musei gratis e mezzi pubblici."
+   ],
+   [
+    "Media",
+    "circa 180 €",
+    "Camera in hotel, una cena buona, una visita a pagamento al giorno."
+   ],
+   [
+    "Alta",
+    "da 380 €",
+    "Hotel con vista sulla baia, ristoranti famosi, la salita sul ponte."
+   ]
+  ],
+  "costnote": "Stime a persona al giorno, volo escluso, con un euro a circa 1,64 dollari australiani (cambio BCE del 29 dicembre 2026). I prezzi in dollari nella guida sono in dollari australiani.",
+  "tips": [
+   [
+    "Visto prima di partire",
+    "Per i cittadini dell’Unione europea serve l’eVisitor: è gratis, si chiede online sul sito del governo australiano e vale 12 mesi, con soggiorni fino a tre mesi. Attenzione ai siti che lo fanno pagare. Fallo qualche settimana prima."
+   ],
+   [
+    "Il mare è serio",
+    "Nuota solo fra le bandiere rosse e gialle: le correnti portano al largo in un attimo. Se succede non lottare, galleggia e alza un braccio."
+   ],
+   [
+    "Il sole pure",
+    "Qui ci si brucia in un quarto d’ora, anche con le nuvole. Crema 50, maglietta e cappello, e all’ombra nelle ore centrali."
+   ],
+   [
+    "Niente cibo in valigia",
+    "I controlli all’arrivo sono severi: dichiara tutto quello che si mangia, anche i salumi e la frutta. Se non lo fai la multa è alta."
+   ],
+   [
+    "Fuso orario",
+    "Sono 10 ore avanti rispetto all’Italia nel nostro inverno e 8 nella nostra estate. Tieni leggero il primo giorno: spiaggia e a letto presto."
+   ],
+   [
+    "Prese ed emergenze",
+    "Prese di tipo I: porta un adattatore. Il numero unico è 000, oppure 112 dal cellulare."
+   ]
+  ],
+  "teaser": "Vele bianche, traghetti e onde: la città dove dopo il lavoro si va in spiaggia.",
+  "facts": [
+   "4–6 giorni",
+   "settembre–novembre, marzo–maggio",
+   "circa 180 € al giorno"
+  ],
+  "src": "Medie 1991–2020 dell’osservatorio di Sydney (servizio meteorologico australiano).",
+  "places": {
+   "opera": [
+    "Le vele bianche più famose del mondo, sull’acqua accanto al ponte. Da vicino scopri che non sono bianche e basta.",
+    "Intorno si cammina gratis a ogni ora. La visita guidata di un’ora, anche in francese e spagnolo ma non in italiano, costa 50 dollari prenotando, circa 30 €, fino a marzo 2027.",
+    "Le vele sull’acqua, da vedere anche dentro",
+    "Il danese Jørn Utzon vinse il concorso nel 1957 con pochi disegni. Doveva costare 7 milioni di dollari ed essere pronta nel 1963: ne costò 102 e aprì nel 1973, con la regina Elisabetta. Utzon non c’era: aveva litigato con il governo, se n’era andato nel 1966 e non tornò mai a vederla finita. Avvicinati e tocca le vele: sono coperte da oltre un milione di piastrelle, alcune lucide e altre color crema, così cambiano con la luce. Il primo a cantarci fu Paul Robeson nel 1960, per gli operai del cantiere in pausa pranzo. La sera siediti al bar sotto le vele, sul mare."
+   ],
+   "bridge": [
+    "L’arco di ferro che unisce le due rive della baia. Lo attraversi a piedi gratis, oppure sali fino in cima.",
+    "Il marciapiede sul lato est è gratis, giorno e notte. Il museo nel pilone, con 200 gradini, costa 39,95 dollari online (24 €). La salita sull’arco parte da 325 dollari, circa 200 €: prenotala per tempo.",
+    "A piedi sul ponte, gratis, con la baia sotto",
+    "Gli abitanti lo chiamano la Gruccia, per la forma. Aprì il 19 marzo 1932, tenuto insieme da circa sei milioni di rivetti, dopo aver dato lavoro a migliaia di persone negli anni della crisi; per fargli spazio furono demoliti centinaia di edifici, quasi senza risarcimenti. All’inaugurazione un ex militare, Francis de Groot, arrivò a cavallo e tagliò il nastro con la sciabola prima del primo ministro: lo arrestarono, e il nastro fu riannodato. Parti dalla riva nord, a Milsons Point, e cammina verso la città: così hai l’Opera House davanti. Ci vogliono venti minuti, il doppio con le foto."
+   ],
+   "rocks": [
+    "Il quartiere dove è nata la città: vicoli di pietra, vecchi pub e magazzini del porto, proprio sotto il ponte.",
+    "Sempre aperto e gratis, a cinque minuti da Circular Quay. Nel fine settimana, dalle 10 alle 17, c’è il mercato con artigiani e cibo.",
+    "Vicoli e pub dove è cominciata Sydney",
+    "Le navi con i primi detenuti inglesi arrivarono nel 1788, e chi sbarcò costruì qui le prime baracche, sulle rocce che danno il nome al quartiere. Per gli aborigeni Cadigal era Tallawoladah. Per un secolo fu un posto duro, di marinai e risse; nel 1900 arrivò la peste e il governo demolì centinaia di case. Negli anni Settanta volevano buttare giù il resto per fare grattacieli: gli abitanti chiesero aiuto al sindacato dei muratori, che si rifiutò di lavorare, e il quartiere si salvò. Infilati nei passaggi stretti fra una strada e l’altra, poi scegli un pub: diversi si contendono il titolo di più antico della città."
+   ],
+   "botanic": [
+    "Un parco enorme sul mare, a due passi dai grattacieli, con la vista da cartolina su ponte e Opera House.",
+    "Gratis, dalle 7 fino a poco prima del tramonto. Entra dal cancello accanto all’Opera House e segui l’acqua: alla punta arrivi in circa venti minuti.",
+    "La vista più bella sulla baia, gratis",
+    "Qui i primi coloni provarono a coltivare il grano, con scarsi risultati; il giardino nacque nel 1816 ed è uno dei più antichi dell’emisfero sud. Sulla punta c’è una panca scavata nella roccia: la fecero i detenuti nel 1810 per Elizabeth Macquarie, la moglie del governatore, che secondo la leggenda si sedeva lì ad aspettare le navi dall’Inghilterra. La mattina il sole è alle tue spalle e la foto viene meglio; al tramonto hai le due sagome contro il cielo rosso. Guarda in alto: i cacatua bianchi sono belli, rumorosi e molto interessati al tuo panino."
+   ],
+   "artgallery": [
+    "Il museo d’arte della città, in due edifici: uno classico con le colonne, uno di vetro che scende verso la baia.",
+    "Collezione gratis, tutti i giorni 10-17; il mercoledì di solito fino alle 22. Si paga solo per le mostre speciali.",
+    "Arte aborigena e grandi pittori, gratis",
+    "Fondato nel 1871, ha i grandi europei, da Van Gogh a Picasso, ma il motivo per venire è un altro: l’arte australiana. Comincia dalle gallerie dedicate agli artisti aborigeni e delle isole dello Stretto di Torres, con tele fatte di migliaia di punti che sono anche mappe e racconti. Il nuovo edificio, dello studio giapponese SANAA, è del 2022. Scendi fino in fondo: sotto c’è il Tank, un serbatoio di petrolio della Seconda guerra mondiale, buio e pieno di colonne, dove oggi si fanno installazioni. Con un’ora e mezza vedi il meglio, e il giardino botanico è lì accanto."
+   ],
+   "barracks": [
+    "Il dormitorio dei detenuti che costruirono la città, oggi un museo che si ascolta più che leggere.",
+    "Gratis, tutti i giorni 10-18, con audioguida compresa. Calcola un’ora. Chiuso il Venerdì Santo e a Natale.",
+    "La storia dei detenuti, in cuffia e gratis",
+    "L’architetto, Francis Greenway, era lui stesso un detenuto, mandato in Australia per aver falsificato una firma: l’edificio piacque tanto al governatore che gli diede la grazia. Dal 1819 al 1848 passarono di qui forse trentamila fra uomini e ragazzi. Dormivano su amache appese in fila, e le stanze sono state ricostruite così: ci puoi salire. Poi arrivarono le ragazze irlandesi in fuga dalla carestia. Dal 2010 è Patrimonio dell’umanità. Uscendo attraversa Hyde Park: la cattedrale di St Mary da un lato, dall’altro il memoriale dei caduti con il suo specchio d’acqua."
+   ],
+   "qvb": [
+    "Una galleria commerciale di fine Ottocento lunga un isolato intero, con vetrate, cupole e due orologi giganteschi.",
+    "Entrata gratis, negli orari dei negozi; i caffè aprono prima. Vieni allo scoccare dell’ora per vedere muoversi l’orologio reale. Fermata Town Hall.",
+    "Vetrate, cupole e una lettera segreta",
+    "Aprì nel 1898 come mercato coperto e poi andò in rovina: negli anni Cinquanta e Sessanta volevano demolirla per farne un parcheggio o una piazza. Una campagna di cittadini la salvò, e nel 1986 riaprì restaurata. Sali all’ultimo piano e guarda in giù: i pavimenti a mosaico, le scale di ferro, la cupola di vetro. Lassù è conservata una lettera sigillata della regina Elisabetta, che il sindaco dovrà aprire nel 2085: nessuno sa cosa c’è scritto. Fuori, vicino al pozzo dei desideri, c’è la statua di Islay, il cane della regina Vittoria: dai una moneta e lui, si dice, ringrazia."
+   ],
+   "darling": [
+    "L’altro lato della città sull’acqua: un ponte girevole, ristoranti lungo i moli e un parco di roccia fatto da zero.",
+    "Sempre aperto e gratis; vieni verso sera. Da Darling Harbour a Barangaroo e fino al ponte si cammina sempre lungo l’acqua, in circa mezz’ora.",
+    "I vecchi moli diventati passeggiata",
+    "Era il porto delle merci, con treni e magazzini, abbandonato e poi rifatto nel 1988 per i duecento anni della colonia. Il ponte Pyrmont, del 1902, si apre ancora ruotando su se stesso, e oggi ci passano solo pedoni e bici. Con i bambini ci sono l’acquario, il museo marittimo con le navi da visitare e il giardino cinese. Prosegui verso Barangaroo: porta il nome di una donna aborigena, pescatrice e tosta, che non volle mai piegarsi agli inglesi. In punta, dove c’era una distesa di cemento per container, oggi ci sono blocchi di arenaria e migliaia di piante locali: un bel posto per il tramonto."
+   ],
+   "bondi": [
+    "La spiaggia più famosa d’Australia e un sentiero sulle scogliere che ne tocca altre cinque o sei.",
+    "Gratis. Bus 333 dal centro, oppure treno fino a Bondi Junction e poi bus. La passeggiata è di 6 km, circa due ore con le soste. Fai il bagno solo fra le bandiere rosse e gialle.",
+    "Un chilometro di sabbia e 6 km di scogliere",
+    "Il nome viene da una parola aborigena che ricorda il rumore delle onde sugli scogli. Qui nel 1907 nacque uno dei primi club di bagnini volontari del mondo: servivano, perché le correnti sono forti. Una domenica del 1938 tre onde trascinarono via centinaia di persone, e i soccorritori ne salvarono circa 250. Comincia la mattina presto alla piscina Icebergs, scavata nella roccia con le onde che entrano: 10 dollari, di solito chiusa il giovedì. Poi segui il sentiero: Tamarama, Bronte con la sua piscina gratuita, il cimitero di Waverley a picco sul mare. A Coogee ti aspetta una birra."
+   ],
+   "manly": [
+    "Mezz’ora di traghetto davanti all’Opera House e verso l’oceano, e poi una lunga spiaggia con i pini.",
+    "Il traghetto pubblico da Circular Quay costa come un normale biglietto Opal: appoggi la carta e sali. Siediti fuori, a destra all’andata.",
+    "La crociera nella baia al prezzo di un bus",
+    "È la gita che gli abitanti consigliano a tutti: il traghetto passa accanto all’Opera House, attraversa l’imboccatura della baia, dove si sente l’onda dell’oceano, e ti lascia a due passi dal mare. Il nome lo diede il primo governatore, colpito dal portamento «virile» degli uomini aborigeni che incontrò. Fino all’inizio del Novecento era vietato fare il bagno di giorno: nel 1902 un giornalista del posto lo fece apposta, e poco dopo la regola cadde. Affitta una tavola o cammina fino a Shelly Beach, piccola e riparata, ottima per la maschera. Torna al tramonto: la città che si accende vista dall’acqua vale il viaggio."
+   ],
+   "watsons": [
+    "Un vecchio villaggio di pescatori sulla punta della baia: spiagge calme da una parte, scogliere sull’oceano dall’altra.",
+    "Traghetto da Circular Quay, circa 25 minuti. Il giro a piedi fino al faro e ritorno è un’ora facile. A pranzo prendi pesce e patatine sul molo.",
+    "Il faro a righe dove la baia finisce",
+    "Dal molo passa per Camp Cove, una spiaggia piccola con l’acqua ferma e i grattacieli all’orizzonte, e segui il sentiero fino al faro Hornby, a righe bianche e rosse. Fu acceso nel 1858, dopo un disastro: l’anno prima la nave Dunbar, quasi arrivata dall’Inghilterra, si era schiantata di notte sulle scogliere qui vicino. Morirono 121 persone, e si salvò un solo marinaio, rimasto aggrappato alla roccia. Dall’altra parte della strada c’è The Gap, la scogliera a picco sull’oceano. Tra maggio e novembre guarda il mare: passano le balene."
+   ],
+   "taronga": [
+    "Lo zoo con la vista migliore del mondo: giraffe in primo piano, grattacieli e Opera House dietro.",
+    "Tutti i giorni dalle 9:30 alle 17 (da maggio ad agosto fino alle 16:30). Da 51,30 dollari online, circa 31 €. Traghetto da Circular Quay, 12 minuti.",
+    "Canguri, koala e la città dietro",
+    "Aprì nel 1916, quando gli animali del vecchio zoo furono trasferiti in barca: l’elefantessa Jessie attraversò la baia su un traghetto. È il modo più semplice per vedere canguri, koala, ornitorinchi e diavoli della Tasmania se non hai tempo di uscire dalla città, e lo zoo cura ogni anno gli animali selvatici feriti. È costruito su una collina: prendi il bus dal molo fino all’ingresso alto e poi scendi a piedi verso l’acqua. Vieni all’apertura, quando gli animali sono più attivi. In zona c’è anche un bel sentiero gratuito nel bosco, fino alla punta di Bradleys Head."
+   ],
+   "newtown": [
+    "Il quartiere degli studenti e degli artisti: vetrine vecchie, murales, librerie dell’usato e cucine di mezzo mondo.",
+    "Treno da Central o Town Hall, circa 10 minuti, fermata Newtown. Vieni dalle 17 in poi e resta a cena; il giovedì sera è già pieno.",
+    "Murales, vintage e cucine di mezzo mondo",
+    "King Street è una lunga strada di negozi di fine Ottocento, rimasti quasi uguali perché per decenni nessuno aveva i soldi per rifarli. Era un quartiere operaio, poi sono arrivati gli emigranti greci, gli studenti dell’università vicina e la comunità gay: oggi convivono tutti. Cerca il murale con Martin Luther King e la scritta «I have a dream», dipinto di notte e senza permesso nel 1991, e ora protetto dal comune. Entra da Gould’s, la libreria dell’usato dove i libri arrivano al soffitto. Per cena scegli thai o vietnamita, poi musica dal vivo in un pub. Qui turisti se ne vedono pochi."
+   ],
+   "bluemountains": [
+    "Foreste di eucalipti a perdita d’occhio, scogliere arancioni e tre torri di roccia, a due ore di treno.",
+    "Treno da Central a Katoomba, circa 2 ore, uno all’ora: 7-11 dollari a tratta con Opal. Parti verso le 7. Il belvedere è gratis; Scenic World costa da 64 dollari, circa 39 €.",
+    "Le Tre Sorelle e un mare di eucalipti",
+    "Sono davvero azzurre, viste da lontano: è la nebbiolina che esce dalle foglie degli eucalipti. Dal belvedere di Echo Point hai davanti le Three Sisters: una leggenda racconta di tre sorelle trasformate in pietra per proteggerle durante una battaglia, e di uno stregone morto prima di poterle liberare. Scendi almeno un pezzo del sentiero, o segui il bordo fino alle cascate di Leura. A Scenic World prendi il trenino che scendeva nella miniera di carbone, uno dei più ripidi del mondo. Portati una giacca, perché qui fa parecchi gradi in meno che in città, e controlla che non ci siano nebbia o rischio incendi."
+   ]
+  }
+ },
+ "en": {
+  "intro": [
+   "In Sydney the centre is not a square, it is the water. The harbour reaches everywhere, people go to work by ferry and at the end of the day jump into the ocean before dinner.",
+   "It is a long way, so give it the time it deserves: three days for the harbour and the beaches, five to add the museums and the Blue Mountains. The seasons are the reverse of the northern hemisphere’s: at Christmas you go swimming."
+  ],
+  "when": [
+   [
+    "September to November",
+    "Spring: 22-24 °C, little rain and plenty of sun. In late October the jacarandas bloom, and until November the whales pass by."
+   ],
+   [
+    "March to May",
+    "Autumn: the sea is still warm and the crowds have gone. It can rain hard, but usually in bursts."
+   ],
+   [
+    "December to February",
+    "Full summer, beaches and parties. The New Year fireworks on the bridge are world famous, but hotels are very expensive and must be booked months ahead."
+   ],
+   [
+    "June to August",
+    "A mild winter, 18 °C by day and often clear skies: good for walking, not for swimming. Early in the season there is Vivid, the festival of light."
+   ]
+  ],
+  "seasons": [
+   [
+    "Spring (Sep–Nov)",
+    "Mild and sunny. The sea is still cool, and evenings call for a jacket."
+   ],
+   [
+    "Summer (Dec–Feb)",
+    "Hot but with a sea breeze. Very strong sun: factor 50, a hat and water."
+   ],
+   [
+    "Autumn (Mar–May)",
+    "Gentle warmth and a mild sea. Bring an umbrella, it is a rainy period."
+   ],
+   [
+    "Winter (Jun–Aug)",
+    "Cool and bright; nights drop below 10 °C and many homes have little heating."
+   ]
+  ],
+  "itin": [
+   [
+    "The highlights in a day",
+    "The Opera House first thing, then the botanic garden as far as the point. Lunch in The Rocks and across the bridge on foot. At sunset take the Manly ferry, even just there and back."
+   ],
+   [
+    "The harbour",
+    "The Rocks in the morning, the bridge on foot and the train back. After lunch the Opera House tour, and sunset from Mrs Macquarie’s Chair."
+   ],
+   [
+    "Ocean and neighbourhoods",
+    "Bondi early, a swim at the Icebergs and the walk to Coogee. Shower, rest, and in the evening Newtown for dinner and a gig."
+   ],
+   [
+    "Manly and the centre",
+    "Ferry to Manly and the beach in the morning. In the afternoon the Queen Victoria Building, then on foot to Darling Harbour and Barangaroo for sunset."
+   ],
+   [
+    "Museums, animals and cliffs",
+    "Hyde Park Barracks and the art gallery, both free. Then choose: Taronga Zoo, which needs half a day, or Watsons Bay with its lighthouse."
+   ],
+   [
+    "The Blue Mountains",
+    "Train around 7:00, Echo Point lookout before the coaches, a trail and the village of Leura. Back for dinner."
+   ]
+  ],
+  "zones": [
+   "Next to everything: Opera House, bridge, ferries. You pay for the view, and plenty.",
+   "Practical and well connected, with hotels at every price. A little dull in the evening.",
+   "Cafés, restaurants and Victorian houses, within walking distance of the centre. The best choice if you love good food.",
+   "For waking up on the beach. The centre is 35-40 minutes away by public transport.",
+   "Young and cheaper, with live music and food from all over the world. Ten minutes by train.",
+   "A holiday mood and a ferry to get to the city. Perfect with children."
+  ],
+  "food": [
+   "Coffee with creamy milk, taken very seriously here. It works as an introduction to the city.",
+   "Toast with crushed avocado, egg and lemon: the typical breakfast, to be taken slowly on a Saturday.",
+   "Fried fish and chips, to eat on the beach while keeping an eye on the seagulls.",
+   "Small, intense oysters farmed along this coast. At the fish market they open them in front of you.",
+   "A delicate white fish from tropical waters, usually grilled with crispy skin.",
+   "A hot pie filled with meat and gravy. Eaten with your hands, at the stadium or the bakery.",
+   "A cube of sponge with chocolate and coconut. You find it in every bakery.",
+   "Meringue, soft inside, with cream and fruit. New Zealanders say it is theirs: do not start that conversation."
+  ],
+  "foodtip": "Dinner is early: many kitchens close at 21:00. Tipping is not expected, but on public holidays and Sundays several places add a surcharge, stated on the menu. Where you read BYO you can bring your own wine. Tap water is good and free.",
+  "move": [
+   [
+    "From the airport",
+    "The train takes about 13 minutes to the centre and costs around 22 dollars (€13), almost all of it a station fee. From the official rank a taxi to the centre has a fixed price of 60 dollars, about €37: this is a trial, so confirm before getting in."
+   ],
+   [
+    "Pay with your card",
+    "On trains, metro, buses, trams and ferries you tap a credit card or phone at the start and end. Always use the same card, for the spending caps too."
+   ],
+   [
+    "The caps are worth it",
+    "You never pay more than 50 dollars a week, about €30. From Friday to Sunday and on public holidays the most is 9.65 dollars a day: the right days for Manly and the Blue Mountains. The airport fee is extra."
+   ],
+   [
+    "Ferries",
+    "They are public transport like the rest, with the same view as the cruises. They leave from Circular Quay."
+   ],
+   [
+    "On foot",
+    "The centre is compact but hilly. Look right first: people drive on the left."
+   ]
+  ],
+  "costs": [
+   [
+    "Budget",
+    "about €75",
+    "Hostel bed, bakery breakfasts, beaches, free museums and public transport."
+   ],
+   [
+    "Mid-range",
+    "about €180",
+    "Hotel room, one good dinner, one paid sight a day."
+   ],
+   [
+    "High-end",
+    "from €380",
+    "Hotel with a harbour view, famous restaurants, the bridge climb."
+   ]
+  ],
+  "costnote": "Estimates per person per day, excluding flights, at about 1.64 Australian dollars to the euro (ECB rate, 29 December 2026). Dollar prices in this guide are Australian dollars.",
+  "tips": [
+   [
+    "Visa before you leave",
+    "European Union citizens need an eVisitor: it is free, you apply online on the Australian government site and it lasts 12 months, with stays of up to three months. Beware of sites that charge for it. Do it a few weeks ahead. Other nationalities should check the same site."
+   ],
+   [
+    "The sea is serious",
+    "Swim only between the red and yellow flags: currents carry you out in a moment. If it happens do not fight it, float and raise an arm."
+   ],
+   [
+    "So is the sun",
+    "You burn here in a quarter of an hour, even under cloud. Factor 50, a T-shirt and a hat, and shade in the middle of the day."
+   ],
+   [
+    "No food in your luggage",
+    "Checks on arrival are strict: declare everything edible, cured meat and fruit included. If you do not, the fine is high."
+   ],
+   [
+    "Jet lag",
+    "It is 10 hours ahead of central Europe in the European winter and 8 in summer. Keep the first day light: beach and an early night."
+   ],
+   [
+    "Sockets and emergencies",
+    "Type I sockets: bring an adapter. The single number is 000, or 112 from a mobile."
+   ]
+  ],
+  "teaser": "White sails, ferries and waves: the city where people go to the beach after work.",
+  "facts": [
+   "4–6 days",
+   "September–November, March–May",
+   "about €180 a day"
+  ],
+  "src": "1991–2020 averages from the Sydney observatory (Australian Bureau of Meteorology).",
+  "places": {
+   "opera": [
+    "The most famous white sails in the world, on the water beside the bridge. Up close you find they are not simply white.",
+    "You can walk around it free at any hour. The one-hour guided tour costs 50 dollars if booked, about €30, until March 2027.",
+    "The sails on the water, worth seeing inside too",
+    "The Dane Jørn Utzon won the competition in 1957 with a handful of drawings. It was meant to cost 7 million dollars and be ready in 1963: it cost 102 million and opened in 1973, with Queen Elizabeth. Utzon was not there: he had fallen out with the government, left in 1966 and never came back to see it finished. Go close and touch the sails: they are covered in over a million tiles, some glossy and some cream, so they change with the light. The first to sing here was Paul Robeson in 1960, for the building workers on their lunch break. In the evening sit at the bar below the sails, by the water."
+   ],
+   "bridge": [
+    "The iron arch that joins the two shores of the harbour. Cross it on foot for free, or climb right to the top.",
+    "The footpath on the east side is free, day and night. The museum in the pylon, with 200 steps, costs 39.95 dollars online (€24). Climbing the arch starts at 325 dollars, about €200: book well ahead.",
+    "Walk the bridge for free, harbour below you",
+    "Locals call it the Coathanger, for its shape. It opened on 19 March 1932, held together by about six million rivets, after giving work to thousands during the Depression; to make room for it hundreds of buildings were pulled down, with almost no compensation. At the opening a former soldier, Francis de Groot, rode up on a horse and cut the ribbon with his sword before the premier could: he was arrested, and the ribbon was tied again. Start on the north shore, at Milsons Point, and walk towards the city: that way the Opera House is in front of you. It takes twenty minutes, double with photos."
+   ],
+   "rocks": [
+    "The district where the city was born: stone lanes, old pubs and harbour warehouses, right under the bridge.",
+    "Always open and free, five minutes from Circular Quay. At weekends, from 10:00 to 17:00, there is a market with crafts and food.",
+    "Lanes and pubs where Sydney began",
+    "The ships carrying the first English convicts arrived in 1788, and those who landed built the first huts here, on the rocks that give the area its name. To the Aboriginal Cadigal people it was Tallawoladah. For a century it was a rough place of sailors and brawls; in 1900 the plague came and the government demolished hundreds of houses. In the 1970s the rest was to be torn down for skyscrapers: residents asked the builders’ union for help, the union refused to work, and the district was saved. Slip into the narrow passages between streets, then choose a pub: several claim to be the oldest in the city."
+   ],
+   "botanic": [
+    "A huge park by the sea, a few steps from the skyscrapers, with the postcard view of the bridge and the Opera House.",
+    "Free, from 7:00 until just before sunset. Go in by the gate next to the Opera House and follow the water: you reach the point in about twenty minutes.",
+    "The best view of the harbour, for free",
+    "This is where the first settlers tried to grow wheat, without much success; the garden was founded in 1816 and is one of the oldest in the southern hemisphere. On the point there is a bench cut into the rock: convicts carved it in 1810 for Elizabeth Macquarie, the governor’s wife, who according to legend sat there waiting for ships from England. In the morning the sun is behind you and photos come out better; at sunset you get the two silhouettes against a red sky. Look up: the white cockatoos are beautiful, noisy and very interested in your sandwich."
+   ],
+   "artgallery": [
+    "The city’s art museum, in two buildings: one classical with columns, one of glass stepping down towards the harbour.",
+    "The collection is free, daily 10:00-17:00; on Wednesdays usually until 22:00. You pay only for special exhibitions.",
+    "Aboriginal art and great painters, free",
+    "Founded in 1871, it has the great Europeans, from Van Gogh to Picasso, but the reason to come is another: Australian art. Start with the galleries for Aboriginal and Torres Strait Islander artists, with canvases made of thousands of dots that are also maps and stories. The new building, by the Japanese studio SANAA, dates from 2022. Go all the way down: below is the Tank, a Second World War oil tank, dark and full of columns, now used for installations. An hour and a half is enough for the best of it, and the botanic garden is right next door."
+   ],
+   "barracks": [
+    "The dormitory of the convicts who built the city, now a museum you listen to more than read.",
+    "Free, daily 10:00-18:00, audio guide included. Allow an hour. Closed on Good Friday and Christmas Day.",
+    "The convicts’ story, on headphones and free",
+    "The architect, Francis Greenway, was a convict himself, sent to Australia for forging a signature: the governor liked the building so much that he pardoned him. Between 1819 and 1848 perhaps thirty thousand men and boys passed through. They slept in rows of hammocks, and the rooms have been rebuilt that way: you can climb in. Later came Irish girls fleeing the famine. It has been a World Heritage Site since 2010. On the way out cross Hyde Park: St Mary’s Cathedral on one side, and at the other end the war memorial with its long pool."
+   ],
+   "qvb": [
+    "A late 19th-century shopping arcade a whole block long, with stained glass, domes and two gigantic clocks.",
+    "Free entry during shop hours; the cafés open earlier. Come on the hour to see the Royal Clock move. Town Hall station.",
+    "Stained glass, domes and a secret letter",
+    "It opened in 1898 as a covered market and then fell into ruin: in the 1950s and 60s there were plans to demolish it for a car park or a square. A citizens’ campaign saved it, and in 1986 it reopened, restored. Go up to the top floor and look down: mosaic floors, iron stairs, the glass dome. Up there is a sealed letter from Queen Elizabeth, which the Lord Mayor is to open in 2085: nobody knows what it says. Outside, by the wishing well, is the statue of Islay, Queen Victoria’s dog: give a coin and, they say, he thanks you."
+   ],
+   "darling": [
+    "The city’s other waterfront: a swing bridge, restaurants along the wharves and a rocky park made from scratch.",
+    "Always open and free; come towards evening. From Darling Harbour to Barangaroo and on to the bridge you walk along the water all the way, in about half an hour.",
+    "Old wharves turned into a promenade",
+    "This was the goods port, with trains and warehouses, abandoned and then rebuilt in 1988 for the colony’s bicentenary. Pyrmont Bridge, from 1902, still opens by swinging round, and now only pedestrians and bikes use it. With children there are the aquarium, the maritime museum with ships to board and the Chinese garden. Carry on to Barangaroo: it is named after an Aboriginal woman, a tough fisherwoman who never bowed to the British. At the point, where there was a slab of concrete for containers, there are now sandstone blocks and thousands of native plants: a fine spot for sunset."
+   ],
+   "bondi": [
+    "Australia’s most famous beach, and a clifftop path that takes in five or six more.",
+    "Free. Bus 333 from the centre, or the train to Bondi Junction and then a bus. The walk is 6 km, about two hours with stops. Swim only between the red and yellow flags.",
+    "A kilometre of sand and 6 km of cliffs",
+    "The name comes from an Aboriginal word that recalls the noise of waves on rocks. One of the world’s first volunteer lifesaving clubs was founded here in 1907: it was needed, because the currents are strong. One Sunday in 1938 large waves dragged hundreds of people out, and the lifesavers rescued about 250. Start early in the morning at the Icebergs pool, cut into the rock with the waves breaking in: 10 dollars, usually closed on Thursdays. Then follow the path: Tamarama, Bronte with its free pool, Waverley cemetery high above the sea. At Coogee a beer awaits you."
+   ],
+   "manly": [
+    "Half an hour by ferry past the Opera House towards the ocean, and then a long beach lined with pines.",
+    "The public ferry from Circular Quay costs a normal Opal fare: tap your card and board. Sit outside, on the right on the way out.",
+    "A harbour cruise at the price of a bus",
+    "This is the trip locals recommend to everyone: the ferry passes the Opera House, crosses the mouth of the harbour, where you feel the ocean swell, and leaves you a few steps from the sea. The name was given by the first governor, struck by the “manly” bearing of the Aboriginal men he met. Until the early 1900s bathing by day was forbidden: in 1902 a local newspaperman did it on purpose, and soon after the rule was dropped. Hire a board or walk to Shelly Beach, small and sheltered, excellent for snorkelling. Come back at sunset: the city lighting up, seen from the water, is worth the trip."
+   ],
+   "watsons": [
+    "An old fishing village at the tip of the harbour: calm beaches on one side, ocean cliffs on the other.",
+    "Ferry from Circular Quay, about 25 minutes. The walk to the lighthouse and back is an easy hour. For lunch get fish and chips on the wharf.",
+    "The striped lighthouse where the harbour ends",
+    "From the wharf go through Camp Cove, a small beach with still water and skyscrapers on the horizon, and follow the path to Hornby Lighthouse, striped in white and red. It was lit in 1858, after a disaster: the year before, the ship Dunbar, almost home from England, had been wrecked at night on the cliffs nearby. 121 people died, and a single sailor survived, clinging to the rock. On the other side of the road is The Gap, the cliff that drops straight into the ocean. Between May and November watch the sea: whales pass by."
+   ],
+   "taronga": [
+    "The zoo with the best view in the world: giraffes in the foreground, skyscrapers and the Opera House behind.",
+    "Daily from 9:30 to 17:00 (until 16:30 from May to August). From 51.30 dollars online, about €31. Ferry from Circular Quay, 12 minutes.",
+    "Kangaroos, koalas and the city behind",
+    "It opened in 1916, when the animals of the old zoo were moved by boat: Jessie the elephant crossed the harbour on a ferry. It is the easiest way to see kangaroos, koalas, platypuses and Tasmanian devils if you have no time to leave the city, and every year the zoo treats injured wild animals. It is built on a hill: take the bus from the wharf to the upper entrance and then walk down towards the water. Come at opening time, when the animals are most active. Nearby there is also a lovely free path through the bush, to the tip of Bradleys Head."
+   ],
+   "newtown": [
+    "The students’ and artists’ quarter: old shopfronts, murals, second-hand bookshops and food from half the world.",
+    "Train from Central or Town Hall, about 10 minutes, Newtown station. Come from 17:00 on and stay for dinner; Thursday evenings are already full.",
+    "Murals, vintage and food from half the world",
+    "King Street is a long run of late 19th-century shops, almost unchanged because for decades nobody had the money to rebuild them. It was a working-class area, then came Greek immigrants, students from the nearby university and the gay community: today they all live side by side. Look for the mural of Martin Luther King with the words “I have a dream”, painted at night without permission in 1991 and now protected by the council. Go into Gould’s, the second-hand bookshop where books reach the ceiling. For dinner choose Thai or Vietnamese, then live music in a pub. You will see few tourists here."
+   ],
+   "bluemountains": [
+    "Eucalyptus forest as far as the eye can see, orange cliffs and three towers of rock, two hours away by train.",
+    "Train from Central to Katoomba, about 2 hours, one an hour: 7-11 dollars each way with Opal. Leave around 7:00. The lookout is free; Scenic World starts at 64 dollars, about €39.",
+    "The Three Sisters and a sea of eucalyptus",
+    "They really are blue from a distance: it is the haze given off by the eucalyptus leaves. From the Echo Point lookout you face the Three Sisters: a legend tells of three sisters turned to stone to protect them during a battle, and of a witchdoctor who died before he could free them. Go down at least part of the trail, or follow the rim to Leura Cascades. At Scenic World take the little train that went down into the coal mine, one of the steepest in the world. Bring a jacket, because it is several degrees colder than in the city, and check for fog or fire danger."
+   ]
+  }
+ },
+ "es": {
+  "intro": [
+   "En Sídney el centro no es una plaza, es el agua. La bahía se mete por todas partes, la gente va al trabajo en ferry y al final del día se zambulle en el océano antes de cenar.",
+   "Está lejos, así que dale el tiempo que merece: tres días para la bahía y las playas, cinco para añadir los museos y las Montañas Azules. Las estaciones van al revés que en el hemisferio norte: en Navidad te bañas."
+  ],
+  "when": [
+   [
+    "De septiembre a noviembre",
+    "La primavera: 22-24 grados, poca lluvia y mucho sol. A finales de octubre florecen los jacarandás, y hasta noviembre pasan las ballenas."
+   ],
+   [
+    "De marzo a mayo",
+    "El otoño: el mar sigue templado y ya no hay multitudes. Puede llover fuerte, pero suele ser a ratos."
+   ],
+   [
+    "De diciembre a febrero",
+    "Pleno verano, playas y fiestas. Los fuegos de Nochevieja en el puente son famosos en el mundo, pero los hoteles son carísimos y hay que reservar meses antes."
+   ],
+   [
+    "De junio a agosto",
+    "Invierno suave, 18 grados de día y cielo a menudo despejado: bien para caminar, no para bañarse. Al principio se celebra Vivid, el festival de la luz."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera (sep–nov)",
+    "Suave y soleada. El mar aún está fresco, y por la noche hace falta chaqueta."
+   ],
+   [
+    "Verano (dic–feb)",
+    "Caluroso pero con brisa. Sol muy fuerte: crema 50, gorra y agua."
+   ],
+   [
+    "Otoño (mar–may)",
+    "Calor suave y mar templado. Lleva paraguas, es época de lluvias."
+   ],
+   [
+    "Invierno (jun–ago)",
+    "Fresco y luminoso; de noche baja de 10 grados y muchas casas tienen poca calefacción."
+   ]
+  ],
+  "itin": [
+   [
+    "Lo mejor en un día",
+    "La Ópera nada más levantarte, luego el jardín botánico hasta la punta. Comida en The Rocks y a pie por el puente. Al atardecer coge el ferry a Manly, aunque sea solo ida y vuelta."
+   ],
+   [
+    "La bahía",
+    "The Rocks por la mañana, el puente a pie y el tren para volver. Después de comer la visita a la Ópera, y el atardecer desde Mrs Macquarie’s Chair."
+   ],
+   [
+    "Océano y barrios",
+    "Bondi temprano, un baño en la Icebergs y el paseo hasta Coogee. Ducha, descanso, y por la noche Newtown para cenar y un concierto."
+   ],
+   [
+    "Manly y el centro",
+    "Ferry a Manly y playa por la mañana. Por la tarde el Queen Victoria Building, luego a pie a Darling Harbour y a Barangaroo para el atardecer."
+   ],
+   [
+    "Museos, animales y acantilados",
+    "Hyde Park Barracks y la galería de arte, ambos gratis. Luego elige: el zoo de Taronga, que pide medio día, o Watsons Bay con su faro."
+   ],
+   [
+    "Las Montañas Azules",
+    "Tren hacia las 7, mirador de Echo Point antes que los autocares, un sendero y el pueblo de Leura. Vuelta para cenar."
+   ]
+  ],
+  "zones": [
+   "Al lado de todo: Ópera, puente, ferris. La vista se paga, y bastante.",
+   "Práctico y bien comunicado, con hoteles de todos los precios. Por la noche algo apagado.",
+   "Cafés, restaurantes y casas victorianas, a pie del centro. La mejor opción si te gusta comer bien.",
+   "Para despertarte en la playa. Al centro tardas 35-40 minutos en transporte.",
+   "Joven y más barato, con música en directo y cocinas de todo el mundo. A diez minutos en tren.",
+   "Ambiente de vacaciones y ferry para ir a la ciudad. Perfecto con niños."
+  ],
+  "food": [
+   "El café con leche cremosa que aquí se toman muy en serio. Sirve de presentación de la ciudad.",
+   "Tostada con aguacate machacado, huevo y limón: el desayuno típico, para tomar con calma un sábado.",
+   "Pescado frito con patatas, para comer en la playa vigilando a las gaviotas.",
+   "Ostras pequeñas e intensas, criadas en esta costa. En el mercado de pescado las abren delante de ti.",
+   "Pescado blanco y delicado de aguas tropicales, normalmente a la plancha con la piel crujiente.",
+   "Pastel caliente relleno de carne con salsa. Se come con las manos, en el estadio o en la panadería.",
+   "Cubo de bizcocho con chocolate y coco. Está en todas las panaderías.",
+   "Merengue blando por dentro, con nata y fruta. Los neozelandeses dicen que es suyo: no saques el tema."
+  ],
+  "foodtip": "Se cena pronto: muchas cocinas cierran a las 21. La propina no es obligatoria, pero en festivos y domingos varios locales añaden un suplemento, escrito en la carta. Donde pone BYO puedes llevar tu vino. El agua del grifo es buena y gratis.",
+  "move": [
+   [
+    "Desde el aeropuerto",
+    "El tren tarda unos 13 minutos al centro y cuesta unos 22 dólares (13 €), casi todo por la tasa de la estación. En la parada oficial el taxi al centro tiene un precio fijo de 60 dólares, unos 37 €: es una prueba en curso, confírmalo antes de subir."
+   ],
+   [
+    "Paga con tu tarjeta",
+    "En trenes, metro, autobuses, tranvías y ferris acercas la tarjeta de crédito o el móvil al empezar y al acabar. Usa siempre la misma, también por los topes de gasto."
+   ],
+   [
+    "Los topes convienen",
+    "Nunca pagas más de 50 dólares por semana, unos 30 €. De viernes a domingo y en festivos el máximo es 9,65 dólares al día: los días buenos para Manly y las Montañas Azules. La tasa del aeropuerto va aparte."
+   ],
+   [
+    "Ferris",
+    "Son transporte público como los demás, y la vista es la misma que la de los cruceros. Salen de Circular Quay."
+   ],
+   [
+    "A pie",
+    "El centro es compacto, pero con cuestas. Mira primero a la derecha: se conduce por la izquierda."
+   ]
+  ],
+  "costs": [
+   [
+    "Económica",
+    "unos 75 €",
+    "Cama en un hostal, desayunos de panadería, playas, museos gratis y transporte público."
+   ],
+   [
+    "Media",
+    "unos 180 €",
+    "Habitación de hotel, una buena cena, una visita de pago al día."
+   ],
+   [
+    "Alta",
+    "desde 380 €",
+    "Hotel con vista a la bahía, restaurantes famosos, la subida al puente."
+   ]
+  ],
+  "costnote": "Estimaciones por persona y día, sin el vuelo, con el euro a unos 1,64 dólares australianos (cambio del BCE del 29 de diciembre de 2026). Los precios en dólares de la guía son dólares australianos.",
+  "tips": [
+   [
+    "Visado antes de salir",
+    "Los ciudadanos de la Unión Europea necesitan el eVisitor: es gratis, se pide en la web del gobierno australiano y vale 12 meses, con estancias de hasta tres meses. Cuidado con las webs que lo cobran. Hazlo unas semanas antes."
+   ],
+   [
+    "El mar va en serio",
+    "Nada solo entre las banderas rojas y amarillas: las corrientes te llevan mar adentro en un momento. Si pasa, no luches, flota y levanta un brazo."
+   ],
+   [
+    "El sol también",
+    "Aquí te quemas en un cuarto de hora, incluso con nubes. Crema 50, camiseta y gorra, y sombra en las horas centrales."
+   ],
+   [
+    "Nada de comida en la maleta",
+    "Los controles a la llegada son estrictos: declara todo lo que se come, también embutidos y fruta. Si no lo haces, la multa es alta."
+   ],
+   [
+    "Cambio de hora",
+    "Son 10 horas más que en España en el invierno europeo y 8 en verano. Deja ligero el primer día: playa y a dormir pronto."
+   ],
+   [
+    "Enchufes y emergencias",
+    "Enchufes de tipo I: lleva un adaptador. El número único es el 000, o el 112 desde el móvil."
+   ]
+  ],
+  "teaser": "Velas blancas, ferris y olas: la ciudad donde después del trabajo se va a la playa.",
+  "facts": [
+   "4–6 días",
+   "septiembre–noviembre, marzo–mayo",
+   "unos 180 € al día"
+  ],
+  "src": "Medias 1991–2020 del observatorio de Sídney (servicio meteorológico australiano).",
+  "places": {
+   "opera": [
+    "Las velas blancas más famosas del mundo, sobre el agua junto al puente. De cerca descubres que no son simplemente blancas.",
+    "Alrededor se pasea gratis a cualquier hora. La visita guiada de una hora, también en español, cuesta 50 dólares con reserva, unos 30 €, hasta marzo de 2027.",
+    "Las velas sobre el agua, también por dentro",
+    "El danés Jørn Utzon ganó el concurso en 1957 con unos pocos dibujos. Debía costar 7 millones de dólares y estar lista en 1963: costó 102 y se inauguró en 1973, con la reina Isabel. Utzon no estaba: se había peleado con el gobierno, se marchó en 1966 y nunca volvió para verla terminada. Acércate y toca las velas: las cubren más de un millón de azulejos, unos brillantes y otros color crema, y por eso cambian con la luz. El primero en cantar aquí fue Paul Robeson en 1960, para los obreros en la pausa del almuerzo. Por la noche siéntate en el bar bajo las velas, junto al mar."
+   ],
+   "bridge": [
+    "El arco de hierro que une las dos orillas de la bahía. Crúzalo a pie gratis, o sube hasta lo más alto.",
+    "La acera del lado este es gratis, día y noche. El museo del pilón, con 200 escalones, cuesta 39,95 dólares en la web (24 €). La subida al arco empieza en 325 dólares, unos 200 €: resérvala con tiempo.",
+    "A pie por el puente, gratis, sobre la bahía",
+    "Los vecinos lo llaman la Percha, por su forma. Se inauguró el 19 de marzo de 1932, sujeto por unos seis millones de remaches, tras dar trabajo a miles de personas en los años de la crisis; para hacerle sitio se derribaron cientos de edificios, casi sin indemnización. En la inauguración un antiguo militar, Francis de Groot, llegó a caballo y cortó la cinta con el sable antes que el primer ministro: lo detuvieron y volvieron a atar la cinta. Empieza en la orilla norte, en Milsons Point, y camina hacia la ciudad: así tienes la Ópera delante. Son veinte minutos, el doble con fotos."
+   ],
+   "rocks": [
+    "El barrio donde nació la ciudad: callejones de piedra, pubs antiguos y almacenes del puerto, justo debajo del puente.",
+    "Siempre abierto y gratis, a cinco minutos de Circular Quay. El fin de semana, de 10 a 17, hay mercado con artesanía y comida.",
+    "Callejones y pubs donde empezó Sídney",
+    "Los barcos con los primeros presos ingleses llegaron en 1788, y quienes desembarcaron levantaron aquí las primeras chozas, sobre las rocas que dan nombre al barrio. Para los aborígenes cadigal era Tallawoladah. Durante un siglo fue un lugar duro, de marineros y peleas; en 1900 llegó la peste y el gobierno derribó cientos de casas. En los años setenta querían tirar el resto para hacer rascacielos: los vecinos pidieron ayuda al sindicato de la construcción, que se negó a trabajar, y el barrio se salvó. Métete por los pasajes estrechos entre calle y calle, y luego elige un pub: varios se disputan el título del más antiguo."
+   ],
+   "botanic": [
+    "Un parque enorme junto al mar, a dos pasos de los rascacielos, con la vista de postal del puente y la Ópera.",
+    "Gratis, desde las 7 hasta poco antes del atardecer. Entra por la puerta junto a la Ópera y sigue el agua: llegas a la punta en unos veinte minutos.",
+    "La mejor vista de la bahía, gratis",
+    "Aquí los primeros colonos intentaron cultivar trigo, con poco éxito; el jardín nació en 1816 y es uno de los más antiguos del hemisferio sur. En la punta hay un banco excavado en la roca: lo tallaron los presos en 1810 para Elizabeth Macquarie, la esposa del gobernador, que según la leyenda se sentaba allí a esperar los barcos de Inglaterra. Por la mañana tienes el sol a la espalda y las fotos salen mejor; al atardecer ves las dos siluetas contra el cielo rojo. Mira arriba: las cacatúas blancas son bonitas, ruidosas y están muy interesadas en tu bocadillo."
+   ],
+   "artgallery": [
+    "El museo de arte de la ciudad, en dos edificios: uno clásico con columnas y otro de cristal que baja hacia la bahía.",
+    "La colección es gratis, todos los días 10-17; los miércoles suele abrir hasta las 22. Solo se pagan las exposiciones especiales.",
+    "Arte aborigen y grandes pintores, gratis",
+    "Fundado en 1871, tiene a los grandes europeos, de Van Gogh a Picasso, pero el motivo para venir es otro: el arte australiano. Empieza por las salas de artistas aborígenes y de las islas del estrecho de Torres, con lienzos hechos de miles de puntos que también son mapas y relatos. El edificio nuevo, del estudio japonés SANAA, es de 2022. Baja hasta el fondo: ahí está el Tank, un depósito de petróleo de la Segunda Guerra Mundial, oscuro y lleno de columnas, donde hoy se montan instalaciones. En hora y media ves lo mejor, y el jardín botánico está justo al lado."
+   ],
+   "barracks": [
+    "El dormitorio de los presos que construyeron la ciudad, hoy un museo que se escucha más que se lee.",
+    "Gratis, todos los días 10-18, con audioguía incluida. Calcula una hora. Cierra el Viernes Santo y en Navidad.",
+    "La historia de los presos, con audioguía gratis",
+    "El arquitecto, Francis Greenway, también era un preso, enviado a Australia por falsificar una firma: al gobernador le gustó tanto el edificio que lo indultó. Entre 1819 y 1848 pasaron por aquí quizá treinta mil hombres y muchachos. Dormían en hamacas colgadas en fila, y así se han reconstruido las salas: puedes subirte a una. Después llegaron las chicas irlandesas que huían del hambre. Desde 2010 es Patrimonio de la Humanidad. Al salir cruza Hyde Park: a un lado la catedral de St Mary, al otro el monumento a los caídos con su estanque."
+   ],
+   "qvb": [
+    "Una galería comercial de finales del siglo XIX que ocupa toda una manzana, con vidrieras, cúpulas y dos relojes gigantescos.",
+    "Entrada gratis en horario de tiendas; los cafés abren antes. Ven a la hora en punto para ver moverse el reloj real. Estación Town Hall.",
+    "Vidrieras, cúpulas y una carta secreta",
+    "Abrió en 1898 como mercado cubierto y luego cayó en ruinas: en los años cincuenta y sesenta querían derribarla para hacer un aparcamiento o una plaza. Una campaña ciudadana la salvó, y en 1986 reabrió restaurada. Sube al último piso y mira hacia abajo: los suelos de mosaico, las escaleras de hierro, la cúpula de cristal. Allí arriba se guarda una carta sellada de la reina Isabel, que el alcalde abrirá en 2085: nadie sabe qué dice. Fuera, junto al pozo de los deseos, está la estatua de Islay, el perro de la reina Victoria: das una moneda y, dicen, te da las gracias."
+   ],
+   "darling": [
+    "El otro frente marítimo de la ciudad: un puente giratorio, restaurantes en los muelles y un parque de roca hecho desde cero.",
+    "Siempre abierto y gratis; ven hacia el atardecer. De Darling Harbour a Barangaroo y hasta el puente se camina siempre junto al agua, en una media hora.",
+    "Los viejos muelles, hoy paseo junto al agua",
+    "Era el puerto de mercancías, con trenes y almacenes, abandonado y rehecho en 1988 para el bicentenario de la colonia. El puente Pyrmont, de 1902, todavía se abre girando sobre sí mismo, y hoy solo pasan peatones y bicis. Con niños tienes el acuario, el museo marítimo con barcos para visitar y el jardín chino. Sigue hacia Barangaroo: lleva el nombre de una mujer aborigen, pescadora y de carácter, que nunca quiso doblegarse ante los ingleses. En la punta, donde había una explanada de cemento para contenedores, hoy hay bloques de arenisca y miles de plantas locales: buen sitio para el atardecer."
+   ],
+   "bondi": [
+    "La playa más famosa de Australia y un sendero sobre los acantilados que pasa por otras cinco o seis.",
+    "Gratis. Autobús 333 desde el centro, o tren hasta Bondi Junction y luego autobús. El paseo es de 6 km, unas dos horas con paradas. Báñate solo entre las banderas rojas y amarillas.",
+    "Un kilómetro de arena y 6 km de acantilados",
+    "El nombre viene de una palabra aborigen que recuerda el ruido de las olas en las rocas. Aquí nació en 1907 uno de los primeros clubes de socorristas voluntarios del mundo: hacía falta, porque las corrientes son fuertes. Un domingo de 1938 unas olas enormes arrastraron a cientos de personas, y los socorristas salvaron a unas 250. Empieza temprano en la piscina Icebergs, excavada en la roca y con las olas entrando: 10 dólares, suele cerrar los jueves. Luego sigue el sendero: Tamarama, Bronte con su piscina gratuita, el cementerio de Waverley sobre el mar. En Coogee te espera una cerveza."
+   ],
+   "manly": [
+    "Media hora de ferry por delante de la Ópera y hacia el océano, y luego una larga playa con pinos.",
+    "El ferry público desde Circular Quay cuesta como un billete Opal normal: acercas la tarjeta y subes. Siéntate fuera, a la derecha a la ida.",
+    "Un crucero por la bahía al precio de un bus",
+    "Es la excursión que los vecinos recomiendan a todos: el ferry pasa junto a la Ópera, cruza la boca de la bahía, donde se nota el oleaje del océano, y te deja a dos pasos del mar. El nombre se lo puso el primer gobernador, impresionado por el porte «varonil» de los aborígenes que encontró. Hasta principios del siglo XX estaba prohibido bañarse de día: en 1902 un periodista del lugar lo hizo a propósito, y poco después la norma cayó. Alquila una tabla o camina hasta Shelly Beach, pequeña y resguardada, estupenda para bucear con gafas. Vuelve al atardecer: ver la ciudad encenderse desde el agua vale el viaje."
+   ],
+   "watsons": [
+    "Un antiguo pueblo de pescadores en la punta de la bahía: playas tranquilas a un lado, acantilados al océano al otro.",
+    "Ferry desde Circular Quay, unos 25 minutos. El paseo hasta el faro y vuelta es una hora fácil. Para comer, pescado con patatas en el muelle.",
+    "El faro a rayas donde acaba la bahía",
+    "Desde el muelle pasa por Camp Cove, una playa pequeña de agua quieta con los rascacielos en el horizonte, y sigue el sendero hasta el faro Hornby, a rayas blancas y rojas. Se encendió en 1858, tras un desastre: el año anterior el barco Dunbar, casi llegado de Inglaterra, se había estrellado de noche contra los acantilados cercanos. Murieron 121 personas y se salvó un solo marinero, agarrado a la roca. Al otro lado de la calle está The Gap, el acantilado que cae a pico sobre el océano. Entre mayo y noviembre mira el mar: pasan las ballenas."
+   ],
+   "taronga": [
+    "El zoo con la mejor vista del mundo: jirafas en primer plano, rascacielos y la Ópera detrás.",
+    "Todos los días de 9:30 a 17 (de mayo a agosto hasta las 16:30). Desde 51,30 dólares en la web, unos 31 €. Ferry desde Circular Quay, 12 minutos.",
+    "Canguros, koalas y la ciudad detrás",
+    "Abrió en 1916, cuando los animales del viejo zoo se trasladaron en barco: la elefanta Jessie cruzó la bahía en un ferry. Es la forma más fácil de ver canguros, koalas, ornitorrincos y demonios de Tasmania si no tienes tiempo de salir de la ciudad, y el zoo cura cada año animales salvajes heridos. Está en una colina: coge el autobús del muelle a la entrada de arriba y luego baja a pie hacia el agua. Ven a la hora de abrir, cuando los animales están más activos. Cerca hay también un bonito sendero gratuito por el bosque, hasta la punta de Bradleys Head."
+   ],
+   "newtown": [
+    "El barrio de los estudiantes y los artistas: escaparates antiguos, murales, librerías de viejo y cocinas de medio mundo.",
+    "Tren desde Central o Town Hall, unos 10 minutos, estación Newtown. Ven a partir de las 17 y quédate a cenar; el jueves por la noche ya está lleno.",
+    "Murales, ropa vintage y cocinas de medio mundo",
+    "King Street es una larga calle de tiendas de finales del siglo XIX, casi intactas porque durante décadas nadie tuvo dinero para rehacerlas. Era un barrio obrero; luego llegaron los emigrantes griegos, los estudiantes de la universidad cercana y la comunidad gay: hoy conviven todos. Busca el mural de Martin Luther King con la frase «I have a dream», pintado de noche y sin permiso en 1991, y hoy protegido por el ayuntamiento. Entra en Gould’s, la librería de viejo donde los libros llegan al techo. Para cenar elige tailandés o vietnamita, y luego música en directo en un pub. Aquí se ven pocos turistas."
+   ],
+   "bluemountains": [
+    "Bosques de eucaliptos hasta donde alcanza la vista, acantilados naranjas y tres torres de roca, a dos horas en tren.",
+    "Tren de Central a Katoomba, unas 2 horas, uno cada hora: 7-11 dólares por trayecto con Opal. Sal hacia las 7. El mirador es gratis; Scenic World cuesta desde 64 dólares, unos 39 €.",
+    "Las Tres Hermanas y un mar de eucaliptos",
+    "De lejos son azules de verdad: es la neblina que sueltan las hojas de los eucaliptos. Desde el mirador de Echo Point tienes delante las Three Sisters: una leyenda habla de tres hermanas convertidas en piedra para protegerlas durante una batalla, y de un hechicero que murió antes de poder liberarlas. Baja al menos un tramo del sendero, o sigue el borde hasta las cascadas de Leura. En Scenic World toma el trenecito que bajaba a la mina de carbón, uno de los más empinados del mundo. Lleva chaqueta, porque hace varios grados menos que en la ciudad, y comprueba si hay niebla o riesgo de incendio."
+   ]
+  }
+ },
+ "fr": {
+  "intro": [
+   "À Sydney, le centre n’est pas une place, c’est l’eau. La baie s’insinue partout, on va au travail en ferry et, en fin de journée, on plonge dans l’océan avant de dîner.",
+   "C’est loin, alors donnez-lui le temps qu’elle mérite : trois jours pour la baie et les plages, cinq pour ajouter les musées et les Montagnes Bleues. Les saisons y sont inversées par rapport aux nôtres : à Noël, on se baigne."
+  ],
+  "when": [
+   [
+    "De septembre à novembre",
+    "Le printemps : 22-24 degrés, peu de pluie et beaucoup de soleil. Fin octobre, les jacarandas fleurissent, et jusqu’en novembre les baleines passent."
+   ],
+   [
+    "De mars à mai",
+    "L’automne : la mer est encore chaude et la foule est partie. Il peut pleuvoir fort, mais en général par à-coups."
+   ],
+   [
+    "De décembre à février",
+    "Plein été, plages et fêtes. Le feu d’artifice du Nouvel An sur le pont est célèbre dans le monde entier, mais les hôtels sont très chers et à réserver des mois à l’avance."
+   ],
+   [
+    "De juin à août",
+    "Hiver doux, 18 degrés le jour et un ciel souvent clair : bien pour marcher, pas pour se baigner. En début de saison a lieu Vivid, le festival des lumières."
+   ]
+  ],
+  "seasons": [
+   [
+    "Printemps (sept–nov)",
+    "Doux et ensoleillé. La mer est encore fraîche, et le soir il faut une veste."
+   ],
+   [
+    "Été (déc–févr)",
+    "Chaud mais avec la brise de mer. Soleil très fort : crème 50, chapeau et eau."
+   ],
+   [
+    "Automne (mars–mai)",
+    "Chaleur douce et mer tiède. Prenez un parapluie, c’est une période pluvieuse."
+   ],
+   [
+    "Hiver (juin–août)",
+    "Frais et lumineux ; la nuit descend sous 10 degrés et beaucoup de logements sont peu chauffés."
+   ]
+  ],
+  "itin": [
+   [
+    "Le meilleur en une journée",
+    "L’Opéra dès le matin, puis le jardin botanique jusqu’à la pointe. Déjeuner aux Rocks et traversée du pont à pied. Au couchant, prenez le ferry pour Manly, même pour un simple aller-retour."
+   ],
+   [
+    "La baie",
+    "The Rocks le matin, le pont à pied et le train pour revenir. Après le déjeuner, la visite de l’Opéra, et le coucher du soleil depuis Mrs Macquarie’s Chair."
+   ],
+   [
+    "Océan et quartiers",
+    "Bondi tôt, un bain aux Icebergs et la promenade jusqu’à Coogee. Douche, repos, et le soir Newtown pour dîner et un concert."
+   ],
+   [
+    "Manly et le centre",
+    "Ferry pour Manly et plage le matin. L’après-midi, le Queen Victoria Building, puis à pied jusqu’à Darling Harbour et Barangaroo pour le couchant."
+   ],
+   [
+    "Musées, animaux et falaises",
+    "Hyde Park Barracks et le musée d’art, tous deux gratuits. Puis choisissez : le zoo de Taronga, qui demande une demi-journée, ou Watsons Bay et son phare."
+   ],
+   [
+    "Les Montagnes Bleues",
+    "Train vers 7 h, belvédère d’Echo Point avant les cars, un sentier et le village de Leura. Retour pour dîner."
+   ]
+  ],
+  "zones": [
+   "À côté de tout : Opéra, pont, ferries. La vue se paie, et cher.",
+   "Pratique et bien desservi, avec des hôtels à tous les prix. Un peu éteint le soir.",
+   "Cafés, restaurants et maisons victoriennes, à pied du centre. Le meilleur choix pour bien manger.",
+   "Pour se réveiller à la plage. Le centre est à 35-40 minutes en transports.",
+   "Jeune et moins cher, avec concerts et cuisines du monde entier. Dix minutes de train.",
+   "Ambiance de vacances et ferry pour aller en ville. Parfait avec des enfants."
+  ],
+  "food": [
+   "Le café au lait crémeux, que l’on prend ici très au sérieux. Une bonne présentation de la ville.",
+   "Pain grillé, avocat écrasé, œuf et citron : le petit déjeuner typique, à prendre lentement le samedi.",
+   "Poisson frit et frites, à manger sur la plage en surveillant les mouettes.",
+   "De petites huîtres intenses, élevées sur cette côte. Au marché aux poissons, on les ouvre devant vous.",
+   "Un poisson blanc et délicat des eaux tropicales, en général grillé, la peau croustillante.",
+   "Une tourte chaude à la viande et à la sauce. Se mange avec les mains, au stade ou à la boulangerie.",
+   "Un cube de génoise au chocolat et à la noix de coco. Dans toutes les boulangeries.",
+   "Une meringue moelleuse avec crème et fruits. Les Néo-Zélandais disent qu’elle est à eux : n’abordez pas le sujet."
+  ],
+  "foodtip": "On dîne tôt : beaucoup de cuisines ferment à 21 h. Le pourboire n’est pas obligatoire, mais les jours fériés et le dimanche plusieurs adresses ajoutent un supplément, indiqué sur la carte. Là où vous lisez BYO, on peut apporter son vin. L’eau du robinet est bonne et gratuite.",
+  "move": [
+   [
+    "Depuis l’aéroport",
+    "Le train met environ 13 minutes jusqu’au centre et coûte autour de 22 dollars (13 €), presque tout en taxe de gare. À la station officielle, le taxi pour le centre a un prix fixe de 60 dollars, environ 37 € : c’est un essai en cours, faites confirmer avant de monter."
+   ],
+   [
+    "Payez avec votre carte",
+    "Dans les trains, métros, bus, trams et ferries, on passe sa carte bancaire ou son téléphone au début et à la fin. Gardez toujours la même carte, pour les plafonds aussi."
+   ],
+   [
+    "Des plafonds avantageux",
+    "On ne paie jamais plus de 50 dollars par semaine, environ 30 €. Du vendredi au dimanche et les jours fériés, le maximum est de 9,65 dollars par jour : les bons jours pour Manly et les Montagnes Bleues. La taxe de l’aéroport est à part."
+   ],
+   [
+    "Ferries",
+    "Ce sont des transports publics comme les autres, avec la même vue que les croisières. Ils partent de Circular Quay."
+   ],
+   [
+    "À pied",
+    "Le centre est compact, mais vallonné. Regardez d’abord à droite : on roule à gauche."
+   ]
+  ],
+  "costs": [
+   [
+    "Économique",
+    "environ 75 €",
+    "Lit en auberge, petits déjeuners de boulangerie, plages, musées gratuits et transports."
+   ],
+   [
+    "Moyenne",
+    "environ 180 €",
+    "Chambre d’hôtel, un bon dîner, une visite payante par jour."
+   ],
+   [
+    "Haute",
+    "dès 380 €",
+    "Hôtel avec vue sur la baie, restaurants célèbres, l’ascension du pont."
+   ]
+  ],
+  "costnote": "Estimations par personne et par jour, hors vol, avec un euro à environ 1,64 dollar australien (taux BCE du 29 décembre 2026). Les prix en dollars du guide sont en dollars australiens.",
+  "tips": [
+   [
+    "Visa avant de partir",
+    "Les citoyens de l’Union européenne ont besoin de l’eVisitor : gratuit, il se demande en ligne sur le site du gouvernement australien et vaut 12 mois, avec des séjours de trois mois au plus. Méfiez-vous des sites qui le font payer. Faites-le quelques semaines avant."
+   ],
+   [
+    "La mer, c’est sérieux",
+    "Nagez seulement entre les drapeaux rouge et jaune : les courants emportent au large en un instant. Si cela arrive, ne luttez pas, flottez et levez un bras."
+   ],
+   [
+    "Le soleil aussi",
+    "On brûle ici en un quart d’heure, même par temps couvert. Crème 50, t-shirt et chapeau, et de l’ombre aux heures centrales."
+   ],
+   [
+    "Pas de nourriture en valise",
+    "Les contrôles à l’arrivée sont stricts : déclarez tout ce qui se mange, charcuterie et fruits compris. Sinon, l’amende est élevée."
+   ],
+   [
+    "Décalage horaire",
+    "Il y a 10 heures d’avance sur la France en hiver européen et 8 en été. Prévoyez un premier jour léger : plage et au lit tôt."
+   ],
+   [
+    "Prises et urgences",
+    "Prises de type I : prenez un adaptateur. Le numéro unique est le 000, ou le 112 depuis un portable."
+   ]
+  ],
+  "teaser": "Voiles blanches, ferries et vagues : la ville où l’on va à la plage après le travail.",
+  "facts": [
+   "4–6 jours",
+   "septembre–novembre, mars–mai",
+   "environ 180 € par jour"
+  ],
+  "src": "Moyennes 1991–2020 de l’observatoire de Sydney (service météorologique australien).",
+  "places": {
+   "opera": [
+    "Les voiles blanches les plus célèbres du monde, sur l’eau près du pont. De près, on découvre qu’elles ne sont pas simplement blanches.",
+    "On en fait le tour gratuitement à toute heure. La visite guidée d’une heure, aussi en français, coûte 50 dollars sur réservation, environ 30 €, jusqu’en mars 2027.",
+    "Les voiles sur l’eau, à voir aussi dedans",
+    "Le Danois Jørn Utzon remporta le concours en 1957 avec quelques dessins. L’opéra devait coûter 7 millions de dollars et être prêt en 1963 : il en coûta 102 et ouvrit en 1973, avec la reine Élisabeth. Utzon n’était pas là : brouillé avec le gouvernement, il était parti en 1966 et ne revint jamais le voir achevé. Approchez-vous et touchez les voiles : plus d’un million de carreaux les couvrent, les uns brillants, les autres crème, et elles changent avec la lumière. Le premier à y chanter fut Paul Robeson en 1960, pour les ouvriers pendant leur pause. Le soir, installez-vous au bar sous les voiles, au bord de l’eau."
+   ],
+   "bridge": [
+    "L’arche de fer qui relie les deux rives de la baie. Traversez-la à pied gratuitement, ou montez jusqu’au sommet.",
+    "Le trottoir côté est est gratuit, jour et nuit. Le musée dans le pylône, 200 marches, coûte 39,95 dollars en ligne (24 €). L’ascension de l’arche commence à 325 dollars, environ 200 € : réservez tôt.",
+    "Le pont à pied, gratuit, au-dessus de la baie",
+    "Les habitants l’appellent le Cintre, pour sa forme. Il ouvrit le 19 mars 1932, tenu par environ six millions de rivets, après avoir donné du travail à des milliers de personnes pendant la crise ; pour lui faire place, on démolit des centaines de bâtiments, presque sans indemnité. À l’inauguration, un ancien militaire, Francis de Groot, arriva à cheval et coupa le ruban au sabre avant le Premier ministre : on l’arrêta, et l’on renoua le ruban. Partez de la rive nord, à Milsons Point, et marchez vers la ville : l’Opéra est alors devant vous. Comptez vingt minutes, le double avec les photos."
+   ],
+   "rocks": [
+    "Le quartier où la ville est née : ruelles de pierre, vieux pubs et entrepôts du port, juste sous le pont.",
+    "Toujours ouvert et gratuit, à cinq minutes de Circular Quay. Le week-end, de 10 h à 17 h, il y a un marché d’artisanat et de cuisine.",
+    "Ruelles et pubs où Sydney a commencé",
+    "Les navires des premiers bagnards anglais arrivèrent en 1788, et ceux qui débarquèrent bâtirent ici les premières cabanes, sur les rochers qui donnent leur nom au quartier. Pour les Aborigènes Cadigal, c’était Tallawoladah. Pendant un siècle, ce fut un lieu rude, de marins et de bagarres ; en 1900, la peste arriva et le gouvernement démolit des centaines de maisons. Dans les années 1970, on voulait raser le reste pour bâtir des tours : les habitants appelèrent à l’aide le syndicat du bâtiment, qui refusa de travailler, et le quartier fut sauvé. Glissez-vous dans les passages étroits, puis choisissez un pub : plusieurs se disputent le titre de plus ancien."
+   ],
+   "botanic": [
+    "Un immense parc au bord de l’eau, à deux pas des gratte-ciel, avec la vue de carte postale sur le pont et l’Opéra.",
+    "Gratuit, de 7 h jusqu’à peu avant le coucher du soleil. Entrez par la grille près de l’Opéra et longez l’eau : on atteint la pointe en vingt minutes environ.",
+    "La plus belle vue sur la baie, gratuite",
+    "C’est ici que les premiers colons tentèrent de cultiver du blé, sans grand succès ; le jardin fut fondé en 1816 et compte parmi les plus anciens de l’hémisphère sud. À la pointe, un banc est creusé dans la roche : des bagnards le taillèrent en 1810 pour Elizabeth Macquarie, la femme du gouverneur, qui, selon la légende, y attendait les navires d’Angleterre. Le matin, le soleil est dans votre dos et les photos sont meilleures ; au couchant, les deux silhouettes se découpent sur un ciel rouge. Levez les yeux : les cacatoès blancs sont beaux, bruyants et très intéressés par votre sandwich."
+   ],
+   "artgallery": [
+    "Le musée d’art de la ville, en deux bâtiments : l’un classique à colonnes, l’autre de verre, qui descend vers la baie.",
+    "La collection est gratuite, tous les jours 10 h-17 h ; le mercredi, en général jusqu’à 22 h. On ne paie que les expositions spéciales.",
+    "Art aborigène et grands peintres, gratuit",
+    "Fondé en 1871, il possède les grands Européens, de Van Gogh à Picasso, mais la raison de venir est ailleurs : l’art australien. Commencez par les salles consacrées aux artistes aborigènes et des îles du détroit de Torres, avec des toiles faites de milliers de points qui sont aussi des cartes et des récits. Le nouveau bâtiment, de l’agence japonaise SANAA, date de 2022. Descendez tout en bas : là se trouve le Tank, un réservoir de pétrole de la Seconde Guerre mondiale, sombre et plein de colonnes, qui accueille des installations. Une heure et demie suffit pour l’essentiel, et le jardin botanique est juste à côté."
+   ],
+   "barracks": [
+    "Le dortoir des bagnards qui ont bâti la ville, aujourd’hui un musée qui s’écoute plus qu’il ne se lit.",
+    "Gratuit, tous les jours 10 h-18 h, audioguide compris. Comptez une heure. Fermé le Vendredi saint et à Noël.",
+    "L’histoire des bagnards, au casque et gratuite",
+    "L’architecte, Francis Greenway, était lui-même un bagnard, envoyé en Australie pour avoir falsifié une signature : le gouverneur aima tant le bâtiment qu’il le gracia. De 1819 à 1848, peut-être trente mille hommes et garçons passèrent ici. Ils dormaient dans des hamacs alignés, et les salles ont été reconstituées ainsi : on peut s’y allonger. Vinrent ensuite les jeunes Irlandaises fuyant la famine. Le lieu est inscrit au Patrimoine mondial depuis 2010. En sortant, traversez Hyde Park : la cathédrale St Mary d’un côté, le mémorial de guerre et son bassin de l’autre."
+   ],
+   "qvb": [
+    "Une galerie marchande de la fin du XIXe siècle, longue de tout un pâté de maisons, avec vitraux, coupoles et deux horloges géantes.",
+    "Entrée gratuite aux heures des boutiques ; les cafés ouvrent plus tôt. Venez à l’heure pile pour voir s’animer l’horloge royale. Station Town Hall.",
+    "Vitraux, coupoles et une lettre secrète",
+    "Ouverte en 1898 comme marché couvert, elle tomba ensuite en ruine : dans les années 1950 et 1960, on voulait la raser pour un parking ou une place. Une campagne citoyenne la sauva, et elle rouvrit, restaurée, en 1986. Montez au dernier étage et regardez en bas : sols en mosaïque, escaliers de fer, coupole de verre. Là-haut est conservée une lettre scellée de la reine Élisabeth, que le maire doit ouvrir en 2085 : personne ne sait ce qu’elle dit. Dehors, près du puits à souhaits, la statue d’Islay, le chien de la reine Victoria : donnez une pièce et, dit-on, il vous remercie."
+   ],
+   "darling": [
+    "L’autre front de mer de la ville : un pont tournant, des restaurants sur les quais et un parc de roche créé de toutes pièces.",
+    "Toujours ouvert et gratuit ; venez en fin de journée. De Darling Harbour à Barangaroo puis au pont, on marche sans quitter l’eau, en une demi-heure environ.",
+    "Les vieux quais devenus promenade",
+    "C’était le port de marchandises, avec trains et entrepôts, abandonné puis refait en 1988 pour le bicentenaire de la colonie. Le Pyrmont Bridge, de 1902, s’ouvre encore en pivotant, et seuls piétons et vélos l’empruntent. Avec des enfants, il y a l’aquarium, le musée maritime et ses navires à visiter, et le jardin chinois. Continuez vers Barangaroo : il porte le nom d’une femme aborigène, pêcheuse au fort caractère, qui ne plia jamais devant les Anglais. À la pointe, là où s’étendait une dalle de béton pour conteneurs, il y a aujourd’hui des blocs de grès et des milliers de plantes locales : un bel endroit pour le couchant."
+   ],
+   "bondi": [
+    "La plage la plus célèbre d’Australie, et un sentier de falaises qui en relie cinq ou six autres.",
+    "Gratuit. Bus 333 depuis le centre, ou train jusqu’à Bondi Junction puis bus. La promenade fait 6 km, environ deux heures avec les pauses. Ne vous baignez qu’entre les drapeaux rouge et jaune.",
+    "Un kilomètre de sable et 6 km de falaises",
+    "Le nom vient d’un mot aborigène qui évoque le bruit des vagues sur les rochers. L’un des premiers clubs de sauveteurs bénévoles du monde y est né en 1907 : il le fallait, car les courants sont forts. Un dimanche de 1938, de grosses vagues emportèrent des centaines de personnes, et les sauveteurs en ramenèrent environ 250. Commencez tôt le matin à la piscine Icebergs, creusée dans la roche, où entrent les vagues : 10 dollars, en général fermée le jeudi. Suivez ensuite le sentier : Tamarama, Bronte et sa piscine gratuite, le cimetière de Waverley au-dessus de la mer. À Coogee, une bière vous attend."
+   ],
+   "manly": [
+    "Une demi-heure de ferry devant l’Opéra et vers l’océan, puis une longue plage bordée de pins.",
+    "Le ferry public depuis Circular Quay coûte un trajet Opal ordinaire : on passe sa carte et l’on monte. Asseyez-vous dehors, à droite à l’aller.",
+    "Une croisière dans la baie au prix d’un bus",
+    "C’est la balade que les habitants recommandent à tous : le ferry longe l’Opéra, traverse l’entrée de la baie, où l’on sent la houle de l’océan, et vous dépose à deux pas de la mer. Le nom fut donné par le premier gouverneur, frappé par l’allure « virile » des Aborigènes rencontrés. Jusqu’au début du XXe siècle, il était interdit de se baigner en journée : en 1902, un journaliste du coin le fit exprès, et peu après la règle tomba. Louez une planche ou marchez jusqu’à Shelly Beach, petite et abritée, parfaite pour le masque et le tuba. Rentrez au couchant : la ville qui s’allume vue de l’eau vaut le voyage."
+   ],
+   "watsons": [
+    "Un ancien village de pêcheurs à la pointe de la baie : plages calmes d’un côté, falaises sur l’océan de l’autre.",
+    "Ferry depuis Circular Quay, environ 25 minutes. L’aller-retour à pied jusqu’au phare prend une heure facile. À midi, poisson-frites sur le quai.",
+    "Le phare rayé où finit la baie",
+    "Depuis le quai, passez par Camp Cove, petite plage à l’eau immobile avec les gratte-ciel à l’horizon, et suivez le sentier jusqu’au phare Hornby, rayé de blanc et de rouge. Il fut allumé en 1858, après un drame : l’année précédente, le navire Dunbar, presque arrivé d’Angleterre, s’était fracassé de nuit sur les falaises voisines. 121 personnes moururent, et un seul marin survécut, accroché à la roche. De l’autre côté de la route, The Gap, la falaise à pic sur l’océan. De mai à novembre, regardez la mer : des baleines passent."
+   ],
+   "taronga": [
+    "Le zoo avec la plus belle vue du monde : des girafes au premier plan, les gratte-ciel et l’Opéra derrière.",
+    "Tous les jours de 9 h 30 à 17 h (jusqu’à 16 h 30 de mai à août). Dès 51,30 dollars en ligne, environ 31 €. Ferry depuis Circular Quay, 12 minutes.",
+    "Kangourous, koalas et la ville derrière",
+    "Il ouvrit en 1916, quand les animaux de l’ancien zoo furent déplacés en bateau : l’éléphante Jessie traversa la baie sur un ferry. C’est le moyen le plus simple de voir kangourous, koalas, ornithorynques et diables de Tasmanie si l’on n’a pas le temps de quitter la ville, et le zoo soigne chaque année des animaux sauvages blessés. Il est bâti sur une colline : prenez le bus du quai à l’entrée du haut, puis descendez à pied vers l’eau. Venez à l’ouverture, quand les animaux sont les plus actifs. Tout près, un beau sentier gratuit mène à travers le bush à la pointe de Bradleys Head."
+   ],
+   "newtown": [
+    "Le quartier des étudiants et des artistes : vieilles devantures, fresques, librairies d’occasion et cuisines de la moitié du monde.",
+    "Train depuis Central ou Town Hall, environ 10 minutes, station Newtown. Venez à partir de 17 h et restez dîner ; le jeudi soir, c’est déjà plein.",
+    "Fresques, vintage et cuisines du monde",
+    "King Street est une longue enfilade de boutiques de la fin du XIXe siècle, presque intactes parce que, pendant des décennies, personne n’avait l’argent pour les refaire. Quartier ouvrier, il vit ensuite arriver les immigrés grecs, les étudiants de l’université voisine et la communauté gay : tous y cohabitent aujourd’hui. Cherchez la fresque de Martin Luther King et les mots « I have a dream », peinte de nuit et sans autorisation en 1991, désormais protégée par la mairie. Entrez chez Gould’s, la librairie d’occasion où les livres touchent le plafond. Pour dîner, thaï ou vietnamien, puis concert dans un pub. On y croise peu de touristes."
+   ],
+   "bluemountains": [
+    "Des forêts d’eucalyptus à perte de vue, des falaises orange et trois tours de roche, à deux heures de train.",
+    "Train de Central à Katoomba, environ 2 heures, un par heure : 7-11 dollars par trajet avec Opal. Partez vers 7 h. Le belvédère est gratuit ; Scenic World coûte dès 64 dollars, environ 39 €.",
+    "Les Trois Sœurs et une mer d’eucalyptus",
+    "De loin, elles sont vraiment bleues : c’est la brume que dégagent les feuilles d’eucalyptus. Du belvédère d’Echo Point, on fait face aux Three Sisters : une légende parle de trois sœurs changées en pierre pour les protéger pendant une bataille, et d’un sorcier mort avant d’avoir pu les délivrer. Descendez au moins un bout du sentier, ou suivez le bord jusqu’aux cascades de Leura. À Scenic World, prenez le petit train qui descendait dans la mine de charbon, l’un des plus raides du monde. Emportez une veste, car il fait plusieurs degrés de moins qu’en ville, et vérifiez le brouillard et le risque d’incendie."
+   ]
+  }
+ }
+}

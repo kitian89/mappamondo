@@ -227,6 +227,7 @@ details.box summary{cursor:pointer;font-weight:600}.wtb{overflow-x:auto;margin-t
 .gd{margin:0;padding:6px 20px}.gd>div{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:4px 20px;padding:12px 0;border-bottom:1px solid var(--line)}.gd>div:last-child{border:0}.gd dt{font-weight:600}.gd dd{margin:0;max-width:66ch}
 @media(max-width:700px){.gp,.iday,.gd>div{grid-template-columns:1fr}.gp img{aspect-ratio:3/2}.wp b,.wp em{font-size:.7rem}.wc small{font-size:.64rem}}
 /* righe compatte dei posti, solo sul telefono */
+.gnt{border:1px solid var(--line);border-left:4px solid #d9822b;border-radius:10px;padding:12px 16px;margin:0 0 18px}.gnt p{margin:6px 0 0;font-size:.95rem}
 .gf{display:flex;flex-wrap:wrap;gap:10px 36px;margin:16px 0}.gf dt{color:var(--mute);font-size:.85rem}.gf dd{margin:0;font-weight:600}
 .gph,#gim{display:none}
 @media screen and (max-width:700px){

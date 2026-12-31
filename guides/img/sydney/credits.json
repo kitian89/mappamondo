@@ -1,0 +1,115 @@
+{
+ "opera": {
+  "author": "Rabs003",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House,_Sydney.jpg",
+  "w": 640,
+  "h": 356,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "edited": true
+ },
+ "bridge": {
+  "author": "JJ Harrison",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge_from_Circular_Quay.jpg",
+  "w": 640,
+  "h": 356,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "edited": true
+ },
+ "rocks": {
+  "author": "sv1ambo",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Playfair_Street_-_The_Rocks,_Sydney,_NSW_(7875760192).jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "botanic": {
+  "author": "AnthonyWinning",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge_and_Opera_House_from_Botanic_Gardens.jpg",
+  "w": 640,
+  "h": 424,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "artgallery": {
+  "author": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Art_Gallery_of_New_South_Wales_--_2019_--_3103.jpg",
+  "w": 640,
+  "h": 360,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "barracks": {
+  "author": "newtown grafitti",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hyde_Park_Barracks,_Sydney.jpg",
+  "w": 640,
+  "h": 503,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "qvb": {
+  "author": "Dudesleeper",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_Building_interior.jpg",
+  "w": 640,
+  "h": 480
+ },
+ "darling": {
+  "author": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Darling_Harbour,_Pyrmont_Bridge_--_2019_--_2088.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "bondi": {
+  "author": "Kristina D.C. Hoeppner",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bondi_Icebergs_pools.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "manly": {
+  "author": "Maksym Kozlenko",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2020-10-24_Manly_Beach_1.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "watsons": {
+  "author": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Hornby_Lighthouse_--_2019_--_2312.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "edited": true
+ },
+ "taronga": {
+  "author": "Jan Derk",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sydney_taronga_zoo.jpg",
+  "w": 640,
+  "h": 581
+ },
+ "newtown": {
+  "author": "Vakrieger",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:King_Street_Newtown_NSW_at_Dusk,_AUG2019.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "bluemountains": {
+  "author": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_(AU),_Three_Sisters_--_2019_--_1983.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ }
+}

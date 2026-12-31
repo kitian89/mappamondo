@@ -3,7 +3,7 @@
 Le foto stanno in guides/img/<id>/<posto>.webp, con autore e licenza in guides/img/<id>/credits.json.
 Una foto senza crediti non viene pubblicata.
 """
-import html, json, os
+import html, json, math, os
 from urllib.parse import urlencode
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -41,7 +41,7 @@ TABS = {   # etichette brevi: prime tre tab, poi la tab Consigli | e le parti ch
     'es': ('Qué ver|Itinerarios|Cuándo', 'Consejos', 'Dormir|Comer|Moverse|Costes|Prácticos'),
     'fr': ('À voir|Itinéraires|Quand', 'Conseils', 'Dormir|Manger|Transports|Coûts|Pratiques'),
 }
-SEASONS = [(2, 3, 4), (5, 6, 7), (8, 9, 10), (11, 0, 1)]
+SEASONS = [(2, 3, 4), (5, 6, 7), (8, 9, 10), (11, 0, 1)]   # primavera, estate, autunno, inverno; a sud dell'equatore si parte da settembre
 
 
 def load(cid):
@@ -63,7 +63,11 @@ def intro(g, l):
     """Riepilogo a colpo d'occhio e introduzione (sul telefono accorciata da site.js)."""
     t, tx = L[l], g[l]
     facts = ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in zip(t['facts'].split('|'), tx['facts'], strict=True))
-    return (f'<div id="gi">{"".join(f"<p>{e(x)}</p>" for x in tx["intro"])}</div><button type="button" id="gim" aria-controls="gi" aria-expanded="false" data-less="{e(t["less"])}" hidden>{e(t["more"])}</button>'
+    # avviso datato (facoltativo): per i paesi con regole o rischi particolari, sempre visibile sopra le tab
+    nt = tx.get('notice')
+    nt = (f'<aside class="gnt"><b>{e(nt["title"])}</b>' + ''.join(f'<p>{e(x)}</p>' for x in nt['text'])
+          + f'<p><a href="{e(nt["url"])}" rel="noopener" target="_blank">{e(nt["link"])}</a></p></aside>') if nt else ''
+    return (nt + f'<div id="gi">{"".join(f"<p>{e(x)}</p>" for x in tx["intro"])}</div><button type="button" id="gim" aria-controls="gi" aria-expanded="false" data-less="{e(t["less"])}" hidden>{e(t["more"])}</button>'
             f'<dl class="gf">{facts}</dl>')
 
 
@@ -83,12 +87,12 @@ def maps(p, city):
     return 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': f'{p.get("q", p["n"])}, {p["a"]}' + ('' if p.get('out') else f', {city}')})
 
 
-def route(ps, city):
+def route(ps, city, mode='transit'):
     # le tappe extra ("stops") hanno gia' il nome completo; una gita fuori citta' va con i mezzi fino alla meta
     q = [f'{p.get("q", p["n"])}, {city}' if 'id' in p and not p.get('out') else p['q'] for p in ps]
     far = [x for x, p in zip(q, ps) if p.get('out')]
     if far:
-        return 'https://www.google.com/maps/dir/?' + urlencode({'api': 1, 'origin': q[0], 'destination': far[0], 'travelmode': 'transit'})
+        return 'https://www.google.com/maps/dir/?' + urlencode({'api': 1, 'origin': q[0], 'destination': far[-1], 'travelmode': mode})
     a = {'api': 1, 'origin': q[0], 'destination': q[-1]}
     if len(q) > 2:
         a['waypoints'] = '|'.join(q[1:-1])
@@ -101,7 +105,7 @@ def fmt_date(iso, l):
 
 
 def r0(x):
-    return int(x + .5)
+    return math.floor(x + .5)
 
 
 def num(x, l):
@@ -122,7 +126,8 @@ def weather(g, t, tx, l):
         td = f'<td>{c["sea"][i]}</td>' if sea else ''
         rows += (f'<tr><th scope="row">{e(m)}</th><td>{num(a, l)}</td><td>{num(b, l)}</td><td>{num(r, l)}</td><td>{num(c["days"][i], l)}</td><td>{c["sun"][i]}</td>{td}</tr>')
     ss, sep = '', '\u00a0:' if l == 'fr' else ':'
-    for (name, txt), idx in zip(tx['seasons'], SEASONS):
+    south = c['max'][0] > c['max'][6]
+    for (name, txt), idx in zip(tx['seasons'], SEASONS[2:] + SEASONS[:2] if south else SEASONS):
         av = lambda k: sum(c[k][i] for i in idx) / 3
         ms_ = f' · {t["sea"].split(" ")[0]}{sep} {r0(av("sea"))} °C' if sea else ''
         ss += (f'<div class="box"><h3>{e(name)}</h3><p class="wn">{r0(av("min"))}–{r0(av("max"))} °C</p><p>{e(txt)}</p>'
@@ -170,7 +175,7 @@ def render(cid, g, l, city, base):
     def day(i, n):
         (a, b), ids = tx['itin'][i], g['itin'][i]
         head = f'<span class="dn">{e(t["dayN"].format(n=n))}</span> {e(a)}' if n else e(a)
-        return (f'<li class="iday"><div><h3>{head}</h3><p>{e(b)}</p><p><a href="{e(route([allst[x] for x in ids], city))}" rel="noopener" target="_blank">{e(t["route"])}</a></p></div>'
+        return (f'<li class="iday"><div><h3>{head}</h3><p>{e(b)}</p><p><a href="{e(route([allst[x] for x in ids], city, g.get("far", "transit")))}" rel="noopener" target="_blank">{e(t["route"])}</a></p></div>'
                 '<ol class="stops">' + ''.join(map(stop, ids)) + '</ol></li>')
     radios = labels = plans = ''
     for k, ds in enumerate(g['plans'], 1):
