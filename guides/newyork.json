@@ -1,0 +1,1384 @@
+{
+ "checked": "2026-12-31",
+ "climate": {
+  "max": [
+   4.2,
+   5.7,
+   9.9,
+   16.6,
+   21.9,
+   26.5,
+   29.4,
+   28.5,
+   24.6,
+   18.1,
+   12.2,
+   6.8
+  ],
+  "min": [
+   -2.3,
+   -1.4,
+   2.1,
+   7.5,
+   12.8,
+   18.0,
+   21.2,
+   20.5,
+   16.8,
+   10.8,
+   5.6,
+   1.0
+  ],
+  "rain": [
+   92,
+   81,
+   109,
+   104,
+   101,
+   115,
+   117,
+   116,
+   109,
+   111,
+   91,
+   111
+  ],
+  "days": [
+   10.8,
+   10.0,
+   11.1,
+   11.4,
+   11.5,
+   11.2,
+   10.5,
+   10.0,
+   8.8,
+   9.5,
+   9.2,
+   11.4
+  ],
+  "sun": [
+   163,
+   163,
+   213,
+   226,
+   257,
+   257,
+   268,
+   268,
+   219,
+   211,
+   151,
+   139
+  ]
+ },
+ "when_months": [
+  [
+   4,
+   5,
+   6
+  ],
+  [
+   9,
+   10,
+   11
+  ],
+  [
+   12
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   1,
+   2,
+   3
+  ]
+ ],
+ "when_stars": [
+  3,
+  3,
+  2,
+  1,
+  1
+ ],
+ "places": [
+  {
+   "id": "liberty",
+   "n": {
+    "it": "Statua della Libertà ed Ellis Island",
+    "en": "Statue of Liberty and Ellis Island",
+    "es": "Estatua de la Libertad y Ellis Island",
+    "fr": "Statue de la Liberté et Ellis Island"
+   },
+   "q": "Statue of Liberty",
+   "a": "Liberty Island (Battery Park)",
+   "u": "https://www.nps.gov/stli/"
+  },
+  {
+   "id": "wtc",
+   "n": {
+    "it": "Memoriale dell’11 settembre",
+    "en": "9/11 Memorial and Museum",
+    "es": "Memorial del 11-S",
+    "fr": "Mémorial du 11-Septembre"
+   },
+   "q": "9/11 Memorial & Museum",
+   "a": "180 Greenwich Street",
+   "u": "https://www.911memorial.org/"
+  },
+  {
+   "id": "bridge",
+   "n": {
+    "it": "Ponte di Brooklyn e DUMBO",
+    "en": "Brooklyn Bridge and DUMBO",
+    "es": "Puente de Brooklyn y DUMBO",
+    "fr": "Pont de Brooklyn et DUMBO"
+   },
+   "q": "Brooklyn Bridge",
+   "a": "Brooklyn Bridge (Washington St, DUMBO)",
+   "u": ""
+  },
+  {
+   "id": "village",
+   "n": {
+    "it": "Greenwich Village",
+    "en": "Greenwich Village",
+    "es": "Greenwich Village",
+    "fr": "Greenwich Village"
+   },
+   "q": "Washington Square Park",
+   "a": "Washington Square Park, Greenwich Village",
+   "u": ""
+  },
+  {
+   "id": "highline",
+   "n": {
+    "it": "High Line e Chelsea",
+    "en": "The High Line and Chelsea",
+    "es": "High Line y Chelsea",
+    "fr": "High Line et Chelsea"
+   },
+   "q": "The High Line",
+   "a": "Gansevoort Street – 34th Street",
+   "u": "https://www.thehighline.org/"
+  },
+  {
+   "id": "empire",
+   "n": "Empire State Building",
+   "a": "20 West 34th Street",
+   "u": "https://www.esbnyc.com/"
+  },
+  {
+   "id": "times",
+   "n": {
+    "it": "Times Square e Broadway",
+    "en": "Times Square and Broadway",
+    "es": "Times Square y Broadway",
+    "fr": "Times Square et Broadway"
+   },
+   "q": "Times Square",
+   "a": "Broadway & 7th Avenue",
+   "u": ""
+  },
+  {
+   "id": "grandcentral",
+   "n": "Grand Central Terminal",
+   "a": "89 East 42nd Street",
+   "u": "https://www.grandcentralterminal.com/"
+  },
+  {
+   "id": "moma",
+   "n": {
+    "it": "MoMA, il museo d’arte moderna",
+    "en": "MoMA, the Museum of Modern Art",
+    "es": "MoMA, el museo de arte moderno",
+    "fr": "MoMA, le musée d’art moderne"
+   },
+   "q": "Museum of Modern Art",
+   "a": "11 West 53rd Street",
+   "u": "https://www.moma.org/visit/"
+  },
+  {
+   "id": "centralpark",
+   "n": "Central Park",
+   "q": "Bow Bridge, Central Park",
+   "a": "59th – 110th Street",
+   "u": "https://www.centralparknyc.org/"
+  },
+  {
+   "id": "met",
+   "n": {
+    "it": "Metropolitan Museum",
+    "en": "The Metropolitan Museum of Art",
+    "es": "Museo Metropolitano (The Met)",
+    "fr": "Metropolitan Museum"
+   },
+   "q": "The Metropolitan Museum of Art",
+   "a": "1000 Fifth Avenue",
+   "u": "https://www.metmuseum.org/plan-your-visit"
+  },
+  {
+   "id": "amnh",
+   "n": {
+    "it": "Museo di storia naturale",
+    "en": "American Museum of Natural History",
+    "es": "Museo de Historia Natural",
+    "fr": "Muséum d’histoire naturelle"
+   },
+   "q": "American Museum of Natural History",
+   "a": "200 Central Park West",
+   "u": "https://www.amnh.org/"
+  },
+  {
+   "id": "harlem",
+   "n": {
+    "it": "Harlem e l’Apollo Theater",
+    "en": "Harlem and the Apollo Theater",
+    "es": "Harlem y el teatro Apollo",
+    "fr": "Harlem et l’Apollo Theater"
+   },
+   "q": "Apollo Theater",
+   "a": "253 West 125th Street",
+   "u": "https://www.apollotheater.org/"
+  },
+  {
+   "id": "coney",
+   "n": "Coney Island",
+   "q": "Coney Island Beach & Boardwalk",
+   "a": "Surf Avenue, Brooklyn",
+   "u": ""
+  }
+ ],
+ "itin": [
+  [
+   "bridge",
+   "wtc",
+   "highline",
+   "grandcentral",
+   "times"
+  ],
+  [
+   "liberty",
+   "wtc",
+   "bridge"
+  ],
+  [
+   "grandcentral",
+   "moma",
+   "empire",
+   "times"
+  ],
+  [
+   "met",
+   "centralpark",
+   "amnh"
+  ],
+  [
+   "highline",
+   "chelsea",
+   "village",
+   "soho",
+   "chinatown"
+  ],
+  [
+   "harlem",
+   "coney"
+  ]
+ ],
+ "plans": [
+  [
+   0
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "stops": {
+  "chelsea": {
+   "n": "Chelsea Market",
+   "q": "Chelsea Market, New York"
+  },
+  "soho": {
+   "n": "SoHo",
+   "q": "SoHo, Manhattan, New York"
+  },
+  "chinatown": {
+   "n": "Chinatown",
+   "q": "Chinatown, Manhattan, New York"
+  }
+ },
+ "zones": [
+  "Midtown",
+  "Chelsea · Flatiron",
+  "Greenwich Village · SoHo",
+  "Upper West Side",
+  "Lower Manhattan",
+  "Williamsburg · Brooklyn"
+ ],
+ "food": [
+  "Pizza slice",
+  "Bagel with lox",
+  "Pastrami on rye",
+  "Smash burger",
+  "Dim sum",
+  "Halal cart",
+  "Cheesecake",
+  "Brunch"
+ ],
+ "quiz": {
+  "days": [
+   4,
+   7
+  ],
+  "cost_day": {
+   "low": 125,
+   "mid": 300,
+   "high": 700
+  },
+  "interests": {
+   "art": 3,
+   "food": 3,
+   "relax": 0,
+   "fun": 3
+  },
+  "company": {
+   "solo": 3,
+   "couple": 3,
+   "friends": 3,
+   "family": 3
+  },
+  "pace": "lively",
+  "size": "big",
+  "sea": false,
+  "walkable": 3,
+  "crowds": 3,
+  "day_trips": [
+   "Coney Island"
+  ],
+  "months": {
+   "4": 3,
+   "5": 3,
+   "6": 3,
+   "9": 3,
+   "10": 3,
+   "11": 3,
+   "12": 2,
+   "7": 1,
+   "8": 1,
+   "1": 1,
+   "2": 1,
+   "3": 1
+  }
+ },
+ "it": {
+  "intro": [
+   "New York è come la immagini, solo più rumorosa: grattacieli, vapore dai tombini, taxi gialli, e gente di ogni parte del mondo che ha fretta. La sorpresa sono i quartieri: basta girare un angolo e cambiano lingua, cibo e colore delle case.",
+   "È divisa in cinque distretti: quasi tutto quello che cerchi la prima volta sta a Manhattan e nella parte di Brooklyn affacciata sul fiume. Con tre giorni vedi le icone, con cinque cominci a sentirla tua."
+  ],
+  "when": [
+   [
+    "Da aprile a giugno",
+    "Il parco fiorisce e si cammina volentieri: 17 gradi ad aprile, 26 a giugno. Maggio è il mese migliore. Gli hotel costano molto, prenota con anticipo."
+   ],
+   [
+    "Da settembre a novembre",
+    "Il momento più bello: aria limpida, meno umidità e, fra fine ottobre e metà novembre, Central Park rosso e oro. A inizio novembre c’è la maratona, a fine mese la parata del Ringraziamento."
+   ],
+   [
+    "Dicembre",
+    "Fa freddo, ma le vetrine, i mercatini e l’albero del Rockefeller Center valgono il viaggio. Dal 20 in poi prezzi altissimi e folla ovunque."
+   ],
+   [
+    "Luglio e agosto",
+    "Caldo umido, 29 gradi che sembrano di più, e metro bollente. In cambio concerti e cinema all’aperto, spesso gratis."
+   ],
+   [
+    "Da gennaio a marzo",
+    "Freddo vero, vento e a volte neve, ma sono i mesi in cui gli hotel costano meno e i musei sono tranquilli."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Variabile: 10 gradi un giorno, 22 il giorno dopo. Vestiti a strati e porta un impermeabile."
+   ],
+   [
+    "Estate",
+    "Caldo appiccicoso fuori, aria condizionata gelida dentro: tieni una felpa nello zaino."
+   ],
+   [
+    "Autunno",
+    "Settembre è ancora estate, ottobre è perfetto, a novembre serve il cappotto."
+   ],
+   [
+    "Inverno",
+    "Spesso sotto zero la notte, con vento forte fra i palazzi. Cappello, guanti e scarpe impermeabili."
+   ]
+  ],
+  "itin": [
+   [
+    "Il meglio in una giornata",
+    "Ponte di Brooklyn a piedi la mattina presto, poi il memoriale dell’11 settembre. Metro fino alla High Line e pranzo al Chelsea Market. Nel pomeriggio Grand Central e, quando fa buio, Times Square."
+   ],
+   [
+    "La punta di Manhattan",
+    "Primo traghetto per la Statua della Libertà ed Ellis Island. Nel primo pomeriggio il memoriale e l’Oculus. Verso il tramonto vai a DUMBO e torna a piedi sul ponte con le luci accese."
+   ],
+   [
+    "Midtown, su e giù",
+    "Grand Central la mattina, poi la Fifth Avenue e il MoMA. Nel tardo pomeriggio sali sull’Empire State Building per vedere la città di giorno e di notte. Cena a Hell’s Kitchen e Times Square, magari con un musical."
+   ],
+   [
+    "Il parco e i musei",
+    "Metropolitan all’apertura, tre ore al massimo. Attraversa Central Park con un picnic, dalla fontana di Bethesda al Bow Bridge. Se hai ancora energie, i dinosauri del museo di storia naturale."
+   ],
+   [
+    "I quartieri a piedi",
+    "High Line da nord a sud, pranzo al Chelsea Market, poi le strade del Village e i negozi di SoHo. Cena a Chinatown, con i ravioli a pochi dollari, e jazz la sera."
+   ],
+   [
+    "Harlem e l’oceano",
+    "Mattina ad Harlem, fra case storiche e pranzo del Sud. Poi metro fino in fondo alla linea: Coney Island, la passerella e un hot dog davanti all’oceano."
+   ]
+  ],
+  "zones": [
+   "Comoda per tutto, vicino a teatri e metro. Rumorosa e turistica, ma la prima volta funziona.",
+   "Centrale, con ristoranti e gallerie, e la High Line sotto casa. Un buon equilibrio fra comodità e atmosfera.",
+   "Strade alberate, locali e boutique. Bellissima e carissima.",
+   "Residenziale e tranquilla, fra Central Park e il fiume. Ideale con i bambini.",
+   "Hotel d’affari che nel weekend costano meno. Vicina ai traghetti e al ponte, spenta la sera.",
+   "Dall’altra parte del fiume: locali, musica e vista sui grattacieli. Un paio di fermate di metro da Manhattan."
+  ],
+  "food": [
+   "Lo spicchio grande e sottile da piegare in due, 3-5 dollari. Si mangia in piedi sul marciapiede.",
+   "Il bagel con salmone affumicato e formaggio cremoso: la colazione di New York. Chiedilo tostato.",
+   "Manzo speziato tagliato spesso nel pane di segale: è il panino delle gastronomie ebraiche. Costa caro, ma si divide in due.",
+   "Carne schiacciata sulla piastra finché fa la crosta. Lo trovi ovunque, dai chioschi ai ristoranti.",
+   "Ravioli e cestini al vapore a Chinatown o a Flushing, nel Queens, dove vanno i cinesi della città.",
+   "Pollo o agnello con riso e salsa bianca dai carretti per strada: sazia per circa 10 dollari.",
+   "Denso, alto, con la base di biscotto. Dividilo: una fetta basta per due.",
+   "Il rito del weekend: uova, pancake e caffè senza fine, dalle 11 alle 15. Metti in conto la coda."
+  ],
+  "foodtip": "La mancia non è facoltativa: 18-20% al ristorante con servizio al tavolo, un dollaro a bevanda al bar. Al banco dei locali da asporto puoi saltarla. I prezzi sul menù sono senza tasse, circa il 9% in più. L’acqua del rubinetto è gratis e buona.",
+  "move": [
+   [
+    "Dall’aeroporto JFK",
+    "AirTrain più metro: 11,75 dollari in tutto, circa un’ora e un quarto. Più veloce il treno LIRR da Jamaica. Il taxi per Manhattan costa 70 dollari fissi, più pedaggi, supplementi e mancia."
+   ],
+   [
+    "Da LaGuardia e Newark",
+    "Da LaGuardia l’autobus Q70 è gratis fino alla metro. Da Newark c’è il treno per Penn Station, circa mezz’ora più la navetta."
+   ],
+   [
+    "In metro",
+    "Funziona tutta la notte. Una corsa costa 3 dollari: appoggi la carta o il telefono al tornello, e dopo 35 dollari in sette giorni il resto è gratis. Usa sempre la stessa carta. La MetroCard non si vende più."
+   ],
+   [
+    "Uptown e downtown",
+    "Guarda la direzione prima di entrare: uptown è nord, downtown è sud. I treni express saltano molte fermate, i local le fanno tutte. Nel weekend i percorsi cambiano: controlla sull’app."
+   ],
+   [
+    "A piedi",
+    "Venti isolati fra una strada e l’altra sono circa un chilometro e mezzo. Fra le avenue gli isolati sono molto più lunghi."
+   ]
+  ],
+  "costs": [
+   [
+    "Economica",
+    "circa 125 €",
+    "Letto in ostello, pizza e bagel, metro e musei gratuiti o uno a pagamento."
+   ],
+   [
+    "Media",
+    "circa 300 €",
+    "Camera doppia divisa in due, pranzo veloce e cena al ristorante, metro e una visita al giorno."
+   ],
+   [
+    "Alta",
+    "da 700 €",
+    "Hotel di design, ristoranti rinomati, spettacoli e taxi."
+   ]
+  ],
+  "costnote": "Stime a persona al giorno, volo escluso, con un euro a circa 1,05 dollari (dicembre 2026). Nel 2025 una camera costava in media 334 dollari a notte: ai prezzi degli hotel si aggiungono circa il 15% di tasse e, spesso, una “resort fee” o “destination fee”. Controlla il totale prima di prenotare.",
+  "tips": [
+   [
+    "I documenti",
+    "Per i cittadini italiani e di gran parte d’Europa serve l’ESTA: costa circa 40 dollari, vale due anni e va chiesta qualche giorno prima solo sul sito ufficiale esta.cbp.dhs.gov. Le regole cambiano spesso: ricontrolla prima di partire."
+   ],
+   [
+    "Assicurazione sanitaria",
+    "Falla sempre, con un massimale alto: un pronto soccorso può costare migliaia di dollari."
+   ],
+   [
+    "Prenota prima",
+    "Corona della statua, terrazze panoramiche al tramonto, musical e ristoranti famosi vanno prenotati con settimane di anticipo."
+   ],
+   [
+    "I pass",
+    "I pass turistici convengono solo se visiti molte attrazioni a pagamento in pochi giorni. Fai il conto con quelle che ti interessano davvero."
+   ],
+   [
+    "Sicurezza",
+    "Le zone turistiche sono tranquille anche la sera. Tieni d’occhio telefono e borsa in metro, e di notte sali nelle carrozze centrali."
+   ],
+   [
+    "Emergenze",
+    "Un solo numero per tutto: 911. Le prese sono diverse e a 120 volt: porta un adattatore."
+   ]
+  ],
+  "teaser": "Grattacieli, musei e quartieri che cambiano a ogni angolo: la città che non smette mai.",
+  "facts": [
+   "4–7 giorni",
+   "aprile–giugno, settembre–novembre",
+   "circa 300 € al giorno"
+  ],
+  "src": "Medie 1991–2020 della stazione di Central Park (servizio meteorologico degli Stati Uniti).",
+  "places": {
+   "liberty": [
+    "La signora di rame che accoglie le navi da quasi centoquarant’anni e, accanto, l’isola dove sono sbarcati milioni di emigranti.",
+    "Il traghetto costa 26 dollari e comprende le due isole; per la corona si aggiungono 30 centesimi, ma i posti finiscono molto prima. Compra solo dal sito ufficiale: attorno a Battery Park vendono biglietti falsi.",
+    "Il traghetto, la statua e l’isola dei migranti",
+    "Fu un regalo della Francia, inaugurato il 28 ottobre 1886. La disegnò Bartholdi, e lo scheletro di ferro è di Gustave Eiffel; la pelle di rame è spessa poco più di due millimetri. Con il basamento arriva a 93 metri. Nella torcia non sale nessuno dal 1916. Non saltare Ellis Island: fra il 1892 e il 1954 ci passarono circa dodici milioni di persone, moltissime italiane, e nel museo puoi cercare i nomi. Parti con il primo traghetto e conta mezza giornata. Se ti basta vederla dall’acqua, il traghetto per Staten Island è gratis."
+   ],
+   "wtc": [
+    "Due vasche enormi al posto delle Torri gemelle, con l’acqua che cade nel vuoto e i nomi delle vittime incisi nel bronzo tutto attorno.",
+    "Il memoriale è gratis, tutti i giorni 8-20. Il museo costa fino a 36 dollari ed è aperto 9-19, di martedì solo in certe date; il lunedì dalle 17:30 ci sono biglietti gratis, da prenotare la mattina.",
+    "L’acqua, i nomi e il silenzio",
+    "I nomi sono 2.983, comprese le sei vittime dell’attentato del 1993. Le vasche occupano ciascuna quasi mezzo ettaro: ti accorgi del rumore dell’acqua prima di vederle. Cerca l’albero dei sopravvissuti, un pero trovato fra le macerie nell’ottobre del 2001, curato e ripiantato qui. Il museo, sottoterra, è molto forte: conta due ore, e pensaci bene se viaggi con bambini piccoli. Accanto ci sono la torre One World Trade Center e l’Oculus, la stazione bianca a forma di ali disegnata da Calatrava, dove si entra gratis."
+   ],
+   "bridge": [
+    "La passeggiata più bella di New York: il ponte di pietra e cavi d’acciaio, e dall’altra parte i vecchi magazzini di Brooklyn con lo skyline davanti.",
+    "È gratis. Prendi la metro fino a Brooklyn e torna a piedi verso Manhattan, così hai i grattacieli di fronte. Ci vogliono circa 40 minuti. All’alba è quasi vuoto, a mezzogiorno è una fiumana.",
+    "Il ponte a piedi, con i grattacieli davanti",
+    "Aprì il 24 maggio 1883. L’ingegnere che l’aveva progettato, John Roebling, morì prima di cominciare; il figlio Washington si ammalò lavorando sott’acqua, e fu sua moglie Emily a seguire il cantiere per anni e a passare per prima. Molti non si fidavano: nel 1884 il circo Barnum ci fece sfilare ventuno elefanti. A DUMBO, all’angolo fra Washington Street e Water Street, il ponte di Manhattan incornicia l’Empire State Building: è la foto che cercano tutti. Poi siediti nel Brooklyn Bridge Park al tramonto."
+   ],
+   "village": [
+    "Strade storte, case di mattoni con le scalette e una piazza dove c’è sempre qualcuno che suona. La New York a misura d’uomo.",
+    "Il parco è gratis e aperto dalla mattina a mezzanotte. Vieni nel tardo pomeriggio: musicisti, scacchisti e studenti. Poi cena e jazz nei locali lì attorno, prenotando.",
+    "Case di mattoni, musica e jazz",
+    "L’arco di marmo è di Stanford White e fu dedicato nel 1895 per ricordare il primo presidente. Qui la griglia di Manhattan si perde, perché il Village era un paese prima che la città lo raggiungesse. È stato il quartiere degli scrittori, del folk di Bob Dylan e della beat generation. Allo Stonewall Inn, in Christopher Street, nel giugno del 1969 cominciò la rivolta da cui è nato il Pride. All’angolo fra Bedford e Grove Street c’è il palazzo di Friends: da fuori, perché la serie si girava in California."
+   ],
+   "highline": [
+    "Una vecchia ferrovia sopraelevata diventata un giardino lungo più di due chilometri, fra le finestre dei palazzi e il fiume Hudson.",
+    "È gratis, 7-22 nei mesi caldi e fino alle 20 in inverno. Entra da Gansevoort Street e cammina verso nord. Nel weekend pomeriggio è molto affollata: meglio la mattina.",
+    "Un giardino sospeso su una ferrovia",
+    "Dagli anni Trenta i treni merci passavano qui, a livello dei magazzini, per portare carne e verdura. Nel 1980 l’ultimo trasportò tacchini surgelati, poi crebbero le erbacce. Doveva essere demolita: la salvarono gli abitanti del quartiere, e il primo tratto aprì nel 2009. Guarda in basso, perché i binari ci sono ancora fra le piante. A metà strada scendi al Chelsea Market, un’ex fabbrica di biscotti piena di banchi dove mangiare: qui è nato l’Oreo. In fondo arrivi a Hudson Yards, fra i grattacieli più nuovi."
+   ],
+   "empire": [
+    "Il grattacielo per eccellenza. La terrazza dell’86° piano è all’aperto, e di notte la città sotto sembra un circuito acceso.",
+    "Terrazza dell’86° piano da circa 47 dollari; orari diversi secondo la stagione. Meno coda all’apertura e dopo le 21. Per avere l’Empire nella foto, sali invece al Top of the Rock.",
+    "La città vista dall’86° piano",
+    "Fu costruito in 410 giorni, durante la Grande depressione, e aprì il 1° maggio 1931. Con i suoi 381 metri, 443 con l’antenna, restò il più alto del mondo per quasi quarant’anni. La guglia doveva servire ad attraccare i dirigibili: il vento fece cambiare idea a tutti. All’inizio gli uffici erano così vuoti che lo chiamavano Empty State Building. Guarda il colore delle luci in cima: cambia secondo feste e ricorrenze, e il sito spiega il perché. L’atrio art déco si vede anche passando da fuori."
+   ],
+   "times": [
+    "Schermi giganti, taxi e una folla che non finisce mai. Dura mezz’ora, ma va vista, e solo di sera. Attorno ci sono i teatri dei musical.",
+    "È sempre aperta e gratis. I personaggi in costume chiedono soldi per la foto. Per i musical, il botteghino TKTS vende biglietti scontati per il giorno stesso.",
+    "Luci, folla e i musical di Broadway",
+    "Si chiama così dal 1904, quando il New York Times ci spostò la sede. Per lanciare il palazzo nuovo il giornale festeggiò il Capodanno con i fuochi d’artificio, e dal 1907 fa scendere una sfera luminosa: è il conto alla rovescia più famoso del mondo. Sali sulla scalinata rossa sopra il TKTS e guarda verso sud. Per mangiare spostati di qualche isolato: su Ninth Avenue, a Hell’s Kitchen, si sta meglio e si spende meno. Un musical vale la spesa anche se non sai bene l’inglese: scegline uno di cui conosci la storia."
+   ],
+   "grandcentral": [
+    "Una stazione che sembra una cattedrale: marmo, luce dall’alto e un soffitto verde con le costellazioni dipinte in oro.",
+    "Si entra gratis, tutti i giorni fino a notte. Vieni alle 8 o alle 18 per vederla piena di pendolari, a metà mattina per le foto. La scala migliore è quella ovest.",
+    "Il soffitto di stelle e l’orologio d’ottone",
+    "Aprì il 2 febbraio 1913. Sul soffitto il cielo è dipinto al contrario, come se lo guardassi da fuori: il pittore copiò forse una mappa medievale, o forse sbagliò e basta. Appuntamento classico sotto l’orologio a quattro facce del banco informazioni. Al piano di sotto, davanti all’Oyster Bar, mettetevi in due angoli opposti dell’arcata e parlate piano verso il muro: vi sentirete come al telefono. Negli anni Settanta volevano costruirci sopra una torre; Jacqueline Kennedy guidò la protesta e la stazione si salvò."
+   ],
+   "moma": [
+    "La Notte stellata di Van Gogh, le Ninfee di Monet, Picasso, Warhol: in due ore passano davanti i quadri che hai visto nei libri di scuola.",
+    "30 dollari. Aperto tutti i giorni 10:30-17:30, il venerdì fino alle 20:30; il venerdì sera è gratis solo per chi risiede nello Stato di New York. Parti dal quinto piano e scendi.",
+    "La Notte stellata e il Novecento",
+    "Nacque nel 1929, pochi giorni dopo il crollo di Wall Street, per iniziativa di tre signore: una era Abby Rockefeller, a cui è dedicato il giardino delle sculture. Al quinto piano ci sono i più famosi: la Notte stellata, le Demoiselles d’Avignon, la Danza di Matisse. Al quarto arrivano Pollock e Warhol con le sue lattine. Non finire senza la sezione di design, che espone sedie, oggetti e perfino caratteri tipografici. Le sale cambiano spesso: se cerchi un’opera precisa, controlla sul sito che sia esposta."
+   ],
+   "centralpark": [
+    "Quattro chilometri di prati, boschi e laghetti in mezzo ai grattacieli. È il salotto della città, in ogni stagione.",
+    "Gratis, dalle 6 all’una di notte. Entra dalla 72nd Street per vedere subito il meglio. Per girarlo tutto prendi una bici. La sera resta sui viali illuminati.",
+    "Prati, laghetti e grattacieli attorno",
+    "Sembra natura, ma è tutto costruito: laghi compresi. Lo disegnarono Olmsted e Vaux, che vinsero il concorso nel 1858. Per fargli posto fu demolito Seneca Village, un villaggio abitato soprattutto da famiglie afroamericane: oggi alcuni cartelli lo raccontano. Un buon giro parte da Strawberry Fields, il mosaico per John Lennon davanti alla casa dove viveva, passa per la fontana di Bethesda e il Bow Bridge, e finisce al castello Belvedere. In estate c’è teatro gratis all’aperto, in inverno si pattina."
+   ],
+   "met": [
+    "Uno dei musei più grandi del mondo: un tempio egizio intero, Van Gogh, armature, abiti. Non provare a vederlo tutto.",
+    "30 dollari, valido nello stesso giorno anche per i Cloisters. Di solito 10-17, venerdì e sabato fino alle 21; chiuso il mercoledì. Il venerdì sera è il momento più bello.",
+    "Un tempio egizio e cinquemila anni d’arte",
+    "La sala da non perdere è quella del tempio di Dendur: ha circa duemila anni, l’Egitto lo regalò agli Stati Uniti nel 1965 e qui è stato rimontato pietra per pietra, davanti a una vetrata sul parco. Poi scegli due cose: gli impressionisti, le armature, le stanze americane, i Rembrandt. In tre ore ne esci contento, dopo quattro non vedi più niente. Nella bella stagione controlla se è aperta la terrazza sul tetto, con vista su Central Park. La scalinata davanti all’ingresso è il posto giusto per riposarsi guardando la gente."
+   ],
+   "amnh": [
+    "Dinosauri, meteoriti e una balenottera azzurra a grandezza naturale appesa al soffitto. Perfetto con i bambini, e non solo.",
+    "37 dollari. Aperto tutti i giorni, di solito 10-17:30. Prenota l’orario online. Parti dal quarto piano, quello dei dinosauri, prima che si riempia, e scendi.",
+    "Dinosauri e una balena appesa al soffitto",
+    "Fu fondato nel 1869 e ha circa trentadue milioni di pezzi: in mostra ce n’è solo una piccola parte. La balena della sala degli oceani è lunga 29 metri, e i bambini si sdraiano per terra a guardarla. I diorami con gli animali hanno quasi cent’anni e gli sfondi dipinti a mano sono piccoli capolavori. Dal 2023 c’è una nuova ala che sembra una grotta, con insetti vivi e una sala delle farfalle a pagamento. Se hai visto Una notte al museo, è ambientato qui, ma l’interno era ricostruito in studio."
+   ],
+   "harlem": [
+    "Il quartiere simbolo della cultura afroamericana: jazz, gospel, case di mattoni rossi e la cucina del Sud.",
+    "Metro A, B, C o D fino alla 125th Street. L’Apollo ha appena finito un lungo restauro: guarda sul sito quali serate sono ripartite. Per il gospel scegli una messa vera, con rispetto: non è uno spettacolo.",
+    "Jazz, gospel e cucina del Sud",
+    "Negli anni Venti qui è successo di tutto: scrittori, pittori e musicisti neri fecero nascere l’Harlem Renaissance, e Duke Ellington suonava nei club. All’Apollo le serate per dilettanti hanno lanciato Ella Fitzgerald e i Jackson 5; prima di cantare si toccava un pezzo di tronco, l’Albero della speranza, e il pubblico non perdonava. Cammina fra le case eleganti di Strivers’ Row, sulla 138th e 139th Street, e poi siediti a tavola: pollo fritto con i waffle, macaroni al formaggio, pane di mais."
+   ],
+   "coney": [
+    "La spiaggia della gente di New York, in fondo alla metro: passerella di legno, luna park d’altri tempi e hot dog davanti all’oceano.",
+    "Metro D, F, N o Q fino a Stillwell Avenue, circa un’ora da Midtown. Spiaggia gratis; le giostre aprono nei weekend di primavera e tutti i giorni in estate. Fuori stagione è malinconica e bella.",
+    "Oceano, luna park e montagne russe del 1927",
+    "Il Cyclone è una montagna russa di legno del 1927, e fa ancora paura. La ruota panoramica, la Wonder Wheel, è del 1920 e ha cabine che scivolano sui binari mentre gira. Nathan’s vende hot dog dal 1916, quando costavano cinque centesimi; ogni 4 luglio c’è la gara a chi ne mangia di più. Cammina lungo la passerella verso est fino a Brighton Beach, il quartiere russo e ucraino, e fermati a mangiare i ravioli. A inizio estate la parata delle sirene riempie le strade di costumi folli."
+   ]
+  }
+ },
+ "en": {
+  "intro": [
+   "New York is just as you imagine it, only louder: skyscrapers, steam from the manholes, yellow taxis, and people from every part of the world in a hurry. The surprise is the neighbourhoods: turn a corner and the language, the food and the colour of the houses change.",
+   "It is divided into five boroughs: almost everything you want on a first visit is in Manhattan and the part of Brooklyn facing the river. In three days you see the icons; with five it starts to feel like yours."
+  ],
+  "when": [
+   [
+    "April to June",
+    "The park blooms and walking is a pleasure: 17 °C in April, 26 in June. May is the best month. Hotels are expensive, so book ahead."
+   ],
+   [
+    "September to November",
+    "The loveliest time: clear air, less humidity and, from late October to mid-November, Central Park in red and gold. Early November brings the marathon, the end of the month the Thanksgiving parade."
+   ],
+   [
+    "December",
+    "It is cold, but the shop windows, the markets and the Rockefeller Center tree are worth the trip. From the 20th on, very high prices and crowds everywhere."
+   ],
+   [
+    "July and August",
+    "Humid heat, 29 °C that feels like more, and a sweltering subway. In return, open-air concerts and films, often free."
+   ],
+   [
+    "January to March",
+    "Real cold, wind and sometimes snow, but these are the months when hotels cost least and museums are quiet."
+   ]
+  ],
+  "seasons": [
+   [
+    "Spring",
+    "Changeable: 10 °C one day, 22 the next. Dress in layers and bring a raincoat."
+   ],
+   [
+    "Summer",
+    "Sticky heat outside, icy air conditioning inside: keep a sweatshirt in your bag."
+   ],
+   [
+    "Autumn",
+    "September is still summer, October is perfect, in November you need a coat."
+   ],
+   [
+    "Winter",
+    "Often below zero at night, with strong wind between the buildings. Hat, gloves and waterproof shoes."
+   ]
+  ],
+  "itin": [
+   [
+    "The highlights in a day",
+    "Brooklyn Bridge on foot early in the morning, then the 9/11 Memorial. Subway to the High Line and lunch at Chelsea Market. In the afternoon Grand Central and, after dark, Times Square."
+   ],
+   [
+    "The tip of Manhattan",
+    "The first ferry to the Statue of Liberty and Ellis Island. In the early afternoon the Memorial and the Oculus. Towards sunset go to DUMBO and walk back over the bridge with the lights on."
+   ],
+   [
+    "Midtown, up and down",
+    "Grand Central in the morning, then Fifth Avenue and MoMA. In the late afternoon go up the Empire State Building to see the city by day and by night. Dinner in Hell’s Kitchen and Times Square, perhaps with a musical."
+   ],
+   [
+    "The park and the museums",
+    "The Met at opening time, three hours at most. Cross Central Park with a picnic, from Bethesda Fountain to Bow Bridge. If you still have energy, the dinosaurs of the Natural History Museum."
+   ],
+   [
+    "Neighbourhoods on foot",
+    "The High Line from north to south, lunch at Chelsea Market, then the streets of the Village and the shops of SoHo. Dinner in Chinatown, with dumplings for a few dollars, and jazz in the evening."
+   ],
+   [
+    "Harlem and the ocean",
+    "Morning in Harlem, among historic houses and a Southern lunch. Then the subway to the end of the line: Coney Island, the boardwalk and a hot dog facing the ocean."
+   ]
+  ],
+  "zones": [
+   "Handy for everything, near theatres and subway. Noisy and touristy, but it works for a first visit.",
+   "Central, with restaurants and galleries, and the High Line on your doorstep. A good balance of convenience and atmosphere.",
+   "Leafy streets, bars and boutiques. Beautiful and very expensive.",
+   "Residential and quiet, between Central Park and the river. Ideal with children.",
+   "Business hotels that cost less at weekends. Close to the ferries and the bridge, dull in the evening.",
+   "Across the river: bars, music and a view of the skyscrapers. A couple of subway stops from Manhattan."
+  ],
+  "food": [
+   "The big, thin slice you fold in half, $3-5. You eat it standing on the pavement.",
+   "A bagel with smoked salmon and cream cheese: New York’s breakfast. Ask for it toasted.",
+   "Spiced beef cut thick in rye bread: the sandwich of the Jewish delis. It is pricey, but enough for two.",
+   "Beef pressed on the griddle until it crusts. You find it everywhere, from stands to restaurants.",
+   "Dumplings and steamer baskets in Chinatown or in Flushing, Queens, where the city’s Chinese go.",
+   "Chicken or lamb with rice and white sauce from street carts: filling for about $10.",
+   "Dense and tall, with a biscuit base. Share it: one slice is enough for two.",
+   "The weekend ritual: eggs, pancakes and endless coffee, from 11:00 to 15:00. Expect a queue."
+  ],
+  "foodtip": "Tipping is not optional: 18-20% in restaurants with table service, a dollar a drink at the bar. At takeaway counters you can skip it. Menu prices exclude tax, about 9% more. Tap water is free and good.",
+  "move": [
+   [
+    "From JFK airport",
+    "AirTrain plus subway: $11.75 in all, about an hour and a quarter. The LIRR train from Jamaica is faster. A taxi to Manhattan is a flat $70, plus tolls, surcharges and tip."
+   ],
+   [
+    "From LaGuardia and Newark",
+    "From LaGuardia the Q70 bus is free to the subway. From Newark there is a train to Penn Station, about half an hour plus the shuttle."
+   ],
+   [
+    "By subway",
+    "It runs all night. A ride costs $3: tap your card or phone at the turnstile, and after $35 in seven days the rest is free. Always use the same card. The MetroCard is no longer sold."
+   ],
+   [
+    "Uptown and downtown",
+    "Check the direction before you go in: uptown is north, downtown is south. Express trains skip many stops, local ones make them all. Routes change at weekends: check the app."
+   ],
+   [
+    "On foot",
+    "Twenty blocks between streets are about a mile. Between avenues the blocks are much longer."
+   ]
+  ],
+  "costs": [
+   [
+    "Budget",
+    "about €125",
+    "Hostel bed, pizza and bagels, subway and free museums or one paid one."
+   ],
+   [
+    "Mid-range",
+    "about €300",
+    "A double room shared by two, a quick lunch and dinner out, subway and one sight a day."
+   ],
+   [
+    "High-end",
+    "from €700",
+    "Design hotel, well-known restaurants, shows and taxis."
+   ]
+  ],
+  "costnote": "Estimates per person per day, excluding flights, at about 1.05 dollars to the euro (December 2026). In 2025 a room cost $334 a night on average: hotel prices have about 15% tax added and, often, a “resort fee” or “destination fee”. Check the total before you book.",
+  "tips": [
+   [
+    "Documents",
+    "Citizens of most European countries need an ESTA: it costs about $40, lasts two years and should be requested a few days ahead, only on the official site esta.cbp.dhs.gov. Rules change often: check again before you leave."
+   ],
+   [
+    "Health insurance",
+    "Always take it out, with high cover: a visit to the emergency room can cost thousands of dollars."
+   ],
+   [
+    "Book ahead",
+    "The statue’s crown, observation decks at sunset, musicals and famous restaurants should be booked weeks in advance."
+   ],
+   [
+    "Passes",
+    "Tourist passes pay off only if you visit many paid attractions in a few days. Do the sums with the ones you really care about."
+   ],
+   [
+    "Safety",
+    "Tourist areas are calm in the evening too. Watch your phone and bag on the subway, and at night choose the middle cars."
+   ],
+   [
+    "Emergencies",
+    "One number for everything: 911. Sockets are different and run at 120 volts: bring an adapter."
+   ]
+  ],
+  "teaser": "Skyscrapers, museums and neighbourhoods that change at every corner: the city that never stops.",
+  "facts": [
+   "4–7 days",
+   "April–June, September–November",
+   "about €300 a day"
+  ],
+  "src": "1991–2020 averages from the Central Park station (US National Weather Service).",
+  "places": {
+   "liberty": [
+    "The copper lady who has welcomed ships for almost a hundred and forty years and, next to her, the island where millions of emigrants landed.",
+    "The ferry costs $26 and includes both islands; the crown is 30 cents more, but places go long before. Buy only from the official site: around Battery Park people sell fake tickets.",
+    "The ferry, the statue and the migrants’ island",
+    "It was a gift from France, dedicated on 28 October 1886. Bartholdi designed it, and the iron skeleton is by Gustave Eiffel; the copper skin is little more than two millimetres thick. With the pedestal it reaches 93 metres. Nobody has gone up into the torch since 1916. Do not skip Ellis Island: between 1892 and 1954 about twelve million people passed through, and in the museum you can search for names. Take the first ferry and allow half a day. If seeing it from the water is enough, the Staten Island Ferry is free."
+   ],
+   "wtc": [
+    "Two enormous pools where the Twin Towers stood, with water falling into the void and the victims’ names cut in bronze all around.",
+    "The memorial is free, daily 8:00-20:00. The museum costs up to $36 and opens 9:00-19:00, on Tuesdays only on certain dates; on Mondays from 17:30 there are free tickets, to book that morning.",
+    "The water, the names and the silence",
+    "There are 2,983 names, including the six victims of the 1993 bombing. Each pool covers almost half a hectare: you notice the sound of the water before you see them. Look for the Survivor Tree, a pear tree found in the rubble in October 2001, nursed back to health and replanted here. The museum, underground, is powerful: allow two hours, and think twice if you are travelling with small children. Next door are One World Trade Center and the Oculus, the white wing-shaped station designed by Calatrava, which is free to enter."
+   ],
+   "bridge": [
+    "The loveliest walk in New York: the bridge of stone and steel cables and, on the other side, Brooklyn’s old warehouses with the skyline in front.",
+    "It is free. Take the subway to Brooklyn and walk back towards Manhattan, so the skyscrapers are ahead of you. It takes about 40 minutes. At dawn it is almost empty, at noon it is a river of people.",
+    "The bridge on foot, skyscrapers ahead",
+    "It opened on 24 May 1883. John Roebling, the engineer who designed it, died before work began; his son Washington fell ill working underwater, and it was his wife Emily who followed the site for years and was the first to cross. Many did not trust it: in 1884 Barnum’s circus paraded twenty-one elephants over it. In DUMBO, at the corner of Washington Street and Water Street, the Manhattan Bridge frames the Empire State Building: it is the photo everyone wants. Then sit in Brooklyn Bridge Park at sunset."
+   ],
+   "village": [
+    "Crooked streets, brick houses with front steps and a square where someone is always playing. New York on a human scale.",
+    "The park is free and open from morning to midnight. Come in the late afternoon for musicians, chess players and students. Then dinner and jazz in the clubs nearby, with a booking.",
+    "Brick houses, music and jazz",
+    "The marble arch is by Stanford White and was dedicated in 1895 in memory of the first president. Here Manhattan’s grid gets lost, because the Village was a village before the city reached it. It was the neighbourhood of writers, of Bob Dylan’s folk and of the Beat Generation. At the Stonewall Inn, in Christopher Street, the uprising that gave rise to Pride began in June 1969. At the corner of Bedford and Grove Streets is the Friends building: from outside only, as the series was filmed in California."
+   ],
+   "highline": [
+    "An old elevated railway turned into a garden more than two kilometres long, between apartment windows and the Hudson River.",
+    "It is free, 7:00-22:00 in the warm months and until 20:00 in winter. Go in at Gansevoort Street and walk north. Weekend afternoons are very crowded: mornings are better.",
+    "A garden hanging on a railway",
+    "From the 1930s freight trains ran here, level with the warehouses, carrying meat and vegetables. In 1980 the last one hauled frozen turkeys, then weeds took over. It was due to be demolished: local residents saved it, and the first section opened in 2009. Look down, because the tracks are still there among the plants. Halfway along, go down to Chelsea Market, a former biscuit factory full of food stalls: the Oreo was born here. At the end you reach Hudson Yards, among the newest skyscrapers."
+   ],
+   "empire": [
+    "The skyscraper of skyscrapers. The 86th-floor terrace is in the open air, and at night the city below looks like a lit circuit board.",
+    "The 86th-floor deck costs from about $47; hours change with the season. Queues are shorter at opening time and after 21:00. To have the Empire in your photo, go up Top of the Rock instead.",
+    "The city from the 86th floor",
+    "It was built in 410 days, during the Great Depression, and opened on 1 May 1931. At 381 metres, 443 with the antenna, it remained the tallest in the world for almost forty years. The spire was meant for mooring airships: the wind changed everyone’s mind. At first the offices were so empty that people called it the Empty State Building. Look at the colour of the lights at the top: it changes with festivals and anniversaries, and the website explains why. The art deco lobby can be glimpsed from the street too."
+   ],
+   "times": [
+    "Giant screens, taxis and a crowd that never ends. It takes half an hour, but it has to be seen, and only in the evening. The musical theatres are all around.",
+    "It is always open and free. Costumed characters ask for money for photos. For musicals, the TKTS booth sells discounted tickets for the same day.",
+    "Lights, crowds and Broadway musicals",
+    "It has had this name since 1904, when the New York Times moved its headquarters here. To launch the new building the paper celebrated New Year with fireworks, and since 1907 a glowing ball has come down: it is the most famous countdown in the world. Climb the red steps above TKTS and look south. To eat, move a few blocks away: Ninth Avenue, in Hell’s Kitchen, is nicer and cheaper. A musical is worth the money even if your English is not perfect: choose one whose story you know."
+   ],
+   "grandcentral": [
+    "A station that looks like a cathedral: marble, light from above and a green ceiling with constellations painted in gold.",
+    "Entry is free, every day until late at night. Come at 8:00 or 18:00 to see it full of commuters, mid-morning for photos. The west staircase has the best view.",
+    "The ceiling of stars and the brass clock",
+    "It opened on 2 February 1913. On the ceiling the sky is painted back to front, as if you were looking from outside: the painter may have copied a medieval map, or perhaps he simply got it wrong. The classic meeting point is under the four-faced clock at the information booth. Downstairs, outside the Oyster Bar, stand in two opposite corners of the archway and speak softly to the wall: you will hear each other as if on the phone. In the 1970s there were plans to build a tower above it; Jacqueline Kennedy led the protest and the station was saved."
+   ],
+   "moma": [
+    "Van Gogh’s Starry Night, Monet’s Water Lilies, Picasso, Warhol: in two hours the paintings from your school books pass before your eyes.",
+    "$30. Open daily 10:30-17:30, Fridays until 20:30; Friday evening is free only for New York State residents. Start on the fifth floor and work down.",
+    "The Starry Night and the 20th century",
+    "It was founded in 1929, days after the Wall Street crash, on the initiative of three women: one was Abby Rockefeller, after whom the sculpture garden is named. On the fifth floor are the most famous: the Starry Night, the Demoiselles d’Avignon, Matisse’s Dance. On the fourth come Pollock and Warhol with his soup cans. Do not leave without the design section, which shows chairs, objects and even typefaces. The rooms change often: if you want a particular work, check on the website that it is on view."
+   ],
+   "centralpark": [
+    "Four kilometres of lawns, woods and lakes among the skyscrapers. It is the city’s living room, in every season.",
+    "Free, from 6:00 to 1:00 at night. Go in at 72nd Street to see the best straight away. To cover it all, rent a bike. In the evening stay on the lit paths.",
+    "Lawns, lakes and skyscrapers all around",
+    "It looks like nature, but it was all built, lakes included. It was designed by Olmsted and Vaux, who won the competition in 1858. To make room for it Seneca Village was demolished, a settlement of mostly African American families: today a few signs tell its story. A good walk starts at Strawberry Fields, the mosaic for John Lennon opposite the building where he lived, passes Bethesda Fountain and Bow Bridge, and ends at Belvedere Castle. In summer there is free open-air theatre, in winter people skate."
+   ],
+   "met": [
+    "One of the largest museums in the world: a whole Egyptian temple, Van Gogh, armour, fashion. Do not try to see it all.",
+    "$30, valid the same day at the Cloisters too. Usually 10:00-17:00, Fridays and Saturdays until 21:00; closed on Wednesdays. Friday evening is the loveliest time.",
+    "An Egyptian temple and 5,000 years of art",
+    "The room not to miss is the Temple of Dendur: it is about two thousand years old, Egypt gave it to the United States in 1965, and it was put back together here stone by stone, before a glass wall facing the park. Then choose two things: the Impressionists, the armour, the American rooms, the Rembrandts. After three hours you leave happy, after four you no longer see anything. In the warm months check whether the roof terrace is open, with its view over Central Park. The front steps are the right place to rest and watch people."
+   ],
+   "amnh": [
+    "Dinosaurs, meteorites and a life-size blue whale hanging from the ceiling. Perfect with children, and not only.",
+    "$37. Open daily, usually 10:00-17:30. Book a time online. Start on the fourth floor with the dinosaurs, before it fills up, and work your way down.",
+    "Dinosaurs and a whale on the ceiling",
+    "It was founded in 1869 and holds about thirty-two million items: only a small part is on show. The whale in the ocean hall is 29 metres long, and children lie on the floor to look at it. The animal dioramas are almost a hundred years old, and their hand-painted backdrops are small masterpieces. Since 2023 there has been a new wing that looks like a cave, with live insects and a butterfly room at extra cost. If you have seen Night at the Museum, it is set here, but the interior was rebuilt in a studio."
+   ],
+   "harlem": [
+    "The neighbourhood that stands for African American culture: jazz, gospel, red-brick houses and Southern cooking.",
+    "Subway A, B, C or D to 125th Street. The Apollo has just finished a long renovation: check its website for which nights are back. For gospel choose a real service, with respect: it is not a show.",
+    "Jazz, gospel and Southern cooking",
+    "In the 1920s everything happened here: Black writers, painters and musicians created the Harlem Renaissance, and Duke Ellington played in the clubs. The Apollo’s amateur nights launched Ella Fitzgerald and the Jackson 5; before singing you touched a piece of tree trunk, the Tree of Hope, and the audience showed no mercy. Walk among the elegant houses of Strivers’ Row, on 138th and 139th Streets, and then sit down to eat: fried chicken with waffles, macaroni and cheese, cornbread."
+   ],
+   "coney": [
+    "New Yorkers’ own beach, at the end of the subway: a wooden boardwalk, an old-time funfair and hot dogs facing the ocean.",
+    "Subway D, F, N or Q to Stillwell Avenue, about an hour from Midtown. The beach is free; rides open on spring weekends and daily in summer. Out of season it is wistful and lovely.",
+    "Ocean, funfair and a 1927 roller coaster",
+    "The Cyclone is a wooden roller coaster from 1927, and it is still scary. The Wonder Wheel dates from 1920 and has cabins that slide along rails as it turns. Nathan’s has sold hot dogs since 1916, when they cost five cents; every 4 July there is a contest to see who can eat the most. Walk east along the boardwalk to Brighton Beach, the Russian and Ukrainian district, and stop for dumplings. In early summer the Mermaid Parade fills the streets with wild costumes."
+   ]
+  }
+ },
+ "es": {
+  "intro": [
+   "Nueva York es como la imaginas, solo que más ruidosa: rascacielos, vapor de las alcantarillas, taxis amarillos y gente de todo el mundo con prisa. La sorpresa son los barrios: doblas una esquina y cambian el idioma, la comida y el color de las casas.",
+   "Está dividida en cinco distritos: casi todo lo que buscas la primera vez está en Manhattan y en la parte de Brooklyn que da al río. En tres días ves los iconos, con cinco empiezas a sentirla tuya."
+  ],
+  "when": [
+   [
+    "De abril a junio",
+    "El parque florece y da gusto caminar: 17 grados en abril, 26 en junio. Mayo es el mejor mes. Los hoteles son caros, reserva con tiempo."
+   ],
+   [
+    "De septiembre a noviembre",
+    "El mejor momento: aire limpio, menos humedad y, entre finales de octubre y mediados de noviembre, Central Park rojo y dorado. A principios de noviembre está el maratón, a finales el desfile de Acción de Gracias."
+   ],
+   [
+    "Diciembre",
+    "Hace frío, pero los escaparates, los mercadillos y el árbol del Rockefeller Center merecen el viaje. Desde el 20, precios altísimos y gente por todas partes."
+   ],
+   [
+    "Julio y agosto",
+    "Calor húmedo, 29 grados que parecen más, y un metro ardiente. A cambio, conciertos y cine al aire libre, a menudo gratis."
+   ],
+   [
+    "De enero a marzo",
+    "Frío de verdad, viento y a veces nieve, pero son los meses en que los hoteles cuestan menos y los museos están tranquilos."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Variable: 10 grados un día, 22 al siguiente. Viste por capas y lleva impermeable."
+   ],
+   [
+    "Verano",
+    "Calor pegajoso fuera, aire acondicionado helado dentro: lleva una sudadera en la mochila."
+   ],
+   [
+    "Otoño",
+    "Septiembre aún es verano, octubre es perfecto, en noviembre hace falta abrigo."
+   ],
+   [
+    "Invierno",
+    "A menudo bajo cero de noche, con viento fuerte entre los edificios. Gorro, guantes y zapatos impermeables."
+   ]
+  ],
+  "itin": [
+   [
+    "Lo mejor en un día",
+    "Puente de Brooklyn a pie a primera hora, luego el memorial del 11-S. Metro hasta la High Line y comida en el Chelsea Market. Por la tarde Grand Central y, cuando oscurece, Times Square."
+   ],
+   [
+    "La punta de Manhattan",
+    "Primer ferry a la Estatua de la Libertad y Ellis Island. A primera hora de la tarde el memorial y el Oculus. Hacia el atardecer ve a DUMBO y vuelve a pie por el puente con las luces encendidas."
+   ],
+   [
+    "Midtown, arriba y abajo",
+    "Grand Central por la mañana, luego la Quinta Avenida y el MoMA. A última hora de la tarde sube al Empire State Building para ver la ciudad de día y de noche. Cena en Hell’s Kitchen y Times Square, quizá con un musical."
+   ],
+   [
+    "El parque y los museos",
+    "El Met a la hora de abrir, tres horas como mucho. Cruza Central Park con un pícnic, de la fuente de Bethesda al Bow Bridge. Si te quedan fuerzas, los dinosaurios del Museo de Historia Natural."
+   ],
+   [
+    "Los barrios a pie",
+    "High Line de norte a sur, comida en el Chelsea Market, luego las calles del Village y las tiendas de SoHo. Cena en Chinatown, con raviolis por pocos dólares, y jazz por la noche."
+   ],
+   [
+    "Harlem y el océano",
+    "Mañana en Harlem, entre casas históricas y comida del Sur. Luego metro hasta el final de la línea: Coney Island, el paseo de madera y un perrito caliente frente al océano."
+   ]
+  ],
+  "zones": [
+   "Práctica para todo, cerca de teatros y metro. Ruidosa y turística, pero la primera vez funciona.",
+   "Céntrica, con restaurantes y galerías, y la High Line en la puerta. Buen equilibrio entre comodidad y ambiente.",
+   "Calles arboladas, bares y boutiques. Preciosa y carísima.",
+   "Residencial y tranquila, entre Central Park y el río. Ideal con niños.",
+   "Hoteles de negocios que el fin de semana cuestan menos. Cerca de los ferris y del puente, apagada por la noche.",
+   "Al otro lado del río: bares, música y vistas a los rascacielos. A un par de paradas de metro de Manhattan."
+  ],
+  "food": [
+   "La porción grande y fina que se dobla por la mitad, 3-5 dólares. Se come de pie en la acera.",
+   "El bagel con salmón ahumado y queso crema: el desayuno de Nueva York. Pídelo tostado.",
+   "Carne especiada cortada gruesa en pan de centeno: el bocadillo de los delis judíos. Es caro, pero da para dos.",
+   "Carne aplastada en la plancha hasta que hace costra. Está en todas partes, de los quioscos a los restaurantes.",
+   "Raviolis y cestas al vapor en Chinatown o en Flushing, en Queens, adonde van los chinos de la ciudad.",
+   "Pollo o cordero con arroz y salsa blanca de los carritos: llena por unos 10 dólares.",
+   "Denso, alto, con base de galleta. Compártela: una porción basta para dos.",
+   "El rito del fin de semana: huevos, tortitas y café sin fin, de 11 a 15. Cuenta con hacer cola."
+  ],
+  "foodtip": "La propina no es opcional: 18-20% en restaurantes con servicio de mesa, un dólar por bebida en el bar. En los mostradores para llevar puedes saltártela. Los precios del menú son sin impuestos, un 9% más o menos. El agua del grifo es gratis y buena.",
+  "move": [
+   [
+    "Desde el aeropuerto JFK",
+    "AirTrain más metro: 11,75 dólares en total, una hora y cuarto más o menos. Más rápido es el tren LIRR desde Jamaica. El taxi a Manhattan cuesta 70 dólares fijos, más peajes, suplementos y propina."
+   ],
+   [
+    "Desde LaGuardia y Newark",
+    "Desde LaGuardia el autobús Q70 es gratis hasta el metro. Desde Newark hay tren a Penn Station, una media hora más la lanzadera."
+   ],
+   [
+    "En metro",
+    "Funciona toda la noche. Un viaje cuesta 3 dólares: acercas la tarjeta o el móvil al torno, y tras 35 dólares en siete días el resto es gratis. Usa siempre la misma tarjeta. La MetroCard ya no se vende."
+   ],
+   [
+    "Uptown y downtown",
+    "Mira la dirección antes de entrar: uptown es norte, downtown es sur. Los trenes express se saltan muchas paradas, los local paran en todas. El fin de semana cambian los recorridos: mira la app."
+   ],
+   [
+    "A pie",
+    "Veinte manzanas entre calles son un kilómetro y medio más o menos. Entre avenidas las manzanas son mucho más largas."
+   ]
+  ],
+  "costs": [
+   [
+    "Económica",
+    "unos 125 €",
+    "Cama en un hostal, pizza y bagels, metro y museos gratis o uno de pago."
+   ],
+   [
+    "Media",
+    "unos 300 €",
+    "Habitación doble compartida, comida rápida y cena en restaurante, metro y una visita al día."
+   ],
+   [
+    "Alta",
+    "desde 700 €",
+    "Hotel de diseño, restaurantes conocidos, espectáculos y taxis."
+   ]
+  ],
+  "costnote": "Estimaciones por persona y día, sin el vuelo, con el euro a unos 1,05 dólares (diciembre de 2026). En 2025 una habitación costaba de media 334 dólares por noche: a los precios de los hoteles se suma un 15% de impuestos y, a menudo, una «resort fee» o «destination fee». Mira el total antes de reservar.",
+  "tips": [
+   [
+    "Los documentos",
+    "Los ciudadanos de la mayoría de países europeos necesitan la ESTA: cuesta unos 40 dólares, vale dos años y se pide unos días antes solo en la web oficial esta.cbp.dhs.gov. Las normas cambian a menudo: compruébalas antes de salir."
+   ],
+   [
+    "Seguro médico",
+    "Contrátalo siempre, con una cobertura alta: unas urgencias pueden costar miles de dólares."
+   ],
+   [
+    "Reserva antes",
+    "La corona de la estatua, los miradores al atardecer, los musicales y los restaurantes famosos se reservan con semanas de antelación."
+   ],
+   [
+    "Los pases",
+    "Los pases turísticos solo convienen si visitas muchas atracciones de pago en pocos días. Haz cuentas con las que de verdad te interesan."
+   ],
+   [
+    "Seguridad",
+    "Las zonas turísticas son tranquilas también por la noche. Vigila el móvil y el bolso en el metro, y de noche sube a los vagones centrales."
+   ],
+   [
+    "Emergencias",
+    "Un solo número para todo: 911. Los enchufes son distintos y a 120 voltios: lleva un adaptador."
+   ]
+  ],
+  "teaser": "Rascacielos, museos y barrios que cambian en cada esquina: la ciudad que nunca para.",
+  "facts": [
+   "4–7 días",
+   "abril–junio, septiembre–noviembre",
+   "unos 300 € al día"
+  ],
+  "src": "Medias 1991–2020 de la estación de Central Park (servicio meteorológico de Estados Unidos).",
+  "places": {
+   "liberty": [
+    "La dama de cobre que recibe a los barcos desde hace casi ciento cuarenta años y, al lado, la isla donde desembarcaron millones de emigrantes.",
+    "El ferry cuesta 26 dólares e incluye las dos islas; la corona son 30 centavos más, pero las plazas se agotan mucho antes. Compra solo en la web oficial: cerca de Battery Park venden entradas falsas.",
+    "El ferry, la estatua y la isla de los migrantes",
+    "Fue un regalo de Francia, inaugurado el 28 de octubre de 1886. La diseñó Bartholdi, y el esqueleto de hierro es de Gustave Eiffel; la piel de cobre tiene poco más de dos milímetros. Con el pedestal llega a 93 metros. A la antorcha no sube nadie desde 1916. No te saltes Ellis Island: entre 1892 y 1954 pasaron por allí unos doce millones de personas, y en el museo puedes buscar los nombres. Coge el primer ferry y calcula medio día. Si te basta con verla desde el agua, el ferry de Staten Island es gratis."
+   ],
+   "wtc": [
+    "Dos estanques enormes donde estaban las Torres Gemelas, con el agua que cae al vacío y los nombres de las víctimas grabados en bronce alrededor.",
+    "El memorial es gratis, todos los días 8-20. El museo cuesta hasta 36 dólares y abre 9-19, los martes solo en ciertas fechas; los lunes desde las 17:30 hay entradas gratis, que se reservan esa mañana.",
+    "El agua, los nombres y el silencio",
+    "Los nombres son 2.983, incluidas las seis víctimas del atentado de 1993. Cada estanque ocupa casi media hectárea: notas el ruido del agua antes de verlos. Busca el árbol superviviente, un peral hallado entre los escombros en octubre de 2001, cuidado y replantado aquí. El museo, bajo tierra, es muy intenso: calcula dos horas y piénsalo bien si viajas con niños pequeños. Al lado están la torre One World Trade Center y el Oculus, la estación blanca con forma de alas diseñada por Calatrava, de entrada libre."
+   ],
+   "bridge": [
+    "El paseo más bonito de Nueva York: el puente de piedra y cables de acero y, al otro lado, los viejos almacenes de Brooklyn con el skyline delante.",
+    "Es gratis. Ve en metro a Brooklyn y vuelve a pie hacia Manhattan, así tienes los rascacielos de frente. Se tarda unos 40 minutos. Al amanecer está casi vacío, a mediodía es un río de gente.",
+    "El puente a pie, con los rascacielos delante",
+    "Se abrió el 24 de mayo de 1883. El ingeniero que lo proyectó, John Roebling, murió antes de empezar; su hijo Washington enfermó trabajando bajo el agua, y fue su mujer, Emily, quien siguió la obra durante años y la primera en cruzarlo. Muchos no se fiaban: en 1884 el circo Barnum hizo desfilar veintiún elefantes. En DUMBO, en la esquina de Washington Street y Water Street, el puente de Manhattan enmarca el Empire State Building: es la foto que todos buscan. Luego siéntate en el Brooklyn Bridge Park al atardecer."
+   ],
+   "village": [
+    "Calles torcidas, casas de ladrillo con escaleritas y una plaza donde siempre hay alguien tocando. La Nueva York a escala humana.",
+    "El parque es gratis y abre de la mañana a medianoche. Ven a última hora de la tarde: músicos, ajedrecistas y estudiantes. Luego cena y jazz en los locales cercanos, reservando.",
+    "Casas de ladrillo, música y jazz",
+    "El arco de mármol es de Stanford White y se dedicó en 1895 en recuerdo del primer presidente. Aquí la cuadrícula de Manhattan se pierde, porque el Village era un pueblo antes de que la ciudad lo alcanzara. Fue el barrio de los escritores, del folk de Bob Dylan y de la generación beat. En el Stonewall Inn, en Christopher Street, empezó en junio de 1969 la revuelta de la que nació el Orgullo. En la esquina de Bedford y Grove Street está el edificio de Friends: solo por fuera, porque la serie se rodaba en California."
+   ],
+   "highline": [
+    "Una antigua vía de tren elevada convertida en un jardín de más de dos kilómetros, entre las ventanas de los edificios y el río Hudson.",
+    "Es gratis, 7-22 en los meses cálidos y hasta las 20 en invierno. Entra por Gansevoort Street y camina hacia el norte. Las tardes de fin de semana está llenísima: mejor por la mañana.",
+    "Un jardín colgado de una vía de tren",
+    "Desde los años treinta pasaban por aquí los trenes de mercancías, a la altura de los almacenes, con carne y verduras. En 1980 el último llevó pavos congelados, y luego creció la maleza. Iban a demolerla: la salvaron los vecinos, y el primer tramo abrió en 2009. Mira hacia abajo, porque los raíles siguen entre las plantas. A mitad de camino baja al Chelsea Market, una antigua fábrica de galletas llena de puestos de comida: aquí nació la Oreo. Al final llegas a Hudson Yards, entre los rascacielos más nuevos."
+   ],
+   "empire": [
+    "El rascacielos por excelencia. La terraza del piso 86 está al aire libre, y de noche la ciudad parece un circuito encendido.",
+    "Terraza del piso 86 desde unos 47 dólares; el horario cambia según la temporada. Hay menos cola al abrir y después de las 21. Para tener el Empire en la foto, sube al Top of the Rock.",
+    "La ciudad vista desde el piso 86",
+    "Se construyó en 410 días, durante la Gran Depresión, y abrió el 1 de mayo de 1931. Con sus 381 metros, 443 con la antena, fue el más alto del mundo durante casi cuarenta años. La aguja debía servir para amarrar dirigibles: el viento hizo cambiar de idea a todos. Al principio las oficinas estaban tan vacías que lo llamaban Empty State Building. Mira el color de las luces de lo alto: cambia según fiestas y aniversarios, y la web explica el motivo. El vestíbulo art déco se entrevé también desde la calle."
+   ],
+   "times": [
+    "Pantallas gigantes, taxis y una multitud que nunca acaba. Dura media hora, pero hay que verla, y solo de noche. Alrededor están los teatros de los musicales.",
+    "Siempre está abierta y es gratis. Los personajes disfrazados piden dinero por la foto. Para los musicales, la taquilla TKTS vende entradas con descuento para el mismo día.",
+    "Luces, multitud y musicales de Broadway",
+    "Se llama así desde 1904, cuando el New York Times trasladó aquí su sede. Para estrenar el edificio el periódico celebró la Nochevieja con fuegos artificiales, y desde 1907 baja una bola luminosa: es la cuenta atrás más famosa del mundo. Sube a la escalinata roja sobre el TKTS y mira hacia el sur. Para comer aléjate unas manzanas: en Ninth Avenue, en Hell’s Kitchen, se está mejor y se gasta menos. Un musical vale la pena aunque no domines el inglés: elige uno cuya historia conozcas."
+   ],
+   "grandcentral": [
+    "Una estación que parece una catedral: mármol, luz desde lo alto y un techo verde con las constelaciones pintadas en oro.",
+    "La entrada es libre, todos los días hasta la noche. Ven a las 8 o a las 18 para verla llena de viajeros, a media mañana para las fotos. La mejor escalera es la del oeste.",
+    "El techo de estrellas y el reloj de latón",
+    "Se abrió el 2 de febrero de 1913. En el techo el cielo está pintado al revés, como si lo miraras desde fuera: quizá el pintor copió un mapa medieval, o quizá simplemente se equivocó. El punto de encuentro clásico es bajo el reloj de cuatro caras del mostrador de información. En el piso de abajo, delante del Oyster Bar, poneos en dos esquinas opuestas del arco y hablad bajito a la pared: os oiréis como por teléfono. En los años setenta querían construir una torre encima; Jacqueline Kennedy encabezó la protesta y la estación se salvó."
+   ],
+   "moma": [
+    "La Noche estrellada de Van Gogh, los Nenúfares de Monet, Picasso, Warhol: en dos horas pasan ante ti los cuadros de los libros del colegio.",
+    "30 dólares. Abre todos los días 10:30-17:30, los viernes hasta las 20:30; el viernes por la noche es gratis solo para residentes en el estado de Nueva York. Empieza por la quinta planta y baja.",
+    "La Noche estrellada y el siglo XX",
+    "Nació en 1929, pocos días después del crac de Wall Street, por iniciativa de tres mujeres: una era Abby Rockefeller, a quien está dedicado el jardín de esculturas. En la quinta planta están los más famosos: la Noche estrellada, las Señoritas de Aviñón, la Danza de Matisse. En la cuarta llegan Pollock y Warhol con sus latas. No te vayas sin ver la sección de diseño, con sillas, objetos y hasta tipos de letra. Las salas cambian a menudo: si buscas una obra concreta, mira en la web que esté expuesta."
+   ],
+   "centralpark": [
+    "Cuatro kilómetros de prados, bosques y lagos entre los rascacielos. Es el salón de la ciudad, en cualquier estación.",
+    "Gratis, de las 6 a la 1 de la madrugada. Entra por la calle 72 para ver enseguida lo mejor. Para recorrerlo entero coge una bici. De noche quédate en los caminos iluminados.",
+    "Prados, lagos y rascacielos alrededor",
+    "Parece naturaleza, pero todo está construido, lagos incluidos. Lo diseñaron Olmsted y Vaux, que ganaron el concurso en 1858. Para hacerle sitio se demolió Seneca Village, un pueblo habitado sobre todo por familias afroamericanas: hoy unos carteles lo cuentan. Un buen paseo empieza en Strawberry Fields, el mosaico para John Lennon frente al edificio donde vivía, pasa por la fuente de Bethesda y el Bow Bridge, y acaba en el castillo Belvedere. En verano hay teatro gratis al aire libre, en invierno se patina."
+   ],
+   "met": [
+    "Uno de los museos más grandes del mundo: un templo egipcio entero, Van Gogh, armaduras, vestidos. No intentes verlo todo.",
+    "30 dólares, válido el mismo día también para los Cloisters. Normalmente 10-17, viernes y sábado hasta las 21; cierra los miércoles. El viernes por la noche es el mejor momento.",
+    "Un templo egipcio y cinco mil años de arte",
+    "La sala que no hay que perderse es la del templo de Dendur: tiene unos dos mil años, Egipto se lo regaló a Estados Unidos en 1965 y aquí se volvió a montar piedra a piedra, ante una cristalera que da al parque. Luego elige dos cosas: los impresionistas, las armaduras, las salas americanas, los Rembrandt. En tres horas sales contento, tras cuatro ya no ves nada. En la temporada cálida mira si está abierta la terraza de la azotea, con vistas a Central Park. La escalinata de la entrada es el sitio ideal para descansar mirando a la gente."
+   ],
+   "amnh": [
+    "Dinosaurios, meteoritos y una ballena azul a tamaño real colgada del techo. Perfecto con niños, y no solo.",
+    "37 dólares. Abre todos los días, normalmente 10-17:30. Reserva la hora en la web. Empieza por la cuarta planta, la de los dinosaurios, antes de que se llene, y baja.",
+    "Dinosaurios y una ballena en el techo",
+    "Se fundó en 1869 y tiene unos treinta y dos millones de piezas: solo se expone una pequeña parte. La ballena de la sala de los océanos mide 29 metros, y los niños se tumban en el suelo para mirarla. Los dioramas de animales tienen casi cien años y sus fondos pintados a mano son pequeñas obras maestras. Desde 2023 hay una nueva ala que parece una cueva, con insectos vivos y una sala de mariposas de pago. Si has visto Noche en el museo, está ambientada aquí, aunque el interior se reconstruyó en un estudio."
+   ],
+   "harlem": [
+    "El barrio símbolo de la cultura afroamericana: jazz, góspel, casas de ladrillo rojo y cocina del Sur.",
+    "Metro A, B, C o D hasta la calle 125. El Apollo acaba de terminar una larga reforma: mira en su web qué noches han vuelto. Para el góspel elige una misa de verdad, con respeto: no es un espectáculo.",
+    "Jazz, góspel y cocina del Sur",
+    "En los años veinte aquí pasó de todo: escritores, pintores y músicos negros crearon el Renacimiento de Harlem, y Duke Ellington tocaba en los clubes. Las noches de aficionados del Apollo lanzaron a Ella Fitzgerald y a los Jackson 5; antes de cantar se tocaba un trozo de tronco, el Árbol de la Esperanza, y el público no perdonaba. Camina entre las casas elegantes de Strivers’ Row, en las calles 138 y 139, y luego siéntate a la mesa: pollo frito con gofres, macarrones con queso, pan de maíz."
+   ],
+   "coney": [
+    "La playa de los neoyorquinos, al final del metro: paseo de madera, parque de atracciones de otra época y perritos calientes frente al océano.",
+    "Metro D, F, N o Q hasta Stillwell Avenue, una hora más o menos desde Midtown. La playa es gratis; las atracciones abren los fines de semana de primavera y a diario en verano. Fuera de temporada es melancólica y bonita.",
+    "Océano, feria y montaña rusa de 1927",
+    "El Cyclone es una montaña rusa de madera de 1927, y todavía da miedo. La noria, la Wonder Wheel, es de 1920 y tiene cabinas que se deslizan por raíles mientras gira. Nathan’s vende perritos calientes desde 1916, cuando costaban cinco centavos; cada 4 de julio hay un concurso para ver quién come más. Camina por el paseo hacia el este hasta Brighton Beach, el barrio ruso y ucraniano, y párate a comer raviolis. A principios de verano el desfile de las sirenas llena las calles de disfraces locos."
+   ]
+  }
+ },
+ "fr": {
+  "intro": [
+   "New York est comme vous l’imaginez, en plus bruyant : des gratte-ciel, de la vapeur qui sort du sol, des taxis jaunes et des gens du monde entier, pressés. La surprise, ce sont les quartiers : on tourne au coin de la rue, et la langue, la cuisine et la couleur des maisons changent.",
+   "Elle est divisée en cinq arrondissements : presque tout ce que l’on cherche la première fois est à Manhattan et dans la partie de Brooklyn face au fleuve. En trois jours on voit les icônes, avec cinq on commence à se sentir chez soi."
+  ],
+  "when": [
+   [
+    "D’avril à juin",
+    "Le parc fleurit et l’on marche avec plaisir : 17 degrés en avril, 26 en juin. Mai est le meilleur mois. Les hôtels sont chers, réservez tôt."
+   ],
+   [
+    "De septembre à novembre",
+    "Le plus beau moment : air limpide, moins d’humidité et, de fin octobre à mi-novembre, Central Park rouge et or. Début novembre a lieu le marathon, à la fin du mois la parade de Thanksgiving."
+   ],
+   [
+    "Décembre",
+    "Il fait froid, mais les vitrines, les marchés et le sapin du Rockefeller Center valent le voyage. À partir du 20, prix très élevés et foule partout."
+   ],
+   [
+    "Juillet et août",
+    "Chaleur humide, 29 degrés qui en paraissent plus, et métro étouffant. En échange, concerts et cinéma en plein air, souvent gratuits."
+   ],
+   [
+    "De janvier à mars",
+    "Un vrai froid, du vent et parfois de la neige, mais ce sont les mois où les hôtels sont les moins chers et les musées tranquilles."
+   ]
+  ],
+  "seasons": [
+   [
+    "Printemps",
+    "Changeant : 10 degrés un jour, 22 le lendemain. Habillez-vous en couches et prenez un imperméable."
+   ],
+   [
+    "Été",
+    "Chaleur moite dehors, climatisation glaciale dedans : gardez un pull dans le sac."
+   ],
+   [
+    "Automne",
+    "Septembre est encore l’été, octobre est parfait, en novembre il faut un manteau."
+   ],
+   [
+    "Hiver",
+    "Souvent sous zéro la nuit, avec un vent fort entre les immeubles. Bonnet, gants et chaussures imperméables."
+   ]
+  ],
+  "itin": [
+   [
+    "Le meilleur en une journée",
+    "Le pont de Brooklyn à pied tôt le matin, puis le mémorial du 11-Septembre. Métro jusqu’à la High Line et déjeuner au Chelsea Market. L’après-midi Grand Central et, à la nuit tombée, Times Square."
+   ],
+   [
+    "La pointe de Manhattan",
+    "Le premier ferry pour la statue de la Liberté et Ellis Island. En début d’après-midi, le mémorial et l’Oculus. Vers le coucher du soleil, allez à DUMBO et revenez à pied par le pont illuminé."
+   ],
+   [
+    "Midtown, de haut en bas",
+    "Grand Central le matin, puis la Cinquième Avenue et le MoMA. En fin d’après-midi, montez à l’Empire State Building pour voir la ville de jour et de nuit. Dîner à Hell’s Kitchen et Times Square, peut-être avec une comédie musicale."
+   ],
+   [
+    "Le parc et les musées",
+    "Le Met à l’ouverture, trois heures au plus. Traversez Central Park avec un pique-nique, de la fontaine de Bethesda au Bow Bridge. S’il reste de l’énergie, les dinosaures du muséum."
+   ],
+   [
+    "Les quartiers à pied",
+    "La High Line du nord au sud, déjeuner au Chelsea Market, puis les rues du Village et les boutiques de SoHo. Dîner à Chinatown, avec des raviolis pour quelques dollars, et jazz le soir."
+   ],
+   [
+    "Harlem et l’océan",
+    "Matinée à Harlem, entre maisons historiques et déjeuner du Sud. Puis le métro jusqu’au bout de la ligne : Coney Island, la promenade en planches et un hot-dog face à l’océan."
+   ]
+  ],
+  "zones": [
+   "Pratique pour tout, près des théâtres et du métro. Bruyant et touristique, mais la première fois ça marche.",
+   "Central, avec restaurants et galeries, et la High Line en bas de chez soi. Bon équilibre entre confort et ambiance.",
+   "Rues arborées, bars et boutiques. Superbe et très cher.",
+   "Résidentiel et calme, entre Central Park et le fleuve. Idéal avec des enfants.",
+   "Des hôtels d’affaires moins chers le week-end. Près des ferries et du pont, éteint le soir.",
+   "De l’autre côté du fleuve : bars, musique et vue sur les gratte-ciel. À deux ou trois stations de métro de Manhattan."
+  ],
+  "food": [
+   "La grande part fine que l’on plie en deux, 3-5 dollars. Elle se mange debout sur le trottoir.",
+   "Le bagel au saumon fumé et fromage frais : le petit déjeuner de New York. Demandez-le grillé.",
+   "Du bœuf épicé coupé épais dans du pain de seigle : le sandwich des delis juifs. Il est cher, mais se partage à deux.",
+   "Du bœuf écrasé sur la plaque jusqu’à former une croûte. On en trouve partout, du kiosque au restaurant.",
+   "Raviolis et paniers vapeur à Chinatown ou à Flushing, dans le Queens, là où vont les Chinois de la ville.",
+   "Poulet ou agneau, riz et sauce blanche des chariots de rue : de quoi se rassasier pour environ 10 dollars.",
+   "Dense et haut, sur une base de biscuit. Partagez-le : une part suffit pour deux.",
+   "Le rituel du week-end : œufs, pancakes et café à volonté, de 11 h à 15 h. Prévoyez la queue."
+  ],
+  "foodtip": "Le pourboire n’est pas facultatif : 18-20 % au restaurant avec service à table, un dollar par verre au bar. Aux comptoirs à emporter, on peut s’en passer. Les prix du menu sont hors taxes, environ 9 % de plus. L’eau du robinet est gratuite et bonne.",
+  "move": [
+   [
+    "Depuis l’aéroport JFK",
+    "AirTrain plus métro : 11,75 dollars en tout, environ une heure et quart. Le train LIRR depuis Jamaica est plus rapide. Le taxi pour Manhattan coûte 70 dollars fixes, plus péages, suppléments et pourboire."
+   ],
+   [
+    "Depuis LaGuardia et Newark",
+    "Depuis LaGuardia, le bus Q70 est gratuit jusqu’au métro. Depuis Newark, un train rejoint Penn Station, environ une demi-heure plus la navette."
+   ],
+   [
+    "En métro",
+    "Il roule toute la nuit. Un trajet coûte 3 dollars : on pose sa carte ou son téléphone sur le tourniquet, et après 35 dollars en sept jours, le reste est gratuit. Utilisez toujours la même carte. La MetroCard n’est plus vendue."
+   ],
+   [
+    "Uptown et downtown",
+    "Regardez la direction avant d’entrer : uptown, c’est le nord, downtown, le sud. Les trains express sautent beaucoup d’arrêts, les local les font tous. Le week-end, les trajets changent : vérifiez sur l’application."
+   ],
+   [
+    "À pied",
+    "Vingt pâtés de maisons entre deux rues font environ un kilomètre et demi. Entre les avenues, ils sont beaucoup plus longs."
+   ]
+  ],
+  "costs": [
+   [
+    "Économique",
+    "environ 125 €",
+    "Lit en auberge, pizza et bagels, métro et musées gratuits ou un payant."
+   ],
+   [
+    "Moyenne",
+    "environ 300 €",
+    "Chambre double partagée, déjeuner rapide et dîner au restaurant, métro et une visite par jour."
+   ],
+   [
+    "Haute",
+    "dès 700 €",
+    "Hôtel design, restaurants réputés, spectacles et taxis."
+   ]
+  ],
+  "costnote": "Estimations par personne et par jour, hors vol, avec un euro à environ 1,05 dollar (décembre 2026). En 2025, une chambre coûtait en moyenne 334 dollars la nuit : aux prix des hôtels s’ajoutent environ 15 % de taxes et, souvent, une « resort fee » ou « destination fee ». Vérifiez le total avant de réserver.",
+  "tips": [
+   [
+    "Les documents",
+    "Les citoyens de la plupart des pays européens ont besoin de l’ESTA : il coûte environ 40 dollars, vaut deux ans et se demande quelques jours avant, uniquement sur le site officiel esta.cbp.dhs.gov. Les règles changent souvent : revérifiez avant de partir."
+   ],
+   [
+    "Assurance santé",
+    "Prenez-en toujours une, avec un plafond élevé : des urgences peuvent coûter des milliers de dollars."
+   ],
+   [
+    "Réservez avant",
+    "La couronne de la statue, les terrasses au coucher du soleil, les comédies musicales et les restaurants connus se réservent des semaines à l’avance."
+   ],
+   [
+    "Les pass",
+    "Les pass touristiques ne valent le coup que si l’on visite beaucoup d’attractions payantes en peu de jours. Faites le calcul avec celles qui vous intéressent vraiment."
+   ],
+   [
+    "Sécurité",
+    "Les quartiers touristiques sont tranquilles, même le soir. Surveillez téléphone et sac dans le métro et, la nuit, montez dans les voitures du milieu."
+   ],
+   [
+    "Urgences",
+    "Un seul numéro pour tout : 911. Les prises sont différentes et en 120 volts : prenez un adaptateur."
+   ]
+  ],
+  "teaser": "Gratte-ciel, musées et quartiers qui changent à chaque coin de rue : la ville qui ne s’arrête jamais.",
+  "facts": [
+   "4–7 jours",
+   "avril–juin, septembre–novembre",
+   "environ 300 € par jour"
+  ],
+  "src": "Moyennes 1991–2020 de la station de Central Park (service météorologique des États-Unis).",
+  "places": {
+   "liberty": [
+    "La dame de cuivre qui accueille les bateaux depuis près de cent quarante ans et, à côté, l’île où ont débarqué des millions d’émigrants.",
+    "Le ferry coûte 26 dollars et comprend les deux îles ; la couronne coûte 30 cents de plus, mais les places partent très tôt. Achetez seulement sur le site officiel : autour de Battery Park, on vend de faux billets.",
+    "Le ferry, la statue et l’île des migrants",
+    "C’était un cadeau de la France, inauguré le 28 octobre 1886. Bartholdi l’a dessinée, et le squelette de fer est de Gustave Eiffel ; la peau de cuivre fait un peu plus de deux millimètres. Avec le socle, elle atteint 93 mètres. Personne ne monte dans la torche depuis 1916. Ne manquez pas Ellis Island : entre 1892 et 1954, environ douze millions de personnes y sont passées, et l’on peut chercher des noms au musée. Prenez le premier ferry et comptez une demi-journée. Si la voir depuis l’eau vous suffit, le ferry de Staten Island est gratuit."
+   ],
+   "wtc": [
+    "Deux immenses bassins à la place des tours jumelles, l’eau qui tombe dans le vide et les noms des victimes gravés dans le bronze tout autour.",
+    "Le mémorial est gratuit, tous les jours 8 h-20 h. Le musée coûte jusqu’à 36 dollars et ouvre 9 h-19 h, le mardi à certaines dates seulement ; le lundi dès 17 h 30, billets gratuits à réserver le matin.",
+    "L’eau, les noms et le silence",
+    "Les noms sont au nombre de 2 983, y compris les six victimes de l’attentat de 1993. Chaque bassin couvre près d’un demi-hectare : on entend l’eau avant de la voir. Cherchez l’arbre survivant, un poirier retrouvé dans les décombres en octobre 2001, soigné puis replanté ici. Le musée, sous terre, est très fort : comptez deux heures, et réfléchissez-y si vous voyagez avec de jeunes enfants. À côté se trouvent la tour One World Trade Center et l’Oculus, la gare blanche en forme d’ailes dessinée par Calatrava, en accès libre."
+   ],
+   "bridge": [
+    "La plus belle promenade de New York : le pont de pierre et de câbles d’acier et, de l’autre côté, les vieux entrepôts de Brooklyn face aux gratte-ciel.",
+    "C’est gratuit. Allez à Brooklyn en métro et revenez à pied vers Manhattan, avec les gratte-ciel devant vous. Comptez 40 minutes environ. À l’aube il est presque vide, à midi c’est la foule.",
+    "Le pont à pied, face aux gratte-ciel",
+    "Il ouvrit le 24 mai 1883. L’ingénieur qui l’avait conçu, John Roebling, mourut avant le début des travaux ; son fils Washington tomba malade en travaillant sous l’eau, et c’est sa femme Emily qui suivit le chantier pendant des années et traversa la première. Beaucoup s’en méfiaient : en 1884, le cirque Barnum y fit défiler vingt et un éléphants. À DUMBO, au coin de Washington Street et Water Street, le pont de Manhattan encadre l’Empire State Building : c’est la photo que tout le monde cherche. Asseyez-vous ensuite au Brooklyn Bridge Park au couchant."
+   ],
+   "village": [
+    "Des rues de travers, des maisons de brique avec leurs perrons et une place où il y a toujours quelqu’un qui joue. New York à taille humaine.",
+    "Le parc est gratuit et ouvert du matin à minuit. Venez en fin d’après-midi : musiciens, joueurs d’échecs, étudiants. Puis dîner et jazz dans les clubs voisins, en réservant.",
+    "Maisons de brique, musique et jazz",
+    "L’arc de marbre est de Stanford White et fut dédié en 1895 à la mémoire du premier président. Ici, le quadrillage de Manhattan se perd, car le Village était un village avant que la ville ne le rejoigne. Ce fut le quartier des écrivains, du folk de Bob Dylan et de la Beat Generation. Au Stonewall Inn, sur Christopher Street, commença en juin 1969 la révolte dont est née la Pride. À l’angle de Bedford et Grove Street se trouve l’immeuble de Friends : de l’extérieur seulement, car la série était tournée en Californie."
+   ],
+   "highline": [
+    "Une ancienne voie ferrée aérienne devenue un jardin de plus de deux kilomètres, entre les fenêtres des immeubles et l’Hudson.",
+    "C’est gratuit, 7 h-22 h aux beaux jours et jusqu’à 20 h en hiver. Entrez par Gansevoort Street et marchez vers le nord. Les après-midi de week-end sont bondés : préférez le matin.",
+    "Un jardin suspendu sur une voie ferrée",
+    "Dès les années 1930, les trains de marchandises passaient ici, à hauteur des entrepôts, chargés de viande et de légumes. En 1980, le dernier transporta des dindes surgelées, puis les herbes folles s’installèrent. Elle devait être démolie : les habitants l’ont sauvée, et le premier tronçon ouvrit en 2009. Regardez à vos pieds, les rails sont encore là parmi les plantes. À mi-chemin, descendez au Chelsea Market, une ancienne biscuiterie pleine de comptoirs : l’Oreo y est né. Au bout, on arrive à Hudson Yards, parmi les gratte-ciel les plus récents."
+   ],
+   "empire": [
+    "Le gratte-ciel par excellence. La terrasse du 86e étage est en plein air et, la nuit, la ville ressemble à un circuit allumé.",
+    "Terrasse du 86e étage à partir d’environ 47 dollars ; horaires variables selon la saison. Moins d’attente à l’ouverture et après 21 h. Pour avoir l’Empire sur la photo, montez plutôt au Top of the Rock.",
+    "La ville vue du 86e étage",
+    "Il fut construit en 410 jours, pendant la Grande Dépression, et ouvrit le 1er mai 1931. Avec ses 381 mètres, 443 avec l’antenne, il resta le plus haut du monde pendant près de quarante ans. La flèche devait servir à amarrer des dirigeables : le vent fit changer tout le monde d’avis. Au début, les bureaux étaient si vides qu’on l’appelait Empty State Building. Regardez la couleur des lumières au sommet : elle change selon les fêtes et les anniversaires, et le site explique pourquoi. Le hall art déco s’aperçoit aussi depuis la rue."
+   ],
+   "times": [
+    "Des écrans géants, des taxis et une foule sans fin. Une demi-heure suffit, mais il faut la voir, et seulement le soir. Les théâtres des comédies musicales sont tout autour.",
+    "Toujours ouvert et gratuit. Les personnages costumés demandent de l’argent pour les photos. Pour les comédies musicales, le guichet TKTS vend des billets à prix réduit pour le jour même.",
+    "Lumières, foule et comédies musicales",
+    "La place porte ce nom depuis 1904, quand le New York Times y installa son siège. Pour lancer l’immeuble, le journal fêta le Nouvel An avec un feu d’artifice, et depuis 1907 une boule lumineuse y descend : c’est le compte à rebours le plus célèbre du monde. Montez sur les marches rouges au-dessus du TKTS et regardez vers le sud. Pour manger, éloignez-vous de quelques rues : sur Ninth Avenue, à Hell’s Kitchen, on est mieux et on paie moins. Une comédie musicale vaut la dépense même sans bien parler anglais : choisissez-en une dont vous connaissez l’histoire."
+   ],
+   "grandcentral": [
+    "Une gare aux airs de cathédrale : du marbre, la lumière d’en haut et un plafond vert aux constellations peintes en or.",
+    "L’entrée est libre, tous les jours jusque tard. Venez à 8 h ou à 18 h pour la voir pleine de voyageurs, en milieu de matinée pour les photos. Le meilleur escalier est celui de l’ouest.",
+    "Le plafond d’étoiles et l’horloge de laiton",
+    "Elle ouvrit le 2 février 1913. Au plafond, le ciel est peint à l’envers, comme si on le regardait du dehors : le peintre a peut-être copié une carte médiévale, ou s’est simplement trompé. Le rendez-vous classique est sous l’horloge à quatre faces du bureau d’information. À l’étage inférieur, devant l’Oyster Bar, placez-vous à deux angles opposés de la voûte et parlez doucement au mur : vous vous entendrez comme au téléphone. Dans les années 1970, on voulait bâtir une tour au-dessus ; Jacqueline Kennedy mena la protestation et la gare fut sauvée."
+   ],
+   "moma": [
+    "La Nuit étoilée de Van Gogh, les Nymphéas de Monet, Picasso, Warhol : en deux heures défilent les tableaux des livres d’école.",
+    "30 dollars. Ouvert tous les jours 10 h 30-17 h 30, le vendredi jusqu’à 20 h 30 ; le vendredi soir n’est gratuit que pour les résidents de l’État de New York. Commencez au cinquième et descendez.",
+    "La Nuit étoilée et le XXe siècle",
+    "Il naquit en 1929, quelques jours après le krach de Wall Street, à l’initiative de trois femmes : l’une était Abby Rockefeller, à qui est dédié le jardin de sculptures. Au cinquième étage se trouvent les plus célèbres : la Nuit étoilée, les Demoiselles d’Avignon, la Danse de Matisse. Au quatrième arrivent Pollock et Warhol avec ses boîtes de soupe. Ne partez pas sans la section design, qui expose chaises, objets et même des polices de caractères. Les salles changent souvent : si vous cherchez une œuvre précise, vérifiez sur le site qu’elle est exposée."
+   ],
+   "centralpark": [
+    "Quatre kilomètres de pelouses, de bois et de lacs au milieu des gratte-ciel. C’est le salon de la ville, en toute saison.",
+    "Gratuit, de 6 h à 1 h du matin. Entrez par la 72e rue pour voir tout de suite le meilleur. Pour en faire le tour, louez un vélo. Le soir, restez sur les allées éclairées.",
+    "Pelouses, lacs et gratte-ciel autour",
+    "On dirait la nature, mais tout est construit, lacs compris. Il fut dessiné par Olmsted et Vaux, vainqueurs du concours en 1858. Pour lui faire place, on démolit Seneca Village, un village habité surtout par des familles afro-américaines : quelques panneaux le racontent aujourd’hui. Une belle balade part de Strawberry Fields, la mosaïque pour John Lennon en face de l’immeuble où il vivait, passe par la fontaine de Bethesda et le Bow Bridge, et finit au château du Belvédère. En été, il y a du théâtre gratuit en plein air ; en hiver, on patine."
+   ],
+   "met": [
+    "L’un des plus grands musées du monde : un temple égyptien entier, Van Gogh, des armures, des robes. N’essayez pas de tout voir.",
+    "30 dollars, valable le jour même aussi aux Cloisters. En général 10 h-17 h, vendredi et samedi jusqu’à 21 h ; fermé le mercredi. Le vendredi soir est le plus beau moment.",
+    "Un temple égyptien, cinq mille ans d’art",
+    "La salle à ne pas manquer est celle du temple de Dendour : il a environ deux mille ans, l’Égypte l’offrit aux États-Unis en 1965, et il a été remonté ici pierre par pierre, devant une verrière donnant sur le parc. Choisissez ensuite deux choses : les impressionnistes, les armures, les salles américaines, les Rembrandt. Au bout de trois heures on sort content, après quatre on ne voit plus rien. À la belle saison, vérifiez si la terrasse du toit est ouverte, avec vue sur Central Park. Les marches de l’entrée sont l’endroit idéal pour se reposer en regardant passer les gens."
+   ],
+   "amnh": [
+    "Des dinosaures, des météorites et une baleine bleue grandeur nature suspendue au plafond. Parfait avec des enfants, et pas seulement.",
+    "37 dollars. Ouvert tous les jours, en général 10 h-17 h 30. Réservez l’heure en ligne. Commencez au quatrième, chez les dinosaures, avant la foule, puis descendez.",
+    "Des dinosaures et une baleine au plafond",
+    "Fondé en 1869, il conserve environ trente-deux millions de pièces : on n’en voit qu’une petite partie. La baleine de la salle des océans mesure 29 mètres, et les enfants s’allongent par terre pour la regarder. Les dioramas d’animaux ont près de cent ans, et leurs décors peints à la main sont de petits chefs-d’œuvre. Depuis 2023, une nouvelle aile ressemble à une grotte, avec des insectes vivants et une salle de papillons en supplément. Si vous avez vu La Nuit au musée, c’est ici que ça se passe, mais l’intérieur avait été reconstitué en studio."
+   ],
+   "harlem": [
+    "Le quartier symbole de la culture afro-américaine : jazz, gospel, maisons de brique rouge et cuisine du Sud.",
+    "Métro A, B, C ou D jusqu’à la 125e rue. L’Apollo vient de terminer une longue rénovation : voyez sur son site quelles soirées ont repris. Pour le gospel, choisissez un vrai office, avec respect : ce n’est pas un spectacle.",
+    "Jazz, gospel et cuisine du Sud",
+    "Dans les années 1920, tout s’est passé ici : écrivains, peintres et musiciens noirs ont créé la Renaissance de Harlem, et Duke Ellington jouait dans les clubs. Les soirées amateurs de l’Apollo ont lancé Ella Fitzgerald et les Jackson 5 ; avant de chanter, on touchait un morceau de tronc, l’Arbre de l’espoir, et le public ne pardonnait rien. Marchez parmi les maisons élégantes de Strivers’ Row, sur les 138e et 139e rues, puis passez à table : poulet frit et gaufres, macaronis au fromage, pain de maïs."
+   ],
+   "coney": [
+    "La plage des New-Yorkais, au bout du métro : une promenade en planches, une fête foraine d’autrefois et des hot-dogs face à l’océan.",
+    "Métro D, F, N ou Q jusqu’à Stillwell Avenue, environ une heure depuis Midtown. La plage est gratuite ; les manèges ouvrent les week-ends de printemps et tous les jours en été. Hors saison, c’est mélancolique et beau.",
+    "Océan, manèges et montagnes russes de 1927",
+    "Le Cyclone est une montagne russe en bois de 1927, et il fait encore peur. La grande roue, la Wonder Wheel, date de 1920, et ses cabines glissent sur des rails pendant qu’elle tourne. Nathan’s vend des hot-dogs depuis 1916, quand ils coûtaient cinq cents ; chaque 4 juillet, un concours désigne celui qui en mange le plus. Suivez la promenade vers l’est jusqu’à Brighton Beach, le quartier russe et ukrainien, et arrêtez-vous manger des raviolis. Au début de l’été, la parade des sirènes remplit les rues de costumes fous."
+   ]
+  }
+ }
+}

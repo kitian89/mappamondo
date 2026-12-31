@@ -1,0 +1,118 @@
+{
+ "liberty": {
+  "author": "Carptrash",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NYC,_USA.jpg",
+  "w": 640,
+  "h": 736,
+  "edited": true
+ },
+ "wtc": {
+  "author": "Dave Z",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:9-11_Memorial_South_Pool.jpg",
+  "w": 640,
+  "h": 637,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "bridge": {
+  "author": "Wgreaves",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_Manhattan_Bridge_from_Washington_Street_in_DUMBO,_Brooklyn.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "village": {
+  "author": "Christian David",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Washington_Square_Arch_and_the_Empire_State_Building,_Greenwich_Village,_Manhattan,_New_York.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "edited": true
+ },
+ "highline": {
+  "author": "Jakub Hałun",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:High_Line,_New_York_City,_20231001_1806_1489.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "empire": {
+  "author": "Daniel Lu",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg",
+  "w": 640,
+  "h": 481,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "times": {
+  "author": "Nielsoncaetanosalmeron",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Times_Square,_NYC_at_night_-_August_2025.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "grandcentral": {
+  "author": "D. Benjamin Miller",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_Concourse,_Grand_Central_Terminal,_August_30,_2024_-_001.jpg",
+  "w": 640,
+  "h": 611,
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "moma": {
+  "author": "ajay_suresh",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Modern_Art_(MoMA)_(51395759113).jpg",
+  "w": 640,
+  "h": 640,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "centralpark": {
+  "author": "David Joyce",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bow_Bridge_in_Autumn,_Central_Park.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "met": {
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Dendur_MET_DP240336.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "edited": true
+ },
+ "amnh": {
+  "author": "Upstateherd",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Millstein_Hall_of_Ocean_Life.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "harlem": {
+  "author": "Jujus367",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Apollo_Theater,_Harlem_(2011).jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "edited": true
+ },
+ "coney": {
+  "author": "Cristian Capitán",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wonder_Wheel_-_Coney_Island.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "edited": true
+ }
+}
