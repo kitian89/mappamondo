@@ -36,10 +36,10 @@ L = {
                m='janv févr mars avr mai juin juil août sept oct nov déc'),
 }
 TABS = {   # etichette brevi: prime tre tab, poi la tab Consigli | e le parti che contiene
-    'it': ('Da vedere|Quando|Itinerari', 'Consigli', 'Dormire|Mangiare|Muoversi|Costi|Pratici'),
-    'en': ('See|When|Itineraries', 'Tips', 'Stay|Eat|Transport|Costs|Practical'),
-    'es': ('Qué ver|Cuándo|Itinerarios', 'Consejos', 'Dormir|Comer|Moverse|Costes|Prácticos'),
-    'fr': ('À voir|Quand|Itinéraires', 'Conseils', 'Dormir|Manger|Transports|Coûts|Pratiques'),
+    'it': ('Da vedere|Itinerari|Quando', 'Consigli', 'Dormire|Mangiare|Muoversi|Costi|Pratici'),
+    'en': ('See|Itineraries|When', 'Tips', 'Stay|Eat|Transport|Costs|Practical'),
+    'es': ('Qué ver|Itinerarios|Cuándo', 'Consejos', 'Dormir|Comer|Moverse|Costes|Prácticos'),
+    'fr': ('À voir|Itinéraires|Quand', 'Conseils', 'Dormir|Manger|Transports|Coûts|Pratiques'),
 }
 SEASONS = [(2, 3, 4), (5, 6, 7), (8, 9, 10), (11, 0, 1)]
 
@@ -149,10 +149,6 @@ def render(cid, g, l, city, base):
                 f'<p class="ga">📍 {e(p["a"])}</p><p class="gl2"><a href="{e(maps(p, city))}" rel="noopener" target="_blank">{e(t["map"])}</a>{site}</p></div></article>')
     sec.append(('places', f'<div class="gps">{out}</div>'))
 
-    sec.append(('when', '<div class="g2">' + ''.join(
-        f'<div class="box"><span class="pill{" best" if s == 3 else ""}">{e(t["stars"][s - 1])}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for (a, b), s in zip(tx['when'], g['when_stars'])) + '</div>'
-                # il meteo e' un di piu': chiuso, si apre con un tocco o con il link #g-weather
-                + f'<details class="wx" id="g-weather"><summary>{e(t["weather"])}</summary>{weather(g, t, tx, l)}</details>'))
     # un blocco solo: si sceglie la durata e si vede l'itinerario completo, giorno per giorno (niente JavaScript)
     allst = {**g.get('stops', {}), **by}
 
@@ -174,6 +170,10 @@ def render(cid, g, l, city, base):
         labels += f'<label for="pl-{k}">{e(name)}</label>'
         plans += f'<ol class="plan">{"".join(day(i, n if len(ds) > 1 else 0) for n, i in enumerate(ds, 1))}</ol>'
     sec.append(('itin', f'<div class="plans">{radios}<div class="seg">{labels}</div><div class="box">{plans}</div></div>'))
+    sec.append(('when', '<div class="g2">' + ''.join(
+        f'<div class="box"><span class="pill{" best" if s == 3 else ""}">{e(t["stars"][s - 1])}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for (a, b), s in zip(tx['when'], g['when_stars'])) + '</div>'
+                # il meteo e' un di piu': chiuso, si apre con un tocco o con il link #g-weather
+                + f'<details class="wx" id="g-weather"><summary>{e(t["weather"])}</summary>{weather(g, t, tx, l)}</details>'))
     sec.append(('zones', '<div class="g2">' + ''.join(f'<div class="box"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in zip(g['zones'], tx['zones'])) + '</div>'))
     sec.append(('food', '<dl class="box gd">' + ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in zip(g['food'], tx['food'])) + f'</dl><p>{e(tx["foodtip"])}</p>'))
     sec.append(('move', '<dl class="box gd">' + ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in tx['move']) + '</dl>'))
