@@ -35,6 +35,12 @@ L = {
                checked='Prix, horaires et billets vérifiés le {d}. Ils peuvent changer : consultez le site officiel avant de partir.', photo='Photo', cut='recadrée', stars=['Possible', 'Bien', 'Idéal'],
                m='janv févr mars avr mai juin juil août sept oct nov déc'),
 }
+TABS = {   # etichette brevi delle tab, nell'ordine delle sezioni
+    'it': 'Da vedere|Quando|Meteo|Itinerari|Dormire|Mangiare|Muoversi|Costi|Consigli',
+    'en': 'See|When|Weather|Itineraries|Stay|Eat|Transport|Costs|Tips',
+    'es': 'Qué ver|Cuándo|Tiempo|Itinerarios|Dormir|Comer|Moverse|Costes|Consejos',
+    'fr': 'À voir|Quand|Météo|Itinéraires|Dormir|Manger|Transports|Coûts|Conseils',
+}
 SEASONS = [(2, 3, 4), (5, 6, 7), (8, 9, 10), (11, 0, 1)]
 
 
@@ -134,6 +140,9 @@ def render(cid, g, l, city, base):
     sec.append(('costs', '<div class="g2 g3">' + ''.join(f'<div class="box"><h3>{e(a)}</h3><p class="wn">{e(b)}</p><p class="note">{e(t["perday"])}</p><p>{e(c)}</p></div>' for a, b, c in tx['costs']) + f'</div><p>{e(tx["costnote"])}</p>'))
     sec.append(('tips', '<dl class="box gd">' + ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in tx['tips']) + '</dl>'))
 
-    toc = f'<nav class="gtoc" aria-label="{e(t["toc"])}">' + ''.join(f'<a class="chip" href="#g-{k}">{e(t[k])}</a>' for k, _ in sec) + '</nav>'
-    body = ''.join(f'<section class="gs" id="g-{k}"><h2>{e(t[k])}</h2>{h}</section>' for k, h in sec)
+    # senza JavaScript restano link alle sezioni, tutte visibili; site.js li trasforma in tab
+    toc = ("<script>document.documentElement.classList.add('js')</script>"
+           f'<nav class="gtoc" aria-label="{e(t["toc"])}">' + ''.join(
+               f'<a id="t-{k}" href="#g-{k}"{" class=\"on\"" if i == 0 else ""}>{e(n)}</a>' for i, ((k, _), n) in enumerate(zip(sec, TABS[l].split('|'), strict=True))) + '</nav>')
+    body = ''.join(f'<section class="gs{" on" if i == 0 else ""}" id="g-{k}"><h2>{e(t[k])}</h2>{h}</section>' for i, (k, h) in enumerate(sec))
     return toc, body + f'<p class="note">{e(t["checked"].format(d=fmt_date(g["checked"], l)))}</p>'

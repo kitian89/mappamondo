@@ -40,6 +40,35 @@
     document.addEventListener('click',function(e){if(!e.target.closest('.srch'))sr.hidden=true});
   }
 
+  /* ---------- guida città: sezioni come tab (senza JavaScript restano link) ---------- */
+  var gt=document.querySelector('.gtoc');
+  if(gt){
+    var tabs=[].slice.call(gt.querySelectorAll('a')),sec=function(a){return $(a.getAttribute('href').slice(1))};
+    gt.setAttribute('role','tablist');
+    var hd=document.querySelector('header'),hh=function(){document.documentElement.style.setProperty('--hh',(getComputedStyle(hd).position==='sticky'?hd.offsetHeight:0)+'px')};
+    hh();if(window.ResizeObserver)new ResizeObserver(hh).observe(hd);addEventListener('resize',hh);
+    tabs.forEach(function(a){var p=sec(a);a.setAttribute('role','tab');a.setAttribute('aria-controls',p.id);p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',a.id);p.tabIndex=-1});
+    var showTab=function(a){
+      tabs.forEach(function(x){var on=x===a;x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;sec(x).classList.toggle('on',on)});
+      gt.scrollLeft=a.offsetLeft-(gt.clientWidth-a.offsetWidth)/2;
+    };
+    // porta in cima l'inizio della sezione, ma solo se la pagina è già scesa oltre
+    var toStart=function(a){var y=sec(a).getBoundingClientRect().top+scrollY-gt.offsetHeight-(parseFloat(getComputedStyle(gt).top)||0);if(scrollY>y)scrollTo(0,y)};
+    // #g-… apre una tab, #p-… apre la tab che contiene quel posto e ci scorre
+    var fromHash=function(){
+      var el=location.hash.length>1&&$(location.hash.slice(1)),p=el&&el.closest('.gs');if(!p)return false;
+      showTab(tabs.filter(function(a){return sec(a)===p})[0]);el.scrollIntoView();return true;
+    };
+    var pick=function(a){showTab(a);history.replaceState(null,'',a.getAttribute('href'));toStart(a)};
+    gt.addEventListener('click',function(e){var a=e.target.closest('a');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();pick(a)});
+    gt.addEventListener('keydown',function(e){
+      var i=tabs.indexOf(document.activeElement),n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
+      if(e.key===' '&&i>-1){e.preventDefault();pick(tabs[i]);return}
+      if(i<0||n===undefined)return;e.preventDefault();n=tabs[(n+tabs.length)%tabs.length];pick(n);n.focus({preventScroll:true})});
+    addEventListener('hashchange',function(){if(!fromHash()&&!location.hash)showTab(tabs[0])});
+    if(!fromHash())showTab(tabs[0]);
+  }
+
   /* ---------- preferiti salvati su questo dispositivo ---------- */
   function getSaved(){try{return JSON.parse(localStorage.getItem('saved')||'[]')}catch(e){return[]}}
   function setSaved(a){try{localStorage.setItem('saved',JSON.stringify(a))}catch(e){}}

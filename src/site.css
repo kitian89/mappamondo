@@ -187,11 +187,15 @@ footer a{display:block;color:#cfdbe5;text-decoration:none;padding:3px 0}footer a
 @media(max-width:560px){.dss{grid-template-columns:1fr 1fr}}
 
 /* ---- guide complete delle citta ---- */
-.gtoc,nav.gtoc{display:flex;flex-direction:row;flex:none;flex-wrap:wrap;gap:8px;margin:18px 0 6px}.gtoc .chip{text-decoration:none;font-size:.9rem;padding:7px 14px;border-radius:999px}
-.gs{scroll-margin-top:80px}.gs h2{font-size:1.55rem;margin:2em 0 .6em}.gs h3{font-size:1.1rem;line-height:1.25;margin:0 0 .35em}.gs .box p{margin:.4em 0}
+.gtoc,nav.gtoc{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--hh,0px));z-index:20;display:flex;flex-direction:row;flex:none;gap:2px;margin:18px 0 0;overflow-x:auto;scrollbar-width:none;background:var(--bg);border-bottom:1px solid var(--line)}.gtoc::-webkit-scrollbar{display:none}
+.gtoc a{flex:none;white-space:nowrap;padding:12px 13px 10px;border-radius:0;border-bottom:3px solid transparent;color:var(--mute);font-weight:600}.gtoc a:hover{color:var(--ink);background:none}
+.js .gtoc a.on{color:var(--acc);background:none;border-bottom-color:var(--acc)}.gtoc a:focus-visible{outline-offset:-3px}
+@media screen{.js .gs:not(.on){display:none}}.js .gs{padding-top:22px}.js .gs h2{margin-top:0}
+/* --hh: altezza dell'intestazione quando resta fissa in alto (la imposta site.js) */
+.gs{scroll-margin-top:calc(var(--hh,0px) + 50px)}.gs h2{font-size:1.55rem;margin:2em 0 .6em}.gs h3{font-size:1.1rem;line-height:1.25;margin:0 0 .35em}.gs .box p{margin:.4em 0}
 .gps{display:grid;gap:16px}
-.gp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-margin-top:80px}
-.gp>.gb2:only-child{grid-column:1/-1}.gp figure{margin:0;display:flex;flex-direction:column;background:var(--wash)}.gp img{display:block;width:100%;height:auto;flex:1;min-height:230px;object-fit:cover}
+.gp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-margin-top:calc(var(--hh,0px) + 62px)}
+.gs:focus{outline:none}.gp>.gb2:only-child{grid-column:1/-1}.gp figure{margin:0;display:flex;flex-direction:column;background:var(--wash)}.gp img{display:block;width:100%;height:auto;flex:1;min-height:230px;object-fit:cover}
 .gp figcaption{font-size:.75rem;color:var(--mute);padding:5px 12px;overflow-wrap:anywhere}.gp figcaption a{color:inherit}
 .gb2{padding:18px 20px}.gb2 p{margin:.5em 0}.gt{font-size:.94rem;padding-left:12px;border-left:3px solid var(--beacon)}.ga{color:var(--mute);font-size:.9rem}
 .gl2{display:flex;flex-wrap:wrap;gap:6px 18px;font-weight:600;font-size:.94rem}
