@@ -1,0 +1,115 @@
+{
+ "fushimi": {
+  "author": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Double_torii_path_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kiyomizu": {
+  "author": "Martin Falbisoner",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg",
+  "w": 640,
+  "h": 394,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "higashiyama": {
+  "author": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "gion": {
+  "author": "MichaelMaggs",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Shirakara_Canal,_Gion,_Kyoto.jpg",
+  "w": 640,
+  "h": 445,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "kinkakuji": {
+  "author": "Ray in Manila",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kinkakuji_(Golden_Pavilion),_Kyoto,_Japan.jpg",
+  "w": 640,
+  "h": 442,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "ryoanji": {
+  "author": "Cquest",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Kyoto-Ryoan-Ji_MG_4512.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "ginkakuji": {
+  "author": "掬茶",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Silver_Pavilion_(Ginkaku)_20260921.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "arashiyama": {
+  "author": "Naokijp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2021_Sagano_Bamboo_forest_in_Arashiyama,_Kyoto,_Japan.jpg",
+  "w": 640,
+  "h": 437,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tenryuji": {
+  "author": "江戸村のとくぞう",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tenryū-ji_Garden-1.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nijo": {
+  "author": "Martin Falbisoner",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ninomaru_Palace,_November_2016.jpg",
+  "w": 640,
+  "h": 404,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nishiki": {
+  "author": "Pitan",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_kyoto.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "edited": true
+ },
+ "pontocho": {
+  "author": "Sergiy Galyonkin",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Friday_evening_in_Pontocho_Alley,_Kyoto_(52270424607).jpg",
+  "w": 640,
+  "h": 471,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "tofukuji": {
+  "author": "Luka Peternel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tofukuji-bridge-autumn-2017-Luka-Peternel.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nara": {
+  "author": "Martin Falbisoner",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Great_Buddha_Hall_of_Tōdai-ji,_Nara,_November_2016.jpg",
+  "w": 640,
+  "h": 429,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ }
+}

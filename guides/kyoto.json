@@ -1,0 +1,1356 @@
+{
+ "checked": "2026-12-31",
+ "climate": {
+  "max": [
+   9.1,
+   10.0,
+   14.1,
+   20.1,
+   25.1,
+   28.1,
+   32.0,
+   33.7,
+   29.2,
+   23.4,
+   17.3,
+   11.6
+  ],
+  "min": [
+   1.5,
+   1.6,
+   4.3,
+   9.2,
+   14.5,
+   19.2,
+   23.6,
+   24.7,
+   20.7,
+   14.4,
+   8.4,
+   3.5
+  ],
+  "rain": [
+   53.3,
+   65.1,
+   106.2,
+   117.0,
+   151.4,
+   199.7,
+   223.6,
+   153.8,
+   178.5,
+   143.2,
+   73.9,
+   57.3
+  ],
+  "days": [
+   8.1,
+   8.9,
+   11.2,
+   10.6,
+   10.8,
+   13.2,
+   12.6,
+   9.3,
+   11.1,
+   9.4,
+   7.4,
+   8.2
+  ],
+  "sun": [
+   124,
+   122,
+   155,
+   177,
+   182,
+   133,
+   143,
+   183,
+   143,
+   156,
+   141,
+   134
+  ]
+ },
+ "when_months": [
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   12,
+   1,
+   2
+  ],
+  [
+   6,
+   7,
+   8,
+   9
+  ]
+ ],
+ "when_stars": [
+  3,
+  3,
+  2,
+  1
+ ],
+ "places": [
+  {
+   "id": "fushimi",
+   "n": {
+    "it": "Fushimi Inari",
+    "en": "Fushimi Inari",
+    "es": "Fushimi Inari",
+    "fr": "Fushimi Inari"
+   },
+   "q": "Fushimi Inari Taisha",
+   "a": "68 Fukakusa Yabunouchicho, Fushimi",
+   "u": "https://inari.jp/"
+  },
+  {
+   "id": "kiyomizu",
+   "n": "Kiyomizu-dera",
+   "a": "1-294 Kiyomizu, Higashiyama",
+   "u": "https://www.kiyomizudera.or.jp/en/"
+  },
+  {
+   "id": "higashiyama",
+   "n": {
+    "it": "Higashiyama e la pagoda Yasaka",
+    "en": "Higashiyama and Yasaka Pagoda",
+    "es": "Higashiyama y la pagoda Yasaka",
+    "fr": "Higashiyama et la pagode Yasaka"
+   },
+   "q": "Hokan-ji Temple Yasaka Pagoda",
+   "a": "Yasakakamimachi, Higashiyama",
+   "u": ""
+  },
+  {
+   "id": "gion",
+   "n": "Gion",
+   "q": "Gion Shirakawa",
+   "a": "Gion, Higashiyama",
+   "u": ""
+  },
+  {
+   "id": "kinkakuji",
+   "n": {
+    "it": "Kinkaku-ji, il Padiglione d’oro",
+    "en": "Kinkaku-ji, the Golden Pavilion",
+    "es": "Kinkaku-ji, el Pabellón Dorado",
+    "fr": "Kinkaku-ji, le Pavillon d’or"
+   },
+   "q": "Kinkaku-ji",
+   "a": "1 Kinkakujicho, Kita",
+   "u": "https://www.shokoku-ji.jp/en/kinkakuji/"
+  },
+  {
+   "id": "ryoanji",
+   "n": "Ryoan-ji",
+   "a": "13 Ryoanji Goryonoshitacho, Ukyo",
+   "u": "http://www.ryoanji.jp/smph/eng/"
+  },
+  {
+   "id": "ginkakuji",
+   "n": {
+    "it": "Ginkaku-ji e Sentiero del Filosofo",
+    "en": "Ginkaku-ji and Philosopher’s Path",
+    "es": "Ginkaku-ji y Paseo del Filósofo",
+    "fr": "Ginkaku-ji et chemin de la Philosophie"
+   },
+   "q": "Ginkaku-ji",
+   "a": "2 Ginkakujicho, Sakyo",
+   "u": "https://www.shokoku-ji.jp/en/ginkakuji/"
+  },
+  {
+   "id": "arashiyama",
+   "n": {
+    "it": "Arashiyama e la foresta di bambù",
+    "en": "Arashiyama and the bamboo grove",
+    "es": "Arashiyama y el bosque de bambú",
+    "fr": "Arashiyama et la bambouseraie"
+   },
+   "q": "Arashiyama Bamboo Grove",
+   "a": "Sagaogurayama, Ukyo",
+   "u": ""
+  },
+  {
+   "id": "tenryuji",
+   "n": "Tenryu-ji",
+   "a": "68 Sagatenryuji Susukinobabacho, Ukyo",
+   "u": "https://www.tenryuji.com/en/"
+  },
+  {
+   "id": "nijo",
+   "n": {
+    "it": "Castello Nijo",
+    "en": "Nijo Castle",
+    "es": "Castillo Nijo",
+    "fr": "Château de Nijo"
+   },
+   "q": "Nijo Castle",
+   "a": "541 Nijojocho, Nakagyo",
+   "u": "https://nijo-jocastle.city.kyoto.lg.jp/?lang=en"
+  },
+  {
+   "id": "nishiki",
+   "n": {
+    "it": "Mercato Nishiki",
+    "en": "Nishiki Market",
+    "es": "Mercado Nishiki",
+    "fr": "Marché Nishiki"
+   },
+   "q": "Nishiki Market",
+   "a": "Nishikikoji-dori, Nakagyo",
+   "u": ""
+  },
+  {
+   "id": "pontocho",
+   "n": {
+    "it": "Pontocho e il fiume Kamo",
+    "en": "Pontocho and the Kamo River",
+    "es": "Pontocho y el río Kamo",
+    "fr": "Pontocho et la rivière Kamo"
+   },
+   "q": "Pontocho Alley",
+   "a": "Pontocho-dori, Nakagyo",
+   "u": ""
+  },
+  {
+   "id": "tofukuji",
+   "n": "Tofuku-ji",
+   "a": "15-778 Honmachi, Higashiyama",
+   "u": "https://tofukuji.jp/en/"
+  },
+  {
+   "id": "nara",
+   "n": "Nara",
+   "q": "Todai-ji, Nara",
+   "a": "Todai-ji, Zoshicho, Nara",
+   "u": "https://www.todaiji.or.jp/en/",
+   "out": true
+  }
+ ],
+ "itin": [
+  [
+   "fushimi",
+   "kiyomizu",
+   "higashiyama",
+   "gion",
+   "pontocho"
+  ],
+  [
+   "kiyomizu",
+   "higashiyama",
+   "gion",
+   "nishiki",
+   "pontocho"
+  ],
+  [
+   "fushimi",
+   "tofukuji",
+   "nijo",
+   "nishiki"
+  ],
+  [
+   "arashiyama",
+   "tenryuji",
+   "ryoanji",
+   "kinkakuji"
+  ],
+  [
+   "ginkakuji",
+   "nanzenji",
+   "heian",
+   "gion"
+  ],
+  [
+   "kyotost",
+   "nara"
+  ]
+ ],
+ "plans": [
+  [
+   0
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "stops": {
+  "nanzenji": {
+   "n": "Nanzen-ji",
+   "q": "Nanzen-ji, Kyoto"
+  },
+  "heian": {
+   "n": "Heian Jingu",
+   "q": "Heian Shrine, Kyoto"
+  },
+  "kyotost": {
+   "n": "Kyoto Station",
+   "q": "Kyoto Station"
+  }
+ },
+ "zones": [
+  "Gion · Higashiyama",
+  "Kawaramachi · Pontocho",
+  "Kyoto Station",
+  "Karasuma · Nijo",
+  "Arashiyama",
+  "Fushimi"
+ ],
+ "food": [
+  "Kaiseki",
+  "Obanzai",
+  "Yudofu",
+  "Nishin soba",
+  "Ramen",
+  "Matcha",
+  "Yatsuhashi",
+  "Tsukemono"
+ ],
+ "quiz": {
+  "days": [
+   3,
+   5
+  ],
+  "cost_day": {
+   "low": 60,
+   "mid": 150,
+   "high": 400
+  },
+  "interests": {
+   "art": 3,
+   "food": 3,
+   "relax": 2,
+   "fun": 1
+  },
+  "company": {
+   "solo": 3,
+   "couple": 3,
+   "friends": 2,
+   "family": 2
+  },
+  "pace": "slow",
+  "size": "medium",
+  "sea": false,
+  "walkable": 2,
+  "crowds": 3,
+  "day_trips": [
+   "Nara"
+  ],
+  "months": {
+   "3": 3,
+   "4": 3,
+   "5": 3,
+   "10": 3,
+   "11": 3,
+   "12": 2,
+   "1": 2,
+   "2": 2,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1
+  }
+ },
+ "it": {
+  "intro": [
+   "Per più di mille anni Kyoto è stata la capitale del Giappone, e ha conservato quello che altrove è sparito: circa duemila fra templi e santuari, giardini, case di legno, mestieri antichi. Attorno c’è una città moderna, con traffico e palazzi grigi: la bellezza va cercata dietro i muri.",
+   "Il segreto è svegliarsi presto. Alle 7 del mattino i posti famosi sono silenziosi, alle 11 sono pieni. Con tre giorni vedi l’essenziale, con cinque aggiungi i templi più quieti e una giornata a Nara."
+  ],
+  "when": [
+   [
+    "Da marzo a maggio",
+    "I ciliegi fioriscono di solito fra fine marzo e inizio aprile, per una decina di giorni: è lo spettacolo più bello e il momento più affollato e caro. Da metà aprile si sta benissimo. Evita la Golden Week, fra il 29 aprile e il 5 maggio, quando viaggia tutto il Giappone."
+   ],
+   [
+    "Ottobre e novembre",
+    "Aria limpida e temperature perfette. Gli aceri diventano rossi soprattutto fra metà novembre e inizio dicembre. Prenota con mesi di anticipo."
+   ],
+   [
+    "Da dicembre a febbraio",
+    "Freddo ma spesso sereno, con pochi turisti e prezzi bassi. I templi con un velo di neve sono indimenticabili. Fra il 29 dicembre e il 3 gennaio molti negozi e ristoranti chiudono."
+   ],
+   [
+    "Da giugno a settembre",
+    "Giugno e luglio sono i mesi delle piogge, agosto è molto caldo e umido, oltre i 33 gradi; a settembre possono passare i tifoni. In cambio c’è il Gion Matsuri, la grande festa di luglio, e il 16 agosto si accendono i fuochi sulle montagne."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Mattine fresche e pomeriggi tiepidi. Porta una giacca leggera e scarpe facili da togliere."
+   ],
+   [
+    "Estate",
+    "Umida e pesante, perché la città è chiusa fra i monti. Visita all’alba, poi cerca l’aria condizionata."
+   ],
+   [
+    "Autunno",
+    "A settembre fa ancora caldo; ottobre e novembre sono asciutti e luminosi."
+   ],
+   [
+    "Inverno",
+    "Freddo secco di giorno, vicino allo zero la notte. Nei templi si cammina scalzi: calze pesanti."
+   ]
+  ],
+  "itin": [
+   [
+    "Il meglio in una giornata",
+    "Fushimi Inari alle 7, prima della folla. Poi Kiyomizu-dera e le vie di Higashiyama, con pranzo lungo la strada. Nel pomeriggio il santuario Yasaka e Gion al tramonto, cena a Pontocho."
+   ],
+   [
+    "La Kyoto antica",
+    "Kiyomizu-dera all’alba, poi scendi piano per Sannenzaka e Ninenzaka mentre aprono le botteghe. Pranzo al mercato Nishiki, pausa in hotel, e torna a Gion quando si accendono le lanterne."
+   ],
+   [
+    "Portali rossi e shogun",
+    "Fushimi Inari molto presto, fino all’incrocio con la vista. A piedi fino al Tofuku-ji e ai suoi giardini. Nel pomeriggio il castello Nijo: ultimo ingresso alle 16. La sera in centro."
+   ],
+   [
+    "Bambù, zen e oro",
+    "La foresta di bambù prima delle 7:30, il giardino del Tenryu-ji all’apertura, colazione sul fiume. Poi il trenino Randen verso Ryoan-ji e, a fine pomeriggio, il Padiglione d’oro."
+   ],
+   [
+    "Il Sentiero del Filosofo",
+    "Ginkaku-ji all’apertura, poi a piedi lungo il canale fino al Nanzen-ji, con il suo acquedotto di mattoni. Pranzo di tofu lì vicino, santuario Heian nel pomeriggio e sera libera."
+   ],
+   [
+    "Gita a Nara",
+    "Treno la mattina, poi a piedi fra il parco dei cervi, il grande Buddha e il santuario Kasuga. Pranzo nel vecchio quartiere di Naramachi. Se ti resta tempo, al ritorno fermati a Uji, la città del tè."
+   ]
+  ],
+  "zones": [
+   "Nel cuore della città antica: la mattina presto e la sera le strade sono tue. È la zona più bella e più cara, con molti ryokan.",
+   "Il centro vivo, fra negozi, ristoranti e fiume, a dieci minuti a piedi da Gion. La scelta migliore per la prima volta.",
+   "Comoda per treni, aeroporto e gite, con hotel per tutte le tasche. Poca atmosfera, ma si parte in un attimo.",
+   "Centrale e tranquilla, sulla metro, con molti hotel nuovi e un buon rapporto qualità-prezzo.",
+   "Fiume, montagne e silenzio la sera. Romantica per una notte, scomoda come base per tutto il viaggio.",
+   "Vicino ai portali rossi e alle distillerie di sakè. Quartiere semplice, economico e ben collegato in treno."
+  ],
+  "food": [
+   "La grande cucina di Kyoto: tanti piccoli piatti di stagione, serviti come opere d’arte. A pranzo costa molto meno che a cena.",
+   "I piatti di casa: verdure, tofu e pesce in ciotoline. Leggeri, buoni ed economici.",
+   "Tofu cotto piano in brodo d’alghe. È la specialità attorno al Nanzen-ji e ad Arashiyama.",
+   "Spaghetti di grano saraceno in brodo con un’aringa dolce: nati a Kyoto, dove il mare è lontano.",
+   "Quello di Kyoto è spesso denso, di pollo o di salsa di soia. Si mangia in quindici minuti, circa 1.000 yen.",
+   "Il tè verde in polvere arriva dalla vicina Uji. Provalo in una sala da tè, con un dolcino, e poi anche nel gelato.",
+   "Dolcetti di farina di riso e cannella, morbidi con dentro la marmellata di fagioli. È il regalo da portare a casa.",
+   "Verdure in salamoia: a Kyoto sono una cosa seria. In molte botteghe si assaggia prima di comprare."
+  ],
+  "foodtip": "Molti ristoranti hanno pochi posti: prenota per la cena o presentati all’apertura, verso le 17:30. Non si lascia la mancia. Porta contanti per i locali piccoli. Se sei vegetariano cerca la cucina dei templi, shojin ryori, perché il brodo di pesce è quasi ovunque.",
+  "move": [
+   [
+    "Dall’aeroporto del Kansai",
+    "Il treno Haruka arriva a Kyoto in circa 80 minuti, ogni mezz’ora: 3.060 yen senza posto riservato, 3.590 con il posto. In alternativa c’è l’autobus dell’aeroporto."
+   ],
+   [
+    "Da Tokyo e Osaka",
+    "Shinkansen da Tokyo in circa 2 ore e 15 minuti. Da Osaka basta il treno normale JR, circa 30 minuti."
+   ],
+   [
+    "In città",
+    "Metro e treni sono più veloci degli autobus, che nelle ore di punta sono pieni e lenti. Per l’est usa la linea Keihan, per Arashiyama la JR. Le distanze sono lunghe, ma nei singoli quartieri si va a piedi."
+   ],
+   [
+    "Quale biglietto",
+    "Un autobus costa 230 yen, il pass di un giorno per metro e autobus 1.100 yen. Fra aprile 2027 e marzo 2028 aumenteranno: 360 yen a corsa e 1.500 il pass per chi non è residente; la data esatta non è ancora decisa. Comoda la carta ricaricabile ICOCA, anche sul telefono."
+   ],
+   [
+    "In bicicletta",
+    "La città è quasi piatta e girarla in bici è un piacere. Parcheggia solo negli spazi segnati: le bici fuori posto vengono portate via."
+   ]
+  ],
+  "costs": [
+   [
+    "Economica",
+    "circa 60 €",
+    "Letto in ostello, ramen e minimarket, mezzi e due templi."
+   ],
+   [
+    "Media",
+    "circa 150 €",
+    "Camera in un buon hotel, un pranzo e una cena al ristorante, mezzi e tre o quattro ingressi."
+   ],
+   [
+    "Alta",
+    "da 400 €",
+    "Ryokan con cena kaiseki, taxi e guide private."
+   ]
+  ],
+  "costnote": "Stime a persona al giorno, volo escluso, con un cambio di circa 175 yen per euro (dicembre 2026). A parte c’è la tassa di soggiorno, aumentata a marzo 2026: 400 yen a notte per camere da 6.000 a 19.999 yen a persona, 1.000 yen fino a 49.999, molto di più negli hotel di lusso.",
+  "tips": [
+   [
+    "Alzati presto",
+    "Fushimi Inari e i bambù sono sempre aperti, Kiyomizu-dera apre alle 6. Un’alba vale più di tre pomeriggi in coda."
+   ],
+   [
+    "Nei templi",
+    "Togliti le scarpe dove vedi gli scaffali, parla piano e controlla se si può fotografare. Molti chiudono alle 17, con l’ultimo ingresso mezz’ora prima."
+   ],
+   [
+    "Contanti",
+    "Quasi tutti i templi e molti piccoli locali vogliono contanti. Gli sportelli dei 7-Eleven accettano le carte straniere."
+   ],
+   [
+    "Le valigie",
+    "Autobus e trenini non hanno spazio. Dalla stazione o dall’hotel puoi spedire i bagagli da una città all’altra per poche migliaia di yen: arrivano di solito il giorno dopo."
+   ],
+   [
+    "Buona educazione",
+    "Non si mangia camminando, non si telefona sui mezzi e si fa la fila. I cestini sono rari: porta un sacchetto per i rifiuti."
+   ],
+   [
+    "Emergenze",
+    "Polizia 110, ambulanza e pompieri 119. L’app Safety Tips avvisa in inglese di terremoti e tifoni."
+   ]
+  ],
+  "teaser": "Templi, giardini zen e vicoli di legno: mille anni di Giappone, da scoprire presto la mattina.",
+  "facts": [
+   "3–5 giorni",
+   "fine marzo–maggio, ottobre–novembre",
+   "circa 150 € al giorno"
+  ],
+  "src": "Medie 1991–2020 della stazione meteorologica di Kyoto (Agenzia meteorologica giapponese).",
+  "places": {
+   "fushimi": [
+    "Migliaia di portali rossi, i torii, uno dopo l’altro su per una montagna sacra. È l’immagine più famosa di Kyoto, e dal vivo è ancora meglio.",
+    "È gratis e aperto giorno e notte. Vai prima delle 8 o dopo il tramonto. La fermata JR Inari è proprio davanti, a 5 minuti dalla stazione di Kyoto.",
+    "Il tunnel dei mille portali rossi",
+    "Inari è la divinità del riso e degli affari: ogni portale è il dono di un’azienda o di una famiglia, e sul retro c’è scritto il nome. Le volpi di pietra sono i suoi messaggeri; molte tengono in bocca la chiave del granaio. Quasi tutti si fermano dopo i primi dieci minuti. Tu continua: più sali e più resti solo, fra altarini coperti di muschio e gatti. Il giro completo della montagna richiede due o tre ore; fino all’incrocio di Yotsutsuji, con la vista sulla città, ne basta una e mezza andata e ritorno."
+   ],
+   "kiyomizu": [
+    "Un grande tempio di legno sul fianco della collina, con una terrazza sospesa sugli alberi e tutta la città davanti.",
+    "Apre alle 6: a quell’ora c’è pace e una luce bellissima. Il biglietto costa 500 yen. In alcune sere di primavera e d’autunno apre anche con le luci.",
+    "La terrazza di legno sopra gli alberi",
+    "La terrazza è alta tredici metri e poggia su pilastri incastrati senza un solo chiodo. In giapponese “buttarsi dal palco di Kiyomizu” vuol dire prendere una decisione coraggiosa: nel periodo Edo qualcuno lo faceva davvero, sperando in un miracolo. Il nome significa acqua pura: sotto la sala principale scendono tre getti, che si dice portino salute, successo negli studi e fortuna in amore. Bevi da uno solo, massimo due: da tutti e tre è considerato avido."
+   ],
+   "higashiyama": [
+    "Le vie in salita della vecchia Kyoto: case di legno, sale da tè, botteghe di ceramica e, in fondo, una pagoda di cinque piani.",
+    "Scendi da Kiyomizu-dera lungo Sannenzaka e Ninenzaka. Dalle 10 alle 17 è pienissimo: alle 7 del mattino le stesse strade sono tue. I negozi aprono verso le 10.",
+    "Case di legno e scalinate di pietra",
+    "Sannenzaka vuol dire salita dei tre anni: se ci inciampi, dice la leggenda, ti toccano tre anni di sfortuna. I negozi lì vicino vendono delle zucche portafortuna per rimediare. La pagoda Yasaka è alta 46 metri e appartiene a un tempio di circa 1.400 anni fa; quella che vedi è del 1440. Lo Starbucks di Ninenzaka, senza insegna luminosa, è dentro una casa di cent’anni con i tatami. Continua verso nord fino al parco Maruyama e al santuario Yasaka, bello la sera con le lanterne accese."
+   ],
+   "gion": [
+    "Il quartiere delle geishe, che a Kyoto si chiamano geiko. Case da tè chiuse e misteriose, tende di bambù e un piccolo canale con i salici.",
+    "Nelle stradine private è vietato entrare e fotografare: la multa arriva a 10.000 yen, e i cartelli sono chiari. Non fermare le geiko: stanno andando al lavoro.",
+    "Il quartiere delle geiko, al tramonto",
+    "Le geiko non sono quello che molti pensano: sono artiste che studiano per anni danza, musica e conversazione. Le più giovani, le maiko, si riconoscono dal kimono con le maniche lunghe e dai fiori fra i capelli. Le vere non posano per le foto: chi passeggia di giorno in kimono di solito è una turista. L’angolo più bello è Shirakawa, il canale con i ponticelli e i ciliegi. Vieni verso le 18, quando si accendono le lanterne, e cammina piano."
+   ],
+   "kinkakuji": [
+    "Un padiglione ricoperto di foglia d’oro che si specchia in un laghetto. Sembra finto, e invece è lì.",
+    "Aperto 9-17, 500 yen. Il percorso è a senso unico e si fa in 40 minuti. Vieni all’apertura, oppure nell’ultima mezz’ora. Da qui a Ryoan-ji sono 20 minuti a piedi.",
+    "Il padiglione d’oro sull’acqua",
+    "Era la villa di uno shogun, Ashikaga Yoshimitsu, che la volle nel 1397; alla sua morte diventò un tempio zen. Quello che vedi però è una ricostruzione del 1955: cinque anni prima un giovane monaco gli aveva dato fuoco. Lo scrittore Mishima ne fece un romanzo. I tre piani hanno tre stili diversi, e in cima c’è una fenice di bronzo dorato. Con la neve è uno spettacolo raro, e tutta la città corre a fotografarlo."
+   ],
+   "ryoanji": [
+    "Il giardino zen più famoso del mondo: quindici pietre, ghiaia bianca, un muro di terra. Nient’altro.",
+    "Il biglietto costa circa 600 yen. Vai presto: seduto sui gradini di legno, in silenzio, funziona; con cento persone attorno molto meno. Ci si toglie le scarpe.",
+    "Quindici pietre e nessuna spiegazione",
+    "Da qualunque punto lo guardi vedi al massimo quattordici pietre: una resta sempre nascosta. Nessuno sa chi l’abbia fatto né che cosa significhi: isole nel mare, una tigre che attraversa il fiume con i cuccioli, o niente. Risale probabilmente alla fine del Quattrocento. Non cercare di capirlo: scegli un punto e resta dieci minuti. Dietro, cerca la vasca di pietra per l’acqua, con una scritta che dice più o meno: so solo che ho abbastanza. Poi fai il giro del laghetto, che quasi tutti saltano."
+   ],
+   "ginkakuji": [
+    "Il padiglione d’argento, che d’argento non ha niente, e il suo giardino di sabbia e muschio. Da qui parte una passeggiata lungo un canale.",
+    "Da aprile 2026 il biglietto costa 1.000 yen. Aperto 8:30-17, d’inverno 9-16:30. Il sentiero è gratis, circa 2 chilometri verso sud: calcola 40 minuti senza fretta.",
+    "Sabbia, muschio e un canale di ciliegi",
+    "Lo volle lo shogun Yoshimasa nel 1482, come risposta al padiglione d’oro del nonno. L’argento non arrivò mai, ma da qui è nato molto di quello che oggi chiamiamo stile giapponese: la cerimonia del tè, le stanze con i tatami, la bellezza delle cose semplici. Il cono di sabbia perfetto serve forse a riflettere la luna. Sali al punto panoramico, poi segui il canale: prende il nome da un filosofo, Nishida, che ci camminava ogni mattina. All’inizio di aprile diventa un tunnel di ciliegi."
+   ],
+   "arashiyama": [
+    "Un sentiero fra bambù altissimi, un fiume con il ponte di legno e le colline attorno: la gita più bella senza uscire dalla città.",
+    "Il sentiero è gratis e sempre aperto, ma corto: prima delle 7:30 è magico, a mezzogiorno è una fila. Treno JR da Kyoto a Saga-Arashiyama, circa 15 minuti.",
+    "I bambù all’alba e il ponte sul fiume",
+    "Quando c’è vento i bambù scricchiolano e battono fra loro: è un suono che il Giappone ha messo fra quelli da proteggere. Dopo il sentiero non tornare indietro: continua fino alla villa Okochi Sanso, il giardino di un attore del cinema muto, dove il biglietto comprende un tè verde. Poi scendi al ponte Togetsukyo. Se hai energie, il parco delle scimmie è a venti minuti di salita. Più a nord, verso Adashino Nenbutsu-ji, trovi strade antiche quasi vuote e ottomila piccole statue di pietra."
+   ],
+   "tenryuji": [
+    "Il tempio zen di Arashiyama, con un giardino che usa le montagne vere come sfondo. Una porta sul retro dà sulla foresta di bambù.",
+    "Aperto 8:30-17. Il giardino costa 500 yen, altri 300 per entrare negli edifici. Vai prima ai bambù, molto presto, poi qui all’apertura.",
+    "Il giardino che prende in prestito i monti",
+    "Fu fondato nel 1339 da uno shogun che voleva placare lo spirito dell’imperatore che aveva tradito. Gli edifici sono bruciati otto volte e quelli di oggi sono recenti, ma il giardino è ancora quello di Muso Soseki, monaco e grande giardiniere, di quasi settecento anni fa. La tecnica si chiama shakkei, paesaggio preso in prestito: il laghetto, le rocce e poi, senza un confine, le colline. Siediti sulla veranda di legno. In autunno gli aceri sono spettacolari, e dentro c’è un ristorante di cucina vegetariana dei monaci."
+   ],
+   "nijo": [
+    "Il palazzo degli shogun in città: porte scorrevoli dipinte con tigri e pini d’oro, e un pavimento che canta quando ci cammini sopra.",
+    "Ingresso 8:45-16, chiusura alle 17. Con il palazzo Ninomaru costa 1.300 yen. Il palazzo è chiuso il martedì in gennaio, luglio, agosto e dicembre, e per qualche giorno a fine anno.",
+    "Il palazzo degli shogun e il suo pavimento",
+    "I pavimenti “dell’usignolo” cinguettano a ogni passo. Si racconta che servissero a sentire arrivare i sicari, ma forse è solo l’effetto dei chiodi che sfregano nel legno. Le sale sono un messaggio politico: più il visitatore era importante, più lontano poteva entrare, e le tigri dovevano intimidirlo. Qui, nel 1867, l’ultimo shogun annunciò che restituiva il potere all’imperatore: finivano quasi settecento anni di governo dei samurai. Dentro non si fanno foto. Fuori, i giardini sono bellissimi con i pruni a fine febbraio."
+   ],
+   "nishiki": [
+    "Una strada coperta lunga quasi 400 metri con più di cento botteghe: pesce, tè, sottaceti, coltelli, dolci di riso. È la cucina di Kyoto.",
+    "Vieni verso le 10-11: molti banchi chiudono fra le 17 e le 18, e alcuni riposano il mercoledì. Si mangia fermi davanti al banco, non camminando.",
+    "La cucina di Kyoto in una strada coperta",
+    "Qui si vende cibo da quattrocento anni: l’acqua fredda del sottosuolo teneva fresco il pesce quando i frigoriferi non esistevano. Alcune botteghe sono della stessa famiglia da generazioni. Assaggia il tamagoyaki, la frittata dolce arrotolata, il tofu fritto, i sottaceti e gli spiedini di polpo con dentro un uovo di quaglia. Aritsugu fa coltelli dal 1560: ci incidono sopra il tuo nome. Oggi è molto turistico, e qualche banco ha alzato i prezzi: guarda il cartello prima di ordinare."
+   ],
+   "pontocho": [
+    "Un vicolo largo due metri pieno di ristoranti e lanterne, parallelo al fiume. La sera è l’angolo più vivo e più bello del centro.",
+    "Da maggio a settembre circa i ristoranti montano terrazze di legno sul fiume: prenota. Per spendere poco compra qualcosa e siediti sulla riva, come fanno gli studenti.",
+    "Lanterne, ristoranti e la riva del fiume",
+    "È uno dei cinque quartieri delle geiko, e dopo il tramonto può capitare di incrociarne una che cammina in fretta. I menù in inglese ormai sono comuni, ma i locali sono minuscoli: se ti dicono di no spesso è solo pieno. Le terrazze si chiamano yuka, e servono a sfuggire al caldo umido dell’estate. Lungo il fiume le coppie si siedono tutte alla stessa distanza l’una dall’altra: è una cosa di cui a Kyoto si scherza molto. Risalendo a nord, dove i due rami si uniscono, si attraversa saltando su pietre a forma di tartaruga."
+   ],
+   "tofukuji": [
+    "Un ponte di legno sopra una valle di aceri e quattro giardini zen dal disegno moderno, a una fermata di treno dal centro.",
+    "Ponte 600 yen e giardini 500-600, o circa 1.000 insieme; da metà novembre a inizio dicembre il ponte costa 1.000 yen. In quelle settimane arriva all’apertura, alle 8:30: poi è una folla.",
+    "Il ponte sugli aceri e il giardino a scacchi",
+    "È uno dei grandi templi zen della città, fondato nel 1236, e la sua porta è la più antica del suo genere in Giappone. In autunno la valle sotto il ponte Tsutenkyo diventa tutta rossa; nel resto dell’anno, verde e quasi vuota, è altrettanto bella. I giardini della Sala dell’Abate sono del 1939: Mirei Shigemori riutilizzò vecchie pietre del tempio per fare una scacchiera di muschio che sembra arte contemporanea. Da qui Fushimi Inari è a venti minuti a piedi: è facile unire le due visite."
+   ],
+   "nara": [
+    "La prima capitale stabile del Giappone, a 45 minuti di treno: un Buddha di bronzo alto quindici metri e più di mille cervi liberi nel parco.",
+    "Treno JR rapido 720 yen, oppure Kintetsu 760 yen, che arriva più vicino al parco. Il Todai-ji costa 800 yen. Per i cervi compra solo i loro biscotti, e tieni strette mappe e merende.",
+    "Il grande Buddha e i cervi del parco",
+    "Il Todai-ji è uno degli edifici di legno più grandi del mondo, eppure quello di oggi, del 1709, è un terzo più piccolo dell’originale. Il Buddha fu completato nel 752 e richiese quasi tutto il bronzo del Paese. Dietro, un pilastro ha un buco largo come una sua narice: chi ci passa, si dice, avrà l’illuminazione. I cervi sono considerati messaggeri degli dei; alcuni si inchinano per avere un biscotto, altri tirano la giacca. Continua fino al santuario Kasuga, con tremila lanterne di pietra e di bronzo fra gli alberi."
+   ]
+  }
+ },
+ "en": {
+  "intro": [
+   "For more than a thousand years Kyoto was the capital of Japan, and it has kept what vanished elsewhere: some two thousand temples and shrines, gardens, wooden houses, old crafts. Around them is a modern city, with traffic and grey buildings: beauty has to be looked for behind the walls.",
+   "The secret is to get up early. At 7 in the morning the famous places are silent, at 11 they are full. In three days you can see the essentials; with five you can add the quieter temples and a day in Nara."
+  ],
+  "when": [
+   [
+    "March to May",
+    "Cherry trees usually bloom between late March and early April, for about ten days: it is the loveliest sight, and the busiest and most expensive time. From mid-April it is delightful. Avoid Golden Week, 29 April to 5 May, when all of Japan travels."
+   ],
+   [
+    "October and November",
+    "Clear air and perfect temperatures. The maples turn red mostly between mid-November and early December. Book months ahead."
+   ],
+   [
+    "December to February",
+    "Cold but often sunny, with few tourists and low prices. Temples under a dusting of snow are unforgettable. Between 29 December and 3 January many shops and restaurants close."
+   ],
+   [
+    "June to September",
+    "June and July are the rainy months, August is very hot and humid, over 33 °C; in September typhoons may pass. In return there is the Gion Matsuri, the great July festival, and on 16 August fires are lit on the mountains."
+   ]
+  ],
+  "seasons": [
+   [
+    "Spring",
+    "Cool mornings and mild afternoons. Bring a light jacket and shoes that slip off easily."
+   ],
+   [
+    "Summer",
+    "Humid and heavy, because the city is ringed by mountains. Sightsee at dawn, then look for air conditioning."
+   ],
+   [
+    "Autumn",
+    "September is still hot; October and November are dry and bright."
+   ],
+   [
+    "Winter",
+    "Dry cold by day, close to freezing at night. You walk through temples without shoes: thick socks."
+   ]
+  ],
+  "itin": [
+   [
+    "The highlights in a day",
+    "Fushimi Inari at 7:00, before the crowds. Then Kiyomizu-dera and the lanes of Higashiyama, with lunch along the way. In the afternoon Yasaka Shrine and Gion at sunset, dinner in Pontocho."
+   ],
+   [
+    "Old Kyoto",
+    "Kiyomizu-dera at dawn, then stroll down Sannenzaka and Ninenzaka as the shops open. Lunch at Nishiki Market, a break at the hotel, and back to Gion when the lanterns are lit."
+   ],
+   [
+    "Red gates and shoguns",
+    "Fushimi Inari very early, up to the crossing with the view. Walk to Tofuku-ji and its gardens. In the afternoon Nijo Castle: last entry at 16:00. The evening in the centre."
+   ],
+   [
+    "Bamboo, Zen and gold",
+    "The bamboo grove before 7:30, the garden of Tenryu-ji at opening time, breakfast by the river. Then the little Randen tram towards Ryoan-ji and, in the late afternoon, the Golden Pavilion."
+   ],
+   [
+    "The Philosopher’s Path",
+    "Ginkaku-ji at opening time, then on foot along the canal to Nanzen-ji, with its brick aqueduct. A tofu lunch nearby, Heian Shrine in the afternoon and a free evening."
+   ],
+   [
+    "Day trip to Nara",
+    "A morning train, then on foot between the deer park, the Great Buddha and Kasuga shrine. Lunch in the old quarter of Naramachi. If you have time, stop on the way back in Uji, the town of tea."
+   ]
+  ],
+  "zones": [
+   "In the heart of the old city: early in the morning and in the evening the streets are yours. The loveliest and dearest area, with many ryokan.",
+   "The lively centre, between shops, restaurants and the river, ten minutes’ walk from Gion. The best choice for a first visit.",
+   "Handy for trains, the airport and day trips, with hotels for every budget. Little atmosphere, but you are off in a moment.",
+   "Central and quiet, on the metro, with many new hotels and good value.",
+   "River, mountains and silence in the evening. Romantic for a night, awkward as a base for the whole trip.",
+   "Near the red gates and the sake breweries. A simple, inexpensive district with good train links."
+  ],
+  "food": [
+   "Kyoto’s great cuisine: many small seasonal dishes, served like works of art. Lunch costs far less than dinner.",
+   "Home cooking: vegetables, tofu and fish in little bowls. Light, good and inexpensive.",
+   "Tofu simmered gently in seaweed broth. It is the speciality around Nanzen-ji and in Arashiyama.",
+   "Buckwheat noodles in broth with a sweet herring: born in Kyoto, far from the sea.",
+   "Kyoto’s is often thick, made with chicken or soy sauce. You eat it in fifteen minutes, for about 1,000 yen.",
+   "Powdered green tea comes from nearby Uji. Try it in a tea room, with a small sweet, and then in ice cream too.",
+   "Rice-flour and cinnamon sweets, soft with red bean paste inside. The present to take home.",
+   "Pickled vegetables: in Kyoto they are a serious matter. Many shops let you taste before you buy."
+  ],
+  "foodtip": "Many restaurants have few seats: book for dinner or turn up at opening time, around 17:30. There is no tipping. Carry cash for small places. If you are vegetarian look for temple cooking, shojin ryori, because fish broth is almost everywhere.",
+  "move": [
+   [
+    "From Kansai airport",
+    "The Haruka train reaches Kyoto in about 80 minutes, every half hour: 3,060 yen without a reserved seat, 3,590 with one. There is also an airport bus."
+   ],
+   [
+    "From Tokyo and Osaka",
+    "Shinkansen from Tokyo in about 2 hours 15 minutes. From Osaka the ordinary JR train is enough, about 30 minutes."
+   ],
+   [
+    "Around the city",
+    "The metro and trains are faster than buses, which are full and slow at peak times. For the east use the Keihan line, for Arashiyama the JR. Distances are long, but you can walk within each district."
+   ],
+   [
+    "Which ticket",
+    "A bus costs 230 yen, the one-day metro and bus pass 1,100 yen. Between April 2027 and March 2028 they will go up: 360 yen a ride and 1,500 for the pass if you are not a resident; the exact date has not been set. The rechargeable ICOCA card is handy, also on your phone."
+   ],
+   [
+    "By bike",
+    "The city is almost flat and a pleasure to cycle. Park only in marked spaces: bikes left elsewhere are taken away."
+   ]
+  ],
+  "costs": [
+   [
+    "Budget",
+    "about €60",
+    "Hostel bed, ramen and convenience stores, public transport and two temples."
+   ],
+   [
+    "Mid-range",
+    "about €150",
+    "A good hotel room, lunch and dinner out, transport and three or four entrance fees."
+   ],
+   [
+    "High-end",
+    "from €400",
+    "A ryokan with a kaiseki dinner, taxis and private guides."
+   ]
+  ],
+  "costnote": "Estimates per person per day, excluding flights, at about 175 yen to the euro (December 2026). The accommodation tax is extra and went up in March 2026: 400 yen a night for rooms from 6,000 to 19,999 yen per person, 1,000 yen up to 49,999, and much more in luxury hotels.",
+  "tips": [
+   [
+    "Get up early",
+    "Fushimi Inari and the bamboo grove are always open, Kiyomizu-dera opens at 6:00. One dawn is worth three afternoons in a queue."
+   ],
+   [
+    "In the temples",
+    "Take your shoes off where you see shelves, speak softly and check whether photos are allowed. Many close at 17:00, with last entry half an hour earlier."
+   ],
+   [
+    "Cash",
+    "Almost all temples and many small places want cash. The machines in 7-Eleven stores accept foreign cards."
+   ],
+   [
+    "Luggage",
+    "Buses and trams have no room. From the station or your hotel you can send bags to another city for a few thousand yen: they usually arrive the next day."
+   ],
+   [
+    "Good manners",
+    "Do not eat while walking, do not phone on public transport, and queue. Bins are rare: carry a bag for your rubbish."
+   ],
+   [
+    "Emergencies",
+    "Police 110, ambulance and fire 119. The Safety Tips app sends earthquake and typhoon alerts in English."
+   ]
+  ],
+  "teaser": "Temples, Zen gardens and wooden lanes: a thousand years of Japan, best discovered early in the morning.",
+  "facts": [
+   "3–5 days",
+   "late March–May, October–November",
+   "about €150 a day"
+  ],
+  "src": "1991–2020 averages from the Kyoto weather station (Japan Meteorological Agency).",
+  "places": {
+   "fushimi": [
+    "Thousands of red gates, the torii, one after another up a sacred mountain. It is Kyoto’s most famous image, and even better in real life.",
+    "It is free and open day and night. Go before 8:00 or after sunset. JR Inari station is right in front, 5 minutes from Kyoto Station.",
+    "The tunnel of a thousand red gates",
+    "Inari is the deity of rice and business: each gate is the gift of a company or a family, with the name written on the back. The stone foxes are his messengers; many hold the key to the granary in their mouths. Almost everyone stops after the first ten minutes. Keep going: the higher you climb, the more you are alone, among moss-covered altars and cats. The full loop of the mountain takes two to three hours; to the Yotsutsuji crossing, with its view over the city, allow an hour and a half there and back."
+   ],
+   "kiyomizu": [
+    "A great wooden temple on the hillside, with a terrace hanging over the trees and the whole city in front.",
+    "It opens at 6:00: at that hour there is peace and beautiful light. The ticket costs 500 yen. On some evenings in spring and autumn it also opens with illuminations.",
+    "The wooden terrace above the trees",
+    "The terrace is thirteen metres high and rests on pillars slotted together without a single nail. In Japanese, “to jump off the stage at Kiyomizu” means to take a bold decision: in the Edo period some people really did it, hoping for a miracle. The name means pure water: below the main hall fall three streams, said to bring health, success in studies and luck in love. Drink from just one, two at most: all three is considered greedy."
+   ],
+   "higashiyama": [
+    "The sloping lanes of old Kyoto: wooden houses, tea rooms, pottery shops and, at the end, a five-storey pagoda.",
+    "Walk down from Kiyomizu-dera along Sannenzaka and Ninenzaka. From 10:00 to 17:00 it is packed: at 7 in the morning the same streets are yours. Shops open around 10:00.",
+    "Wooden houses and stone steps",
+    "Sannenzaka means three-year slope: trip here, legend says, and you get three years of bad luck. Shops nearby sell lucky gourds to put things right. The Yasaka Pagoda is 46 metres high and belongs to a temple about 1,400 years old; the one you see dates from 1440. The Starbucks on Ninenzaka, with no bright sign, is in a hundred-year-old house with tatami mats. Carry on north to Maruyama Park and Yasaka Shrine, lovely in the evening with its lanterns lit."
+   ],
+   "gion": [
+    "The district of the geisha, called geiko in Kyoto. Closed, mysterious tea houses, bamboo blinds and a little canal lined with willows.",
+    "It is forbidden to enter or photograph the private lanes: the fine is up to 10,000 yen, and the signs are clear. Do not stop the geiko: they are on their way to work.",
+    "The geiko district at dusk",
+    "Geiko are not what many people think: they are artists who study dance, music and conversation for years. The youngest, the maiko, can be told by their long-sleeved kimono and the flowers in their hair. Real ones do not pose for photos: anyone strolling in a kimono by day is usually a tourist. The prettiest corner is Shirakawa, the canal with its small bridges and cherry trees. Come around 18:00, when the lanterns are lit, and walk slowly."
+   ],
+   "kinkakuji": [
+    "A pavilion covered in gold leaf, mirrored in a pond. It looks unreal, and yet there it is.",
+    "Open 9:00-17:00, 500 yen. The route is one-way and takes 40 minutes. Come at opening time, or in the last half hour. From here to Ryoan-ji is a 20-minute walk.",
+    "The golden pavilion on the water",
+    "It was the villa of a shogun, Ashikaga Yoshimitsu, who had it built in 1397; when he died it became a Zen temple. What you see, though, is a 1955 reconstruction: five years earlier a young monk had set fire to it. The writer Mishima turned the story into a novel. The three floors are in three different styles, and on top stands a phoenix in gilded bronze. Under snow it is a rare sight, and the whole city rushes to photograph it."
+   ],
+   "ryoanji": [
+    "The most famous Zen garden in the world: fifteen stones, white gravel, an earthen wall. Nothing else.",
+    "The ticket costs about 600 yen. Go early: sitting on the wooden steps in silence it works; with a hundred people around, much less so. You take your shoes off.",
+    "Fifteen stones and no explanation",
+    "Wherever you look from, you see at most fourteen stones: one is always hidden. Nobody knows who made it or what it means: islands in the sea, a tiger crossing a river with her cubs, or nothing. It probably dates from the end of the 15th century. Do not try to work it out: pick a spot and stay ten minutes. Behind the building look for the stone water basin, with an inscription that says, more or less: I know only that I have enough. Then walk round the pond, which most people skip."
+   ],
+   "ginkakuji": [
+    "The Silver Pavilion, which has no silver at all, and its garden of sand and moss. From here a walk begins along a canal.",
+    "Since April 2026 the ticket has cost 1,000 yen. Open 8:30-17:00, in winter 9:00-16:30. The path is free, about 2 kilometres southwards: allow 40 unhurried minutes.",
+    "Sand, moss and a canal of cherry trees",
+    "The shogun Yoshimasa wanted it in 1482, as an answer to his grandfather’s golden pavilion. The silver never came, but much of what we now call Japanese style was born here: the tea ceremony, tatami rooms, the beauty of simple things. The perfect cone of sand may be there to reflect the moon. Climb to the viewpoint, then follow the canal: it is named after a philosopher, Nishida, who walked here every morning. In early April it becomes a tunnel of cherry blossom."
+   ],
+   "arashiyama": [
+    "A path among towering bamboo, a river with a wooden bridge and hills all around: the best outing without leaving the city.",
+    "The path is free and always open, but short: before 7:30 it is magical, at noon it is a queue. JR train from Kyoto to Saga-Arashiyama, about 15 minutes.",
+    "Bamboo at dawn and the bridge on the river",
+    "When it is windy the bamboo creaks and knocks together: Japan has listed it among the sounds worth preserving. After the path do not turn back: carry on to the Okochi Sanso villa, the garden of a silent-film actor, where the ticket includes a cup of green tea. Then walk down to the Togetsukyo bridge. If you have the energy, the monkey park is a twenty-minute climb. Further north, towards Adashino Nenbutsu-ji, you find old streets that are almost empty and eight thousand small stone statues."
+   ],
+   "tenryuji": [
+    "The Zen temple of Arashiyama, with a garden that uses the real mountains as its backdrop. A back gate leads to the bamboo grove.",
+    "Open 8:30-17:00. The garden costs 500 yen, plus 300 to enter the buildings. See the bamboo first, very early, then come here at opening time.",
+    "The garden that borrows the mountains",
+    "It was founded in 1339 by a shogun who wanted to appease the spirit of the emperor he had betrayed. The buildings have burned down eight times and today’s are recent, but the garden is still the one made by Muso Soseki, monk and great gardener, almost seven hundred years ago. The technique is called shakkei, borrowed scenery: the pond, the rocks and then, with no boundary, the hills. Sit on the wooden veranda. In autumn the maples are spectacular, and inside there is a restaurant serving the monks’ vegetarian cooking."
+   ],
+   "nijo": [
+    "The shoguns’ palace in the city: sliding doors painted with golden tigers and pines, and a floor that sings when you walk on it.",
+    "Entry 8:45-16:00, closing at 17:00. With the Ninomaru Palace it costs 1,300 yen. The palace is closed on Tuesdays in January, July, August and December, and for a few days at the end of the year.",
+    "The shoguns’ palace and its singing floor",
+    "The “nightingale” floors chirp at every step. The story goes that they gave warning of assassins, but it may just be the effect of nails rubbing in the wood. The rooms are a political message: the more important the visitor, the further in he was allowed, and the tigers were there to intimidate him. Here, in 1867, the last shogun announced that he was returning power to the emperor: almost seven hundred years of samurai rule were over. No photos inside. Outside, the gardens are lovely when the plum trees bloom in late February."
+   ],
+   "nishiki": [
+    "A covered street almost 400 metres long with more than a hundred shops: fish, tea, pickles, knives, rice sweets. It is Kyoto’s kitchen.",
+    "Come around 10:00-11:00: many stalls close between 17:00 and 18:00, and some rest on Wednesdays. You eat standing in front of the stall, not while walking.",
+    "Kyoto’s kitchen in a covered street",
+    "Food has been sold here for four hundred years: cold groundwater kept the fish fresh before refrigerators existed. Some shops have been in the same family for generations. Try tamagoyaki, the sweet rolled omelette, fried tofu, pickles and the octopus skewers with a quail’s egg inside. Aritsugu has been making knives since 1560: they will engrave your name on one. Today it is very touristy, and some stalls have put their prices up: check the sign before ordering."
+   ],
+   "pontocho": [
+    "An alley two metres wide full of restaurants and lanterns, parallel to the river. In the evening it is the liveliest and prettiest corner of the centre.",
+    "From about May to September the restaurants set up wooden terraces over the river: book. To spend little, buy something and sit on the bank, as students do.",
+    "Lanterns, restaurants and the riverbank",
+    "It is one of the five geiko districts, and after sunset you may pass one walking quickly by. Menus in English are now common, but the places are tiny: if they say no, it is often just full. The terraces are called yuka, and they are a way to escape the sticky summer heat. Along the river couples sit at exactly the same distance from one another: people in Kyoto joke about it a lot. Upstream, where the two branches meet, you cross by hopping over stones shaped like turtles."
+   ],
+   "tofukuji": [
+    "A wooden bridge over a valley of maples and four Zen gardens with a modern design, one train stop from the centre.",
+    "The bridge is 600 yen and the gardens 500-600, or about 1,000 together; from mid-November to early December the bridge costs 1,000 yen. In those weeks arrive at opening time, 8:30: after that it is packed.",
+    "The bridge over the maples",
+    "It is one of the city’s great Zen temples, founded in 1236, and its main gate is the oldest of its kind in Japan. In autumn the valley below the Tsutenkyo bridge turns entirely red; the rest of the year, green and almost empty, it is just as beautiful. The gardens of the Abbot’s Hall date from 1939: Mirei Shigemori reused old temple stones to make a chequerboard of moss that looks like contemporary art. From here Fushimi Inari is a twenty-minute walk: it is easy to combine the two."
+   ],
+   "nara": [
+    "Japan’s first permanent capital, 45 minutes away by train: a bronze Buddha fifteen metres high and more than a thousand deer roaming free in the park.",
+    "The JR rapid train is 720 yen, or Kintetsu 760 yen, which stops closer to the park. Todai-ji costs 800 yen. Feed the deer only their own crackers, and hold on to maps and snacks.",
+    "The Great Buddha and the deer in the park",
+    "Todai-ji is one of the largest wooden buildings in the world, yet today’s, from 1709, is a third smaller than the original. The Buddha was completed in 752 and took almost all the bronze in the country. Behind it, a pillar has a hole as wide as one of its nostrils: anyone who squeezes through, they say, will reach enlightenment. The deer are considered messengers of the gods; some bow for a cracker, others tug at your jacket. Walk on to Kasuga shrine, with three thousand stone and bronze lanterns among the trees."
+   ]
+  }
+ },
+ "es": {
+  "intro": [
+   "Durante más de mil años Kioto fue la capital de Japón, y ha conservado lo que en otros sitios desapareció: unos dos mil templos y santuarios, jardines, casas de madera, oficios antiguos. Alrededor hay una ciudad moderna, con tráfico y edificios grises: la belleza hay que buscarla detrás de los muros.",
+   "El secreto es madrugar. A las 7 de la mañana los lugares famosos están en silencio, a las 11 están llenos. En tres días ves lo esencial, con cinco añades los templos más tranquilos y un día en Nara."
+  ],
+  "when": [
+   [
+    "De marzo a mayo",
+    "Los cerezos suelen florecer entre finales de marzo y principios de abril, unos diez días: es el espectáculo más bonito y el momento más lleno y caro. Desde mediados de abril se está de maravilla. Evita la Golden Week, del 29 de abril al 5 de mayo, cuando viaja todo Japón."
+   ],
+   [
+    "Octubre y noviembre",
+    "Aire limpio y temperaturas perfectas. Los arces se ponen rojos sobre todo entre mediados de noviembre y principios de diciembre. Reserva con meses de antelación."
+   ],
+   [
+    "De diciembre a febrero",
+    "Frío pero a menudo soleado, con pocos turistas y precios bajos. Los templos con un velo de nieve son inolvidables. Entre el 29 de diciembre y el 3 de enero cierran muchas tiendas y restaurantes."
+   ],
+   [
+    "De junio a septiembre",
+    "Junio y julio son los meses de lluvia, agosto es muy caluroso y húmedo, más de 33 grados; en septiembre pueden pasar tifones. A cambio está el Gion Matsuri, la gran fiesta de julio, y el 16 de agosto se encienden los fuegos en las montañas."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Mañanas frescas y tardes templadas. Lleva una chaqueta ligera y zapatos fáciles de quitar."
+   ],
+   [
+    "Verano",
+    "Húmedo y pesado, porque la ciudad está rodeada de montes. Visita al amanecer y luego busca aire acondicionado."
+   ],
+   [
+    "Otoño",
+    "En septiembre aún hace calor; octubre y noviembre son secos y luminosos."
+   ],
+   [
+    "Invierno",
+    "Frío seco de día, cerca de cero por la noche. En los templos se anda descalzo: calcetines gruesos."
+   ]
+  ],
+  "itin": [
+   [
+    "Lo mejor en un día",
+    "Fushimi Inari a las 7, antes de la multitud. Luego Kiyomizu-dera y las calles de Higashiyama, con comida por el camino. Por la tarde el santuario Yasaka y Gion al atardecer, cena en Pontocho."
+   ],
+   [
+    "El Kioto antiguo",
+    "Kiyomizu-dera al amanecer, luego baja despacio por Sannenzaka y Ninenzaka mientras abren las tiendas. Comida en el mercado Nishiki, descanso en el hotel y vuelta a Gion cuando se encienden los farolillos."
+   ],
+   [
+    "Puertas rojas y shogunes",
+    "Fushimi Inari muy temprano, hasta el cruce con vistas. A pie hasta el Tofuku-ji y sus jardines. Por la tarde el castillo Nijo: última entrada a las 16. La noche en el centro."
+   ],
+   [
+    "Bambú, zen y oro",
+    "El bosque de bambú antes de las 7:30, el jardín del Tenryu-ji al abrir, desayuno junto al río. Luego el tranvía Randen hacia Ryoan-ji y, a última hora de la tarde, el Pabellón Dorado."
+   ],
+   [
+    "El Paseo del Filósofo",
+    "Ginkaku-ji a la hora de abrir, luego a pie junto al canal hasta el Nanzen-ji, con su acueducto de ladrillo. Comida de tofu cerca, santuario Heian por la tarde y noche libre."
+   ],
+   [
+    "Excursión a Nara",
+    "Tren por la mañana, luego a pie entre el parque de los ciervos, el gran Buda y el santuario Kasuga. Comida en el barrio antiguo de Naramachi. Si te queda tiempo, a la vuelta para en Uji, la ciudad del té."
+   ]
+  ],
+  "zones": [
+   "En el corazón de la ciudad antigua: a primera hora y por la noche las calles son tuyas. Es la zona más bonita y más cara, con muchos ryokan.",
+   "El centro vivo, entre tiendas, restaurantes y el río, a diez minutos a pie de Gion. La mejor opción para la primera vez.",
+   "Práctica para trenes, aeropuerto y excursiones, con hoteles para todos los bolsillos. Poco ambiente, pero sales en un momento.",
+   "Céntrica y tranquila, con metro, muchos hoteles nuevos y buena relación calidad-precio.",
+   "Río, montañas y silencio por la noche. Romántica para una noche, incómoda como base para todo el viaje.",
+   "Cerca de las puertas rojas y las bodegas de sake. Barrio sencillo, barato y bien conectado en tren."
+  ],
+  "food": [
+   "La gran cocina de Kioto: muchos platitos de temporada, servidos como obras de arte. A mediodía cuesta mucho menos que por la noche.",
+   "Los platos de casa: verduras, tofu y pescado en cuenquitos. Ligeros, buenos y baratos.",
+   "Tofu cocido despacio en caldo de algas. Es la especialidad alrededor del Nanzen-ji y en Arashiyama.",
+   "Fideos de trigo sarraceno en caldo con un arenque dulce: nacidos en Kioto, donde el mar está lejos.",
+   "El de Kioto suele ser espeso, de pollo o salsa de soja. Se come en quince minutos, unos 1.000 yenes.",
+   "El té verde en polvo viene de la cercana Uji. Pruébalo en un salón de té, con un dulce, y luego también en helado.",
+   "Dulces de harina de arroz y canela, tiernos con pasta de judías dentro. Es el regalo para llevar a casa.",
+   "Verduras encurtidas: en Kioto son cosa seria. En muchas tiendas se prueban antes de comprar."
+  ],
+  "foodtip": "Muchos restaurantes tienen pocas plazas: reserva para cenar o preséntate al abrir, hacia las 17:30. No se deja propina. Lleva efectivo para los locales pequeños. Si eres vegetariano busca la cocina de los templos, shojin ryori, porque el caldo de pescado está casi en todas partes.",
+  "move": [
+   [
+    "Desde el aeropuerto de Kansai",
+    "El tren Haruka llega a Kioto en unos 80 minutos, cada media hora: 3.060 yenes sin asiento reservado, 3.590 con asiento. También hay un autobús del aeropuerto."
+   ],
+   [
+    "Desde Tokio y Osaka",
+    "Shinkansen desde Tokio en unas 2 horas y 15 minutos. Desde Osaka basta el tren normal JR, unos 30 minutos."
+   ],
+   [
+    "En la ciudad",
+    "Metro y trenes son más rápidos que los autobuses, llenos y lentos en hora punta. Para el este usa la línea Keihan, para Arashiyama la JR. Las distancias son largas, pero dentro de cada barrio se va a pie."
+   ],
+   [
+    "Qué billete",
+    "Un autobús cuesta 230 yenes, el pase de un día de metro y autobús 1.100 yenes. Entre abril de 2027 y marzo de 2028 subirán: 360 yenes por viaje y 1.500 el pase para quien no reside allí; la fecha exacta aún no está decidida. Es cómoda la tarjeta recargable ICOCA, también en el móvil."
+   ],
+   [
+    "En bicicleta",
+    "La ciudad es casi llana y recorrerla en bici es un placer. Aparca solo en los espacios marcados: las bicis mal puestas se las llevan."
+   ]
+  ],
+  "costs": [
+   [
+    "Económica",
+    "unos 60 €",
+    "Cama en un hostal, ramen y tiendas de conveniencia, transporte y dos templos."
+   ],
+   [
+    "Media",
+    "unos 150 €",
+    "Habitación en un buen hotel, comida y cena en restaurante, transporte y tres o cuatro entradas."
+   ],
+   [
+    "Alta",
+    "desde 400 €",
+    "Ryokan con cena kaiseki, taxis y guías privados."
+   ]
+  ],
+  "costnote": "Estimaciones por persona y día, sin el vuelo, con un cambio de unos 175 yenes por euro (diciembre de 2026). Aparte está la tasa de alojamiento, que subió en marzo de 2026: 400 yenes por noche en habitaciones de 6.000 a 19.999 yenes por persona, 1.000 yenes hasta 49.999, y mucho más en hoteles de lujo.",
+  "tips": [
+   [
+    "Madruga",
+    "Fushimi Inari y los bambús están siempre abiertos, Kiyomizu-dera abre a las 6. Un amanecer vale más que tres tardes haciendo cola."
+   ],
+   [
+    "En los templos",
+    "Quítate los zapatos donde veas estanterías, habla bajo y mira si se pueden hacer fotos. Muchos cierran a las 17, con la última entrada media hora antes."
+   ],
+   [
+    "Efectivo",
+    "Casi todos los templos y muchos locales pequeños quieren efectivo. Los cajeros de los 7-Eleven aceptan tarjetas extranjeras."
+   ],
+   [
+    "Las maletas",
+    "Autobuses y tranvías no tienen sitio. Desde la estación o el hotel puedes enviar el equipaje a otra ciudad por unos miles de yenes: suele llegar al día siguiente."
+   ],
+   [
+    "Buenos modales",
+    "No se come andando, no se habla por teléfono en el transporte y se hace cola. Hay pocas papeleras: lleva una bolsa para la basura."
+   ],
+   [
+    "Emergencias",
+    "Policía 110, ambulancia y bomberos 119. La app Safety Tips avisa en inglés de terremotos y tifones."
+   ]
+  ],
+  "teaser": "Templos, jardines zen y callejones de madera: mil años de Japón, para descubrir a primera hora de la mañana.",
+  "facts": [
+   "3–5 días",
+   "finales de marzo–mayo, octubre–noviembre",
+   "unos 150 € al día"
+  ],
+  "src": "Medias 1991–2020 de la estación meteorológica de Kioto (Agencia Meteorológica de Japón).",
+  "places": {
+   "fushimi": [
+    "Miles de puertas rojas, los torii, una tras otra montaña sagrada arriba. Es la imagen más famosa de Kioto, y en persona es aún mejor.",
+    "Es gratis y está abierto día y noche. Ve antes de las 8 o después del atardecer. La estación JR Inari está justo enfrente, a 5 minutos de la estación de Kioto.",
+    "El túnel de las mil puertas rojas",
+    "Inari es la divinidad del arroz y los negocios: cada puerta es el regalo de una empresa o una familia, con el nombre escrito por detrás. Los zorros de piedra son sus mensajeros; muchos llevan en la boca la llave del granero. Casi todos se paran tras los primeros diez minutos. Tú sigue: cuanto más subes, más solo te quedas, entre altares cubiertos de musgo y gatos. La vuelta completa a la montaña lleva dos o tres horas; hasta el cruce de Yotsutsuji, con vistas a la ciudad, basta hora y media ida y vuelta."
+   ],
+   "kiyomizu": [
+    "Un gran templo de madera en la ladera de la colina, con una terraza suspendida sobre los árboles y toda la ciudad delante.",
+    "Abre a las 6: a esa hora hay paz y una luz preciosa. La entrada cuesta 500 yenes. Algunas noches de primavera y otoño también abre con iluminación.",
+    "La terraza de madera sobre los árboles",
+    "La terraza tiene trece metros de alto y se apoya en pilares encajados sin un solo clavo. En japonés, «tirarse del escenario de Kiyomizu» significa tomar una decisión valiente: en el periodo Edo algunos lo hacían de verdad, esperando un milagro. El nombre significa agua pura: bajo la sala principal caen tres chorros que, se dice, traen salud, éxito en los estudios y suerte en el amor. Bebe solo de uno, dos como mucho: de los tres se considera codicioso."
+   ],
+   "higashiyama": [
+    "Las calles en cuesta del viejo Kioto: casas de madera, salones de té, tiendas de cerámica y, al fondo, una pagoda de cinco pisos.",
+    "Baja de Kiyomizu-dera por Sannenzaka y Ninenzaka. De 10 a 17 está llenísimo: a las 7 de la mañana las mismas calles son tuyas. Las tiendas abren hacia las 10.",
+    "Casas de madera y escaleras de piedra",
+    "Sannenzaka significa cuesta de los tres años: si tropiezas aquí, dice la leyenda, te tocan tres años de mala suerte. Las tiendas cercanas venden calabazas de la suerte para remediarlo. La pagoda Yasaka mide 46 metros y pertenece a un templo de hace unos 1.400 años; la que ves es de 1440. El Starbucks de Ninenzaka, sin letrero luminoso, está en una casa de cien años con tatamis. Sigue hacia el norte hasta el parque Maruyama y el santuario Yasaka, precioso de noche con los farolillos encendidos."
+   ],
+   "gion": [
+    "El barrio de las geishas, que en Kioto se llaman geiko. Casas de té cerradas y misteriosas, persianas de bambú y un pequeño canal con sauces.",
+    "En las callejuelas privadas está prohibido entrar y hacer fotos: la multa llega a 10.000 yenes, y los carteles son claros. No pares a las geiko: van a trabajar.",
+    "El barrio de las geiko, al anochecer",
+    "Las geiko no son lo que muchos piensan: son artistas que estudian durante años danza, música y conversación. Las más jóvenes, las maiko, se reconocen por el kimono de mangas largas y las flores en el pelo. Las de verdad no posan para las fotos: quien pasea de día en kimono suele ser una turista. El rincón más bonito es Shirakawa, el canal con puentecitos y cerezos. Ven hacia las 18, cuando se encienden los farolillos, y camina despacio."
+   ],
+   "kinkakuji": [
+    "Un pabellón cubierto de pan de oro que se refleja en un estanque. Parece irreal, y sin embargo ahí está.",
+    "Abre 9-17, 500 yenes. El recorrido es de sentido único y se hace en 40 minutos. Ven a la hora de abrir o en la última media hora. De aquí a Ryoan-ji hay 20 minutos a pie.",
+    "El pabellón dorado sobre el agua",
+    "Era la villa de un shogun, Ashikaga Yoshimitsu, que la quiso en 1397; a su muerte se convirtió en templo zen. Pero lo que ves es una reconstrucción de 1955: cinco años antes un joven monje le había prendido fuego. El escritor Mishima hizo de ello una novela. Los tres pisos tienen tres estilos distintos, y en lo alto hay un fénix de bronce dorado. Con nieve es un espectáculo raro, y toda la ciudad corre a fotografiarlo."
+   ],
+   "ryoanji": [
+    "El jardín zen más famoso del mundo: quince piedras, grava blanca, un muro de tierra. Nada más.",
+    "La entrada cuesta unos 600 yenes. Ve temprano: sentado en los escalones de madera, en silencio, funciona; con cien personas alrededor, mucho menos. Hay que descalzarse.",
+    "Quince piedras y ninguna explicación",
+    "Lo mires desde donde lo mires, ves como mucho catorce piedras: una siempre queda oculta. Nadie sabe quién lo hizo ni qué significa: islas en el mar, una tigresa que cruza el río con sus crías, o nada. Probablemente es de finales del siglo XV. No intentes entenderlo: elige un sitio y quédate diez minutos. Detrás, busca la pila de piedra para el agua, con una inscripción que dice más o menos: solo sé que tengo bastante. Luego da la vuelta al estanque, que casi todos se saltan."
+   ],
+   "ginkakuji": [
+    "El pabellón de plata, que de plata no tiene nada, y su jardín de arena y musgo. De aquí sale un paseo junto a un canal.",
+    "Desde abril de 2026 la entrada cuesta 1.000 yenes. Abre 8:30-17, en invierno 9-16:30. El paseo es gratis, unos 2 kilómetros hacia el sur: calcula 40 minutos sin prisa.",
+    "Arena, musgo y un canal de cerezos",
+    "Lo quiso el shogun Yoshimasa en 1482, como respuesta al pabellón dorado de su abuelo. La plata nunca llegó, pero aquí nació mucho de lo que hoy llamamos estilo japonés: la ceremonia del té, las habitaciones con tatami, la belleza de las cosas sencillas. El cono de arena perfecto quizá sirva para reflejar la luna. Sube al mirador y luego sigue el canal: toma el nombre de un filósofo, Nishida, que paseaba por él cada mañana. A principios de abril es un túnel de cerezos."
+   ],
+   "arashiyama": [
+    "Un sendero entre bambús altísimos, un río con su puente de madera y colinas alrededor: la mejor escapada sin salir de la ciudad.",
+    "El sendero es gratis y siempre está abierto, pero es corto: antes de las 7:30 es mágico, a mediodía es una cola. Tren JR de Kioto a Saga-Arashiyama, unos 15 minutos.",
+    "Bambús al amanecer y el puente del río",
+    "Cuando hay viento los bambús crujen y chocan entre sí: es un sonido que Japón ha puesto entre los que hay que proteger. Tras el sendero no des la vuelta: sigue hasta la villa Okochi Sanso, el jardín de un actor de cine mudo, donde la entrada incluye un té verde. Luego baja al puente Togetsukyo. Si te quedan fuerzas, el parque de los monos está a veinte minutos de subida. Más al norte, hacia Adashino Nenbutsu-ji, hay calles antiguas casi vacías y ocho mil pequeñas estatuas de piedra."
+   ],
+   "tenryuji": [
+    "El templo zen de Arashiyama, con un jardín que usa las montañas de verdad como fondo. Una puerta trasera da al bosque de bambú.",
+    "Abre 8:30-17. El jardín cuesta 500 yenes, otros 300 para entrar en los edificios. Ve primero a los bambús, muy temprano, y luego aquí al abrir.",
+    "El jardín que toma prestadas las montañas",
+    "Lo fundó en 1339 un shogun que quería calmar al espíritu del emperador al que había traicionado. Los edificios se han quemado ocho veces y los de hoy son recientes, pero el jardín sigue siendo el de Muso Soseki, monje y gran jardinero, de hace casi setecientos años. La técnica se llama shakkei, paisaje prestado: el estanque, las rocas y luego, sin frontera, las colinas. Siéntate en la veranda de madera. En otoño los arces son espectaculares, y dentro hay un restaurante de cocina vegetariana de los monjes."
+   ],
+   "nijo": [
+    "El palacio de los shogunes en la ciudad: puertas correderas pintadas con tigres y pinos dorados, y un suelo que canta cuando lo pisas.",
+    "Entrada 8:45-16, cierre a las 17. Con el palacio Ninomaru cuesta 1.300 yenes. El palacio cierra los martes en enero, julio, agosto y diciembre, y unos días a fin de año.",
+    "El palacio de los shogunes y su suelo",
+    "Los suelos «de ruiseñor» trinan a cada paso. Se cuenta que servían para oír llegar a los asesinos, pero quizá sea solo el efecto de los clavos que rozan en la madera. Las salas son un mensaje político: cuanto más importante era el visitante, más adentro podía llegar, y los tigres debían intimidarlo. Aquí, en 1867, el último shogun anunció que devolvía el poder al emperador: terminaban casi setecientos años de gobierno samurái. Dentro no se hacen fotos. Fuera, los jardines son preciosos con los ciruelos en flor a finales de febrero."
+   ],
+   "nishiki": [
+    "Una calle cubierta de casi 400 metros con más de cien tiendas: pescado, té, encurtidos, cuchillos, dulces de arroz. Es la cocina de Kioto.",
+    "Ven hacia las 10-11: muchos puestos cierran entre las 17 y las 18, y algunos descansan el miércoles. Se come de pie delante del puesto, no andando.",
+    "La cocina de Kioto en una calle cubierta",
+    "Aquí se vende comida desde hace cuatrocientos años: el agua fría del subsuelo mantenía fresco el pescado cuando no había neveras. Algunas tiendas son de la misma familia desde hace generaciones. Prueba el tamagoyaki, la tortilla dulce enrollada, el tofu frito, los encurtidos y las brochetas de pulpo con un huevo de codorniz dentro. Aritsugu hace cuchillos desde 1560: te graban el nombre. Hoy es muy turístico, y algún puesto ha subido los precios: mira el cartel antes de pedir."
+   ],
+   "pontocho": [
+    "Un callejón de dos metros de ancho lleno de restaurantes y farolillos, paralelo al río. De noche es el rincón más vivo y bonito del centro.",
+    "De mayo a septiembre más o menos los restaurantes montan terrazas de madera sobre el río: reserva. Para gastar poco compra algo y siéntate en la orilla, como los estudiantes.",
+    "Farolillos, restaurantes y la orilla del río",
+    "Es uno de los cinco barrios de las geiko, y tras el atardecer puedes cruzarte con una que camina deprisa. Los menús en inglés ya son comunes, pero los locales son minúsculos: si te dicen que no, a menudo es solo que está lleno. Las terrazas se llaman yuka, y sirven para escapar del calor húmedo del verano. Junto al río las parejas se sientan todas a la misma distancia unas de otras: en Kioto se bromea mucho con ello. Río arriba, donde se unen los dos brazos, se cruza saltando sobre piedras con forma de tortuga."
+   ],
+   "tofukuji": [
+    "Un puente de madera sobre un valle de arces y cuatro jardines zen de diseño moderno, a una parada de tren del centro.",
+    "El puente cuesta 600 yenes y los jardines 500-600, o unos 1.000 juntos; de mediados de noviembre a principios de diciembre el puente cuesta 1.000 yenes. En esas semanas llega al abrir, a las 8:30: luego se llena.",
+    "El puente sobre los arces",
+    "Es uno de los grandes templos zen de la ciudad, fundado en 1236, y su puerta es la más antigua de su tipo en Japón. En otoño el valle bajo el puente Tsutenkyo se vuelve todo rojo; el resto del año, verde y casi vacío, es igual de bonito. Los jardines de la Sala del Abad son de 1939: Mirei Shigemori reutilizó viejas piedras del templo para hacer un tablero de ajedrez de musgo que parece arte contemporáneo. Desde aquí Fushimi Inari está a veinte minutos a pie: es fácil unir las dos visitas."
+   ],
+   "nara": [
+    "La primera capital estable de Japón, a 45 minutos en tren: un Buda de bronce de quince metros y más de mil ciervos sueltos por el parque.",
+    "Tren rápido JR 720 yenes, o Kintetsu 760 yenes, que llega más cerca del parque. El Todai-ji cuesta 800 yenes. A los ciervos dales solo sus galletas, y sujeta bien mapas y meriendas.",
+    "El gran Buda y los ciervos del parque",
+    "El Todai-ji es uno de los edificios de madera más grandes del mundo, y eso que el actual, de 1709, es un tercio más pequeño que el original. El Buda se terminó en el año 752 y se llevó casi todo el bronce del país. Detrás, un pilar tiene un agujero del ancho de una de sus fosas nasales: quien pasa por él, se dice, alcanzará la iluminación. Los ciervos se consideran mensajeros de los dioses; algunos hacen una reverencia por una galleta, otros te tiran de la chaqueta. Sigue hasta el santuario Kasuga, con tres mil faroles de piedra y bronce entre los árboles."
+   ]
+  }
+ },
+ "fr": {
+  "intro": [
+   "Pendant plus de mille ans, Kyoto fut la capitale du Japon, et elle a gardé ce qui a disparu ailleurs : quelque deux mille temples et sanctuaires, des jardins, des maisons de bois, de vieux métiers. Autour s’étend une ville moderne, avec sa circulation et ses immeubles gris : la beauté se cherche derrière les murs.",
+   "Le secret, c’est de se lever tôt. À 7 h du matin, les lieux célèbres sont silencieux ; à 11 h, ils sont pleins. En trois jours on voit l’essentiel, avec cinq on ajoute les temples plus calmes et une journée à Nara."
+  ],
+  "when": [
+   [
+    "De mars à mai",
+    "Les cerisiers fleurissent en général entre fin mars et début avril, une dizaine de jours : c’est le plus beau spectacle, et le moment le plus fréquenté et le plus cher. À partir de mi-avril, il fait délicieux. Évitez la Golden Week, du 29 avril au 5 mai, quand tout le Japon voyage."
+   ],
+   [
+    "Octobre et novembre",
+    "Air limpide et températures parfaites. Les érables rougissent surtout entre mi-novembre et début décembre. Réservez des mois à l’avance."
+   ],
+   [
+    "De décembre à février",
+    "Froid mais souvent ensoleillé, avec peu de touristes et des prix bas. Les temples sous un voile de neige sont inoubliables. Entre le 29 décembre et le 3 janvier, beaucoup de boutiques et de restaurants ferment."
+   ],
+   [
+    "De juin à septembre",
+    "Juin et juillet sont les mois des pluies, août est très chaud et humide, plus de 33 degrés ; en septembre, des typhons peuvent passer. En échange, il y a le Gion Matsuri, la grande fête de juillet, et le 16 août on allume des feux sur les montagnes."
+   ]
+  ],
+  "seasons": [
+   [
+    "Printemps",
+    "Matins frais et après-midi doux. Prenez une veste légère et des chaussures faciles à enlever."
+   ],
+   [
+    "Été",
+    "Humide et lourd, car la ville est entourée de montagnes. Visitez à l’aube, puis cherchez la climatisation."
+   ],
+   [
+    "Automne",
+    "Il fait encore chaud en septembre ; octobre et novembre sont secs et lumineux."
+   ],
+   [
+    "Hiver",
+    "Froid sec le jour, près de zéro la nuit. On marche sans chaussures dans les temples : grosses chaussettes."
+   ]
+  ],
+  "itin": [
+   [
+    "Le meilleur en une journée",
+    "Fushimi Inari à 7 h, avant la foule. Puis Kiyomizu-dera et les rues de Higashiyama, avec un déjeuner en chemin. L’après-midi, le sanctuaire Yasaka et Gion au couchant, dîner à Pontocho."
+   ],
+   [
+    "Le vieux Kyoto",
+    "Kiyomizu-dera à l’aube, puis descendez doucement Sannenzaka et Ninenzaka pendant que les boutiques ouvrent. Déjeuner au marché Nishiki, pause à l’hôtel, et retour à Gion quand les lanternes s’allument."
+   ],
+   [
+    "Portiques rouges et shoguns",
+    "Fushimi Inari très tôt, jusqu’au carrefour avec la vue. À pied jusqu’au Tofuku-ji et ses jardins. L’après-midi, le château de Nijo : dernière entrée à 16 h. La soirée dans le centre."
+   ],
+   [
+    "Bambous, zen et or",
+    "La bambouseraie avant 7 h 30, le jardin du Tenryu-ji à l’ouverture, petit déjeuner au bord de la rivière. Puis le petit tram Randen vers le Ryoan-ji et, en fin d’après-midi, le Pavillon d’or."
+   ],
+   [
+    "Le chemin de la Philosophie",
+    "Le Ginkaku-ji à l’ouverture, puis à pied le long du canal jusqu’au Nanzen-ji, avec son aqueduc de briques. Déjeuner de tofu à côté, sanctuaire Heian l’après-midi et soirée libre."
+   ],
+   [
+    "Excursion à Nara",
+    "Train le matin, puis à pied entre le parc aux cerfs, le grand Bouddha et le sanctuaire Kasuga. Déjeuner dans le vieux quartier de Naramachi. S’il reste du temps, arrêtez-vous au retour à Uji, la ville du thé."
+   ]
+  ],
+  "zones": [
+   "Au cœur de la vieille ville : tôt le matin et le soir, les rues sont à vous. Le quartier le plus beau et le plus cher, avec beaucoup de ryokan.",
+   "Le centre animé, entre boutiques, restaurants et rivière, à dix minutes à pied de Gion. Le meilleur choix pour une première fois.",
+   "Pratique pour les trains, l’aéroport et les excursions, avec des hôtels pour tous les budgets. Peu d’ambiance, mais on part en un instant.",
+   "Central et calme, sur le métro, avec beaucoup d’hôtels neufs et un bon rapport qualité-prix.",
+   "Rivière, montagnes et silence le soir. Romantique pour une nuit, peu commode comme base pour tout le séjour.",
+   "Près des portiques rouges et des brasseries de saké. Un quartier simple, bon marché et bien relié en train."
+  ],
+  "food": [
+   "La grande cuisine de Kyoto : de nombreux petits plats de saison, servis comme des œuvres d’art. Le midi coûte bien moins cher que le soir.",
+   "La cuisine de la maison : légumes, tofu et poisson en petits bols. Légère, bonne et pas chère.",
+   "Tofu mijoté doucement dans un bouillon d’algues. C’est la spécialité autour du Nanzen-ji et à Arashiyama.",
+   "Nouilles de sarrasin en bouillon avec un hareng sucré : nées à Kyoto, loin de la mer.",
+   "Celui de Kyoto est souvent épais, au poulet ou à la sauce soja. Il se mange en quinze minutes, environ 1 000 yens.",
+   "Le thé vert en poudre vient d’Uji, tout près. Goûtez-le dans un salon de thé, avec une petite douceur, puis aussi en glace.",
+   "Douceurs à la farine de riz et à la cannelle, moelleuses et fourrées de pâte de haricots. Le cadeau à rapporter.",
+   "Légumes marinés : à Kyoto, c’est une affaire sérieuse. Beaucoup de boutiques font goûter avant l’achat."
+  ],
+  "foodtip": "Beaucoup de restaurants ont peu de places : réservez pour le dîner ou arrivez à l’ouverture, vers 17 h 30. On ne laisse pas de pourboire. Prévoyez des espèces pour les petites adresses. Si vous êtes végétarien, cherchez la cuisine des temples, shojin ryori, car le bouillon de poisson est presque partout.",
+  "move": [
+   [
+    "Depuis l’aéroport du Kansai",
+    "Le train Haruka rejoint Kyoto en 80 minutes environ, toutes les demi-heures : 3 060 yens sans place réservée, 3 590 avec. Il y a aussi un bus de l’aéroport."
+   ],
+   [
+    "Depuis Tokyo et Osaka",
+    "Shinkansen depuis Tokyo en 2 heures 15 environ. Depuis Osaka, le train JR ordinaire suffit, environ 30 minutes."
+   ],
+   [
+    "En ville",
+    "Métro et trains sont plus rapides que les bus, pleins et lents aux heures de pointe. Pour l’est, prenez la ligne Keihan ; pour Arashiyama, la JR. Les distances sont longues, mais dans chaque quartier on marche."
+   ],
+   [
+    "Quel billet",
+    "Un bus coûte 230 yens, le pass d’une journée métro et bus 1 100 yens. Entre avril 2027 et mars 2028, ils augmenteront : 360 yens le trajet et 1 500 le pass pour les non-résidents ; la date exacte n’est pas encore fixée. La carte rechargeable ICOCA est pratique, y compris sur le téléphone."
+   ],
+   [
+    "À vélo",
+    "La ville est presque plate et c’est un plaisir de la parcourir à vélo. Garez-vous seulement aux emplacements marqués : les vélos mal garés sont enlevés."
+   ]
+  ],
+  "costs": [
+   [
+    "Économique",
+    "environ 60 €",
+    "Lit en auberge, ramen et supérettes, transports et deux temples."
+   ],
+   [
+    "Moyenne",
+    "environ 150 €",
+    "Chambre dans un bon hôtel, déjeuner et dîner au restaurant, transports et trois ou quatre entrées."
+   ],
+   [
+    "Haute",
+    "dès 400 €",
+    "Ryokan avec dîner kaiseki, taxis et guides privés."
+   ]
+  ],
+  "costnote": "Estimations par personne et par jour, hors vol, avec un change d’environ 175 yens pour un euro (décembre 2026). La taxe de séjour s’ajoute ; elle a augmenté en mars 2026 : 400 yens par nuit pour les chambres de 6 000 à 19 999 yens par personne, 1 000 yens jusqu’à 49 999, et bien plus dans les hôtels de luxe.",
+  "tips": [
+   [
+    "Levez-vous tôt",
+    "Fushimi Inari et les bambous sont toujours ouverts, Kiyomizu-dera ouvre à 6 h. Une aube vaut mieux que trois après-midi dans la file."
+   ],
+   [
+    "Dans les temples",
+    "Retirez vos chaussures là où il y a des étagères, parlez bas et vérifiez si les photos sont permises. Beaucoup ferment à 17 h, dernière entrée une demi-heure avant."
+   ],
+   [
+    "Espèces",
+    "Presque tous les temples et beaucoup de petites adresses veulent des espèces. Les distributeurs des 7-Eleven acceptent les cartes étrangères."
+   ],
+   [
+    "Les valises",
+    "Bus et trams n’ont pas de place. Depuis la gare ou l’hôtel, on peut expédier ses bagages vers une autre ville pour quelques milliers de yens : ils arrivent en général le lendemain."
+   ],
+   [
+    "Bonnes manières",
+    "On ne mange pas en marchant, on ne téléphone pas dans les transports et on fait la queue. Les poubelles sont rares : gardez un sachet pour vos déchets."
+   ],
+   [
+    "Urgences",
+    "Police 110, ambulance et pompiers 119. L’application Safety Tips prévient en anglais des séismes et des typhons."
+   ]
+  ],
+  "teaser": "Temples, jardins zen et ruelles de bois : mille ans de Japon, à découvrir tôt le matin.",
+  "facts": [
+   "3–5 jours",
+   "fin mars–mai, octobre–novembre",
+   "environ 150 € par jour"
+  ],
+  "src": "Moyennes 1991–2020 de la station météo de Kyoto (Agence météorologique japonaise).",
+  "places": {
+   "fushimi": [
+    "Des milliers de portiques rouges, les torii, l’un après l’autre sur une montagne sacrée. C’est l’image la plus célèbre de Kyoto, et c’est encore mieux en vrai.",
+    "C’est gratuit et ouvert jour et nuit. Allez-y avant 8 h ou après le coucher du soleil. La gare JR Inari est juste en face, à 5 minutes de la gare de Kyoto.",
+    "Le tunnel des mille portiques rouges",
+    "Inari est la divinité du riz et des affaires : chaque portique est le don d’une entreprise ou d’une famille, dont le nom est écrit au dos. Les renards de pierre sont ses messagers ; beaucoup tiennent dans la gueule la clé du grenier. Presque tout le monde s’arrête après dix minutes. Continuez : plus on monte, plus on est seul, parmi les autels couverts de mousse et les chats. Le tour complet de la montagne prend deux à trois heures ; jusqu’au carrefour de Yotsutsuji, avec sa vue sur la ville, comptez une heure et demie aller-retour."
+   ],
+   "kiyomizu": [
+    "Un grand temple en bois à flanc de colline, avec une terrasse suspendue au-dessus des arbres et toute la ville devant soi.",
+    "Il ouvre à 6 h : à cette heure, c’est le calme et la lumière est superbe. Le billet coûte 500 yens. Certains soirs de printemps et d’automne, il ouvre aussi, illuminé.",
+    "La terrasse de bois au-dessus des arbres",
+    "La terrasse, haute de treize mètres, repose sur des piliers emboîtés sans un seul clou. En japonais, « sauter de la scène de Kiyomizu » veut dire prendre une décision courageuse : à l’époque d’Edo, certains le faisaient vraiment, dans l’espoir d’un miracle. Le nom signifie eau pure : sous la salle principale coulent trois filets d’eau qui, dit-on, apportent santé, réussite dans les études et chance en amour. Buvez à un seul, deux au plus : les trois, c’est être trop gourmand."
+   ],
+   "higashiyama": [
+    "Les rues en pente du vieux Kyoto : maisons de bois, salons de thé, boutiques de céramique et, au bout, une pagode de cinq étages.",
+    "Descendez de Kiyomizu-dera par Sannenzaka et Ninenzaka. De 10 h à 17 h, c’est bondé : à 7 h du matin, ces mêmes rues sont à vous. Les boutiques ouvrent vers 10 h.",
+    "Maisons de bois et escaliers de pierre",
+    "Sannenzaka signifie la pente des trois ans : si l’on y trébuche, dit la légende, on récolte trois ans de malheur. Les boutiques voisines vendent des calebasses porte-bonheur pour y remédier. La pagode Yasaka mesure 46 mètres et appartient à un temple vieux d’environ 1 400 ans ; celle que vous voyez date de 1440. Le Starbucks de Ninenzaka, sans enseigne lumineuse, occupe une maison centenaire avec tatamis. Continuez vers le nord jusqu’au parc Maruyama et au sanctuaire Yasaka, superbe le soir avec ses lanternes allumées."
+   ],
+   "gion": [
+    "Le quartier des geishas, qu’on appelle geiko à Kyoto. Des maisons de thé fermées et mystérieuses, des stores de bambou et un petit canal bordé de saules.",
+    "Il est interdit d’entrer et de photographier dans les ruelles privées : l’amende va jusqu’à 10 000 yens, et les panneaux sont clairs. N’arrêtez pas les geiko : elles vont travailler.",
+    "Le quartier des geiko, à la tombée du jour",
+    "Les geiko ne sont pas ce que beaucoup imaginent : ce sont des artistes qui étudient pendant des années la danse, la musique et la conversation. Les plus jeunes, les maiko, se reconnaissent à leur kimono à longues manches et aux fleurs dans leurs cheveux. Les vraies ne posent pas pour les photos : en journée, une promeneuse en kimono est en général une touriste. Le plus joli coin est Shirakawa, le canal aux petits ponts et aux cerisiers. Venez vers 18 h, quand les lanternes s’allument, et marchez doucement."
+   ],
+   "kinkakuji": [
+    "Un pavillon couvert de feuilles d’or qui se reflète dans un étang. On le croirait irréel, et pourtant il est là.",
+    "Ouvert 9 h-17 h, 500 yens. Le parcours est à sens unique et prend 40 minutes. Venez à l’ouverture ou dans la dernière demi-heure. D’ici au Ryoan-ji, il y a 20 minutes à pied.",
+    "Le pavillon d’or sur l’eau",
+    "C’était la villa d’un shogun, Ashikaga Yoshimitsu, qui la fit bâtir en 1397 ; à sa mort, elle devint un temple zen. Mais ce que vous voyez est une reconstruction de 1955 : cinq ans plus tôt, un jeune moine y avait mis le feu. L’écrivain Mishima en a tiré un roman. Les trois étages ont trois styles différents, et au sommet se dresse un phénix de bronze doré. Sous la neige, c’est un spectacle rare, et toute la ville court le photographier."
+   ],
+   "ryoanji": [
+    "Le jardin zen le plus célèbre du monde : quinze pierres, du gravier blanc, un mur de terre. Rien d’autre.",
+    "Le billet coûte environ 600 yens. Allez-y tôt : assis sur les marches de bois, en silence, cela marche ; avec cent personnes autour, beaucoup moins. On retire ses chaussures.",
+    "Quinze pierres et aucune explication",
+    "D’où qu’on le regarde, on voit au plus quatorze pierres : une reste toujours cachée. Personne ne sait qui l’a fait ni ce qu’il signifie : des îles dans la mer, une tigresse traversant la rivière avec ses petits, ou rien. Il date sans doute de la fin du XVe siècle. N’essayez pas de comprendre : choisissez une place et restez dix minutes. Derrière, cherchez la vasque de pierre, avec une inscription qui dit à peu près : je sais seulement que j’ai assez. Faites ensuite le tour de l’étang, que presque tout le monde oublie."
+   ],
+   "ginkakuji": [
+    "Le pavillon d’argent, qui n’a rien d’argenté, et son jardin de sable et de mousse. D’ici part une promenade le long d’un canal.",
+    "Depuis avril 2026, le billet coûte 1 000 yens. Ouvert 8 h 30-17 h, en hiver 9 h-16 h 30. Le chemin est gratuit, environ 2 kilomètres vers le sud : comptez 40 minutes sans se presser.",
+    "Sable, mousse et un canal de cerisiers",
+    "Le shogun Yoshimasa le voulut en 1482, en réponse au pavillon d’or de son grand-père. L’argent n’est jamais venu, mais c’est ici qu’est né une bonne part de ce qu’on appelle le style japonais : la cérémonie du thé, les pièces à tatamis, la beauté des choses simples. Le cône de sable parfait sert peut-être à refléter la lune. Montez au point de vue, puis suivez le canal : il doit son nom à un philosophe, Nishida, qui y marchait chaque matin. Début avril, c’est un tunnel de cerisiers."
+   ],
+   "arashiyama": [
+    "Un sentier parmi des bambous immenses, une rivière avec son pont de bois et des collines autour : la plus belle sortie sans quitter la ville.",
+    "Le sentier est gratuit et toujours ouvert, mais court : avant 7 h 30 il est magique, à midi c’est une file d’attente. Train JR de Kyoto à Saga-Arashiyama, environ 15 minutes.",
+    "Les bambous à l’aube et le pont",
+    "Quand il y a du vent, les bambous grincent et s’entrechoquent : le Japon a classé ce son parmi ceux à préserver. Après le sentier, ne revenez pas sur vos pas : continuez jusqu’à la villa Okochi Sanso, le jardin d’un acteur du cinéma muet, où le billet comprend un thé vert. Descendez ensuite au pont Togetsukyo. S’il vous reste de l’énergie, le parc des singes est à vingt minutes de montée. Plus au nord, vers Adashino Nenbutsu-ji, on trouve des rues anciennes presque vides et huit mille petites statues de pierre."
+   ],
+   "tenryuji": [
+    "Le temple zen d’Arashiyama, avec un jardin qui a de vraies montagnes pour décor. Une porte à l’arrière donne sur la bambouseraie.",
+    "Ouvert 8 h 30-17 h. Le jardin coûte 500 yens, plus 300 pour entrer dans les bâtiments. Voyez d’abord les bambous, très tôt, puis venez ici à l’ouverture.",
+    "Le jardin qui emprunte les montagnes",
+    "Il fut fondé en 1339 par un shogun qui voulait apaiser l’esprit de l’empereur qu’il avait trahi. Les bâtiments ont brûlé huit fois et ceux d’aujourd’hui sont récents, mais le jardin est toujours celui de Muso Soseki, moine et grand jardinier, d’il y a près de sept cents ans. La technique s’appelle shakkei, le paysage emprunté : l’étang, les rochers puis, sans frontière, les collines. Asseyez-vous sur la véranda en bois. En automne, les érables sont spectaculaires, et un restaurant y sert la cuisine végétarienne des moines."
+   ],
+   "nijo": [
+    "Le palais des shoguns en ville : des portes coulissantes peintes de tigres et de pins dorés, et un plancher qui chante quand on y marche.",
+    "Entrée 8 h 45-16 h, fermeture à 17 h. Avec le palais Ninomaru, 1 300 yens. Le palais ferme le mardi en janvier, juillet, août et décembre, et quelques jours en fin d’année.",
+    "Le palais des shoguns et son plancher",
+    "Les planchers « du rossignol » gazouillent à chaque pas. On raconte qu’ils servaient à entendre venir les assassins, mais ce n’est peut-être que l’effet des clous qui frottent dans le bois. Les salles sont un message politique : plus le visiteur était important, plus loin il pouvait entrer, et les tigres devaient l’intimider. Ici, en 1867, le dernier shogun annonça qu’il rendait le pouvoir à l’empereur : c’était la fin de près de sept cents ans de règne des samouraïs. Pas de photos à l’intérieur. Dehors, les jardins sont superbes avec les pruniers fin février."
+   ],
+   "nishiki": [
+    "Une rue couverte de près de 400 mètres avec plus de cent boutiques : poisson, thé, légumes marinés, couteaux, douceurs de riz. C’est la cuisine de Kyoto.",
+    "Venez vers 10-11 h : beaucoup d’étals ferment entre 17 h et 18 h, et certains se reposent le mercredi. On mange debout devant l’étal, pas en marchant.",
+    "La cuisine de Kyoto dans une rue couverte",
+    "On y vend de la nourriture depuis quatre cents ans : l’eau froide du sous-sol gardait le poisson frais avant les réfrigérateurs. Certaines boutiques appartiennent à la même famille depuis des générations. Goûtez le tamagoyaki, l’omelette sucrée roulée, le tofu frit, les légumes marinés et les brochettes de poulpe avec un œuf de caille à l’intérieur. Aritsugu fabrique des couteaux depuis 1560 : on y grave votre nom. C’est aujourd’hui très touristique, et certains étals ont augmenté leurs prix : regardez l’affiche avant de commander."
+   ],
+   "pontocho": [
+    "Une ruelle de deux mètres de large pleine de restaurants et de lanternes, parallèle à la rivière. Le soir, c’est le coin le plus vivant et le plus beau du centre.",
+    "De mai à septembre environ, les restaurants installent des terrasses en bois au-dessus de la rivière : réservez. Pour dépenser peu, achetez de quoi manger et asseyez-vous sur la berge, comme les étudiants.",
+    "Lanternes, restaurants et berges",
+    "C’est l’un des cinq quartiers de geiko, et après le coucher du soleil on peut en croiser une qui marche d’un pas pressé. Les menus en anglais sont désormais courants, mais les salles sont minuscules : si l’on vous dit non, c’est souvent simplement complet. Les terrasses s’appellent yuka et servent à fuir la chaleur moite de l’été. Au bord de l’eau, les couples s’assoient tous à la même distance les uns des autres : on en plaisante beaucoup à Kyoto. En amont, là où les deux bras se rejoignent, on traverse en sautant sur des pierres en forme de tortue."
+   ],
+   "tofukuji": [
+    "Un pont de bois au-dessus d’un vallon d’érables et quatre jardins zen au dessin moderne, à un arrêt de train du centre.",
+    "Le pont coûte 600 yens et les jardins 500-600, ou environ 1 000 ensemble ; de mi-novembre à début décembre, le pont coûte 1 000 yens. Ces semaines-là, arrivez à l’ouverture, à 8 h 30 : ensuite, c’est la foule.",
+    "Le pont au-dessus des érables",
+    "C’est l’un des grands temples zen de la ville, fondé en 1236, et sa porte est la plus ancienne du genre au Japon. En automne, le vallon sous le pont Tsutenkyo devient tout rouge ; le reste de l’année, vert et presque vide, il est tout aussi beau. Les jardins de la salle de l’Abbé datent de 1939 : Mirei Shigemori réutilisa de vieilles pierres du temple pour créer un damier de mousse qui ressemble à de l’art contemporain. D’ici, Fushimi Inari est à vingt minutes à pied : on combine facilement les deux visites."
+   ],
+   "nara": [
+    "La première capitale stable du Japon, à 45 minutes en train : un Bouddha de bronze de quinze mètres et plus de mille cerfs en liberté dans le parc.",
+    "Train rapide JR 720 yens, ou Kintetsu 760 yens, qui arrive plus près du parc. Le Todai-ji coûte 800 yens. Ne donnez aux cerfs que leurs biscuits, et tenez bien cartes et goûters.",
+    "Le grand Bouddha et les cerfs du parc",
+    "Le Todai-ji est l’un des plus grands bâtiments en bois du monde, et pourtant l’actuel, de 1709, est d’un tiers plus petit que l’original. Le Bouddha fut achevé en 752 et demanda presque tout le bronze du pays. Derrière lui, un pilier est percé d’un trou large comme l’une de ses narines : qui s’y faufile, dit-on, atteindra l’éveil. Les cerfs sont considérés comme les messagers des dieux ; certains s’inclinent pour un biscuit, d’autres tirent votre veste. Continuez jusqu’au sanctuaire Kasuga, avec trois mille lanternes de pierre et de bronze parmi les arbres."
+   ]
+  }
+ }
+}
