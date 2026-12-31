@@ -1,0 +1,119 @@
+{
+ "eiffel": {
+  "author": "Guillaume Cattiaux",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_view_from_the_Trocadero,_1_July_2008.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "edited": true
+ },
+ "louvre": {
+  "author": "Benh Lieu Song",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+  "w": 640,
+  "h": 356,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "edited": true
+ },
+ "notredame": {
+  "author": "iMahesh",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Complete_west_facade_of_Notre-Dame_de_Paris_with_twin_towers_and_portals.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "edited": true
+ },
+ "saintechapelle": {
+  "author": "Dudva",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Saint-Chapelle_in_Paris.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "edited": true
+ },
+ "orsay": {
+  "author": "Daniel Lu",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Musee_d_Orsay_main_hall_Paris_2023_dllu.jpg",
+  "w": 640,
+  "h": 473,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "orangerie": {
+  "author": "Sailko",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Claude_monet,_Ninfee_e_Nuvole,_1920-1926_(orangerie)_03.JPG",
+  "w": 640,
+  "h": 352,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "arc": {
+  "author": "bslax28",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_from_the_Champs-Élysées,_Paris_17_September_2017_02.jpg",
+  "w": 640,
+  "h": 638,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "montmartre": {
+  "author": "Terragio67",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Basilique_du_Sacré-Cœur_de_Montmartre_-_Paris_-_GT-01_-_2024.jpg",
+  "w": 640,
+  "h": 640,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "marais": {
+  "author": "L. Bourdaire",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Paris-place-vosges.jpg",
+  "w": 640,
+  "h": 424,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "luxembourg": {
+  "author": "Eutouring",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chairs_at_Jardin_du_Luxembourg.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "latino": {
+  "author": "Philippe",
+  "license": "CC BY-SA 2.0 FR",
+  "source": "https://commons.wikimedia.org/wiki/File:Panthéon_de_Paris_(façade,_depuis_la_rue_Souflot).jpg",
+  "w": 640,
+  "h": 425,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/fr"
+ },
+ "canal": {
+  "author": "Moonik",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Canal_Saint-Martin_-_Passerelle_des_Douanes_002.JPG",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "edited": true
+ },
+ "pere": {
+  "author": "Pierre-Yves Beaudouin",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cemetery_Père-Lachaise_in_autumn_01.jpg",
+  "w": 640,
+  "h": 465,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "versailles": {
+  "author": "Trizek",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Facade_principale_du_château_de_Versailles,_côté_jardins_-_DSC_0600.jpg",
+  "w": 640,
+  "h": 425,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ }
+}

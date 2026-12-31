@@ -1,0 +1,1371 @@
+{
+ "checked": "2026-12-31",
+ "climate": {
+  "max": [
+   7.6,
+   8.8,
+   12.8,
+   16.6,
+   20.2,
+   23.4,
+   25.7,
+   25.6,
+   21.5,
+   16.5,
+   11.1,
+   8.0
+  ],
+  "min": [
+   3.2,
+   3.3,
+   5.6,
+   7.9,
+   11.1,
+   14.2,
+   16.2,
+   16.0,
+   13.0,
+   9.9,
+   6.2,
+   3.8
+  ],
+  "rain": [
+   47.6,
+   41.8,
+   45.2,
+   45.8,
+   69.0,
+   51.3,
+   59.4,
+   58.0,
+   44.7,
+   55.2,
+   54.3,
+   62.0
+  ],
+  "days": [
+   9.9,
+   9.1,
+   9.5,
+   8.6,
+   9.2,
+   8.3,
+   7.4,
+   8.1,
+   7.5,
+   9.5,
+   10.4,
+   11.4
+  ],
+  "sun": [
+   59,
+   84,
+   135,
+   177,
+   201,
+   204,
+   222,
+   215,
+   175,
+   119,
+   70,
+   57
+  ]
+ },
+ "when_months": [
+  [
+   4,
+   5,
+   6
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ ],
+ "when_stars": [
+  3,
+  3,
+  2,
+  2
+ ],
+ "places": [
+  {
+   "id": "eiffel",
+   "n": {
+    "it": "Torre Eiffel",
+    "en": "Eiffel Tower",
+    "es": "Torre Eiffel",
+    "fr": "Tour Eiffel"
+   },
+   "q": "Tour Eiffel",
+   "a": "Avenue Gustave Eiffel, 7e",
+   "u": "https://www.toureiffel.paris/"
+  },
+  {
+   "id": "louvre",
+   "n": {
+    "it": "Louvre",
+    "en": "The Louvre",
+    "es": "Louvre",
+    "fr": "Louvre"
+   },
+   "q": "Musée du Louvre",
+   "a": "Rue de Rivoli, 1er",
+   "u": "https://www.louvre.fr/"
+  },
+  {
+   "id": "notredame",
+   "n": {
+    "it": "Notre-Dame",
+    "en": "Notre-Dame",
+    "es": "Notre-Dame",
+    "fr": "Notre-Dame"
+   },
+   "q": "Cathédrale Notre-Dame de Paris",
+   "a": "Parvis Notre-Dame, 4e",
+   "u": "https://www.notredamedeparis.fr/"
+  },
+  {
+   "id": "saintechapelle",
+   "n": "Sainte-Chapelle",
+   "a": "10 Boulevard du Palais, 1er",
+   "u": "https://www.sainte-chapelle.fr/"
+  },
+  {
+   "id": "orsay",
+   "n": {
+    "it": "Museo d’Orsay",
+    "en": "Musée d’Orsay",
+    "es": "Museo de Orsay",
+    "fr": "Musée d’Orsay"
+   },
+   "q": "Musée d'Orsay",
+   "a": "Esplanade Valéry Giscard d’Estaing, 7e",
+   "u": "https://www.musee-orsay.fr/"
+  },
+  {
+   "id": "orangerie",
+   "n": {
+    "it": "Orangerie e Tuileries",
+    "en": "Orangerie and Tuileries",
+    "es": "Orangerie y Tullerías",
+    "fr": "Orangerie et Tuileries"
+   },
+   "q": "Musée de l'Orangerie",
+   "a": "Jardin des Tuileries, 1er",
+   "u": "https://www.musee-orangerie.fr/"
+  },
+  {
+   "id": "arc",
+   "n": {
+    "it": "Arco di Trionfo e Champs-Élysées",
+    "en": "Arc de Triomphe and Champs-Élysées",
+    "es": "Arco de Triunfo y Campos Elíseos",
+    "fr": "Arc de Triomphe et Champs-Élysées"
+   },
+   "q": "Arc de Triomphe",
+   "a": "Place Charles-de-Gaulle, 8e",
+   "u": "https://www.paris-arc-de-triomphe.fr/"
+  },
+  {
+   "id": "montmartre",
+   "n": {
+    "it": "Montmartre e Sacré-Cœur",
+    "en": "Montmartre and Sacré-Cœur",
+    "es": "Montmartre y Sacré-Cœur",
+    "fr": "Montmartre et Sacré-Cœur"
+   },
+   "q": "Basilique du Sacré-Cœur de Montmartre",
+   "a": "35 Rue du Chevalier-de-la-Barre, 18e",
+   "u": "https://www.sacre-coeur-montmartre.com/"
+  },
+  {
+   "id": "marais",
+   "n": {
+    "it": "Marais e Place des Vosges",
+    "en": "Le Marais and Place des Vosges",
+    "es": "El Marais y Place des Vosges",
+    "fr": "Le Marais et place des Vosges"
+   },
+   "q": "Place des Vosges",
+   "a": "Place des Vosges, 4e",
+   "u": ""
+  },
+  {
+   "id": "luxembourg",
+   "n": {
+    "it": "Giardini del Lussemburgo",
+    "en": "Luxembourg Gardens",
+    "es": "Jardines de Luxemburgo",
+    "fr": "Jardin du Luxembourg"
+   },
+   "q": "Jardin du Luxembourg",
+   "a": "Rue de Médicis, 6e",
+   "u": ""
+  },
+  {
+   "id": "latino",
+   "n": {
+    "it": "Quartiere Latino e Panthéon",
+    "en": "Latin Quarter and Panthéon",
+    "es": "Barrio Latino y Panteón",
+    "fr": "Quartier latin et Panthéon"
+   },
+   "q": "Panthéon",
+   "a": "Place du Panthéon, 5e",
+   "u": "https://www.paris-pantheon.fr/"
+  },
+  {
+   "id": "canal",
+   "n": "Canal Saint-Martin",
+   "a": "Quai de Valmy, 10e",
+   "u": ""
+  },
+  {
+   "id": "pere",
+   "n": "Père-Lachaise",
+   "q": "Cimetière du Père-Lachaise",
+   "a": "Boulevard de Ménilmontant, 20e",
+   "u": ""
+  },
+  {
+   "id": "versailles",
+   "n": {
+    "it": "Reggia di Versailles",
+    "en": "Palace of Versailles",
+    "es": "Palacio de Versalles",
+    "fr": "Château de Versailles"
+   },
+   "q": "Château de Versailles",
+   "a": "Place d’Armes, Versailles",
+   "u": "https://www.chateauversailles.fr/",
+   "out": true
+  }
+ ],
+ "itin": [
+  [
+   "notredame",
+   "saintechapelle",
+   "louvre",
+   "arc",
+   "eiffel"
+  ],
+  [
+   "notredame",
+   "saintechapelle",
+   "latino",
+   "luxembourg"
+  ],
+  [
+   "louvre",
+   "orangerie",
+   "arc",
+   "eiffel"
+  ],
+  [
+   "orsay",
+   "opera",
+   "montmartre"
+  ],
+  [
+   "marais",
+   "pere",
+   "canal"
+  ],
+  [
+   "rerc",
+   "versailles",
+   "pontneuf"
+  ]
+ ],
+ "plans": [
+  [
+   0
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "stops": {
+  "opera": {
+   "n": "Opéra Garnier",
+   "q": "Palais Garnier, Paris"
+  },
+  "rerc": {
+   "n": "Saint-Michel Notre-Dame (RER C)",
+   "q": "Gare Saint-Michel Notre-Dame, Paris"
+  },
+  "pontneuf": {
+   "n": "Pont Neuf",
+   "q": "Pont Neuf, Paris"
+  }
+ },
+ "zones": [
+  "Le Marais",
+  "Saint-Germain · Quartier latin",
+  "Opéra · Grands Boulevards",
+  "Montmartre",
+  "République · Canal Saint-Martin",
+  "Tour Eiffel · 7e"
+ ],
+ "food": [
+  "Croissant",
+  "Jambon-beurre",
+  "Soupe à l’oignon",
+  "Steak frites",
+  "Confit de canard",
+  "Galettes et crêpes",
+  "Macarons",
+  "Fromages"
+ ],
+ "quiz": {
+  "days": [
+   3,
+   5
+  ],
+  "cost_day": {
+   "low": 90,
+   "mid": 200,
+   "high": 450
+  },
+  "interests": {
+   "art": 3,
+   "food": 3,
+   "relax": 1,
+   "fun": 3
+  },
+  "company": {
+   "solo": 3,
+   "couple": 3,
+   "friends": 3,
+   "family": 2
+  },
+  "pace": "lively",
+  "size": "big",
+  "sea": false,
+  "walkable": 2,
+  "crowds": 3,
+  "day_trips": [
+   "Versailles"
+  ],
+  "months": {
+   "4": 3,
+   "5": 3,
+   "6": 3,
+   "9": 3,
+   "10": 3,
+   "7": 2,
+   "8": 2,
+   "11": 2,
+   "12": 2,
+   "1": 2,
+   "2": 2,
+   "3": 2
+  }
+ },
+ "it": {
+  "intro": [
+   "Parigi la conosci già, dai film, dai quadri e dalle canzoni, e la sorpresa è che è proprio così. I monumenti sono enormi, ma la città si capisce nelle cose piccole: un caffè sul marciapiede, il pane ancora caldo, la luce sulla Senna la sera.",
+   "È divisa in venti quartieri numerati, gli arrondissement, che girano a chiocciola dal centro. Con tre giorni vedi le due rive, i grandi musei e Montmartre. Con cinque aggiungi il Marais, il canale e Versailles."
+  ],
+  "when": [
+   [
+    "Da aprile a giugno",
+    "Il periodo più bello: 17-23 gradi, parchi in fiore, sere lunghe. Può piovere un po’ in ogni momento, ma dura poco. A maggio ci sono molti giorni festivi: controlla le chiusure."
+   ],
+   [
+    "Settembre e ottobre",
+    "La città riparte dopo le vacanze: mostre nuove, luce bellissima, meno famiglie in giro. A ottobre gli alberi lungo la Senna diventano gialli. Prenota presto: ci sono fiere e settimana della moda."
+   ],
+   [
+    "Luglio e agosto",
+    "I parigini partono e la città rallenta; ad agosto molti ristoranti e botteghe chiudono. In cambio si nuota nella Senna e si vive all’aperto. Il 14 luglio c’è la festa nazionale, con i fuochi alla Torre Eiffel."
+   ],
+   [
+    "Da novembre a marzo",
+    "Freddo, grigio e giornate corte, ma musei tranquilli e prezzi più bassi, tranne a Natale. A dicembre ci sono le luci e le vetrine dei grandi magazzini."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Fresca e variabile. Vestiti a strati e tieni un ombrello piccolo nello zaino."
+   ],
+   [
+    "Estate",
+    "Piacevole, con qualche ondata di calore sopra i 35 gradi. Non tutti gli hotel hanno l’aria condizionata: chiedi."
+   ],
+   [
+    "Autunno",
+    "Settembre è mite, novembre è umido e buio già alle 17."
+   ],
+   [
+    "Inverno",
+    "Fra 3 e 9 gradi, con poco sole. La neve è rara."
+   ]
+  ],
+  "itin": [
+   [
+    "Il meglio in una giornata",
+    "Notre-Dame la mattina presto e, accanto, la Sainte-Chapelle. Poi a piedi lungo la Senna fino al Louvre, da fuori o per una visita breve. Nel pomeriggio la terrazza dell’Arco di Trionfo e, al tramonto, la Torre Eiffel dal Trocadéro."
+   ],
+   [
+    "L’isola e la riva sinistra",
+    "Notre-Dame e Sainte-Chapelle con prenotazione. Attraversa il ponte e sali nel Quartiere Latino fino al Panthéon. Pranzo in rue Mouffetard, pomeriggio sulle sedie del Lussemburgo e sera a Saint-Germain."
+   ],
+   [
+    "Dal Louvre alla Torre Eiffel",
+    "Louvre all’apertura, pranzo alle Tuileries e poi le Ninfee dell’Orangerie. Percorri gli Champs-Élysées fino all’Arco di Trionfo e chiudi alla Torre Eiffel quando si accende. Non farlo di martedì: i due musei sono chiusi."
+   ],
+   [
+    "Impressionisti e Montmartre",
+    "Museo d’Orsay la mattina, partendo dal quinto piano. Attraversa la Senna, passa davanti all’Opéra Garnier e ai grandi magazzini, con la terrazza gratuita. Nel tardo pomeriggio sali a Montmartre e resta per la sera. Orsay è chiuso il lunedì."
+   ],
+   [
+    "La Parigi dell’est",
+    "Marais e Place des Vosges la mattina, con un falafel in rue des Rosiers. Poi il Père-Lachaise e, alla fine, l’aperitivo lungo il Canal Saint-Martin. È la giornata meno turistica e meno costosa."
+   ],
+   [
+    "Gita a Versailles",
+    "RER C fino a Versailles Château Rive Gauche, circa 45 minuti. Palazzo al primo ingresso, giardini e villaggio della regina nel pomeriggio. Al ritorno, giro in battello dal Pont Neuf con le luci accese. Versailles è chiusa il lunedì."
+   ]
+  ],
+  "zones": [
+   "Centrale, bello, pieno di locali e tutto a piedi. La scelta migliore per la prima volta, ma le camere sono piccole e care.",
+   "Riva sinistra classica: caffè storici, librerie e il Lussemburgo. Elegante a Saint-Germain, più giovane verso la Sorbona.",
+   "Comoda per la metro e i treni, con molti hotel di fascia media. Meno poetica, ma si arriva ovunque in venti minuti.",
+   "Atmosfera di paese e prezzi più bassi. Meglio il lato di Abbesses; la sera evita i dintorni di Pigalle e Barbès se cerchi calma.",
+   "Quartiere giovane, con i ristoranti dove vanno i parigini. Buon rapporto qualità-prezzo, soprattutto per chi esce la sera.",
+   "Tranquilla ed elegante, con la torre dietro l’angolo. Bella per le famiglie, un po’ spenta dopo cena."
+  ],
+  "food": [
+   "Prendi quello “au beurre”, al burro. Mangialo la mattina, appena comprato, e lascia perdere quelli dei bar.",
+   "Mezza baguette, burro e prosciutto cotto: il pranzo più semplice e più amato, circa 5 €.",
+   "Zuppa di cipolle con pane e formaggio gratinato. Perfetta in una sera fredda.",
+   "Bistecca con patatine. La cottura normale è “à point”, che per un italiano è al sangue: se la vuoi più cotta di’ “bien cuit”.",
+   "Coscia d’anatra cotta piano nel suo grasso, croccante fuori. Viene dal sud-ovest, ma è in ogni bistrot.",
+   "Le galettes sono di grano saraceno, salate; le crêpes sono dolci. La zona delle crêperie bretoni è Montparnasse.",
+   "Due gusci di mandorla e un ripieno morbido. Comprane pochi, ma da una buona pasticceria.",
+   "Entra in una fromagerie, chiedi tre assaggi e una baguette: è una cena sulla Senna."
+  ],
+  "foodtip": "A pranzo cerca la “formule” o il “menu du jour”, due piatti a 18-25 €: la sera lo stesso locale costa il doppio. L’acqua del rubinetto è gratis: chiedi “une carafe d’eau”. Il servizio è già nel conto. Si pranza dalle 12 alle 14 e si cena dalle 19:30, spesso su prenotazione.",
+  "move": [
+   [
+    "Dall’aeroporto Charles de Gaulle",
+    "RER B fino al centro in circa 35-40 minuti: dal 2027 il biglietto per gli aeroporti costa 14,90 €. Il taxi ha un prezzo fisso, nel 2026 56 € per la riva destra e 65 € per la riva sinistra."
+   ],
+   [
+    "Dall’aeroporto di Orly",
+    "Metro 14 fino al centro in circa 25 minuti, stesso biglietto da 14,90 €. Taxi a prezzo fisso, nel 2026 36 € per la riva sinistra e 45 € per la riva destra."
+   ],
+   [
+    "Da Beauvais",
+    "È a più di un’ora: c’è l’autobus dell’aeroporto fino a Porte Maillot. Conta anche questo tempo quando scegli il volo."
+   ],
+   [
+    "In città",
+    "La metro arriva ovunque, circa dalle 5:30 all’1 di notte, un’ora in più il venerdì e il sabato. Molte stazioni hanno solo scale. Il centro si gira bene a piedi e, con le nuove piste, anche in bici."
+   ],
+   [
+    "Quale biglietto",
+    "Un viaggio in metro o RER costa 2,60 €, in autobus o tram 2,10 €. Il Navigo Jour costa 12,60 € al giorno, aeroporti esclusi. Il Navigo Semaine costa 33,40 € e vale da lunedì a domenica, aeroporti compresi: ottimo se arrivi a inizio settimana. Si caricano sul telefono o su una tessera."
+   ]
+  ],
+  "costs": [
+   [
+    "Economica",
+    "circa 90 €",
+    "Letto in ostello, boulangerie e un pasto semplice, mezzi e una visita."
+   ],
+   [
+    "Media",
+    "circa 200 €",
+    "Camera in un hotel da 3 stelle, bistrot la sera, mezzi e una o due visite al giorno."
+   ],
+   [
+    "Alta",
+    "da 450 €",
+    "Hotel elegante in centro, taxi, ristoranti importanti."
+   ]
+  ],
+  "costnote": "Stime a persona al giorno, viaggio escluso. A parte c’è la tassa di soggiorno: nel 2026 5,53 € a notte in un 3 stelle e 8,45 € in un 4 stelle. I musei statali sono gratis sotto i 18 anni, e molti anche per chi ha meno di 26 anni e vive nell’Unione europea: porta un documento.",
+  "tips": [
+   [
+    "Prenota prima",
+    "Torre Eiffel, Louvre, Sainte-Chapelle e Versailles vanno prenotati sui siti ufficiali. Se vuoi vedere almeno quattro musei in due giorni fai i conti con il Paris Museum Pass."
+   ],
+   [
+    "I giorni di chiusura",
+    "Lunedì: Orsay e Versailles. Martedì: Louvre e Orangerie. Il 1° maggio chiude quasi tutto."
+   ],
+   [
+    "Di’ “bonjour”",
+    "Entrando in un negozio o in un caffè si saluta sempre, prima di chiedere qualsiasi cosa. È la regola più importante, e cambia davvero il modo in cui ti trattano."
+   ],
+   [
+    "Occhio ai borseggiatori",
+    "I punti critici sono metro 1 e 4, RER B, Louvre, Torre Eiffel e Montmartre. Non firmare petizioni per strada e lascia stare il gioco delle tre carte. Emergenze: 112."
+   ],
+   [
+    "La domenica",
+    "Molti negozi sono chiusi, ma il Marais e Montmartre sono aperti. È il giorno giusto per mercati, parchi e rive della Senna senza auto."
+   ],
+   [
+    "Bagni e acqua",
+    "Ci sono bagni pubblici gratuiti in strada, le “sanisettes”, e oltre mille fontanelle: qualcuna dà anche acqua frizzante."
+   ]
+  ],
+  "teaser": "La Torre Eiffel, i grandi musei e i caffè sul marciapiede: la città che conosci già, e che dal vivo sorprende lo stesso.",
+  "facts": [
+   "3–5 giorni",
+   "aprile–giugno, settembre–ottobre",
+   "circa 200 € al giorno"
+  ],
+  "src": "Medie 1991–2020 della stazione di Parigi-Montsouris, dentro la città.",
+  "places": {
+   "eiffel": [
+    "Trecentotrenta metri di ferro sopra la Senna. Doveva restare in piedi vent’anni, è diventata il simbolo della Francia.",
+    "Dall’11 gennaio 2027 la cima in ascensore costa 37,70 €, il secondo piano 24,10 €, o 15,20 € a piedi. Compra online con settimane di anticipo. La foto migliore è dal Trocadéro.",
+    "Il simbolo di Parigi, da sotto e dall’alto",
+    "Fu costruita per l’Esposizione universale del 1889, e molti artisti la trovavano orribile. La salvò la radio: era l’antenna perfetta. Il secondo piano basta e avanza: da lì i monumenti si riconoscono ancora, dalla cima sembrano una mappa. A piedi sono 674 gradini, con molta meno coda. Quando fa buio si accende e, allo scoccare di ogni ora, brilla per cinque minuti: guardala da un prato o da un ponte, non serve salire."
+   ],
+   "louvre": [
+    "Il museo più grande e visitato del mondo, in quello che fu il palazzo dei re di Francia. Non si vede tutto: si sceglie.",
+    "Chiuso il martedì; mercoledì e venerdì aperto fino alle 21. Costa 22 € per chi vive nello Spazio economico europeo, 32 € per gli altri, gratis sotto i 18 anni. Prenota l’orario online.",
+    "La Gioconda e altri 30.000 capolavori",
+    "Nacque come fortezza alla fine del XII secolo: nei sotterranei si cammina ancora lungo le vecchie mura. È un museo dal 1793, dopo la Rivoluzione. La Gioconda è piccola e circondata dalla folla; diventò una star mondiale quando un imbianchino italiano la rubò, nel 1911. Prenditi due o tre ore e poche tappe: la Nike di Samotracia in cima alla scala, la Venere di Milo, le antichità egizie, La Libertà di Delacroix. La sera d’apertura è il momento più tranquillo."
+   ],
+   "notredame": [
+    "La cattedrale gotica sull’isola dove è nata Parigi. Dopo l’incendio del 2019 è stata restaurata e ha riaperto l’8 dicembre 2024.",
+    "Si entra gratis. L’orario si prenota online due o tre giorni prima, anche questo gratis. Per le torri servono un biglietto da 16 € e 424 gradini.",
+    "La cattedrale rinata dopo l’incendio",
+    "La prima pietra è del 1163, e ci vollero quasi due secoli. La sera del 15 aprile 2019 il fuoco distrusse il tetto e la guglia; per rifarli sono stati usati duemila alberi di quercia, lavorati con le tecniche di allora. Chi ci era stato prima resta sorpreso: la pietra, ripulita, è chiarissima. Guarda il grande rosone a nord, con quasi tutti i vetri del Duecento. Sulla piazza cerca la stella di bronzo: è il chilometro zero delle strade di Francia."
+   ],
+   "saintechapelle": [
+    "Una cappella che sembra fatta solo di luce: quindici vetrate alte quindici metri, con più di mille scene della Bibbia.",
+    "Nel 2026 il biglietto costava 16 € per i residenti nello Spazio economico europeo, 22 € per gli altri. Prenota l’ora. Vai in una giornata di sole: cambia tutto.",
+    "Pareti di vetro nel cuore di Parigi",
+    "Luigi IX la fece costruire in circa sette anni, finita nel 1248, per custodire la corona di spine comprata dall’imperatore di Costantinopoli: la reliquia era costata più della chiesa. Si entra dalla cappella bassa, scura e colorata, poi una scala a chiocciola ti porta su, e lì si rimane a bocca aperta. Circa due terzi dei vetri sono ancora quelli originali. Si leggono da sinistra a destra e dal basso in alto. Attenzione ai controlli all’ingresso: sei dentro il Palazzo di Giustizia."
+   ],
+   "orsay": [
+    "Gli impressionisti dentro una stazione: Monet, Renoir, Degas, Van Gogh e Cézanne sotto una grande volta di vetro.",
+    "Chiuso il lunedì; 9:30-18, il giovedì fino alle 21:45. Intero 16 €, 12 € il giovedì dalle 18. La prima domenica del mese è gratis, ma va prenotato.",
+    "Monet e Van Gogh in una vecchia stazione",
+    "La stazione aprì nel 1900, ma i treni diventarono presto troppo lunghi per i suoi binari. Stava per essere demolita; nel 1986 è diventata un museo. Sali subito al quinto piano, dove ci sono gli impressionisti, e poi scendi: la mattina c’è meno gente. Dietro il grande orologio di vetro si vede Montmartre, ed è una delle foto più belle di Parigi. Non perdere la Notte stellata sul Rodano e la chiesa di Auvers, tutte e due di Van Gogh."
+   ],
+   "orangerie": [
+    "Due sale ovali bianche, e tutto intorno le Ninfee di Monet. Fuori, il giardino che unisce il Louvre a Place de la Concorde.",
+    "Chiusa il martedì, negli altri giorni 9-18. Costa 12,50 €. Basta un’ora: prenota il primo turno, quando le sale sono silenziose.",
+    "Le Ninfee di Monet, tutte intorno a te",
+    "Monet le regalò alla Francia dopo la fine della Prima guerra mondiale, come un monumento alla pace, e pensò lui stesso le sale e la luce che scende dal soffitto. Sono otto grandi composizioni, dipinte quando ormai ci vedeva poco. Siediti al centro e aspetta: da vicino sono macchie, da lontano diventano acqua. Al piano di sotto ci sono Renoir, Cézanne, Matisse e Modigliani. Poi prendi una delle sedie verdi delle Tuileries, vicino alla vasca: sono di tutti."
+   ],
+   "arc": [
+    "L’arco voluto da Napoleone, al centro di dodici viali che partono come i raggi di una stella. La terrazza è una delle viste più belle della città.",
+    "Non attraversare la rotonda: si arriva dal sottopassaggio. In cima ci sono 284 gradini. Nel 2026 costava 16 € da ottobre a marzo, 22 € negli altri mesi.",
+    "La stella di viali vista dall’alto",
+    "Napoleone lo ordinò nel 1806 e non lo vide mai finito: fu inaugurato nel 1836. Sotto l’arco, dal 1920, riposa il Milite ignoto, e ogni sera alle 18:30 si riaccende la fiamma. Dalla terrazza hai la Torre Eiffel davanti: vieni al tramonto e aspetta che si accenda. Gli Champs-Élysées sono soprattutto negozi di catena; la passeggiata migliore è la parte bassa, fra i giardini e il Grand Palais, fino a Place de la Concorde."
+   ],
+   "montmartre": [
+    "La collina dei pittori, con la basilica bianca in cima, le scalinate e l’aria di un paese. Ai suoi piedi c’è tutta Parigi.",
+    "La basilica è gratuita. Sali da rue Lepic o rue des Martyrs, non dalla scalinata centrale, dove ti fermano per legarti un braccialetto al polso. Presto la mattina è un altro posto.",
+    "La collina dei pittori e tutta Parigi sotto",
+    "Fino al 1860 era un comune a parte, con vigne e mulini, e il vino costava meno: per questo arrivarono i locali, e poi Renoir, Van Gogh, Toulouse-Lautrec, Picasso. Il Sacré-Cœur è più giovane di quanto sembri, fu iniziato nel 1875, e resta bianco perché la sua pietra si pulisce con la pioggia. Salta Place du Tertre e perditi dietro: rue de l’Abreuvoir, la piccola vigna di rue des Saules, il mulino della Galette. È lì che Montmartre è ancora Montmartre."
+   ],
+   "marais": [
+    "Palazzi del Seicento, gallerie, falafel e botteghe: il quartiere più bello per camminare senza meta. Al centro, la piazza più elegante di Parigi.",
+    "È uno dei pochi quartieri con i negozi aperti la domenica. Il museo Carnavalet, sulla storia di Parigi, e la casa di Victor Hugo hanno la collezione gratuita.",
+    "Vicoli, cortili e la piazza più elegante",
+    "Il nome vuol dire palude, ed è quello che era. Place des Vosges fu finita nel 1612: trentasei case uguali, mattoni rossi e portici, per volere di Enrico IV. Quando la corte si spostò a Versailles il quartiere decadde, e fu la sua fortuna: nessuno lo demolì. In rue des Rosiers c’è la vecchia Parigi ebraica, con i forni e i falafel; poco più a nord il quartiere gay e le gallerie d’arte. Spingi i portoni aperti: dietro ci sono cortili e giardini nascosti."
+   ],
+   "luxembourg": [
+    "Il giardino dei parigini: sedie di metallo da spostare dove vuoi, una vasca con le barchette a vela e un palazzo che ricorda Firenze.",
+    "È gratis. Gli orari cambiano con la luce, all’incirca dall’alba al tramonto. Compra qualcosa in una boulangerie vicina e pranza qui.",
+    "Una sedia al sole, come fanno i parigini",
+    "Lo volle nel 1612 Maria de’ Medici, vedova di Enrico IV, che aveva nostalgia di Palazzo Pitti. Oggi nel palazzo c’è il Senato. Cerca la fontana dei Medici, lunga e in ombra sotto i platani: è l’angolo più romantico. I bambini spingono le barchette nella vasca con un bastone, come cent’anni fa, e più in là si gioca a scacchi e a bocce. In primavera fioriscono i meli del vecchio frutteto. Non tutti i prati si possono calpestare: guarda i cartelli."
+   ],
+   "latino": [
+    "Il quartiere della Sorbona, delle librerie e dei cinema. In cima alla collina c’è il Panthéon, dove riposano i grandi di Francia.",
+    "Per mangiare evita rue de la Huchette, piena di menù turistici: meglio rue Mouffetard, con il mercato la mattina. Nel 2026 il Panthéon costava da 13 a 16 €.",
+    "Librerie, studenti e i grandi di Francia",
+    "Si chiama così perché nel Medioevo professori e studenti parlavano in latino. Il Panthéon doveva essere una chiesa; la Rivoluzione lo trasformò in un tempio per i cittadini illustri: ci sono Voltaire, Rousseau, Victor Hugo, Marie Curie. Nella navata oscilla il pendolo di Foucault, che nel 1851 fece vedere a tutti che la Terra gira. Poi scendi verso il fiume: la libreria Shakespeare and Company, le arene romane di Lutezia, i banchi verdi dei bouquinistes lungo la Senna."
+   ],
+   "canal": [
+    "Ponti di ferro ad arco, chiuse e platani: qui i parigini vengono a sedersi sull’acqua con una bottiglia e gli amici.",
+    "Vieni la domenica, quando le rive sono chiuse alle auto, oppure la sera quando fa caldo. In zona ci sono ottimi forni, caffè e ristoranti a prezzi più bassi del centro.",
+    "Ponti di ferro, chiuse e aperitivi sull’acqua",
+    "Lo volle Napoleone per portare acqua potabile in una città che ne aveva poca; fu aperto nel 1825. È lungo quattro chilometri e mezzo, ma quasi metà scorre sotto terra, sotto i viali della Bastiglia. Fermati a guardare una chiatta che passa la chiusa: ci vogliono dieci minuti e attorno si forma sempre un piccolo pubblico. Amélie, nel film, lanciava i sassi proprio qui. Risalendo a nord il canale si allarga nel bacino della Villette, con cinema e locali sulle rive."
+   ],
+   "pere": [
+    "Un cimitero che è anche un grande parco: vialetti in salita, alberi enormi e le tombe di Chopin, Oscar Wilde, Édith Piaf e Jim Morrison.",
+    "È gratis. Prendi la mappa all’ingresso o salvala sul telefono: le tombe si cercano per numero di divisione. Entra da Gambetta, in alto, e scendi.",
+    "Chopin, Wilde e Morrison fra gli alberi",
+    "Quando aprì, nel 1804, nessuno voleva farsi seppellire così lontano dal centro. Allora ci portarono i resti di Molière e La Fontaine, e da un anno all’altro diventò il cimitero più ambito di Parigi. Oggi è grande come una sessantina di campi da calcio. Le tombe famose sono solo una scusa: il bello è camminare fra cappelle coperte di muschio, corvi e silenzio. Nell’angolo a est, il Muro dei Federati ricorda i fucilati della Comune del 1871. È un luogo di lutto: voce bassa."
+   ],
+   "versailles": [
+    "Il palazzo del Re Sole, con la Galleria degli Specchi e giardini così grandi che per vederli conviene la bici. A meno di un’ora da Parigi.",
+    "Chiuso il lunedì. Da aprile a ottobre il Passaporto costa 32 € per i residenti nello Spazio economico europeo, 37 € per gli altri; d’inverno 22 e 27 €. Evita il martedì, quando il Louvre è chiuso e vengono tutti qui.",
+    "Il palazzo del Re Sole e i suoi giardini",
+    "Era un padiglione di caccia: Luigi XIV ne fece una città, e nel 1682 ci portò la corte, anche per tenere d’occhio i nobili. La Galleria degli Specchi ne ha 357, un lusso folle per l’epoca; qui nel 1919 fu firmato il trattato che chiuse la Prima guerra mondiale. Vai all’apertura, vedi il palazzo, poi scappa nei giardini. In fondo c’è il villaggio di Maria Antonietta, con le casette e le pecore, dove la regina giocava alla vita semplice. Calcola una giornata intera."
+   ]
+  }
+ },
+ "en": {
+  "intro": [
+   "You already know Paris, from films, paintings and songs, and the surprise is that it really is like that. The monuments are enormous, but you understand the city through small things: a café on the pavement, bread still warm, the light on the Seine in the evening.",
+   "It is divided into twenty numbered districts, the arrondissements, which spiral out from the centre. In three days you can see both banks, the great museums and Montmartre. With five you can add the Marais, the canal and Versailles."
+  ],
+  "when": [
+   [
+    "April to June",
+    "The loveliest time: 17-23 °C, parks in bloom, long evenings. It can rain a little at any moment, but not for long. May has many public holidays: check closures."
+   ],
+   [
+    "September and October",
+    "The city starts up again after the holidays: new exhibitions, beautiful light, fewer families about. In October the trees along the Seine turn yellow. Book early: there are trade fairs and fashion week."
+   ],
+   [
+    "July and August",
+    "Parisians leave and the city slows down; in August many restaurants and shops close. In return you can swim in the Seine and live outdoors. 14 July is the national holiday, with fireworks at the Eiffel Tower."
+   ],
+   [
+    "November to March",
+    "Cold, grey and short days, but quiet museums and lower prices, except at Christmas. In December there are the lights and the department store windows."
+   ]
+  ],
+  "seasons": [
+   [
+    "Spring",
+    "Cool and changeable. Dress in layers and keep a small umbrella in your bag."
+   ],
+   [
+    "Summer",
+    "Pleasant, with the odd heatwave above 35 °C. Not all hotels have air conditioning: ask."
+   ],
+   [
+    "Autumn",
+    "September is mild, November is damp and dark by 17:00."
+   ],
+   [
+    "Winter",
+    "Between 3 and 9 °C, with little sun. Snow is rare."
+   ]
+  ],
+  "itin": [
+   [
+    "The highlights in a day",
+    "Notre-Dame early in the morning and, next door, the Sainte-Chapelle. Then walk along the Seine to the Louvre, from outside or for a short visit. In the afternoon the terrace of the Arc de Triomphe and, at sunset, the Eiffel Tower from the Trocadéro."
+   ],
+   [
+    "The island and the Left Bank",
+    "Notre-Dame and the Sainte-Chapelle with a booking. Cross the bridge and climb through the Latin Quarter to the Panthéon. Lunch in Rue Mouffetard, the afternoon on a chair in the Luxembourg Gardens and the evening in Saint-Germain."
+   ],
+   [
+    "From the Louvre to the Eiffel Tower",
+    "The Louvre at opening time, lunch in the Tuileries, then the Water Lilies at the Orangerie. Walk up the Champs-Élysées to the Arc de Triomphe and end at the Eiffel Tower when it lights up. Not on a Tuesday: both museums are closed."
+   ],
+   [
+    "Impressionists and Montmartre",
+    "The Musée d’Orsay in the morning, starting from the fifth floor. Cross the Seine and pass the Opéra Garnier and the department stores, with their free roof terrace. In the late afternoon go up to Montmartre and stay for the evening. Orsay is closed on Mondays."
+   ],
+   [
+    "Eastern Paris",
+    "The Marais and Place des Vosges in the morning, with a falafel in Rue des Rosiers. Then Père-Lachaise and, at the end, a drink along the Canal Saint-Martin. It is the least touristy and least expensive day."
+   ],
+   [
+    "Day trip to Versailles",
+    "RER C to Versailles Château Rive Gauche, about 45 minutes. The palace at opening time, the gardens and the queen’s hamlet in the afternoon. Back in Paris, a boat trip from the Pont Neuf with the lights on. Versailles is closed on Mondays."
+   ]
+  ],
+  "zones": [
+   "Central, beautiful, full of places to go and all on foot. The best choice for a first visit, but rooms are small and expensive.",
+   "The classic Left Bank: historic cafés, bookshops and the Luxembourg Gardens. Elegant in Saint-Germain, younger near the Sorbonne.",
+   "Handy for the metro and trains, with many mid-range hotels. Less poetic, but you get anywhere in twenty minutes.",
+   "A village feel and lower prices. The Abbesses side is better; in the evening avoid the area around Pigalle and Barbès if you want quiet.",
+   "A young district with the restaurants Parisians go to. Good value, above all if you like going out at night.",
+   "Quiet and elegant, with the tower round the corner. Good for families, a little sleepy after dinner."
+  ],
+  "food": [
+   "Choose the one marked “au beurre”, made with butter. Eat it in the morning, freshly bought, from a bakery rather than a café.",
+   "Half a baguette, butter and cooked ham: the simplest and best-loved lunch, about €5.",
+   "Onion soup with bread and melted cheese. Perfect on a cold evening.",
+   "Steak and chips. The usual cooking is “à point”, which is fairly rare: if you want it well done say “bien cuit”.",
+   "Duck leg cooked slowly in its own fat, crisp outside. It comes from the south-west, but every bistro has it.",
+   "Galettes are made with buckwheat and savoury; crêpes are sweet. The Breton crêperies are around Montparnasse.",
+   "Two almond shells and a soft filling. Buy just a few, but from a good pâtisserie.",
+   "Go into a fromagerie, ask for three pieces and get a baguette: that is dinner by the Seine."
+  ],
+  "foodtip": "At lunch look for the “formule” or “menu du jour”, two courses for €18-25: in the evening the same place costs twice as much. Tap water is free: ask for “une carafe d’eau”. Service is included in the bill. Lunch is from 12:00 to 14:00 and dinner from 19:30, often with a booking.",
+  "move": [
+   [
+    "From Charles de Gaulle airport",
+    "RER B to the centre in about 35-40 minutes: from 2027 the airport ticket costs €14.90. Taxis have a fixed price, in 2026 €56 to the Right Bank and €65 to the Left Bank."
+   ],
+   [
+    "From Orly airport",
+    "Metro line 14 to the centre in about 25 minutes, with the same €14.90 ticket. Fixed-price taxis, in 2026 €36 to the Left Bank and €45 to the Right Bank."
+   ],
+   [
+    "From Beauvais",
+    "It is more than an hour away: an airport bus runs to Porte Maillot. Count this time too when you choose your flight."
+   ],
+   [
+    "Around the city",
+    "The metro goes everywhere, from about 5:30 to 1:00, an hour later on Fridays and Saturdays. Many stations only have stairs. The centre is easy on foot and, with the new lanes, by bike."
+   ],
+   [
+    "Which ticket",
+    "A metro or RER trip costs €2.60, a bus or tram trip €2.10. Navigo Jour costs €12.60 a day, airports excluded. Navigo Semaine costs €33.40 and runs from Monday to Sunday, airports included: great if you arrive early in the week. You load them on your phone or on a card."
+   ]
+  ],
+  "costs": [
+   [
+    "Budget",
+    "about €90",
+    "Hostel bed, bakeries and one simple meal, public transport and one sight."
+   ],
+   [
+    "Mid-range",
+    "about €200",
+    "A 3-star hotel room, a bistro in the evening, transport and one or two sights a day."
+   ],
+   [
+    "High-end",
+    "from €450",
+    "An elegant hotel in the centre, taxis, fine dining."
+   ]
+  ],
+  "costnote": "Estimates per person per day, excluding travel. The tourist tax is extra: in 2026 €5.53 a night in a 3-star hotel and €8.45 in a 4-star. State museums are free under 18, and many also for under-26s who live in the European Union: bring ID.",
+  "tips": [
+   [
+    "Book ahead",
+    "The Eiffel Tower, the Louvre, the Sainte-Chapelle and Versailles should be booked on their official websites. If you want to see at least four museums in two days, do the sums with the Paris Museum Pass."
+   ],
+   [
+    "Closing days",
+    "Mondays: Orsay and Versailles. Tuesdays: the Louvre and the Orangerie. On 1 May almost everything closes."
+   ],
+   [
+    "Say “bonjour”",
+    "When you enter a shop or café you always greet people before asking for anything. It is the most important rule, and it really changes how you are treated."
+   ],
+   [
+    "Watch out for pickpockets",
+    "Hot spots are metro lines 1 and 4, RER B, the Louvre, the Eiffel Tower and Montmartre. Do not sign petitions in the street and stay away from shell games. Emergencies: 112."
+   ],
+   [
+    "Sundays",
+    "Many shops are closed, but the Marais and Montmartre are open. It is the right day for markets, parks and the car-free banks of the Seine."
+   ],
+   [
+    "Toilets and water",
+    "There are free public toilets in the street, the “sanisettes”, and over a thousand fountains: a few even give sparkling water."
+   ]
+  ],
+  "teaser": "The Eiffel Tower, the great museums and cafés on the pavement: the city you already know, and which still surprises you in person.",
+  "facts": [
+   "3–5 days",
+   "April–June, September–October",
+   "about €200 a day"
+  ],
+  "src": "1991–2020 averages from the Paris-Montsouris station, inside the city.",
+  "places": {
+   "eiffel": [
+    "Three hundred and thirty metres of iron above the Seine. It was meant to stand for twenty years and became the symbol of France.",
+    "From 11 January 2027 the summit by lift costs €37.70, the second floor €24.10, or €15.20 by stairs. Buy online weeks ahead. The best photo is from the Trocadéro.",
+    "The symbol of Paris, from below and above",
+    "It was built for the 1889 World’s Fair, and many artists found it hideous. Radio saved it: it made the perfect aerial. The second floor is more than enough: from there you can still pick out the monuments, while from the summit they look like a map. On foot it is 674 steps, with a much shorter queue. After dark it lights up and, on the hour, sparkles for five minutes: watch from a lawn or a bridge, there is no need to go up."
+   ],
+   "louvre": [
+    "The largest and most visited museum in the world, in what was the palace of the kings of France. You cannot see it all: you choose.",
+    "Closed on Tuesdays; open until 21:00 on Wednesdays and Fridays. It costs €22 for residents of the European Economic Area, €32 for everyone else, free under 18. Book a time slot online.",
+    "The Mona Lisa and 30,000 other works",
+    "It began as a fortress at the end of the 12th century: in the basement you can still walk along the old walls. It has been a museum since 1793, after the Revolution. The Mona Lisa is small and mobbed; she became a world star when an Italian house painter stole her in 1911. Allow two or three hours and a few stops: the Winged Victory at the top of the stairs, the Venus de Milo, the Egyptian antiquities, Delacroix’s Liberty. The late evenings are the quietest time."
+   ],
+   "notredame": [
+    "The Gothic cathedral on the island where Paris was born. After the 2019 fire it was restored, and it reopened on 8 December 2024.",
+    "Entry is free. You can book a time slot online two or three days ahead, also free. The towers need a €16 ticket and 424 steps.",
+    "The cathedral reborn after the fire",
+    "The first stone was laid in 1163, and the work took almost two centuries. On the evening of 15 April 2019 fire destroyed the roof and the spire; two thousand oak trees, worked with the techniques of the time, were used to rebuild them. Anyone who knew it before is surprised: the cleaned stone is strikingly pale. Look at the great north rose window, with almost all its 13th-century glass. On the square find the bronze star: it is kilometre zero for the roads of France."
+   ],
+   "saintechapelle": [
+    "A chapel that seems made of nothing but light: fifteen windows fifteen metres high, with more than a thousand scenes from the Bible.",
+    "In 2026 the ticket was €16 for residents of the European Economic Area, €22 for others. Book a slot. Go on a sunny day: it changes everything.",
+    "Walls of glass in the heart of Paris",
+    "Louis IX had it built in about seven years, finished in 1248, to house the crown of thorns bought from the emperor of Constantinople: the relic had cost more than the church. You enter through the lower chapel, dark and colourful, then a spiral staircase takes you up, and jaws drop. About two thirds of the glass is still original. The windows read from left to right and from bottom to top. Expect security checks at the entrance: you are inside the law courts."
+   ],
+   "orsay": [
+    "The Impressionists inside a railway station: Monet, Renoir, Degas, Van Gogh and Cézanne under a great glass vault.",
+    "Closed on Mondays; 9:30-18:00, Thursdays until 21:45. Full ticket €16, €12 on Thursdays from 18:00. Free on the first Sunday of the month, but you must book.",
+    "Monet and Van Gogh in an old station",
+    "The station opened in 1900, but trains soon grew too long for its platforms. It was about to be demolished; in 1986 it became a museum. Go straight up to the fifth floor, where the Impressionists are, then work your way down: it is quieter in the morning. Behind the great glass clock you can see Montmartre, and it is one of the loveliest photos in Paris. Do not miss Starry Night Over the Rhône and the church at Auvers, both by Van Gogh."
+   ],
+   "orangerie": [
+    "Two white oval rooms with Monet’s Water Lilies all around. Outside, the garden that links the Louvre to Place de la Concorde.",
+    "Closed on Tuesdays, other days 9:00-18:00. It costs €12.50. An hour is enough: book the first slot, when the rooms are silent.",
+    "Monet’s Water Lilies, all around you",
+    "Monet gave them to France after the end of the First World War, as a monument to peace, and planned the rooms himself, with the light falling from the ceiling. There are eight great compositions, painted when he could barely see. Sit in the middle and wait: up close they are blotches, from a distance they turn to water. Downstairs are Renoir, Cézanne, Matisse and Modigliani. Then take one of the green chairs in the Tuileries, by the pond: they belong to everyone."
+   ],
+   "arc": [
+    "The arch ordered by Napoleon, at the centre of twelve avenues that radiate like the points of a star. Its terrace has one of the best views in the city.",
+    "Do not cross the roundabout: use the underpass. It is 284 steps to the top. In 2026 it cost €16 from October to March, €22 in the other months.",
+    "The star of avenues, seen from above",
+    "Napoleon ordered it in 1806 and never saw it finished: it was inaugurated in 1836. The Unknown Soldier has lain beneath the arch since 1920, and every evening at 18:30 the flame is rekindled. From the terrace the Eiffel Tower is right in front of you: come at sunset and wait for it to light up. The Champs-Élysées is mostly chain stores; the best walk is the lower part, between the gardens and the Grand Palais, down to Place de la Concorde."
+   ],
+   "montmartre": [
+    "The painters’ hill, with the white basilica on top, flights of steps and the feel of a village. At its feet lies all of Paris.",
+    "The basilica is free. Go up by Rue Lepic or Rue des Martyrs, not the central steps, where people stop you to tie a bracelet round your wrist. Early in the morning it is another place.",
+    "The painters’ hill with Paris at its feet",
+    "Until 1860 it was a separate town, with vineyards and windmills, and wine was cheaper: that is why the dance halls came, and then Renoir, Van Gogh, Toulouse-Lautrec, Picasso. The Sacré-Cœur is younger than it looks, begun in 1875, and stays white because its stone is cleaned by the rain. Skip Place du Tertre and get lost behind it: Rue de l’Abreuvoir, the little vineyard on Rue des Saules, the Moulin de la Galette. That is where Montmartre is still Montmartre."
+   ],
+   "marais": [
+    "17th-century mansions, galleries, falafel and small shops: the best district for walking with no plan. At its centre, the most elegant square in Paris.",
+    "It is one of the few districts with shops open on Sundays. The Carnavalet museum, on the history of Paris, and Victor Hugo’s house have free permanent collections.",
+    "Lanes, courtyards and the finest square",
+    "The name means marsh, and that is what it was. Place des Vosges was finished in 1612: thirty-six matching houses in red brick over arcades, ordered by Henry IV. When the court moved to Versailles the district declined, and that was its luck: no one knocked it down. Rue des Rosiers is old Jewish Paris, with its bakeries and falafel; a little further on are the gay quarter and the art galleries. Push the open gates: behind them are courtyards and hidden gardens."
+   ],
+   "luxembourg": [
+    "The Parisians’ garden: metal chairs you can move wherever you like, a pond with toy sailing boats and a palace that recalls Florence.",
+    "It is free. Opening hours follow the light, roughly dawn to dusk. Buy something in a nearby boulangerie and have lunch here.",
+    "A chair in the sun, as Parisians do",
+    "Marie de’ Medici, widow of Henry IV, wanted it in 1612 because she missed the Pitti Palace. Today the palace houses the Senate. Look for the Medici Fountain, long and shaded by plane trees: it is the most romantic corner. Children push the boats across the pond with a stick, as they did a hundred years ago, and further on people play chess and pétanque. In spring the apple trees of the old orchard are in bloom. Not all the lawns may be walked on: check the signs."
+   ],
+   "latino": [
+    "The district of the Sorbonne, bookshops and cinemas. At the top of the hill is the Panthéon, resting place of the great figures of France.",
+    "To eat, avoid Rue de la Huchette and its tourist menus: Rue Mouffetard is better, with a market in the morning. In 2026 the Panthéon cost €13 to €16.",
+    "Bookshops, students and France’s greats",
+    "The name comes from the Middle Ages, when professors and students spoke Latin. The Panthéon was meant to be a church; the Revolution turned it into a temple for illustrious citizens: Voltaire, Rousseau, Victor Hugo and Marie Curie are here. In the nave swings Foucault’s pendulum, which in 1851 let everyone see that the Earth turns. Then walk down to the river: the Shakespeare and Company bookshop, the Roman arena of Lutetia, the green stalls of the bouquinistes along the Seine."
+   ],
+   "canal": [
+    "Arched iron footbridges, locks and plane trees: Parisians come here to sit by the water with a bottle and friends.",
+    "Come on a Sunday, when the quays are closed to cars, or on a warm evening. The area has excellent bakeries, cafés and restaurants at lower prices than the centre.",
+    "Iron bridges, locks and drinks by the water",
+    "Napoleon wanted it to bring drinking water to a city that had little; it opened in 1825. It is four and a half kilometres long, but almost half runs underground, beneath the boulevards near the Bastille. Stop and watch a barge go through a lock: it takes ten minutes and there is always a small audience. In the film, Amélie skimmed her stones right here. Heading north the canal widens into the Bassin de la Villette, with cinemas and bars on its banks."
+   ],
+   "pere": [
+    "A cemetery that is also a great park: sloping paths, enormous trees and the graves of Chopin, Oscar Wilde, Édith Piaf and Jim Morrison.",
+    "It is free. Pick up a map at the entrance or save one on your phone: graves are found by division number. Go in at Gambetta, at the top, and walk down.",
+    "Chopin, Wilde and Morrison among the trees",
+    "When it opened in 1804, no one wanted to be buried so far from the centre. So the remains of Molière and La Fontaine were brought here, and it soon became the most sought-after cemetery in Paris. Today it covers about sixty football pitches. The famous graves are only an excuse: the pleasure is walking among moss-covered chapels, crows and silence. In the eastern corner the Communards’ Wall remembers those shot in the Commune of 1871. It is a place of mourning: keep your voice down."
+   ],
+   "versailles": [
+    "The Sun King’s palace, with the Hall of Mirrors and gardens so vast that a bike is the best way to see them. Less than an hour from Paris.",
+    "Closed on Mondays. From April to October the Passport costs €32 for residents of the European Economic Area, €37 for others; in winter €22 and €27. Avoid Tuesdays, when the Louvre is closed and everyone comes here.",
+    "The Sun King’s palace and its gardens",
+    "It was a hunting lodge: Louis XIV made a city of it and in 1682 moved the court here, partly to keep an eye on the nobles. The Hall of Mirrors has 357 of them, a mad luxury at the time; the treaty that closed the First World War was signed here in 1919. Arrive at opening time, see the palace, then escape to the gardens. At the far end is Marie Antoinette’s hamlet, with cottages and sheep, where the queen played at the simple life. Allow a whole day."
+   ]
+  }
+ },
+ "es": {
+  "intro": [
+   "París ya la conoces, por las películas, los cuadros y las canciones, y la sorpresa es que es así de verdad. Los monumentos son enormes, pero la ciudad se entiende en lo pequeño: un café en la acera, el pan todavía caliente, la luz sobre el Sena al anochecer.",
+   "Está dividida en veinte distritos numerados, los arrondissements, que giran en espiral desde el centro. En tres días ves las dos orillas, los grandes museos y Montmartre. Con cinco añades el Marais, el canal y Versalles."
+  ],
+  "when": [
+   [
+    "De abril a junio",
+    "La mejor época: 17-23 grados, parques en flor, tardes largas. Puede llover un poco en cualquier momento, pero dura poco. En mayo hay muchos festivos: mira los cierres."
+   ],
+   [
+    "Septiembre y octubre",
+    "La ciudad arranca tras las vacaciones: exposiciones nuevas, una luz preciosa, menos familias. En octubre los árboles junto al Sena se vuelven amarillos. Reserva pronto: hay ferias y semana de la moda."
+   ],
+   [
+    "Julio y agosto",
+    "Los parisinos se van y la ciudad va más despacio; en agosto cierran muchos restaurantes y tiendas. A cambio se nada en el Sena y se vive al aire libre. El 14 de julio es la fiesta nacional, con fuegos en la Torre Eiffel."
+   ],
+   [
+    "De noviembre a marzo",
+    "Frío, gris y días cortos, pero museos tranquilos y precios más bajos, salvo en Navidad. En diciembre están las luces y los escaparates de los grandes almacenes."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Fresca y variable. Viste por capas y lleva un paraguas pequeño en la mochila."
+   ],
+   [
+    "Verano",
+    "Agradable, con alguna ola de calor por encima de 35 grados. No todos los hoteles tienen aire acondicionado: pregunta."
+   ],
+   [
+    "Otoño",
+    "Septiembre es suave, noviembre es húmedo y a las 17 ya es de noche."
+   ],
+   [
+    "Invierno",
+    "Entre 3 y 9 grados, con poco sol. La nieve es rara."
+   ]
+  ],
+  "itin": [
+   [
+    "Lo mejor en un día",
+    "Notre-Dame a primera hora y, al lado, la Sainte-Chapelle. Luego a pie junto al Sena hasta el Louvre, por fuera o para una visita corta. Por la tarde, la terraza del Arco de Triunfo y, al atardecer, la Torre Eiffel desde el Trocadéro."
+   ],
+   [
+    "La isla y la orilla izquierda",
+    "Notre-Dame y la Sainte-Chapelle con reserva. Cruza el puente y sube por el Barrio Latino hasta el Panteón. Comida en la rue Mouffetard, tarde en las sillas de Luxemburgo y noche en Saint-Germain."
+   ],
+   [
+    "Del Louvre a la Torre Eiffel",
+    "El Louvre a la hora de abrir, comida en las Tullerías y luego los Nenúfares de la Orangerie. Recorre los Campos Elíseos hasta el Arco de Triunfo y termina en la Torre Eiffel cuando se enciende. No lo hagas en martes: los dos museos cierran."
+   ],
+   [
+    "Impresionistas y Montmartre",
+    "Museo de Orsay por la mañana, empezando por la quinta planta. Cruza el Sena, pasa ante la Ópera Garnier y los grandes almacenes, con su terraza gratuita. A última hora de la tarde sube a Montmartre y quédate por la noche. Orsay cierra los lunes."
+   ],
+   [
+    "El París del este",
+    "El Marais y la Place des Vosges por la mañana, con un falafel en la rue des Rosiers. Luego el Père-Lachaise y, al final, una copa junto al Canal Saint-Martin. Es el día menos turístico y más barato."
+   ],
+   [
+    "Excursión a Versalles",
+    "RER C hasta Versailles Château Rive Gauche, unos 45 minutos. El palacio a la hora de abrir, los jardines y la aldea de la reina por la tarde. A la vuelta, paseo en barco desde el Pont Neuf con las luces encendidas. Versalles cierra los lunes."
+   ]
+  ],
+  "zones": [
+   "Céntrico, bonito, lleno de locales y todo a pie. La mejor opción para la primera vez, pero las habitaciones son pequeñas y caras.",
+   "La orilla izquierda clásica: cafés históricos, librerías y los Jardines de Luxemburgo. Elegante en Saint-Germain, más joven hacia la Sorbona.",
+   "Práctico para el metro y los trenes, con muchos hoteles de precio medio. Menos poético, pero llegas a todas partes en veinte minutos.",
+   "Ambiente de pueblo y precios más bajos. Mejor el lado de Abbesses; de noche evita los alrededores de Pigalle y Barbès si buscas calma.",
+   "Barrio joven, con los restaurantes a los que van los parisinos. Buena relación calidad-precio, sobre todo si sales por la noche.",
+   "Tranquilo y elegante, con la torre a la vuelta de la esquina. Bueno para familias, algo apagado después de cenar."
+  ],
+  "food": [
+   "Elige el que pone «au beurre», de mantequilla. Cómelo por la mañana, recién comprado, en una panadería y no en un bar.",
+   "Media baguette, mantequilla y jamón cocido: la comida más sencilla y querida, unos 5 €.",
+   "Sopa de cebolla con pan y queso gratinado. Perfecta en una noche fría.",
+   "Filete con patatas fritas. El punto normal es «à point», que es poco hecho: si lo quieres más hecho di «bien cuit».",
+   "Muslo de pato cocinado despacio en su grasa, crujiente por fuera. Viene del suroeste, pero está en todos los bistrós.",
+   "Las galettes son de trigo sarraceno y saladas; las crêpes son dulces. Las crêperies bretonas están por Montparnasse.",
+   "Dos tapas de almendra y un relleno tierno. Compra pocos, pero en una buena pastelería.",
+   "Entra en una fromagerie, pide tres trozos y una baguette: ya tienes cena junto al Sena."
+  ],
+  "foodtip": "A mediodía busca la «formule» o el «menu du jour», dos platos por 18-25 €: por la noche el mismo sitio cuesta el doble. El agua del grifo es gratis: pide «une carafe d’eau». El servicio ya está en la cuenta. Se come de 12 a 14 y se cena desde las 19:30, a menudo con reserva.",
+  "move": [
+   [
+    "Desde el aeropuerto Charles de Gaulle",
+    "RER B hasta el centro en unos 35-40 minutos: desde 2027 el billete de aeropuerto cuesta 14,90 €. El taxi tiene precio fijo, en 2026 56 € a la orilla derecha y 65 € a la izquierda."
+   ],
+   [
+    "Desde el aeropuerto de Orly",
+    "Metro 14 hasta el centro en unos 25 minutos, con el mismo billete de 14,90 €. Taxi a precio fijo, en 2026 36 € a la orilla izquierda y 45 € a la derecha."
+   ],
+   [
+    "Desde Beauvais",
+    "Está a más de una hora: hay un autobús del aeropuerto hasta Porte Maillot. Cuenta también ese tiempo al elegir el vuelo."
+   ],
+   [
+    "En la ciudad",
+    "El metro llega a todas partes, más o menos de 5:30 a 1:00, una hora más viernes y sábado. Muchas estaciones solo tienen escaleras. El centro se recorre bien a pie y, con los nuevos carriles, también en bici."
+   ],
+   [
+    "Qué billete",
+    "Un viaje en metro o RER cuesta 2,60 €, en autobús o tranvía 2,10 €. El Navigo Jour cuesta 12,60 € al día, sin aeropuertos. El Navigo Semaine cuesta 33,40 € y vale de lunes a domingo, aeropuertos incluidos: estupendo si llegas a principios de semana. Se cargan en el móvil o en una tarjeta."
+   ]
+  ],
+  "costs": [
+   [
+    "Económica",
+    "unos 90 €",
+    "Cama en un hostal, panadería y una comida sencilla, transporte y una visita."
+   ],
+   [
+    "Media",
+    "unos 200 €",
+    "Habitación en un hotel de 3 estrellas, bistró por la noche, transporte y una o dos visitas al día."
+   ],
+   [
+    "Alta",
+    "desde 450 €",
+    "Hotel elegante en el centro, taxis, grandes restaurantes."
+   ]
+  ],
+  "costnote": "Estimaciones por persona y día, sin el viaje. Aparte está la tasa turística: en 2026 5,53 € por noche en un 3 estrellas y 8,45 € en un 4 estrellas. Los museos estatales son gratis para menores de 18, y muchos también para menores de 26 que viven en la Unión Europea: lleva un documento.",
+  "tips": [
+   [
+    "Reserva antes",
+    "La Torre Eiffel, el Louvre, la Sainte-Chapelle y Versalles se reservan en las webs oficiales. Si quieres ver al menos cuatro museos en dos días, haz cuentas con el Paris Museum Pass."
+   ],
+   [
+    "Los días de cierre",
+    "Lunes: Orsay y Versalles. Martes: Louvre y Orangerie. El 1 de mayo cierra casi todo."
+   ],
+   [
+    "Di «bonjour»",
+    "Al entrar en una tienda o un café siempre se saluda, antes de pedir nada. Es la norma más importante, y cambia de verdad cómo te tratan."
+   ],
+   [
+    "Ojo con los carteristas",
+    "Los puntos críticos son los metros 1 y 4, el RER B, el Louvre, la Torre Eiffel y Montmartre. No firmes peticiones en la calle y aléjate de los trileros. Emergencias: 112."
+   ],
+   [
+    "Los domingos",
+    "Muchas tiendas cierran, pero el Marais y Montmartre están abiertos. Es el día ideal para mercados, parques y las orillas del Sena sin coches."
+   ],
+   [
+    "Baños y agua",
+    "Hay baños públicos gratuitos en la calle, las «sanisettes», y más de mil fuentes: alguna da incluso agua con gas."
+   ]
+  ],
+  "teaser": "La Torre Eiffel, los grandes museos y los cafés en la acera: la ciudad que ya conoces, y que en persona sorprende igual.",
+  "facts": [
+   "3–5 días",
+   "abril–junio, septiembre–octubre",
+   "unos 200 € al día"
+  ],
+  "src": "Medias 1991–2020 de la estación de París-Montsouris, dentro de la ciudad.",
+  "places": {
+   "eiffel": [
+    "Trescientos treinta metros de hierro sobre el Sena. Debía estar en pie veinte años y se convirtió en el símbolo de Francia.",
+    "Desde el 11 de enero de 2027 la cima en ascensor cuesta 37,70 €, la segunda planta 24,10 €, o 15,20 € a pie. Compra por internet con semanas de antelación. La mejor foto es desde el Trocadéro.",
+    "El símbolo de París, desde abajo y desde arriba",
+    "Se construyó para la Exposición Universal de 1889, y a muchos artistas les parecía horrible. La salvó la radio: era la antena perfecta. La segunda planta es más que suficiente: desde allí todavía se reconocen los monumentos, desde la cima parecen un mapa. A pie son 674 escalones, con mucha menos cola. Cuando oscurece se enciende y, a cada hora en punto, brilla durante cinco minutos: mírala desde el césped o un puente, no hace falta subir."
+   ],
+   "louvre": [
+    "El museo más grande y visitado del mundo, en lo que fue el palacio de los reyes de Francia. No se ve todo: se elige.",
+    "Cierra los martes; miércoles y viernes abre hasta las 21. Cuesta 22 € para residentes en el Espacio Económico Europeo, 32 € para los demás, gratis para menores de 18. Reserva la hora por internet.",
+    "La Gioconda y otras 30.000 obras",
+    "Nació como fortaleza a finales del siglo XII: en el sótano todavía se camina junto a las viejas murallas. Es un museo desde 1793, tras la Revolución. La Gioconda es pequeña y está rodeada de gente; se hizo famosa en todo el mundo cuando un pintor de brocha gorda italiano la robó en 1911. Tómate dos o tres horas y pocas paradas: la Victoria de Samotracia en lo alto de la escalera, la Venus de Milo, las antigüedades egipcias, La Libertad de Delacroix. Las noches de apertura son lo más tranquilo."
+   ],
+   "notredame": [
+    "La catedral gótica en la isla donde nació París. Tras el incendio de 2019 fue restaurada y reabrió el 8 de diciembre de 2024.",
+    "La entrada es gratis. La hora se reserva por internet dos o tres días antes, también gratis. Para las torres hacen falta una entrada de 16 € y 424 escalones.",
+    "La catedral renacida tras el incendio",
+    "La primera piedra es de 1163, y se tardó casi dos siglos. La noche del 15 de abril de 2019 el fuego destruyó el tejado y la aguja; para rehacerlos se usaron dos mil robles, trabajados con las técnicas de entonces. Quien la conocía de antes se sorprende: la piedra, ya limpia, es clarísima. Mira el gran rosetón norte, con casi todos los cristales del siglo XIII. En la plaza busca la estrella de bronce: es el kilómetro cero de las carreteras de Francia."
+   ],
+   "saintechapelle": [
+    "Una capilla que parece hecha solo de luz: quince vidrieras de quince metros de alto, con más de mil escenas de la Biblia.",
+    "En 2026 la entrada costaba 16 € para residentes en el Espacio Económico Europeo, 22 € para los demás. Reserva la hora. Ve en un día de sol: lo cambia todo.",
+    "Paredes de vidrio en el corazón de París",
+    "Luis IX la mandó construir en unos siete años, terminada en 1248, para guardar la corona de espinas comprada al emperador de Constantinopla: la reliquia había costado más que la iglesia. Se entra por la capilla baja, oscura y colorida; luego una escalera de caracol te lleva arriba, y ahí uno se queda con la boca abierta. Unos dos tercios de los cristales son todavía los originales. Se leen de izquierda a derecha y de abajo arriba. Hay controles a la entrada: estás dentro del Palacio de Justicia."
+   ],
+   "orsay": [
+    "Los impresionistas dentro de una estación: Monet, Renoir, Degas, Van Gogh y Cézanne bajo una gran bóveda de cristal.",
+    "Cierra los lunes; 9:30-18, los jueves hasta las 21:45. Entrada general 16 €, 12 € los jueves desde las 18. El primer domingo de mes es gratis, pero hay que reservar.",
+    "Monet y Van Gogh en una antigua estación",
+    "La estación abrió en 1900, pero los trenes pronto fueron demasiado largos para sus andenes. Estaban a punto de derribarla; en 1986 se convirtió en museo. Sube directamente a la quinta planta, donde están los impresionistas, y luego baja: por la mañana hay menos gente. Detrás del gran reloj de cristal se ve Montmartre, y es una de las fotos más bonitas de París. No te pierdas la Noche estrellada sobre el Ródano y la iglesia de Auvers, las dos de Van Gogh."
+   ],
+   "orangerie": [
+    "Dos salas ovales blancas y, alrededor, los Nenúfares de Monet. Fuera, el jardín que une el Louvre con la plaza de la Concordia.",
+    "Cierra los martes, los demás días 9-18. Cuesta 12,50 €. Con una hora basta: reserva el primer turno, cuando las salas están en silencio.",
+    "Los Nenúfares de Monet, a tu alrededor",
+    "Monet los regaló a Francia tras el fin de la Primera Guerra Mundial, como un monumento a la paz, y pensó él mismo las salas y la luz que baja del techo. Son ocho grandes composiciones, pintadas cuando ya casi no veía. Siéntate en el centro y espera: de cerca son manchas, de lejos se vuelven agua. En la planta de abajo están Renoir, Cézanne, Matisse y Modigliani. Luego coge una de las sillas verdes de las Tullerías, junto al estanque: son de todos."
+   ],
+   "arc": [
+    "El arco que quiso Napoleón, en el centro de doce avenidas que salen como los rayos de una estrella. La terraza es una de las mejores vistas de la ciudad.",
+    "No cruces la rotonda: se llega por el paso subterráneo. Hay 284 escalones hasta arriba. En 2026 costaba 16 € de octubre a marzo, 22 € los demás meses.",
+    "La estrella de avenidas vista desde arriba",
+    "Napoleón lo encargó en 1806 y nunca lo vio terminado: se inauguró en 1836. Bajo el arco descansa desde 1920 el Soldado Desconocido, y cada tarde a las 18:30 se reaviva la llama. Desde la terraza tienes la Torre Eiffel delante: ven al atardecer y espera a que se encienda. Los Campos Elíseos son sobre todo tiendas de cadena; el mejor paseo es la parte baja, entre los jardines y el Grand Palais, hasta la plaza de la Concordia."
+   ],
+   "montmartre": [
+    "La colina de los pintores, con la basílica blanca en lo alto, escaleras y aire de pueblo. A sus pies está todo París.",
+    "La basílica es gratis. Sube por la rue Lepic o la rue des Martyrs, no por la escalinata central, donde te paran para atarte una pulsera. A primera hora es otro lugar.",
+    "La colina de los pintores, con París a los pies",
+    "Hasta 1860 era un municipio aparte, con viñas y molinos, y el vino costaba menos: por eso llegaron los locales, y luego Renoir, Van Gogh, Toulouse-Lautrec, Picasso. El Sacré-Cœur es más joven de lo que parece, se empezó en 1875, y sigue blanco porque su piedra se limpia con la lluvia. Sáltate la Place du Tertre y piérdete por detrás: la rue de l’Abreuvoir, el pequeño viñedo de la rue des Saules, el molino de la Galette. Ahí Montmartre sigue siendo Montmartre."
+   ],
+   "marais": [
+    "Palacios del siglo XVII, galerías, falafel y tiendecitas: el mejor barrio para caminar sin rumbo. En el centro, la plaza más elegante de París.",
+    "Es uno de los pocos barrios con tiendas abiertas el domingo. El museo Carnavalet, sobre la historia de París, y la casa de Victor Hugo tienen la colección gratis.",
+    "Callejuelas, patios y la plaza más elegante",
+    "El nombre significa pantano, y eso era. La Place des Vosges se terminó en 1612: treinta y seis casas iguales, de ladrillo rojo y con soportales, por orden de Enrique IV. Cuando la corte se fue a Versalles el barrio decayó, y esa fue su suerte: nadie lo derribó. En la rue des Rosiers está el viejo París judío, con sus panaderías y falafel; un poco más allá, el barrio gay y las galerías de arte. Empuja los portales abiertos: detrás hay patios y jardines escondidos."
+   ],
+   "luxembourg": [
+    "El jardín de los parisinos: sillas de metal que puedes mover donde quieras, un estanque con veleros de juguete y un palacio que recuerda a Florencia.",
+    "Es gratis. El horario cambia con la luz, más o menos del amanecer al atardecer. Compra algo en una boulangerie cercana y come aquí.",
+    "Una silla al sol, como los parisinos",
+    "Lo quiso en 1612 María de Médici, viuda de Enrique IV, que echaba de menos el Palacio Pitti. Hoy el palacio es la sede del Senado. Busca la fuente Médici, larga y a la sombra de los plátanos: es el rincón más romántico. Los niños empujan los barquitos con un palo, como hace cien años, y más allá se juega al ajedrez y a la petanca. En primavera florecen los manzanos del viejo huerto. No se puede pisar todo el césped: mira los carteles."
+   ],
+   "latino": [
+    "El barrio de la Sorbona, las librerías y los cines. En lo alto de la colina está el Panteón, donde descansan los grandes de Francia.",
+    "Para comer evita la rue de la Huchette, llena de menús turísticos: mejor la rue Mouffetard, con mercado por la mañana. En 2026 el Panteón costaba de 13 a 16 €.",
+    "Librerías, estudiantes y los grandes de Francia",
+    "Se llama así porque en la Edad Media profesores y estudiantes hablaban en latín. El Panteón iba a ser una iglesia; la Revolución lo convirtió en un templo para los ciudadanos ilustres: están Voltaire, Rousseau, Victor Hugo, Marie Curie. En la nave oscila el péndulo de Foucault, que en 1851 permitió a todos ver que la Tierra gira. Luego baja hacia el río: la librería Shakespeare and Company, la arena romana de Lutecia, los puestos verdes de los bouquinistes junto al Sena."
+   ],
+   "canal": [
+    "Puentes de hierro en arco, esclusas y plátanos: aquí los parisinos vienen a sentarse junto al agua con una botella y los amigos.",
+    "Ven el domingo, cuando las orillas se cierran a los coches, o una noche de calor. En la zona hay muy buenas panaderías, cafés y restaurantes más baratos que en el centro.",
+    "Puentes de hierro, esclusas y copas al agua",
+    "Lo quiso Napoleón para llevar agua potable a una ciudad que tenía poca; se abrió en 1825. Mide cuatro kilómetros y medio, pero casi la mitad corre bajo tierra, bajo los bulevares de la Bastilla. Párate a ver una barcaza pasar la esclusa: tarda diez minutos y siempre se forma un pequeño público. En la película, Amélie lanzaba las piedras justo aquí. Hacia el norte el canal se ensancha en la dársena de la Villette, con cines y bares en las orillas."
+   ],
+   "pere": [
+    "Un cementerio que también es un gran parque: caminos en cuesta, árboles enormes y las tumbas de Chopin, Oscar Wilde, Édith Piaf y Jim Morrison.",
+    "Es gratis. Coge un plano en la entrada o guárdalo en el móvil: las tumbas se buscan por número de división. Entra por Gambetta, arriba, y baja.",
+    "Chopin, Wilde y Morrison entre los árboles",
+    "Cuando abrió, en 1804, nadie quería ser enterrado tan lejos del centro. Entonces llevaron allí los restos de Molière y La Fontaine, y pronto fue el cementerio más deseado de París. Hoy es grande como unos sesenta campos de fútbol. Las tumbas famosas son solo una excusa: lo bonito es caminar entre capillas cubiertas de musgo, cuervos y silencio. En la esquina este, el Muro de los Federados recuerda a los fusilados de la Comuna de 1871. Es un lugar de duelo: habla bajo."
+   ],
+   "versailles": [
+    "El palacio del Rey Sol, con la Galería de los Espejos y unos jardines tan grandes que conviene verlos en bici. A menos de una hora de París.",
+    "Cierra los lunes. De abril a octubre el Pasaporte cuesta 32 € para residentes en el Espacio Económico Europeo, 37 € para los demás; en invierno 22 y 27 €. Evita los martes, cuando cierra el Louvre y todos vienen aquí.",
+    "El palacio del Rey Sol y sus jardines",
+    "Era un pabellón de caza: Luis XIV lo convirtió en una ciudad y en 1682 llevó allí la corte, también para vigilar a los nobles. La Galería de los Espejos tiene 357, un lujo disparatado para la época; aquí se firmó en 1919 el tratado que cerró la Primera Guerra Mundial. Llega a la hora de abrir, ve el palacio y luego escápate a los jardines. Al fondo está la aldea de María Antonieta, con casitas y ovejas, donde la reina jugaba a la vida sencilla. Calcula un día entero."
+   ]
+  }
+ },
+ "fr": {
+  "intro": [
+   "Paris, vous le connaissez déjà, par les films, les tableaux et les chansons, et la surprise, c’est qu’il est vraiment comme ça. Les monuments sont immenses, mais la ville se comprend dans les petites choses : un café en terrasse, le pain encore chaud, la lumière du soir sur la Seine.",
+   "Il est divisé en vingt arrondissements qui s’enroulent en escargot depuis le centre. En trois jours, on voit les deux rives, les grands musées et Montmartre. Avec cinq, on ajoute le Marais, le canal et Versailles."
+  ],
+  "when": [
+   [
+    "D’avril à juin",
+    "La plus belle période : 17-23 degrés, parcs en fleurs, longues soirées. Il peut pleuvoir un peu à tout moment, mais cela ne dure pas. Mai compte beaucoup de jours fériés : vérifiez les fermetures."
+   ],
+   [
+    "Septembre et octobre",
+    "La ville repart après les vacances : nouvelles expositions, lumière superbe, moins de familles. En octobre, les arbres des quais jaunissent. Réservez tôt : il y a les salons et la semaine de la mode."
+   ],
+   [
+    "Juillet et août",
+    "Les Parisiens partent et la ville ralentit ; en août, beaucoup de restaurants et de boutiques ferment. En échange, on nage dans la Seine et on vit dehors. Le 14 juillet, feu d’artifice à la tour Eiffel."
+   ],
+   [
+    "De novembre à mars",
+    "Froid, gris et journées courtes, mais des musées tranquilles et des prix plus bas, sauf à Noël. En décembre, il y a les illuminations et les vitrines des grands magasins."
+   ]
+  ],
+  "seasons": [
+   [
+    "Printemps",
+    "Frais et changeant. Habillez-vous en couches et gardez un petit parapluie dans le sac."
+   ],
+   [
+    "Été",
+    "Agréable, avec quelques canicules au-dessus de 35 degrés. Tous les hôtels n’ont pas la climatisation : demandez."
+   ],
+   [
+    "Automne",
+    "Septembre est doux, novembre est humide et il fait nuit dès 17 h."
+   ],
+   [
+    "Hiver",
+    "Entre 3 et 9 degrés, avec peu de soleil. La neige est rare."
+   ]
+  ],
+  "itin": [
+   [
+    "Le meilleur en une journée",
+    "Notre-Dame tôt le matin et, à côté, la Sainte-Chapelle. Puis à pied le long de la Seine jusqu’au Louvre, de l’extérieur ou pour une courte visite. L’après-midi, la terrasse de l’Arc de Triomphe et, au couchant, la tour Eiffel depuis le Trocadéro."
+   ],
+   [
+    "L’île et la rive gauche",
+    "Notre-Dame et la Sainte-Chapelle sur réservation. Traversez le pont et montez par le Quartier latin jusqu’au Panthéon. Déjeuner rue Mouffetard, après-midi sur une chaise du Luxembourg et soirée à Saint-Germain."
+   ],
+   [
+    "Du Louvre à la tour Eiffel",
+    "Le Louvre dès l’ouverture, déjeuner aux Tuileries, puis les Nymphéas de l’Orangerie. Remontez les Champs-Élysées jusqu’à l’Arc de Triomphe et finissez à la tour Eiffel quand elle s’allume. Pas le mardi : les deux musées sont fermés."
+   ],
+   [
+    "Impressionnistes et Montmartre",
+    "Le musée d’Orsay le matin, en commençant par le cinquième étage. Traversez la Seine, passez devant l’Opéra Garnier et les grands magasins, avec leur terrasse gratuite. En fin d’après-midi, montez à Montmartre et restez-y le soir. Orsay ferme le lundi."
+   ],
+   [
+    "Le Paris de l’est",
+    "Le Marais et la place des Vosges le matin, avec un falafel rue des Rosiers. Puis le Père-Lachaise et, pour finir, un verre au bord du canal Saint-Martin. C’est la journée la moins touristique et la moins chère."
+   ],
+   [
+    "Excursion à Versailles",
+    "RER C jusqu’à Versailles Château Rive Gauche, environ 45 minutes. Le château dès l’ouverture, les jardins et le hameau de la reine l’après-midi. Au retour, promenade en bateau depuis le Pont Neuf, lumières allumées. Versailles ferme le lundi."
+   ]
+  ],
+  "zones": [
+   "Central, beau, plein d’adresses et tout à pied. Le meilleur choix pour une première fois, mais les chambres sont petites et chères.",
+   "La rive gauche classique : cafés historiques, librairies et le Luxembourg. Élégant à Saint-Germain, plus jeune vers la Sorbonne.",
+   "Pratique pour le métro et les trains, avec beaucoup d’hôtels de gamme moyenne. Moins poétique, mais on va partout en vingt minutes.",
+   "Une ambiance de village et des prix plus bas. Préférez le côté Abbesses ; le soir, évitez Pigalle et Barbès si vous cherchez le calme.",
+   "Un quartier jeune, avec les restaurants où vont les Parisiens. Bon rapport qualité-prix, surtout si vous sortez le soir.",
+   "Calme et élégant, la tour au coin de la rue. Bien pour les familles, un peu endormi après le dîner."
+  ],
+  "food": [
+   "Prenez-le « au beurre ». Il se mange le matin, tout juste acheté, dans une boulangerie plutôt qu’au café.",
+   "Une demi-baguette, du beurre et du jambon : le déjeuner le plus simple et le plus aimé, environ 5 €.",
+   "Soupe aux oignons avec du pain et du fromage gratiné. Parfaite un soir de froid.",
+   "Un steak et des frites. Précisez la cuisson : bleu, saignant, à point ou bien cuit.",
+   "Cuisse de canard cuite doucement dans sa graisse, croustillante à l’extérieur. Elle vient du Sud-Ouest, mais tous les bistrots en ont.",
+   "Les galettes sont au sarrasin et salées ; les crêpes sont sucrées. Les crêperies bretonnes sont autour de Montparnasse.",
+   "Deux coques aux amandes et une garniture moelleuse. Prenez-en peu, mais dans une bonne pâtisserie.",
+   "Entrez dans une fromagerie, demandez trois morceaux et prenez une baguette : c’est un dîner au bord de la Seine."
+  ],
+  "foodtip": "Au déjeuner, cherchez la formule ou le menu du jour, deux plats pour 18-25 € : le soir, la même adresse coûte le double. L’eau du robinet est gratuite : demandez une carafe d’eau. Le service est compris. On déjeune de 12 h à 14 h et on dîne à partir de 19 h 30, souvent sur réservation.",
+  "move": [
+   [
+    "Depuis l’aéroport Charles-de-Gaulle",
+    "RER B jusqu’au centre en 35-40 minutes environ : à partir de 2027, le billet aéroport coûte 14,90 €. Le taxi a un prix fixe, en 2026 56 € pour la rive droite et 65 € pour la rive gauche."
+   ],
+   [
+    "Depuis l’aéroport d’Orly",
+    "Métro 14 jusqu’au centre en 25 minutes environ, avec le même billet à 14,90 €. Taxi à prix fixe, en 2026 36 € pour la rive gauche et 45 € pour la rive droite."
+   ],
+   [
+    "Depuis Beauvais",
+    "C’est à plus d’une heure : un bus de l’aéroport va jusqu’à la porte Maillot. Comptez aussi ce temps en choisissant votre vol."
+   ],
+   [
+    "En ville",
+    "Le métro va partout, d’environ 5 h 30 à 1 h, une heure de plus le vendredi et le samedi. Beaucoup de stations n’ont que des escaliers. Le centre se parcourt bien à pied et, avec les nouvelles pistes, à vélo."
+   ],
+   [
+    "Quel billet",
+    "Un trajet en métro ou RER coûte 2,60 €, en bus ou tram 2,10 €. Le Navigo Jour coûte 12,60 € par jour, hors aéroports. Le Navigo Semaine coûte 33,40 € et vaut du lundi au dimanche, aéroports compris : idéal si vous arrivez en début de semaine. On les charge sur le téléphone ou sur une carte."
+   ]
+  ],
+  "costs": [
+   [
+    "Économique",
+    "environ 90 €",
+    "Lit en auberge, boulangerie et un repas simple, transports et une visite."
+   ],
+   [
+    "Moyenne",
+    "environ 200 €",
+    "Chambre dans un 3 étoiles, bistrot le soir, transports et une ou deux visites par jour."
+   ],
+   [
+    "Haute",
+    "dès 450 €",
+    "Hôtel élégant dans le centre, taxis, grandes tables."
+   ]
+  ],
+  "costnote": "Estimations par personne et par jour, hors voyage. La taxe de séjour s’ajoute : en 2026, 5,53 € par nuit dans un 3 étoiles et 8,45 € dans un 4 étoiles. Les musées nationaux sont gratuits pour les moins de 18 ans, et souvent pour les moins de 26 ans qui résident dans l’Union européenne : prenez une pièce d’identité.",
+  "tips": [
+   [
+    "Réservez avant",
+    "La tour Eiffel, le Louvre, la Sainte-Chapelle et Versailles se réservent sur les sites officiels. Pour voir au moins quatre musées en deux jours, faites le calcul avec le Paris Museum Pass."
+   ],
+   [
+    "Les jours de fermeture",
+    "Lundi : Orsay et Versailles. Mardi : le Louvre et l’Orangerie. Le 1er mai, presque tout est fermé."
+   ],
+   [
+    "Dites « bonjour »",
+    "En entrant dans une boutique ou un café, on salue toujours avant de demander quoi que ce soit. C’est la règle la plus importante, et elle change vraiment l’accueil."
+   ],
+   [
+    "Attention aux pickpockets",
+    "Les points sensibles sont les lignes 1 et 4, le RER B, le Louvre, la tour Eiffel et Montmartre. Ne signez pas de pétition dans la rue et évitez le bonneteau. Urgences : 112."
+   ],
+   [
+    "Le dimanche",
+    "Beaucoup de boutiques sont fermées, mais le Marais et Montmartre sont ouverts. C’est le bon jour pour les marchés, les parcs et les quais sans voitures."
+   ],
+   [
+    "Toilettes et eau",
+    "Il y a des toilettes publiques gratuites dans la rue, les sanisettes, et plus de mille fontaines : certaines donnent même de l’eau pétillante."
+   ]
+  ],
+  "teaser": "La tour Eiffel, les grands musées et les terrasses de café : la ville que l’on connaît déjà, et qui surprend quand même.",
+  "facts": [
+   "3–5 jours",
+   "avril–juin, septembre–octobre",
+   "environ 200 € par jour"
+  ],
+  "src": "Moyennes 1991–2020 de la station de Paris-Montsouris, en pleine ville.",
+  "places": {
+   "eiffel": [
+    "Trois cent trente mètres de fer au-dessus de la Seine. Elle devait tenir vingt ans, elle est devenue le symbole de la France.",
+    "À partir du 11 janvier 2027, le sommet en ascenseur coûte 37,70 €, le deuxième étage 24,10 €, ou 15,20 € à pied. Achetez en ligne des semaines à l’avance. La meilleure photo est depuis le Trocadéro.",
+    "Le symbole de Paris, d’en bas et d’en haut",
+    "Elle fut construite pour l’Exposition universelle de 1889, et beaucoup d’artistes la trouvaient affreuse. La radio l’a sauvée : c’était l’antenne parfaite. Le deuxième étage suffit largement : on y reconnaît encore les monuments, alors que du sommet ils ressemblent à un plan. À pied, il y a 674 marches et bien moins d’attente. À la nuit tombée elle s’illumine et, à chaque heure pile, scintille cinq minutes : regardez-la depuis une pelouse ou un pont, inutile de monter."
+   ],
+   "louvre": [
+    "Le musée le plus grand et le plus visité du monde, dans l’ancien palais des rois de France. On ne voit pas tout : on choisit.",
+    "Fermé le mardi ; ouvert jusqu’à 21 h le mercredi et le vendredi. 22 € pour les résidents de l’Espace économique européen, 32 € pour les autres, gratuit pour les moins de 18 ans. Réservez l’horaire en ligne.",
+    "La Joconde et 30 000 autres œuvres",
+    "C’était au départ une forteresse, à la fin du XIIe siècle : au sous-sol, on longe encore les anciens murs. C’est un musée depuis 1793, après la Révolution. La Joconde est petite et prise d’assaut ; elle devint une vedette mondiale quand un peintre en bâtiment italien la vola, en 1911. Prévoyez deux ou trois heures et peu d’étapes : la Victoire de Samothrace en haut de l’escalier, la Vénus de Milo, les antiquités égyptiennes, La Liberté de Delacroix. Les nocturnes sont le moment le plus calme."
+   ],
+   "notredame": [
+    "La cathédrale gothique sur l’île où Paris est né. Après l’incendie de 2019, elle a été restaurée et a rouvert le 8 décembre 2024.",
+    "L’entrée est gratuite. Le créneau se réserve en ligne deux ou trois jours avant, gratuitement aussi. Pour les tours, il faut un billet à 16 € et monter 424 marches.",
+    "La cathédrale renée après l’incendie",
+    "La première pierre date de 1163, et il fallut près de deux siècles. Le soir du 15 avril 2019, le feu détruisit le toit et la flèche ; pour les refaire, on a utilisé deux mille chênes, travaillés avec les techniques de l’époque. Ceux qui la connaissaient sont surpris : la pierre nettoyée est très claire. Regardez la grande rose nord, avec presque tous ses vitraux du XIIIe siècle. Sur le parvis, cherchez l’étoile de bronze : c’est le point zéro des routes de France."
+   ],
+   "saintechapelle": [
+    "Une chapelle qui semble n’être faite que de lumière : quinze verrières de quinze mètres de haut, avec plus de mille scènes de la Bible.",
+    "En 2026, le billet coûtait 16 € pour les résidents de l’Espace économique européen, 22 € pour les autres. Réservez l’heure. Allez-y par beau temps : cela change tout.",
+    "Des murs de verre au cœur de Paris",
+    "Louis IX la fit bâtir en sept ans environ, achevée en 1248, pour abriter la couronne d’épines achetée à l’empereur de Constantinople : la relique avait coûté plus cher que l’église. On entre par la chapelle basse, sombre et colorée, puis un escalier en colimaçon mène en haut, et là, on reste bouche bée. Environ deux tiers des vitraux sont encore d’origine. Ils se lisent de gauche à droite et de bas en haut. Prévoyez des contrôles à l’entrée : vous êtes dans le Palais de justice."
+   ],
+   "orsay": [
+    "Les impressionnistes dans une gare : Monet, Renoir, Degas, Van Gogh et Cézanne sous une grande voûte de verre.",
+    "Fermé le lundi ; 9 h 30-18 h, le jeudi jusqu’à 21 h 45. Plein tarif 16 €, 12 € le jeudi dès 18 h. Gratuit le premier dimanche du mois, sur réservation.",
+    "Monet et Van Gogh dans une ancienne gare",
+    "La gare ouvrit en 1900, mais les trains devinrent vite trop longs pour ses quais. Elle allait être démolie ; en 1986, elle est devenue un musée. Montez tout de suite au cinquième étage, chez les impressionnistes, puis redescendez : le matin, il y a moins de monde. Derrière la grande horloge de verre, on voit Montmartre, et c’est l’une des plus belles photos de Paris. Ne manquez pas La Nuit étoilée sur le Rhône et l’église d’Auvers, toutes deux de Van Gogh."
+   ],
+   "orangerie": [
+    "Deux salles ovales blanches et, tout autour, les Nymphéas de Monet. Dehors, le jardin qui relie le Louvre à la place de la Concorde.",
+    "Fermé le mardi, les autres jours 9 h-18 h. 12,50 €. Une heure suffit : réservez le premier créneau, quand les salles sont silencieuses.",
+    "Les Nymphéas de Monet, tout autour de vous",
+    "Monet les offrit à la France après la fin de la Première Guerre mondiale, comme un monument à la paix, et conçut lui-même les salles et la lumière qui tombe du plafond. Ce sont huit grandes compositions, peintes alors qu’il n’y voyait presque plus. Asseyez-vous au centre et attendez : de près ce sont des taches, de loin elles deviennent de l’eau. À l’étage inférieur, Renoir, Cézanne, Matisse et Modigliani. Prenez ensuite l’une des chaises vertes des Tuileries, près du bassin : elles sont à tout le monde."
+   ],
+   "arc": [
+    "L’arc voulu par Napoléon, au centre de douze avenues qui partent comme les rayons d’une étoile. Sa terrasse offre l’une des plus belles vues de la ville.",
+    "Ne traversez pas le rond-point : on y accède par le passage souterrain. Il y a 284 marches. En 2026, 16 € d’octobre à mars, 22 € les autres mois.",
+    "L’étoile des avenues vue d’en haut",
+    "Napoléon le commanda en 1806 et ne le vit jamais achevé : il fut inauguré en 1836. Sous l’arc repose depuis 1920 le Soldat inconnu, et chaque soir à 18 h 30 on ravive la flamme. Depuis la terrasse, la tour Eiffel est juste en face : venez au coucher du soleil et attendez qu’elle s’allume. Les Champs-Élysées, ce sont surtout des enseignes de chaîne ; la plus belle promenade est le bas de l’avenue, entre les jardins et le Grand Palais, jusqu’à la place de la Concorde."
+   ],
+   "montmartre": [
+    "La colline des peintres, avec la basilique blanche au sommet, des escaliers et un air de village. À ses pieds, tout Paris.",
+    "La basilique est gratuite. Montez par la rue Lepic ou la rue des Martyrs, pas par l’escalier central, où l’on vous arrête pour vous nouer un bracelet. Tôt le matin, c’est un autre endroit.",
+    "La colline des peintres, Paris à ses pieds",
+    "Jusqu’en 1860, c’était une commune à part, avec des vignes et des moulins, et le vin y coûtait moins cher : d’où les cabarets, puis Renoir, Van Gogh, Toulouse-Lautrec, Picasso. Le Sacré-Cœur est plus jeune qu’il n’en a l’air, commencé en 1875, et reste blanc parce que sa pierre se nettoie à la pluie. Laissez la place du Tertre et perdez-vous derrière : la rue de l’Abreuvoir, la petite vigne de la rue des Saules, le moulin de la Galette. C’est là que Montmartre est encore Montmartre."
+   ],
+   "marais": [
+    "Hôtels particuliers du XVIIe siècle, galeries, falafels et petites boutiques : le plus beau quartier pour marcher sans but. Au centre, la place la plus élégante de Paris.",
+    "C’est l’un des rares quartiers aux boutiques ouvertes le dimanche. Le musée Carnavalet, sur l’histoire de Paris, et la maison de Victor Hugo ont des collections gratuites.",
+    "Ruelles, cours et la place la plus élégante",
+    "Son nom dit ce qu’il était : un marécage. La place des Vosges fut achevée en 1612 : trente-six maisons semblables, en brique rouge sur arcades, voulues par Henri IV. Quand la cour partit à Versailles, le quartier déclina, et ce fut sa chance : personne ne le démolit. Rue des Rosiers, c’est le vieux Paris juif, avec ses boulangeries et ses falafels ; un peu plus loin, le quartier gay et les galeries d’art. Poussez les portes ouvertes : derrière se cachent des cours et des jardins."
+   ],
+   "luxembourg": [
+    "Le jardin des Parisiens : des chaises en métal à déplacer où l’on veut, un bassin avec de petits voiliers et un palais qui rappelle Florence.",
+    "C’est gratuit. Les horaires suivent la lumière, à peu près de l’aube au crépuscule. Achetez de quoi manger dans une boulangerie voisine et déjeunez ici.",
+    "Une chaise au soleil, comme les Parisiens",
+    "Marie de Médicis, veuve d’Henri IV, le voulut en 1612 par nostalgie du palais Pitti. Le palais abrite aujourd’hui le Sénat. Cherchez la fontaine Médicis, longue et à l’ombre des platanes : c’est le coin le plus romantique. Les enfants poussent les bateaux avec un bâton, comme il y a cent ans, et plus loin on joue aux échecs et à la pétanque. Au printemps, les pommiers du vieux verger sont en fleurs. On ne peut pas marcher sur toutes les pelouses : regardez les panneaux."
+   ],
+   "latino": [
+    "Le quartier de la Sorbonne, des librairies et des cinémas. En haut de la colline, le Panthéon, où reposent les grandes figures de la France.",
+    "Pour manger, évitez la rue de la Huchette et ses menus touristiques : préférez la rue Mouffetard, avec son marché le matin. En 2026, le Panthéon coûtait de 13 à 16 €.",
+    "Librairies, étudiants et grands de France",
+    "Son nom vient du Moyen Âge, quand professeurs et étudiants parlaient latin. Le Panthéon devait être une église ; la Révolution en fit un temple pour les citoyens illustres : Voltaire, Rousseau, Victor Hugo, Marie Curie. Dans la nef oscille le pendule de Foucault, qui en 1851 montra à tous que la Terre tourne. Descendez ensuite vers le fleuve : la librairie Shakespeare and Company, les arènes romaines de Lutèce, les boîtes vertes des bouquinistes le long de la Seine."
+   ],
+   "canal": [
+    "Passerelles de fer en arc, écluses et platanes : les Parisiens viennent s’asseoir au bord de l’eau avec une bouteille et des amis.",
+    "Venez le dimanche, quand les quais sont fermés aux voitures, ou un soir de chaleur. Le quartier a d’excellentes boulangeries, des cafés et des restaurants moins chers qu’au centre.",
+    "Passerelles, écluses et apéros au bord de l’eau",
+    "Napoléon le voulut pour amener de l’eau potable dans une ville qui en manquait ; il ouvrit en 1825. Il mesure quatre kilomètres et demi, mais près de la moitié coule sous terre, sous les boulevards vers la Bastille. Arrêtez-vous pour voir une péniche passer l’écluse : cela prend dix minutes et il y a toujours un petit public. Dans le film, Amélie faisait ses ricochets ici même. Vers le nord, le canal s’élargit en bassin de la Villette, avec des cinémas et des bars sur les rives."
+   ],
+   "pere": [
+    "Un cimetière qui est aussi un grand parc : allées en pente, arbres immenses et les tombes de Chopin, Oscar Wilde, Édith Piaf et Jim Morrison.",
+    "C’est gratuit. Prenez un plan à l’entrée ou enregistrez-le sur votre téléphone : les tombes se cherchent par division. Entrez par Gambetta, en haut, et descendez.",
+    "Chopin, Wilde et Morrison parmi les arbres",
+    "À son ouverture, en 1804, personne ne voulait être enterré si loin du centre. On y transféra alors les restes de Molière et de La Fontaine, et il devint vite le cimetière le plus recherché de Paris. Il couvre aujourd’hui l’équivalent d’une soixantaine de terrains de football. Les tombes célèbres ne sont qu’un prétexte : le plaisir est de marcher entre les chapelles moussues, les corbeaux et le silence. À l’est, le mur des Fédérés rappelle les fusillés de la Commune de 1871. C’est un lieu de deuil : parlez bas."
+   ],
+   "versailles": [
+    "Le palais du Roi-Soleil, avec la galerie des Glaces et des jardins si vastes qu’on les visite mieux à vélo. À moins d’une heure de Paris.",
+    "Fermé le lundi. D’avril à octobre, le Passeport coûte 32 € pour les résidents de l’Espace économique européen, 37 € pour les autres ; en hiver, 22 et 27 €. Évitez le mardi : le Louvre est fermé et tout le monde vient ici.",
+    "Le palais du Roi-Soleil et ses jardins",
+    "C’était un pavillon de chasse : Louis XIV en fit une ville et y installa la cour en 1682, aussi pour surveiller les nobles. La galerie des Glaces compte 357 miroirs, un luxe fou pour l’époque ; c’est ici que fut signé, en 1919, le traité qui mit fin à la Première Guerre mondiale. Arrivez à l’ouverture, voyez le palais, puis filez dans les jardins. Tout au fond se trouve le hameau de Marie-Antoinette, avec ses chaumières et ses moutons, où la reine jouait à la vie simple. Prévoyez une journée entière."
+   ]
+  }
+ }
+}
