@@ -1,0 +1,115 @@
+{
+ "plazamayo": {
+  "author": "Josefito123",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Casa_Rosada,_Plaza_de_Mayo,_Buenos_Aires,_Argentina_20181103_151035.jpg",
+  "w": 640,
+  "h": 468,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "barolo": {
+  "author": "Guglielmo Celata",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires-Av._de_Mayo-Palacio_Barolo-1.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "obelisco": {
+  "author": "Matías Repetto Bonpland / GCBA",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Avenida_9_de_Julio_y_Obelisco.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "colon": {
+  "author": "HalloweenHJB",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Colon-interior-escenario-TM.jpg",
+  "w": 640,
+  "h": 426,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "santelmo": {
+  "author": "Jorge Láscar",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dorrego_Square_(4728829963).jpg",
+  "w": 640,
+  "h": 425,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "laboca": {
+  "author": "Eric Bousquet",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:El_Caminito_de_La_Boca_-_Buenos-Aires.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "madero": {
+  "author": "Banfield",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Puente_de_la_mujer_bsas.jpg",
+  "w": 640,
+  "h": 475,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "recoleta": {
+  "author": "Andrew Shiva (Godot13)",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Recoleta_Cemetery_-_Mausoleums_20.jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "edited": true
+ },
+ "bellasartes": {
+  "author": "Lars Curfs",
+  "license": "CC BY-SA 3.0 NL",
+  "source": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Bellas_Artes_(Buenos_Aires,_2014).JPG",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl"
+ },
+ "ateneo": {
+  "author": "Nan Palmero",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:El_Ateneo_Grand_Splendid_bookstore_-_Buenos_Aires,_Argentina_-_5_Jan._2015.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "malba": {
+  "author": "OneEuropeanHeart",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MALBA,_Buenos_Aires,_Argentina.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "rosedal": {
+  "author": "Alex Proimos",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Lake,_The_Rose_Garden,_Palermo,_Buenos_Aires.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "palermo": {
+  "author": "Brian Barbutti",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_cobblestoned_street_in_Palermo_Soho.jpg",
+  "w": 640,
+  "h": 425,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "tigre": {
+  "author": "Javier Vidal",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Delta_del_Tigre_1.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ }
+}

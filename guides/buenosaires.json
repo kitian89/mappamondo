@@ -1,0 +1,1357 @@
+{
+ "checked": "2026-12-31",
+ "climate": {
+  "max": [
+   30.1,
+   28.9,
+   27.0,
+   23.2,
+   19.4,
+   16.4,
+   15.5,
+   17.9,
+   19.7,
+   22.6,
+   26.0,
+   29.0
+  ],
+  "min": [
+   20.2,
+   19.4,
+   17.7,
+   14.1,
+   11.1,
+   8.4,
+   7.5,
+   8.9,
+   10.6,
+   13.4,
+   16.1,
+   18.5
+  ],
+  "rain": [
+   134.4,
+   129.3,
+   120.0,
+   130.3,
+   93.5,
+   61.5,
+   74.4,
+   70.3,
+   80.6,
+   122.9,
+   117.6,
+   122.8
+  ],
+  "days": [
+   8.9,
+   8.0,
+   8.2,
+   8.9,
+   7.2,
+   7.3,
+   7.4,
+   7.0,
+   7.4,
+   10.2,
+   8.9,
+   8.9
+  ],
+  "sun": [
+   273,
+   223,
+   217,
+   168,
+   158,
+   135,
+   143,
+   171,
+   180,
+   205,
+   246,
+   267
+  ]
+ },
+ "when_months": [
+  [
+   10,
+   11
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   6,
+   7,
+   8,
+   9
+  ],
+  [
+   12,
+   1,
+   2
+  ]
+ ],
+ "when_stars": [
+  3,
+  3,
+  2,
+  1
+ ],
+ "places": [
+  {
+   "id": "plazamayo",
+   "n": {
+    "it": "Plaza de Mayo e Casa Rosada",
+    "en": "Plaza de Mayo and Casa Rosada",
+    "es": "Plaza de Mayo y Casa Rosada",
+    "fr": "Plaza de Mayo et Casa Rosada"
+   },
+   "q": "Casa Rosada",
+   "a": "Balcarce 50, Monserrat",
+   "u": "https://www.argentina.gob.ar/secretariageneral/museo-casa-rosada"
+  },
+  {
+   "id": "barolo",
+   "n": {
+    "it": "Avenida de Mayo e Palacio Barolo",
+    "en": "Avenida de Mayo and Palacio Barolo",
+    "es": "Avenida de Mayo y Palacio Barolo",
+    "fr": "Avenida de Mayo et Palacio Barolo"
+   },
+   "q": "Palacio Barolo",
+   "a": "Avenida de Mayo 1370",
+   "u": "https://palaciobarolotours.com.ar/"
+  },
+  {
+   "id": "obelisco",
+   "n": {
+    "it": "Obelisco e Avenida 9 de Julio",
+    "en": "The Obelisk and Avenida 9 de Julio",
+    "es": "Obelisco y Avenida 9 de Julio",
+    "fr": "Obélisque et Avenida 9 de Julio"
+   },
+   "q": "Obelisco de Buenos Aires",
+   "a": "Avenida Corrientes y 9 de Julio",
+   "u": ""
+  },
+  {
+   "id": "colon",
+   "n": "Teatro Colón",
+   "a": "Tucumán 1171",
+   "u": "https://teatrocolon.org.ar/"
+  },
+  {
+   "id": "santelmo",
+   "n": "San Telmo",
+   "q": "Plaza Dorrego",
+   "a": "Plaza Dorrego, Defensa y Humberto Primo",
+   "u": ""
+  },
+  {
+   "id": "laboca",
+   "n": {
+    "it": "La Boca e Caminito",
+    "en": "La Boca and Caminito",
+    "es": "La Boca y Caminito",
+    "fr": "La Boca et Caminito"
+   },
+   "q": "Caminito",
+   "a": "Caminito, La Boca",
+   "u": ""
+  },
+  {
+   "id": "madero",
+   "n": {
+    "it": "Puerto Madero e riserva ecologica",
+    "en": "Puerto Madero and the nature reserve",
+    "es": "Puerto Madero y la reserva ecológica",
+    "fr": "Puerto Madero et la réserve écologique"
+   },
+   "q": "Puente de la Mujer",
+   "a": "Dique 3, Puerto Madero",
+   "u": ""
+  },
+  {
+   "id": "recoleta",
+   "n": {
+    "it": "Cimitero della Recoleta",
+    "en": "Recoleta Cemetery",
+    "es": "Cementerio de la Recoleta",
+    "fr": "Cimetière de la Recoleta"
+   },
+   "q": "Cementerio de la Recoleta",
+   "a": "Junín 1760",
+   "u": "https://entradasba.buenosaires.gob.ar/"
+  },
+  {
+   "id": "bellasartes",
+   "n": {
+    "it": "Museo Nazionale di Belle Arti",
+    "en": "National Museum of Fine Arts",
+    "es": "Museo Nacional de Bellas Artes",
+    "fr": "Musée national des Beaux-Arts"
+   },
+   "q": "Museo Nacional de Bellas Artes",
+   "a": "Avenida del Libertador 1473",
+   "u": "https://www.bellasartes.gob.ar/"
+  },
+  {
+   "id": "ateneo",
+   "n": "El Ateneo Grand Splendid",
+   "a": "Avenida Santa Fe 1860",
+   "u": ""
+  },
+  {
+   "id": "malba",
+   "n": {
+    "it": "MALBA, arte latinoamericana",
+    "en": "MALBA, Latin American art",
+    "es": "MALBA, arte latinoamericano",
+    "fr": "MALBA, art latino-américain"
+   },
+   "q": "MALBA",
+   "a": "Avenida Figueroa Alcorta 3415",
+   "u": "https://malba.org.ar/en/visitar/"
+  },
+  {
+   "id": "rosedal",
+   "n": {
+    "it": "Parchi di Palermo e Rosedal",
+    "en": "Palermo parks and the Rosedal",
+    "es": "Bosques de Palermo y Rosedal",
+    "fr": "Parcs de Palermo et Rosedal"
+   },
+   "q": "El Rosedal de Palermo",
+   "a": "Avenida Infanta Isabel, Palermo",
+   "u": ""
+  },
+  {
+   "id": "palermo",
+   "n": "Palermo Soho",
+   "q": "Plaza Armenia, Palermo Soho",
+   "a": "Plaza Armenia / Plaza Serrano",
+   "u": ""
+  },
+  {
+   "id": "tigre",
+   "n": {
+    "it": "Tigre e il delta del Paraná",
+    "en": "Tigre and the Paraná delta",
+    "es": "Tigre y el delta del Paraná",
+    "fr": "Tigre et le delta du Paraná"
+   },
+   "q": "Estación Fluvial de Tigre",
+   "a": "Estación Fluvial, Tigre",
+   "u": "",
+   "out": true
+  }
+ ],
+ "itin": [
+  [
+   "plazamayo",
+   "barolo",
+   "obelisco",
+   "recoleta",
+   "palermo"
+  ],
+  [
+   "plazamayo",
+   "barolo",
+   "colon",
+   "obelisco"
+  ],
+  [
+   "laboca",
+   "santelmo",
+   "madero"
+  ],
+  [
+   "recoleta",
+   "bellasartes",
+   "ateneo"
+  ],
+  [
+   "malba",
+   "rosedal",
+   "palermo"
+  ],
+  [
+   "retiro",
+   "tigre"
+  ]
+ ],
+ "plans": [
+  [
+   0
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "stops": {
+  "retiro": {
+   "n": "Retiro (Línea Mitre)",
+   "q": "Estación Retiro Mitre, Buenos Aires"
+  }
+ },
+ "zones": [
+  "Palermo",
+  "Recoleta",
+  "San Telmo",
+  "Monserrat · Centro",
+  "Puerto Madero",
+  "Villa Crespo"
+ ],
+ "food": [
+  "Asado",
+  "Choripán",
+  "Empanadas",
+  "Pizza al molde",
+  "Milanesa",
+  "Medialunas",
+  "Alfajores",
+  "Mate"
+ ],
+ "quiz": {
+  "days": [
+   3,
+   5
+  ],
+  "cost_day": {
+   "low": 50,
+   "mid": 120,
+   "high": 280
+  },
+  "interests": {
+   "art": 2,
+   "food": 3,
+   "relax": 1,
+   "fun": 3
+  },
+  "company": {
+   "solo": 2,
+   "couple": 3,
+   "friends": 3,
+   "family": 2
+  },
+  "pace": "lively",
+  "size": "big",
+  "sea": false,
+  "walkable": 2,
+  "crowds": 1,
+  "day_trips": [
+   "Tigre",
+   "Colonia del Sacramento"
+  ],
+  "months": {
+   "10": 3,
+   "11": 3,
+   "3": 3,
+   "4": 3,
+   "5": 3,
+   "6": 2,
+   "7": 2,
+   "8": 2,
+   "9": 2,
+   "12": 1,
+   "1": 1,
+   "2": 1
+  }
+ },
+ "it": {
+  "intro": [
+   "Buenos Aires sembra un pezzo d’Europa finito dall’altra parte del mondo: palazzi francesi, cognomi italiani, caffè spagnoli. Poi senti parlare, mangi alle dieci di sera, vedi qualcuno ballare in piazza, e capisci che è solo sé stessa.",
+   "È grande e piatta, e ogni quartiere è una città a parte. Con tre giorni vedi il centro, La Boca, San Telmo e la Recoleta; con cinque aggiungi Palermo e il delta di Tigre. Le stagioni sono al contrario delle nostre."
+  ],
+  "when": [
+   [
+    "Ottobre e novembre",
+    "La primavera: 23-26 gradi, giornate lunghe e, a novembre, le jacarande che colorano di viola i viali. Qualche temporale, ma passa presto."
+   ],
+   [
+    "Da marzo a maggio",
+    "L’autunno: aria più fresca, luce dorata e meno umidità. Riprendono teatri e stagione dell’opera."
+   ],
+   [
+    "Da giugno a settembre",
+    "Inverno mite, 15-18 gradi di giorno: perfetto per musei, caffè e milonghe, con prezzi più bassi. Ad agosto di solito c’è il festival di tango."
+   ],
+   [
+    "Da dicembre a febbraio",
+    "Estate calda e umida, sopra i 30 gradi, con acquazzoni forti. A gennaio molti abitanti vanno al mare e diversi ristoranti chiudono, ma la città è vuota e tranquilla."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera (set–nov)",
+    "Mite e verde. Una giacca per la sera e un ombrello piccolo bastano."
+   ],
+   [
+    "Estate (dic–feb)",
+    "Afosa. Cammina la mattina e dopo le 18, porta acqua, cappello e antizanzare."
+   ],
+   [
+    "Autunno (mar–mag)",
+    "Il più piacevole per girare a piedi. A maggio serve una giacca."
+   ],
+   [
+    "Inverno (giu–ago)",
+    "Umido più che freddo: raramente sotto zero, ma il cappotto serve."
+   ]
+  ],
+  "itin": [
+   [
+    "Il meglio in una giornata",
+    "Plaza de Mayo e l’Avenida de Mayo la mattina, con un caffè al Tortoni. Passa dall’Obelisco e prendi un taxi per la Recoleta. Tardo pomeriggio e cena a Palermo Soho."
+   ],
+   [
+    "Il centro storico",
+    "Plaza de Mayo, il museo della Casa Rosada e il Palacio Barolo. Dopo pranzo la visita al Teatro Colón, poi l’Obelisco al tramonto e una pizza al banco su Avenida Corrientes."
+   ],
+   [
+    "I quartieri del porto",
+    "La Boca verso le 10, quando si anima, poi taxi fino a San Telmo: se è domenica c’è la fiera. Al tramonto passeggiata a Puerto Madero, sul ponte e lungo i docks."
+   ],
+   [
+    "Recoleta",
+    "Il cimitero la mattina, poi il Museo di Belle Arti, che è gratis. Merenda all’Ateneo, la libreria nel teatro. La sera uno spettacolo di tango, o meglio una milonga."
+   ],
+   [
+    "Palermo verde",
+    "MALBA appena apre, poi a piedi fino al Rosedal e ai laghetti. Nel pomeriggio negozi e murales di Palermo Soho, e una parrilla per cena: prenota."
+   ],
+   [
+    "Gita sul delta",
+    "Treno da Retiro la mattina, battello fra le isole, pranzo sull’acqua e un giro al Puerto de Frutos. Ritorno prima di sera."
+   ]
+  ],
+  "zones": [
+   "La scelta più facile: ristoranti, locali e parchi, e sei vicino alla metro. Vivace fino a tardi.",
+   "Elegante e tranquilla, con palazzi francesi e musei a piedi. Un po’ più cara.",
+   "Atmosfera antica, ostelli e piccoli hotel. Bellissima di giorno; la notte resta sulle vie principali.",
+   "Vicino ai monumenti e con prezzi bassi. Di giorno affollata, la sera e la domenica deserta.",
+   "Moderna, sicura e silenziosa, con hotel di lusso sull’acqua. Lontana dalla vita di quartiere.",
+   "Accanto a Palermo ma più vera e più economica, con ottimi ristoranti e la metro linea B."
+  ],
+  "food": [
+   "Carne alla brace, lenta, senza fretta. Ordina bife de chorizo o vacío, “a punto” se la vuoi rosata. Le porzioni sono enormi: dividetela.",
+   "Salsiccia alla griglia nel pane con il chimichurri. Il migliore si mangia in piedi ai chioschi della Costanera.",
+   "Ripiene di carne, prosciutto e formaggio o mais. Due o tre fanno un pranzo.",
+   "Alta, piena di mozzarella, da mangiare con sopra la fainá, la farinata di ceci arrivata con i genovesi.",
+   "La cotoletta degli emigranti. “A la napolitana” vuol dire con pomodoro, prosciutto e formaggio: Napoli non c’entra.",
+   "Cornetti piccoli e dolci, da inzuppare nel café con leche. La colazione di tutti.",
+   "Due biscotti con il dulce de leche in mezzo, spesso coperti di cioccolato. Da portare a casa.",
+   "L’erba amara che si beve con la cannuccia di metallo, passandosela. Se te lo offrono accetta: è un gesto di amicizia."
+  ],
+  "foodtip": "Si cena tardi: prima delle 20:30 molti ristoranti sono chiusi. A pranzo cerca il “menú ejecutivo”, che costa molto meno. Il “cubierto” sul conto è il coperto, non la mancia: quella è circa il 10%, meglio in contanti. Il vino da provare è il Malbec.",
+  "move": [
+   [
+    "Dall’aeroporto di Ezeiza",
+    "Il taxi ufficiale, da pagare al banco, costa 66.000 pesos, circa 38 €, e ci mette da 40 a 80 minuti. Il bus Tienda León circa 16.500 pesos online. L’autobus 8 è il più economico e il più lento. Funzionano anche Uber e Cabify."
+   ],
+   [
+    "Dall’Aeroparque",
+    "È l’aeroporto dei voli interni, quasi in centro: in taxi sono 15-20 minuti fino a Palermo o alla Recoleta."
+   ],
+   [
+    "Metro e autobus",
+    "La metro, il subte, costa 1.966 pesos a dicembre 2026, poco più di 1 €, e si paga anche appoggiando la carta di credito. Per gli autobus la soluzione sicura è la tessera SUBE. I prezzi aumentano quasi ogni mese."
+   ],
+   [
+    "Taxi e app",
+    "Economici e comodi, soprattutto la sera. Con le app vedi il prezzo prima e non servono contanti."
+   ],
+   [
+    "Gita in Uruguay",
+    "Colonia del Sacramento, cittadina coloniale sul fiume, è a poco più di un’ora di traghetto veloce. Serve il documento: si passa la frontiera."
+   ]
+  ],
+  "costs": [
+   [
+    "Economica",
+    "circa 50 €",
+    "Letto in ostello, empanadas e menù del giorno, metro e musei gratuiti."
+   ],
+   [
+    "Media",
+    "circa 120 €",
+    "Camera in un buon hotel, una parrilla con vino, taxi e una o due visite."
+   ],
+   [
+    "Alta",
+    "da 280 €",
+    "Hotel elegante, ristoranti rinomati, spettacolo di tango e autista."
+   ]
+  ],
+  "costnote": "Stime a persona al giorno, volo escluso, con un euro a circa 1.720 pesos (cambio ufficiale, dicembre 2026). In Argentina i prezzi cambiano in fretta: usa queste cifre per farti un’idea e ricontrolla prima di partire.",
+  "tips": [
+   [
+    "Carte e contanti",
+    "Le carte straniere oggi hanno un cambio corretto e si usano quasi ovunque; scegli sempre di pagare in pesos. Tieni un po’ di contanti per mance, mercati e taxi. Evita i bancomat, che hanno commissioni alte."
+   ],
+   [
+    "Hotel senza IVA",
+    "Chi non risiede in Argentina e paga con una carta straniera di solito non paga l’IVA del 21% sull’hotel: chiedilo alla prenotazione e porta il passaporto."
+   ],
+   [
+    "Sicurezza",
+    "È una città vivace anche di notte, ma attenzione ai furti: telefono in tasca per strada e sui tavolini, borsa chiusa in metro. La Boca solo di giorno, e la sera evita le vie vuote del centro."
+   ],
+   [
+    "Documenti",
+    "Per i cittadini italiani e dell’Unione europea basta il passaporto, senza visto, fino a 90 giorni. Un’assicurazione sanitaria è molto consigliata: negli ospedali nazionali le cure non urgenti sono a pagamento."
+   ],
+   [
+    "Giorni di chiusura",
+    "Il MALBA è chiuso il martedì e costa metà il mercoledì; Belle Arti chiude il lunedì. La fiera di San Telmo è solo la domenica."
+   ],
+   [
+    "Emergenze",
+    "Un solo numero: 911; ambulanza 107. Le prese sono spesso di tipo I, a due lame inclinate: porta un adattatore."
+   ]
+  ],
+  "teaser": "Tango, caffè storici e carne alla brace: una capitale che vive di notte e parla con le mani.",
+  "facts": [
+   "3–5 giorni",
+   "ottobre–novembre, marzo–maggio",
+   "circa 120 € al giorno"
+  ],
+  "src": "Medie 1991–2020 dell’osservatorio centrale di Buenos Aires (servizio meteorologico argentino).",
+  "places": {
+   "plazamayo": [
+    "La piazza dove è passata tutta la storia argentina, con il palazzo del presidente dipinto di rosa in fondo.",
+    "La piazza è sempre aperta. Le visite dentro il palazzo a fine 2026 sono sospese per il pubblico; il museo sul retro è gratis, da mercoledì a domenica 11-18.",
+    "Il palazzo rosa e la piazza delle Madri",
+    "Perché rosa? Si racconta che il presidente Sarmiento mescolò il rosso e il bianco dei due partiti rivali per fare pace; un’altra versione parla di sangue di bue contro l’umidità. Dai balconi del palazzo parlava alla folla Evita Perón. Guarda per terra: i fazzoletti bianchi dipinti ricordano le Madri di Plaza de Mayo, che dal 1977 chiedono notizie dei figli fatti sparire dalla dittatura e ogni giovedì pomeriggio camminano ancora in cerchio. Nella cattedrale lì accanto riposa il generale San Martín, e qui era arcivescovo papa Francesco."
+   ],
+   "barolo": [
+    "Il viale più europeo della città, fra caffè storici e palazzi liberty, con un grattacielo costruito seguendo la Divina Commedia.",
+    "Il palazzo si visita solo con la guida, da prenotare: a fine 2026 i tour a tema costano 17.600 pesos, circa 10 €. Il Café Tortoni è al numero 825: la coda c’è quasi sempre, ma alle 9 di mattina no.",
+    "Il grattacielo ispirato a Dante",
+    "Lo disegnò l’architetto italiano Mario Palanti per l’imprenditore Luis Barolo, e aprì nel 1923. È alto 100 metri, uno per ogni canto: al piano terra c’è l’inferno, in mezzo il purgatorio, in alto il paradiso, e in cima un faro. Quando fu finito era il più alto del Sud America. Il Tortoni, del 1858, è il caffè più famoso del Paese: qui venivano Borges e Gardel. Sotto il viale corre la linea A della metro, aperta nel 1913, la prima del continente. Camminalo tutto, dalla Plaza de Mayo al Congresso: è circa un chilometro e mezzo."
+   ],
+   "obelisco": [
+    "Il simbolo della città, in mezzo a uno dei viali più larghi del mondo. È qui che si festeggia ogni vittoria della nazionale.",
+    "Da qualche mese si sale in cima in ascensore: prezzo per stranieri 36.000 pesos ad aprile 2026, da ricontrollare, solo con prenotazione. Di sera guardalo dall’Avenida Corrientes, la via dei teatri e delle pizzerie.",
+    "Il simbolo della città, ora si può salire",
+    "Fu tirato su in due mesi, fra marzo e maggio del 1936, per i quattrocento anni dalla prima fondazione della città. È alto 67 metri e all’inizio non piaceva a nessuno: volevano perfino demolirlo. Per fargli posto era stata abbattuta una chiesa, dove aveva sventolato per la prima volta in città la bandiera argentina. Per attraversare il viale a piedi servono spesso due semafori. Dopo la foto cammina lungo Corrientes: librerie aperte fino a tardi, teatri e pizzerie storiche dove si mangia in piedi al banco."
+   ],
+   "colon": [
+    "Uno dei teatri d’opera più belli del mondo, con un’acustica che i cantanti temono, perché si sente ogni errore.",
+    "Visite guidate di 50 minuti tutti i giorni; per gli stranieri 37.000 pesos a dicembre 2026, circa 21 €. In inglese solo a certi orari. Oppure prendi un biglietto per uno spettacolo.",
+    "Un’opera di velluto rosso e d’oro",
+    "Ci vollero circa vent’anni per costruirlo, e tre architetti: il primo, l’italiano Tamburini, morì nel 1891, il secondo, Vittorio Meano, fu assassinato nel 1904, il terzo, il belga Dormal, lo finì. Aprì il 25 maggio 1908 con l’Aida. La sala a ferro di cavallo ha quasi 2.500 posti, e Pavarotti ne lodava l’acustica. La visita passa dal foyer di marmo e dal Salone dorato, che ricorda Versailles. La stagione va da marzo a dicembre circa; i posti in alto costano poco, e lassù ci sono gli spettatori più appassionati."
+   ],
+   "santelmo": [
+    "Il quartiere più antico: strade di ciottoli, antiquari, cortili nascosti e la domenica un mercato lungo tutta la strada.",
+    "Vieni di domenica, dalle 10 alle 17: la fiera riempie Calle Defensa. Negli altri giorni è tranquillo, e il mercato coperto è aperto. Tieni la borsa davanti, soprattutto nella folla.",
+    "Ciottoli, antiquari e tango la domenica",
+    "Nell’Ottocento ci vivevano le famiglie ricche, finché nel 1871 un’epidemia di febbre gialla uccise più di diecimila persone e chi poteva scappò verso nord. Le case abbandonate diventarono conventillos: una stanza per famiglia, una cucina per tutti, spesso emigranti italiani e spagnoli. Oggi in quei cortili ci sono botteghe e caffè. In Plaza Dorrego si balla il tango fra i tavolini. Il mercato coperto, del 1897, ha ancora la struttura di ferro originale: fermati per un’empanada o un caffè. Ti accorgi che è vera vita di quartiere appena giri l’angolo."
+   ],
+   "laboca": [
+    "Case di lamiera dipinte di tutti i colori, vicino al vecchio porto: il quartiere degli emigranti genovesi e dello stadio del Boca.",
+    "Vieni di giorno, fra le 10 e le 17, in taxi o con l’app, e resta nelle vie attorno a Caminito e allo stadio: pochi isolati più in là non è sicuro. Non c’è metro.",
+    "Case colorate e il quartiere dei genovesi",
+    "I genovesi arrivati nell’Ottocento lavoravano al porto e, si racconta, dipingevano le case con gli avanzi di vernice delle navi. Caminito era un binario morto: negli anni Cinquanta il pittore Quinquela Martín, cresciuto qui, ne colorò i muri e lo trasformò in un museo all’aperto. Il nome viene da un tango del 1926. È turistico, con ballerini che chiedono mance per le foto, ma basta un’ora. Poi vai al museo di Quinquela sul porto, o allo stadio del Boca, la Bombonera, che ha il suo museo: i colori blu e oro, dicono, vengono dalla bandiera di una nave svedese."
+   ],
+   "madero": [
+    "I vecchi magazzini di mattoni del porto, oggi ristoranti e appartamenti, con un ponte bianco che sembra una coppia di ballerini.",
+    "Gratis e aperto sempre; è la zona più tranquilla per camminare la sera. La riserva Costanera Sur, lì dietro, è gratis di giorno, di solito chiusa il lunedì e dopo la pioggia.",
+    "Il ponte di Calatrava e i vecchi docks",
+    "Il porto fu costruito alla fine dell’Ottocento e dopo pochi anni era già troppo piccolo per le navi nuove: restò abbandonato per decenni, fino agli anni Novanta. Il Puente de la Mujer, di Calatrava, è del 2001: l’architetto voleva ricordare una coppia che balla il tango, e la parte centrale ruota per far passare le barche. Il nome non è un caso: molte vie qui sono dedicate a donne argentine. Oltre i grattacieli c’è la sorpresa, una riserva naturale piena di uccelli affacciata sul Río de la Plata. All’ingresso, i chioschi del choripán."
+   ],
+   "recoleta": [
+    "Una città in miniatura fatta di tombe: viali, statue di marmo e quasi cinquemila cappelle. Qui riposa Evita.",
+    "Tutti i giorni 9-17. Per gli stranieri 27.570 pesos a novembre 2026, circa 16 €. Vai la mattina, quando i gruppi sono pochi. Per Evita cerca la tomba della famiglia Duarte.",
+    "Viali di marmo e la tomba di Evita",
+    "Era l’orto dei frati recolletti, da cui il nome; nel 1822 diventò il primo cimitero pubblico della città. Il viaggio di Evita fino a qui è incredibile: dopo il colpo di Stato i militari fecero sparire il corpo, che rimase per anni sepolto a Milano sotto un altro nome, e arrivò alla Recoleta solo nel 1976. Cerca anche la statua di Rufina Cambaceres, con la mano sulla porta: la leggenda dice che a diciannove anni fu sepolta viva. Fuori, la chiesa bianca del Pilar è del 1732, e nel fine settimana la piazza si riempie di bancarelle di artigiani."
+   ],
+   "bellasartes": [
+    "Rembrandt, Goya, Monet e Van Gogh, più il meglio della pittura argentina. E non si paga niente.",
+    "Gratis. Da martedì a venerdì 11-20, sabato e domenica 10-20, chiuso il lunedì. È a dieci minuti a piedi dal cimitero della Recoleta: perfetto nelle ore più calde.",
+    "Grandi maestri, senza biglietto",
+    "L’edificio rosso era una stazione di pompaggio dell’acqua: diventò museo negli anni Trenta. Ci sono oltre dodicimila opere, ma se ne vedono abbastanza in un’ora e mezza. Dopo gli europei al piano terra non andare via: sali dagli argentini. Cerca le battaglie di Cándido López, un soldato che perse il braccio destro in guerra e imparò a dipingere con il sinistro, e i grandi quadri di Antonio Berni sulla povertà delle periferie. A pochi passi, oltre il ponte pedonale, c’è la Floralis Genérica, un enorme fiore d’acciaio in mezzo a un prato."
+   ],
+   "ateneo": [
+    "Una libreria dentro un teatro del 1919: scaffali al posto delle poltrone, palchi dorati e un caffè sul palcoscenico.",
+    "Si entra gratis, tutti i giorni; la domenica apre più tardi. Vieni appena apre o la sera. La foto migliore è dal secondo piano, di fronte al palco.",
+    "Libri nei palchi di un vecchio teatro",
+    "Qui cantò Carlos Gardel, la voce del tango, e nel 1929 il teatro, già trasformato in cinema, proiettò i primi film sonori del Paese. Nel 2000, quando sembrava destinato alla demolizione, lo prese in affitto una catena di librerie, che ha lasciato tutto com’era: gli affreschi del soffitto, il sipario rosso, le luci. National Geographic l’ha definita la libreria più bella del mondo. Sfoglia un libro seduto in un palco: nessuno ti manda via. Buenos Aires è una città di lettori, e lungo Avenida Corrientes trovi decine di librerie dell’usato."
+   ],
+   "malba": [
+    "Frida Kahlo, Diego Rivera, Botero e i grandi del Novecento latinoamericano, in un edificio luminoso che si gira in un’ora e mezza.",
+    "14.000 pesos a fine 2026, circa 8 €; il mercoledì metà prezzo. Da giovedì a lunedì 12-20, mercoledì 11-20, chiuso il martedì.",
+    "Frida Kahlo e il Novecento del continente",
+    "Aprì nel 2001, attorno alla collezione dell’imprenditore Eduardo Costantini. I due pezzi più cercati sono un autoritratto di Frida Kahlo con una scimmia e un pappagallo e l’Abaporu di Tarsila do Amaral, il quadro più amato del Brasile: a volte però viaggiano per mostre, quindi controlla prima se ci tieni. È il posto giusto per capire che l’arte moderna non si è fatta solo a Parigi e New York. Il cinema del museo programma film d’autore. Dopo, cammina verso i parchi di Palermo: il Rosedal è a circa venti minuti."
+   ],
+   "rosedal": [
+    "Il grande polmone verde della città: laghetti, viali per pattinare e un roseto con migliaia di piante e un ponte bianco.",
+    "Gratis, di giorno. Le rose sono al massimo fra ottobre e novembre. La domenica si riempie di famiglie con il mate. Vicino ci sono il Giardino giapponese, a pagamento, e l’Orto botanico, gratis.",
+    "Rose, laghetti e famiglie con il mate",
+    "Il parco si chiama Tres de Febrero, dal giorno del 1852 in cui fu sconfitto il governatore Rosas: questi terreni erano la sua tenuta privata, e nel 1875 diventarono un parco per tutti. Molto di quello che vedi lo piantò Carlos Thays, il paesaggista francese che riempì Buenos Aires di alberi. Il Rosedal è la parte più curata: attraversa il ponte sul lago e il patio andaluso di ceramica. Se vieni a novembre guarda anche i viali attorno: fioriscono le jacarande e la città diventa viola."
+   ],
+   "palermo": [
+    "Case basse, murales, negozi di stilisti e un ristorante ogni due porte: è dove i porteños escono la sera.",
+    "Vieni nel tardo pomeriggio e resta a cena: qui si mangia dalle 21 in poi. Metro linea D, Plaza Italia. Nel weekend ci sono bancarelle in Plaza Serrano e Plaza Armenia.",
+    "Murales, negozi e cene fino a tardi",
+    "Un tempo era un quartiere di officine e case popolari; negli anni Novanta arrivarono stilisti e cuochi, attirati dagli affitti bassi. Borges ci passò l’infanzia, e una via porta il suo nome. Non c’è un monumento da vedere: il bello è girare senza meta fra le strade alberate, cercando i murales, spesso enormi. I migliori sono nelle vie piccole e nei passaggi. Oltre la ferrovia comincia Palermo Hollywood, con gli studi televisivi e altri ristoranti. Per una milonga vera, dove si balla e non ci si esibisce, chiedi in hotel quale apre stasera."
+   ],
+   "tigre": [
+    "Migliaia di isole verdi, case su palafitte e nessuna strada: ci si muove solo in barca. A un’ora di treno dal centro.",
+    "Treno dalla stazione Retiro, linea Mitre, circa un’ora e meno di 1 €. Poi una lancha colectiva, il battello di linea, meglio dei tour. Controlla l’ora dell’ultimo ritorno prima di scendere su un’isola.",
+    "Isole, palafitte e barche al posto dei bus",
+    "Il nome viene dai giaguari, che i primi abitanti chiamavano tigri. Nel delta anche la spesa arriva in barca: vedrai passare il battello-supermercato, la barca-scuola e i postini sull’acqua. Scendi in una delle isole con trattorie e sentieri, pranza sotto gli alberi e torna nel pomeriggio. In paese ci sono i vecchi circoli di canottaggio in stile inglese e il Puerto de Frutos, un mercato di vimini, mobili e artigianato, vivo soprattutto nel fine settimana. Porta il repellente per le zanzare."
+   ]
+  }
+ },
+ "en": {
+  "intro": [
+   "Buenos Aires looks like a piece of Europe that ended up on the other side of the world: French buildings, Italian surnames, Spanish cafés. Then you hear people talk, you eat at ten at night, you see someone dancing in a square, and you realise it is only itself.",
+   "It is big and flat, and every neighbourhood is a city of its own. In three days you see the centre, La Boca, San Telmo and Recoleta; with five you can add Palermo and the Tigre delta. The seasons are the reverse of the northern hemisphere’s."
+  ],
+  "when": [
+   [
+    "October and November",
+    "Spring: 23-26 °C, long days and, in November, jacarandas that turn the avenues purple. The odd storm, but it soon passes."
+   ],
+   [
+    "March to May",
+    "Autumn: cooler air, golden light and less humidity. Theatres and the opera season start again."
+   ],
+   [
+    "June to September",
+    "A mild winter, 15-18 °C by day: perfect for museums, cafés and milongas, with lower prices. The tango festival is usually in August."
+   ],
+   [
+    "December to February",
+    "A hot, humid summer, above 30 °C, with heavy downpours. In January many residents go to the seaside and several restaurants close, but the city is empty and calm."
+   ]
+  ],
+  "seasons": [
+   [
+    "Spring (Sep–Nov)",
+    "Mild and green. A jacket for the evening and a small umbrella are enough."
+   ],
+   [
+    "Summer (Dec–Feb)",
+    "Muggy. Walk in the morning and after 18:00, and bring water, a hat and mosquito repellent."
+   ],
+   [
+    "Autumn (Mar–May)",
+    "The most pleasant for walking. In May you need a jacket."
+   ],
+   [
+    "Winter (Jun–Aug)",
+    "Damp rather than cold: rarely below zero, but you need a coat."
+   ]
+  ],
+  "itin": [
+   [
+    "The highlights in a day",
+    "Plaza de Mayo and Avenida de Mayo in the morning, with a coffee at the Tortoni. Pass the Obelisk and take a taxi to Recoleta. Late afternoon and dinner in Palermo Soho."
+   ],
+   [
+    "The historic centre",
+    "Plaza de Mayo, the Casa Rosada museum and Palacio Barolo. After lunch the tour of Teatro Colón, then the Obelisk at sunset and pizza at the counter on Avenida Corrientes."
+   ],
+   [
+    "The port districts",
+    "La Boca around 10:00, as it comes to life, then a taxi to San Telmo: if it is Sunday there is the fair. At sunset a walk in Puerto Madero, over the bridge and along the docks."
+   ],
+   [
+    "Recoleta",
+    "The cemetery in the morning, then the Museum of Fine Arts, which is free. A break at El Ateneo, the bookshop in the theatre. In the evening a tango show or, better, a milonga."
+   ],
+   [
+    "Green Palermo",
+    "MALBA as soon as it opens, then on foot to the Rosedal and the ponds. In the afternoon the shops and murals of Palermo Soho, and a parrilla for dinner: book."
+   ],
+   [
+    "Trip to the delta",
+    "A morning train from Retiro, a boat among the islands, lunch by the water and a look at the Puerto de Frutos. Back before evening."
+   ]
+  ],
+  "zones": [
+   "The easiest choice: restaurants, bars and parks, and you are near the subway. Lively until late.",
+   "Elegant and quiet, with French buildings and museums within walking distance. A little pricier.",
+   "Old-time atmosphere, hostels and small hotels. Lovely by day; at night stay on the main streets.",
+   "Close to the monuments, with low prices. Crowded by day, deserted in the evening and on Sundays.",
+   "Modern, safe and silent, with luxury hotels on the water. Far from neighbourhood life.",
+   "Next to Palermo but more genuine and cheaper, with excellent restaurants and subway line B."
+  ],
+  "food": [
+   "Meat grilled slowly over embers. Order bife de chorizo or vacío, “a punto” if you like it pink. Portions are huge: share.",
+   "Grilled sausage in bread with chimichurri. The best is eaten standing at the Costanera stands.",
+   "Filled with meat, ham and cheese, or corn. Two or three make a lunch.",
+   "Tall and loaded with mozzarella, eaten with fainá on top, the chickpea flatbread brought by the Genoese.",
+   "The emigrants’ breaded cutlet. “A la napolitana” means with tomato, ham and cheese: Naples has nothing to do with it.",
+   "Small sweet croissants to dunk in café con leche. Everybody’s breakfast.",
+   "Two biscuits with dulce de leche in between, often covered in chocolate. One to take home.",
+   "The bitter herb drunk through a metal straw and passed around. If someone offers you some, accept: it is a gesture of friendship."
+  ],
+  "foodtip": "Dinner is late: before 20:30 many restaurants are closed. At lunch look for the “menú ejecutivo”, which costs much less. The “cubierto” on the bill is a cover charge, not the tip: that is about 10%, preferably in cash. The wine to try is Malbec.",
+  "move": [
+   [
+    "From Ezeiza airport",
+    "The official taxi, paid at the desk, costs 66,000 pesos, about €38, and takes 40 to 80 minutes. The Tienda León bus is about 16,500 pesos online. Bus 8 is the cheapest and slowest. Uber and Cabify work too."
+   ],
+   [
+    "From Aeroparque",
+    "This is the airport for domestic flights, almost in the centre: 15-20 minutes by taxi to Palermo or Recoleta."
+   ],
+   [
+    "Subway and buses",
+    "The subway, the subte, costs 1,966 pesos in December 2026, a little over €1, and you can also pay by tapping a credit card. For buses the safe option is the SUBE card. Fares go up almost every month."
+   ],
+   [
+    "Taxis and apps",
+    "Cheap and convenient, especially in the evening. With apps you see the price first and need no cash."
+   ],
+   [
+    "Trip to Uruguay",
+    "Colonia del Sacramento, a small colonial town on the river, is little more than an hour away by fast ferry. Bring your passport: you cross a border."
+   ]
+  ],
+  "costs": [
+   [
+    "Budget",
+    "about €50",
+    "Hostel bed, empanadas and set menus, subway and free museums."
+   ],
+   [
+    "Mid-range",
+    "about €120",
+    "A room in a good hotel, a parrilla with wine, taxis and one or two sights."
+   ],
+   [
+    "High-end",
+    "from €280",
+    "An elegant hotel, well-known restaurants, a tango show and a driver."
+   ]
+  ],
+  "costnote": "Estimates per person per day, excluding flights, at about 1,720 pesos to the euro (official rate, December 2026). Prices change fast in Argentina: use these figures to get an idea and check again before you leave.",
+  "tips": [
+   [
+    "Cards and cash",
+    "Foreign cards now get a fair rate and work almost everywhere; always choose to pay in pesos. Keep some cash for tips, markets and taxis. Avoid cash machines, which charge high fees."
+   ],
+   [
+    "Hotels without VAT",
+    "Non-residents who pay with a foreign card usually do not pay the 21% VAT on hotels: ask when booking and bring your passport."
+   ],
+   [
+    "Safety",
+    "The city is lively at night too, but watch out for theft: phone in your pocket in the street and at café tables, bag closed on the subway. La Boca only by day, and in the evening avoid the empty streets of the centre."
+   ],
+   [
+    "Documents",
+    "Citizens of the European Union need only a passport, no visa, for up to 90 days. Health insurance is strongly recommended: in national hospitals non-urgent care must be paid for."
+   ],
+   [
+    "Closing days",
+    "MALBA is closed on Tuesdays and half price on Wednesdays; Fine Arts closes on Mondays. The San Telmo fair is on Sundays only."
+   ],
+   [
+    "Emergencies",
+    "One number: 911; ambulance 107. Sockets are often type I, with two slanted blades: bring an adapter."
+   ]
+  ],
+  "teaser": "Tango, historic cafés and meat over embers: a capital that lives at night and talks with its hands.",
+  "facts": [
+   "3–5 days",
+   "October–November, March–May",
+   "about €120 a day"
+  ],
+  "src": "1991–2020 averages from the Buenos Aires central observatory (Argentine weather service).",
+  "places": {
+   "plazamayo": [
+    "The square through which all of Argentina’s history has passed, with the president’s palace painted pink at the end.",
+    "The square is always open. As of late 2026 tours inside the palace are suspended for the public; the museum at the back is free, Wednesday to Sunday 11:00-18:00.",
+    "The pink palace and the Mothers’ square",
+    "Why pink? The story goes that President Sarmiento mixed the red and white of the two rival parties to make peace; another version speaks of ox blood against the damp. From the palace balconies Evita Perón addressed the crowd. Look at the ground: the white headscarves painted there recall the Mothers of Plaza de Mayo, who since 1977 have been asking for news of the children the dictatorship made disappear, and who still walk in a circle every Thursday afternoon. In the cathedral next door lies General San Martín, and this was Pope Francis’s church when he was archbishop."
+   ],
+   "barolo": [
+    "The city’s most European avenue, lined with historic cafés and art nouveau buildings, with a skyscraper designed around the Divine Comedy.",
+    "The building can only be visited with a guide, by booking: in late 2026 the themed tours cost 17,600 pesos, about €10. Café Tortoni is at number 825: there is almost always a queue, but not at 9 in the morning.",
+    "The skyscraper inspired by Dante",
+    "The Italian architect Mario Palanti designed it for the businessman Luis Barolo, and it opened in 1923. It is 100 metres high, one for each canto: hell is on the ground floor, purgatory in the middle, heaven above, and at the top a lighthouse. When finished it was the tallest in South America. The Tortoni, from 1858, is the country’s most famous café: Borges and Gardel came here. Under the avenue runs line A of the subway, opened in 1913, the first on the continent. Walk the whole avenue, from Plaza de Mayo to the Congress: it is about a mile."
+   ],
+   "obelisco": [
+    "The city’s symbol, in the middle of one of the widest avenues in the world. This is where every win by the national team is celebrated.",
+    "For some months now a lift has taken visitors to the top: the price for foreigners was 36,000 pesos in April 2026, so check again, by booking only. In the evening see it from Avenida Corrientes, the street of theatres and pizzerias.",
+    "The city’s symbol, and now you can go up",
+    "It was put up in two months, between March and May 1936, for the four hundredth anniversary of the city’s first founding. It is 67 metres high and at first nobody liked it: there were even plans to demolish it. A church had been pulled down to make room for it, where the Argentine flag had first flown in the city. Crossing the avenue on foot often takes two sets of lights. After the photo walk along Corrientes: bookshops open late, theatres and historic pizzerias where you eat standing at the counter."
+   ],
+   "colon": [
+    "One of the most beautiful opera houses in the world, with acoustics that singers fear, because every mistake can be heard.",
+    "50-minute guided tours every day; for foreigners 37,000 pesos in December 2026, about €21. In English only at certain times. Or buy a ticket for a show.",
+    "An opera house in red velvet and gold",
+    "It took about twenty years to build, and three architects: the first, the Italian Tamburini, died in 1891, the second, Vittorio Meano, was murdered in 1904, and the third, the Belgian Dormal, finished it. It opened on 25 May 1908 with Aida. The horseshoe hall has almost 2,500 seats, and Pavarotti praised its acoustics. The tour takes in the marble foyer and the Golden Hall, which recalls Versailles. The season runs roughly from March to December; the seats high up cost little, and that is where the keenest audience sits."
+   ],
+   "santelmo": [
+    "The oldest neighbourhood: cobbled streets, antique dealers, hidden courtyards and, on Sundays, a market all along the street.",
+    "Come on a Sunday, from 10:00 to 17:00: the fair fills Calle Defensa. On other days it is quiet, and the covered market is open. Keep your bag in front of you, especially in the crowd.",
+    "Cobbles, antiques and Sunday tango",
+    "In the 19th century rich families lived here, until in 1871 a yellow fever epidemic killed more than ten thousand people, and those who could fled north. The abandoned houses became conventillos: one room per family, one kitchen for all, often Italian and Spanish emigrants. Today those courtyards hold workshops and cafés. In Plaza Dorrego people dance tango between the tables. The covered market, from 1897, still has its original iron structure: stop for an empanada or a coffee. Turn a corner and you find real neighbourhood life."
+   ],
+   "laboca": [
+    "Sheet-metal houses painted in every colour, near the old port: the neighbourhood of Genoese emigrants and of Boca’s stadium.",
+    "Come by day, between 10:00 and 17:00, by taxi or app, and stay in the streets around Caminito and the stadium: a few blocks further on it is not safe. There is no subway.",
+    "Coloured houses in the Genoese quarter",
+    "The Genoese who arrived in the 19th century worked at the port and, the story goes, painted their houses with leftover ship’s paint. Caminito was a disused rail track: in the 1950s the painter Quinquela Martín, who grew up here, coloured its walls and turned it into an open-air museum. The name comes from a 1926 tango. It is touristy, with dancers asking for tips for photos, but an hour is enough. Then go to Quinquela’s museum on the port, or to Boca’s stadium, the Bombonera, which has a museum of its own: the blue and gold, they say, come from the flag of a Swedish ship."
+   ],
+   "madero": [
+    "The old brick warehouses of the port, now restaurants and flats, with a white bridge that looks like a pair of dancers.",
+    "Free and always open; it is the calmest area for an evening walk. The Costanera Sur reserve, just behind, is free by day, usually closed on Mondays and after rain.",
+    "Calatrava’s bridge and the old docks",
+    "The port was built at the end of the 19th century, and within a few years it was already too small for the new ships: it lay abandoned for decades, until the 1990s. The Puente de la Mujer, by Calatrava, dates from 2001: the architect wanted to evoke a couple dancing tango, and the central part swings round to let boats pass. The name is no accident: many streets here are named after Argentine women. Beyond the skyscrapers comes the surprise, a nature reserve full of birds facing the Río de la Plata. At the entrance are the choripán stands."
+   ],
+   "recoleta": [
+    "A miniature city of tombs: avenues, marble statues and almost five thousand vaults. Evita rests here.",
+    "Daily 9:00-17:00. For foreigners 27,570 pesos in November 2026, about €16. Go in the morning, when there are few groups. For Evita, look for the Duarte family tomb.",
+    "Marble avenues and Evita’s tomb",
+    "It was the garden of the Recollect friars, hence the name; in 1822 it became the city’s first public cemetery. Evita’s journey here is incredible: after the coup the military made her body disappear, it lay for years in Milan under another name, and it reached Recoleta only in 1976. Look too for the statue of Rufina Cambaceres, with her hand on the door: legend has it that she was buried alive at nineteen. Outside, the white church of El Pilar dates from 1732, and at weekends the square fills with craft stalls."
+   ],
+   "bellasartes": [
+    "Rembrandt, Goya, Monet and Van Gogh, plus the best of Argentine painting. And you pay nothing.",
+    "Free. Tuesday to Friday 11:00-20:00, Saturday and Sunday 10:00-20:00, closed on Mondays. It is ten minutes’ walk from Recoleta Cemetery: perfect in the hottest hours.",
+    "Great masters, no ticket needed",
+    "The red building was a water pumping station: it became a museum in the 1930s. There are more than twelve thousand works, but an hour and a half is enough to see plenty. After the Europeans on the ground floor do not leave: go up to the Argentines. Look for the battles of Cándido López, a soldier who lost his right arm in the war and learned to paint with his left, and the large canvases by Antonio Berni about poverty on the outskirts. A few steps away, over the footbridge, is the Floralis Genérica, a huge steel flower in the middle of a lawn."
+   ],
+   "ateneo": [
+    "A bookshop inside a 1919 theatre: shelves instead of seats, gilded boxes and a café on the stage.",
+    "Entry is free, every day; on Sundays it opens later. Come as soon as it opens or in the evening. The best photo is from the second floor, facing the stage.",
+    "Books in the boxes of an old theatre",
+    "Carlos Gardel, the voice of tango, sang here, and in 1929 the theatre, by then a cinema, showed the country’s first sound films. In 2000, when it seemed bound for demolition, a chain of bookshops rented it and left everything as it was: the ceiling frescoes, the red curtain, the lights. National Geographic called it the most beautiful bookshop in the world. Leaf through a book sitting in a box: nobody will send you away. Buenos Aires is a city of readers, and along Avenida Corrientes you find dozens of second-hand bookshops."
+   ],
+   "malba": [
+    "Frida Kahlo, Diego Rivera, Botero and the greats of 20th-century Latin America, in a bright building you can see in an hour and a half.",
+    "14,000 pesos in late 2026, about €8; half price on Wednesdays. Thursday to Monday 12:00-20:00, Wednesday 11:00-20:00, closed on Tuesdays.",
+    "Frida Kahlo and a continent’s modern art",
+    "It opened in 2001 around the collection of the businessman Eduardo Costantini. The two most sought-after pieces are a self-portrait by Frida Kahlo with a monkey and a parrot and Tarsila do Amaral’s Abaporu, Brazil’s best-loved painting: sometimes, though, they travel for exhibitions, so check first if it matters to you. It is the right place to understand that modern art was not made only in Paris and New York. The museum’s cinema shows art-house films. Afterwards walk towards the Palermo parks: the Rosedal is about twenty minutes away."
+   ],
+   "rosedal": [
+    "The city’s great green lung: ponds, avenues for skating and a rose garden with thousands of plants and a white bridge.",
+    "Free, in the daytime. The roses are at their best in October and November. On Sundays it fills with families drinking mate. Nearby are the Japanese Garden, with a ticket, and the Botanical Garden, free.",
+    "Roses, ponds and families with mate",
+    "The park is called Tres de Febrero, after the day in 1852 when Governor Rosas was defeated: this land was his private estate, and in 1875 it became a park for everyone. Much of what you see was planted by Carlos Thays, the French landscape designer who filled Buenos Aires with trees. The Rosedal is the best-kept part: cross the bridge over the lake and see the Andalusian patio in ceramic tiles. If you come in November look at the avenues all around too: the jacarandas bloom and the city turns purple."
+   ],
+   "palermo": [
+    "Low houses, murals, designers’ shops and a restaurant every other door: this is where porteños go out at night.",
+    "Come in the late afternoon and stay for dinner: people eat from 21:00 onwards. Subway line D, Plaza Italia. At weekends there are stalls in Plaza Serrano and Plaza Armenia.",
+    "Murals, shops and late dinners",
+    "It was once a district of workshops and modest homes; in the 1990s designers and chefs arrived, drawn by low rents. Borges spent his childhood here, and a street bears his name. There is no monument to see: the pleasure is in wandering the tree-lined streets looking for murals, often huge. The best are in the small streets and passageways. Beyond the railway begins Palermo Hollywood, with its television studios and more restaurants. For a real milonga, where people dance rather than perform, ask at your hotel which one is open tonight."
+   ],
+   "tigre": [
+    "Thousands of green islands, houses on stilts and no roads: you get around only by boat. An hour by train from the centre.",
+    "Train from Retiro station, Mitre line, about an hour and less than €1. Then a lancha colectiva, the public boat, better than the tours. Check the time of the last one back before you get off on an island.",
+    "Islands, stilt houses and boats as buses",
+    "The name comes from the jaguars, which the first settlers called tigers. In the delta even the shopping comes by boat: you will see the supermarket boat go by, the school boat and postmen on the water. Get off at one of the islands with restaurants and paths, have lunch under the trees and return in the afternoon. In town there are the old English-style rowing clubs and the Puerto de Frutos, a market of wicker, furniture and crafts, liveliest at weekends. Bring mosquito repellent."
+   ]
+  }
+ },
+ "es": {
+  "intro": [
+   "Buenos Aires parece un trozo de Europa que acabó al otro lado del mundo: edificios franceses, apellidos italianos, cafés españoles. Luego oyes hablar, cenas a las diez de la noche, ves a alguien bailar en una plaza y entiendes que solo se parece a sí misma.",
+   "Es grande y llana, y cada barrio es una ciudad aparte. En tres días ves el centro, La Boca, San Telmo y la Recoleta; con cinco añades Palermo y el delta de Tigre. Las estaciones van al revés que en el hemisferio norte."
+  ],
+  "when": [
+   [
+    "Octubre y noviembre",
+    "La primavera: 23-26 grados, días largos y, en noviembre, los jacarandás que tiñen de violeta las avenidas. Alguna tormenta, pero pasa pronto."
+   ],
+   [
+    "De marzo a mayo",
+    "El otoño: aire más fresco, luz dorada y menos humedad. Vuelven los teatros y la temporada de ópera."
+   ],
+   [
+    "De junio a septiembre",
+    "Invierno suave, 15-18 grados de día: perfecto para museos, cafés y milongas, con precios más bajos. En agosto suele celebrarse el festival de tango."
+   ],
+   [
+    "De diciembre a febrero",
+    "Verano caluroso y húmedo, por encima de 30 grados, con chaparrones fuertes. En enero muchos vecinos se van a la playa y varios restaurantes cierran, pero la ciudad está vacía y tranquila."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera (sep–nov)",
+    "Suave y verde. Bastan una chaqueta para la noche y un paraguas pequeño."
+   ],
+   [
+    "Verano (dic–feb)",
+    "Bochornoso. Camina por la mañana y después de las 18, y lleva agua, gorra y repelente."
+   ],
+   [
+    "Otoño (mar–may)",
+    "El más agradable para ir a pie. En mayo hace falta chaqueta."
+   ],
+   [
+    "Invierno (jun–ago)",
+    "Húmedo más que frío: rara vez bajo cero, pero hace falta abrigo."
+   ]
+  ],
+  "itin": [
+   [
+    "Lo mejor en un día",
+    "Plaza de Mayo y la Avenida de Mayo por la mañana, con un café en el Tortoni. Pasa por el Obelisco y coge un taxi a la Recoleta. Última hora de la tarde y cena en Palermo Soho."
+   ],
+   [
+    "El centro histórico",
+    "Plaza de Mayo, el museo de la Casa Rosada y el Palacio Barolo. Después de comer la visita al Teatro Colón, luego el Obelisco al atardecer y una pizza en la barra en la Avenida Corrientes."
+   ],
+   [
+    "Los barrios del puerto",
+    "La Boca hacia las 10, cuando empieza a animarse, luego taxi a San Telmo: si es domingo hay feria. Al atardecer paseo por Puerto Madero, por el puente y junto a los diques."
+   ],
+   [
+    "Recoleta",
+    "El cementerio por la mañana, luego el Museo de Bellas Artes, que es gratis. Merienda en El Ateneo, la librería del teatro. Por la noche un espectáculo de tango o, mejor, una milonga."
+   ],
+   [
+    "Palermo verde",
+    "El MALBA nada más abrir, luego a pie hasta el Rosedal y los lagos. Por la tarde tiendas y murales de Palermo Soho, y una parrilla para cenar: reserva."
+   ],
+   [
+    "Excursión al delta",
+    "Tren desde Retiro por la mañana, lancha entre las islas, comida junto al agua y una vuelta por el Puerto de Frutos. Regreso antes de la noche."
+   ]
+  ],
+  "zones": [
+   "La opción más fácil: restaurantes, bares y parques, y cerca del subte. Animado hasta tarde.",
+   "Elegante y tranquila, con edificios franceses y museos a pie. Un poco más cara.",
+   "Ambiente antiguo, hostales y hoteles pequeños. Precioso de día; de noche quédate en las calles principales.",
+   "Cerca de los monumentos y con precios bajos. De día llena, por la noche y los domingos desierta.",
+   "Moderno, seguro y silencioso, con hoteles de lujo junto al agua. Lejos de la vida de barrio.",
+   "Junto a Palermo pero más auténtico y barato, con muy buenos restaurantes y la línea B del subte."
+  ],
+  "food": [
+   "Carne a la brasa, lenta, sin prisa. Pide bife de chorizo o vacío, «a punto» si la quieres rosada. Las raciones son enormes: compártela.",
+   "Chorizo a la parrilla en pan con chimichurri. El mejor se come de pie en los puestos de la Costanera.",
+   "Rellenas de carne, jamón y queso o choclo. Dos o tres son una comida.",
+   "Alta, cargada de muzzarella, para comer con fainá encima, la masa de garbanzos que trajeron los genoveses.",
+   "El filete empanado de los emigrantes. «A la napolitana» es con tomate, jamón y queso: Nápoles no tiene nada que ver.",
+   "Cruasanes pequeños y dulces para mojar en el café con leche. El desayuno de todos.",
+   "Dos galletas con dulce de leche en medio, a menudo cubiertas de chocolate. Para llevar a casa.",
+   "La hierba amarga que se bebe con bombilla de metal y se comparte. Si te lo ofrecen, acepta: es un gesto de amistad."
+  ],
+  "foodtip": "Se cena tarde: antes de las 20:30 muchos restaurantes están cerrados. A mediodía busca el «menú ejecutivo», mucho más barato. El «cubierto» de la cuenta es el servicio de mesa, no la propina: esta es de un 10%, mejor en efectivo. El vino que hay que probar es el Malbec.",
+  "move": [
+   [
+    "Desde el aeropuerto de Ezeiza",
+    "El taxi oficial, que se paga en el mostrador, cuesta 66.000 pesos, unos 38 €, y tarda de 40 a 80 minutos. El bus Tienda León, unos 16.500 pesos en la web. El colectivo 8 es lo más barato y lento. También funcionan Uber y Cabify."
+   ],
+   [
+    "Desde Aeroparque",
+    "Es el aeropuerto de los vuelos nacionales, casi en el centro: 15-20 minutos en taxi a Palermo o la Recoleta."
+   ],
+   [
+    "Subte y colectivos",
+    "El subte cuesta 1.966 pesos en diciembre de 2026, poco más de 1 €, y se paga también acercando la tarjeta de crédito. Para los colectivos lo seguro es la tarjeta SUBE. Los precios suben casi cada mes."
+   ],
+   [
+    "Taxis y apps",
+    "Baratos y cómodos, sobre todo de noche. Con las apps ves el precio antes y no necesitas efectivo."
+   ],
+   [
+    "Excursión a Uruguay",
+    "Colonia del Sacramento, un pueblo colonial junto al río, está a poco más de una hora en ferry rápido. Lleva el pasaporte: se cruza la frontera."
+   ]
+  ],
+  "costs": [
+   [
+    "Económica",
+    "unos 50 €",
+    "Cama en un hostal, empanadas y menú del día, subte y museos gratis."
+   ],
+   [
+    "Media",
+    "unos 120 €",
+    "Habitación en un buen hotel, una parrilla con vino, taxis y una o dos visitas."
+   ],
+   [
+    "Alta",
+    "desde 280 €",
+    "Hotel elegante, restaurantes conocidos, espectáculo de tango y chófer."
+   ]
+  ],
+  "costnote": "Estimaciones por persona y día, sin el vuelo, con el euro a unos 1.720 pesos (cambio oficial, diciembre de 2026). En Argentina los precios cambian deprisa: usa estas cifras para hacerte una idea y vuelve a mirarlas antes de salir.",
+  "tips": [
+   [
+    "Tarjetas y efectivo",
+    "Las tarjetas extranjeras tienen hoy un cambio justo y sirven casi en todas partes; elige siempre pagar en pesos. Lleva algo de efectivo para propinas, mercados y taxis. Evita los cajeros, que cobran comisiones altas."
+   ],
+   [
+    "Hoteles sin IVA",
+    "Quien no reside en Argentina y paga con tarjeta extranjera normalmente no paga el 21% de IVA del hotel: pregúntalo al reservar y lleva el pasaporte."
+   ],
+   [
+    "Seguridad",
+    "Es una ciudad animada también de noche, pero cuidado con los robos: el móvil en el bolsillo por la calle y en las terrazas, el bolso cerrado en el subte. La Boca solo de día, y de noche evita las calles vacías del centro."
+   ],
+   [
+    "Documentos",
+    "A los ciudadanos de la Unión Europea les basta el pasaporte, sin visado, hasta 90 días. Un seguro médico es muy recomendable: en los hospitales nacionales la atención no urgente se paga."
+   ],
+   [
+    "Días de cierre",
+    "El MALBA cierra los martes y cuesta la mitad los miércoles; Bellas Artes cierra los lunes. La feria de San Telmo es solo los domingos."
+   ],
+   [
+    "Emergencias",
+    "Un solo número: 911; ambulancia 107. Los enchufes suelen ser de tipo I, con dos patillas inclinadas: lleva un adaptador."
+   ]
+  ],
+  "teaser": "Tango, cafés históricos y carne a la brasa: una capital que vive de noche y habla con las manos.",
+  "facts": [
+   "3–5 días",
+   "octubre–noviembre, marzo–mayo",
+   "unos 120 € al día"
+  ],
+  "src": "Medias 1991–2020 del observatorio central de Buenos Aires (Servicio Meteorológico Nacional).",
+  "places": {
+   "plazamayo": [
+    "La plaza por la que ha pasado toda la historia argentina, con el palacio del presidente pintado de rosa al fondo.",
+    "La plaza siempre está abierta. A finales de 2026 las visitas al interior del palacio están suspendidas para el público; el museo de atrás es gratis, de miércoles a domingo 11-18.",
+    "El palacio rosado y la plaza de las Madres",
+    "¿Por qué rosa? Se cuenta que el presidente Sarmiento mezcló el rojo y el blanco de los dos partidos rivales para hacer las paces; otra versión habla de sangre de buey contra la humedad. Desde los balcones del palacio hablaba a la multitud Evita Perón. Mira al suelo: los pañuelos blancos pintados recuerdan a las Madres de Plaza de Mayo, que desde 1977 piden noticias de los hijos que hizo desaparecer la dictadura y que cada jueves por la tarde siguen caminando en círculo. En la catedral de al lado descansa el general San Martín, y aquí era arzobispo el papa Francisco."
+   ],
+   "barolo": [
+    "La avenida más europea de la ciudad, entre cafés históricos y edificios modernistas, con un rascacielos construido según la Divina Comedia.",
+    "El edificio solo se visita con guía y reserva: a finales de 2026 los recorridos temáticos cuestan 17.600 pesos, unos 10 €. El Café Tortoni está en el número 825: casi siempre hay cola, pero a las 9 de la mañana no.",
+    "El rascacielos inspirado en Dante",
+    "Lo diseñó el arquitecto italiano Mario Palanti para el empresario Luis Barolo, y se inauguró en 1923. Mide 100 metros, uno por cada canto: en la planta baja está el infierno, en medio el purgatorio, arriba el paraíso, y en lo alto un faro. Cuando se terminó era el más alto de Sudamérica. El Tortoni, de 1858, es el café más famoso del país: aquí venían Borges y Gardel. Bajo la avenida pasa la línea A del subte, abierta en 1913, la primera del continente. Recórrela entera, de la Plaza de Mayo al Congreso: es un kilómetro y medio más o menos."
+   ],
+   "obelisco": [
+    "El símbolo de la ciudad, en medio de una de las avenidas más anchas del mundo. Aquí se celebra cada victoria de la selección.",
+    "Desde hace unos meses se sube a lo alto en ascensor: precio para extranjeros 36.000 pesos en abril de 2026, conviene comprobarlo, solo con reserva. De noche míralo desde la Avenida Corrientes, la calle de los teatros y las pizzerías.",
+    "El símbolo de la ciudad, y ya se puede subir",
+    "Se levantó en dos meses, entre marzo y mayo de 1936, por los cuatrocientos años de la primera fundación de la ciudad. Mide 67 metros y al principio no le gustaba a nadie: hasta quisieron demolerlo. Para hacerle sitio se había derribado una iglesia, donde ondeó por primera vez en la ciudad la bandera argentina. Para cruzar la avenida a pie suelen hacer falta dos semáforos. Después de la foto camina por Corrientes: librerías abiertas hasta tarde, teatros y pizzerías históricas donde se come de pie en la barra."
+   ],
+   "colon": [
+    "Uno de los teatros de ópera más bonitos del mundo, con una acústica que los cantantes temen, porque se oye cada error.",
+    "Visitas guiadas de 50 minutos todos los días; para extranjeros 37.000 pesos en diciembre de 2026, unos 21 €. O compra una entrada para una función.",
+    "Una ópera de terciopelo rojo y oro",
+    "Se tardó unos veinte años en construirlo, y tres arquitectos: el primero, el italiano Tamburini, murió en 1891; el segundo, Vittorio Meano, fue asesinado en 1904, y el tercero, el belga Dormal, lo terminó. Se inauguró el 25 de mayo de 1908 con Aida. La sala en herradura tiene casi 2.500 asientos, y Pavarotti elogiaba su acústica. La visita pasa por el foyer de mármol y el Salón Dorado, que recuerda a Versalles. La temporada va más o menos de marzo a diciembre; las localidades altas cuestan poco, y allí arriba está el público más apasionado."
+   ],
+   "santelmo": [
+    "El barrio más antiguo: calles empedradas, anticuarios, patios escondidos y los domingos una feria a lo largo de toda la calle.",
+    "Ven en domingo, de 10 a 17: la feria llena la calle Defensa. Los demás días es tranquilo, y el mercado cubierto está abierto. Lleva el bolso delante, sobre todo entre la multitud.",
+    "Adoquines, anticuarios y tango el domingo",
+    "En el siglo XIX vivían aquí las familias ricas, hasta que en 1871 una epidemia de fiebre amarilla mató a más de diez mil personas y quien pudo huyó hacia el norte. Las casas abandonadas se convirtieron en conventillos: una habitación por familia, una cocina para todos, a menudo emigrantes italianos y españoles. Hoy en esos patios hay tiendas y cafés. En la Plaza Dorrego se baila tango entre las mesas. El mercado cubierto, de 1897, conserva la estructura de hierro original: párate a comer una empanada o a tomar un café. Doblas la esquina y encuentras vida de barrio de verdad."
+   ],
+   "laboca": [
+    "Casas de chapa pintadas de todos los colores, junto al viejo puerto: el barrio de los emigrantes genoveses y del estadio de Boca.",
+    "Ven de día, entre las 10 y las 17, en taxi o con app, y quédate en las calles alrededor de Caminito y del estadio: unas manzanas más allá no es seguro. No hay subte.",
+    "Casas de colores y el barrio genovés",
+    "Los genoveses que llegaron en el siglo XIX trabajaban en el puerto y, se cuenta, pintaban las casas con los restos de pintura de los barcos. Caminito era una vía muerta: en los años cincuenta el pintor Quinquela Martín, criado aquí, coloreó sus muros y la convirtió en un museo al aire libre. El nombre viene de un tango de 1926. Es turístico, con bailarines que piden propina por las fotos, pero basta una hora. Luego ve al museo de Quinquela, en el puerto, o al estadio de Boca, la Bombonera, que tiene su propio museo: el azul y oro, dicen, viene de la bandera de un barco sueco."
+   ],
+   "madero": [
+    "Los viejos almacenes de ladrillo del puerto, hoy restaurantes y pisos, con un puente blanco que parece una pareja de bailarines.",
+    "Gratis y siempre abierto; es la zona más tranquila para pasear de noche. La reserva Costanera Sur, justo detrás, es gratis de día, y suele cerrar los lunes y después de llover.",
+    "El puente de Calatrava y los viejos diques",
+    "El puerto se construyó a finales del siglo XIX y a los pocos años ya era demasiado pequeño para los barcos nuevos: quedó abandonado durante décadas, hasta los años noventa. El Puente de la Mujer, de Calatrava, es de 2001: el arquitecto quería evocar a una pareja que baila tango, y la parte central gira para dejar pasar los barcos. El nombre no es casual: muchas calles de aquí llevan nombres de mujeres argentinas. Más allá de los rascacielos está la sorpresa, una reserva natural llena de pájaros frente al Río de la Plata. En la entrada, los puestos de choripán."
+   ],
+   "recoleta": [
+    "Una ciudad en miniatura hecha de tumbas: avenidas, estatuas de mármol y casi cinco mil bóvedas. Aquí descansa Evita.",
+    "Todos los días 9-17. Para extranjeros 27.570 pesos en noviembre de 2026, unos 16 €. Ve por la mañana, cuando hay pocos grupos. Para Evita busca la bóveda de la familia Duarte.",
+    "Avenidas de mármol y la tumba de Evita",
+    "Era la huerta de los frailes recoletos, de ahí el nombre; en 1822 se convirtió en el primer cementerio público de la ciudad. El viaje de Evita hasta aquí es increíble: tras el golpe de Estado los militares hicieron desaparecer el cuerpo, que pasó años enterrado en Milán con otro nombre, y llegó a la Recoleta solo en 1976. Busca también la estatua de Rufina Cambaceres, con la mano en la puerta: dice la leyenda que a los diecinueve años la enterraron viva. Fuera, la iglesia blanca del Pilar es de 1732, y los fines de semana la plaza se llena de puestos de artesanos."
+   ],
+   "bellasartes": [
+    "Rembrandt, Goya, Monet y Van Gogh, además de lo mejor de la pintura argentina. Y no se paga nada.",
+    "Gratis. De martes a viernes 11-20, sábados y domingos 10-20, lunes cerrado. Está a diez minutos a pie del cementerio de la Recoleta: perfecto en las horas de más calor.",
+    "Grandes maestros, sin entrada",
+    "El edificio rojo era una estación de bombeo de agua: se convirtió en museo en los años treinta. Tiene más de doce mil obras, pero en hora y media se ve bastante. Después de los europeos de la planta baja no te vayas: sube a ver a los argentinos. Busca las batallas de Cándido López, un soldado que perdió el brazo derecho en la guerra y aprendió a pintar con el izquierdo, y los grandes cuadros de Antonio Berni sobre la pobreza de las afueras. A pocos pasos, cruzando el puente peatonal, está la Floralis Genérica, una enorme flor de acero en medio de un prado."
+   ],
+   "ateneo": [
+    "Una librería dentro de un teatro de 1919: estanterías en lugar de butacas, palcos dorados y un café en el escenario.",
+    "La entrada es libre, todos los días; los domingos abre más tarde. Ven nada más abrir o por la noche. La mejor foto es desde el segundo piso, frente al escenario.",
+    "Libros en los palcos de un viejo teatro",
+    "Aquí cantó Carlos Gardel, la voz del tango, y en 1929 el teatro, ya convertido en cine, proyectó las primeras películas sonoras del país. En 2000, cuando parecía destinado a la demolición, lo alquiló una cadena de librerías, que lo dejó todo como estaba: los frescos del techo, el telón rojo, las luces. National Geographic la llamó la librería más bonita del mundo. Hojea un libro sentado en un palco: nadie te echa. Buenos Aires es una ciudad de lectores, y en la Avenida Corrientes hay decenas de librerías de viejo."
+   ],
+   "malba": [
+    "Frida Kahlo, Diego Rivera, Botero y los grandes del siglo XX latinoamericano, en un edificio luminoso que se recorre en hora y media.",
+    "14.000 pesos a finales de 2026, unos 8 €; los miércoles, mitad de precio. De jueves a lunes 12-20, miércoles 11-20, martes cerrado.",
+    "Frida Kahlo y el siglo XX del continente",
+    "Se inauguró en 2001, en torno a la colección del empresario Eduardo Costantini. Las dos piezas más buscadas son un autorretrato de Frida Kahlo con un mono y un loro y el Abaporu de Tarsila do Amaral, el cuadro más querido de Brasil: a veces viajan a exposiciones, así que compruébalo antes si te importa. Es el lugar ideal para entender que el arte moderno no se hizo solo en París y Nueva York. El cine del museo programa películas de autor. Después camina hacia los parques de Palermo: el Rosedal está a unos veinte minutos."
+   ],
+   "rosedal": [
+    "El gran pulmón verde de la ciudad: lagos, avenidas para patinar y una rosaleda con miles de plantas y un puente blanco.",
+    "Gratis, de día. Las rosas están en su mejor momento en octubre y noviembre. Los domingos se llena de familias con mate. Cerca están el Jardín Japonés, de pago, y el Jardín Botánico, gratis.",
+    "Rosas, lagos y familias con mate",
+    "El parque se llama Tres de Febrero, por el día de 1852 en que fue derrotado el gobernador Rosas: estos terrenos eran su finca privada, y en 1875 se convirtieron en un parque para todos. Mucho de lo que ves lo plantó Carlos Thays, el paisajista francés que llenó Buenos Aires de árboles. El Rosedal es la parte más cuidada: cruza el puente sobre el lago y el patio andaluz de cerámica. Si vienes en noviembre mira también las avenidas de alrededor: florecen los jacarandás y la ciudad se vuelve violeta."
+   ],
+   "palermo": [
+    "Casas bajas, murales, tiendas de diseñadores y un restaurante cada dos puertas: es donde los porteños salen de noche.",
+    "Ven a última hora de la tarde y quédate a cenar: aquí se cena desde las 21. Subte línea D, Plaza Italia. Los fines de semana hay puestos en Plaza Serrano y Plaza Armenia.",
+    "Murales, tiendas y cenas hasta tarde",
+    "Antes era un barrio de talleres y casas humildes; en los años noventa llegaron diseñadores y cocineros, atraídos por los alquileres bajos. Borges pasó aquí la infancia, y una calle lleva su nombre. No hay un monumento que ver: lo bonito es caminar sin rumbo por las calles arboladas buscando murales, a menudo enormes. Los mejores están en las calles pequeñas y los pasajes. Pasada la vía del tren empieza Palermo Hollywood, con los estudios de televisión y más restaurantes. Para una milonga de verdad, donde se baila y no se actúa, pregunta en el hotel cuál abre esta noche."
+   ],
+   "tigre": [
+    "Miles de islas verdes, casas sobre pilotes y ninguna carretera: solo se va en barco. A una hora de tren del centro.",
+    "Tren desde la estación Retiro, línea Mitre, una hora más o menos y menos de 1 €. Luego una lancha colectiva, el barco de línea, mejor que los tours. Mira la hora del último regreso antes de bajar en una isla.",
+    "Islas, casas sobre pilotes y lanchas",
+    "El nombre viene de los jaguares, a los que los primeros pobladores llamaban tigres. En el delta hasta la compra llega en barco: verás pasar la lancha almacén, la lancha escolar y a los carteros por el agua. Baja en una de las islas con restaurantes y senderos, come bajo los árboles y vuelve por la tarde. En el pueblo están los viejos clubes de remo de estilo inglés y el Puerto de Frutos, un mercado de mimbre, muebles y artesanía, animado sobre todo el fin de semana. Lleva repelente de mosquitos."
+   ]
+  }
+ },
+ "fr": {
+  "intro": [
+   "Buenos Aires ressemble à un morceau d’Europe échoué de l’autre côté du monde : immeubles français, noms italiens, cafés espagnols. Puis on entend parler, on dîne à dix heures du soir, on voit quelqu’un danser sur une place, et l’on comprend qu’elle ne ressemble qu’à elle-même.",
+   "Elle est grande et plate, et chaque quartier est une ville à part. En trois jours on voit le centre, La Boca, San Telmo et la Recoleta ; avec cinq, on ajoute Palermo et le delta de Tigre. Les saisons y sont inversées par rapport aux nôtres."
+  ],
+  "when": [
+   [
+    "Octobre et novembre",
+    "Le printemps : 23-26 degrés, longues journées et, en novembre, les jacarandas qui teintent les avenues de violet. Quelques orages, vite passés."
+   ],
+   [
+    "De mars à mai",
+    "L’automne : air plus frais, lumière dorée et moins d’humidité. Les théâtres et la saison d’opéra reprennent."
+   ],
+   [
+    "De juin à septembre",
+    "Hiver doux, 15-18 degrés le jour : parfait pour les musées, les cafés et les milongas, avec des prix plus bas. Le festival de tango a lieu en général en août."
+   ],
+   [
+    "De décembre à février",
+    "Été chaud et humide, au-dessus de 30 degrés, avec de fortes averses. En janvier, beaucoup d’habitants partent à la mer et plusieurs restaurants ferment, mais la ville est vide et calme."
+   ]
+  ],
+  "seasons": [
+   [
+    "Printemps (sept–nov)",
+    "Doux et vert. Une veste pour le soir et un petit parapluie suffisent."
+   ],
+   [
+    "Été (déc–févr)",
+    "Lourd. Marchez le matin et après 18 h, avec de l’eau, un chapeau et un anti-moustiques."
+   ],
+   [
+    "Automne (mars–mai)",
+    "Le plus agréable pour marcher. En mai, il faut une veste."
+   ],
+   [
+    "Hiver (juin–août)",
+    "Humide plus que froid : rarement sous zéro, mais il faut un manteau."
+   ]
+  ],
+  "itin": [
+   [
+    "Le meilleur en une journée",
+    "Plaza de Mayo et Avenida de Mayo le matin, avec un café au Tortoni. Passez par l’Obélisque et prenez un taxi pour la Recoleta. Fin d’après-midi et dîner à Palermo Soho."
+   ],
+   [
+    "Le centre historique",
+    "Plaza de Mayo, le musée de la Casa Rosada et le Palacio Barolo. Après le déjeuner, la visite du Teatro Colón, puis l’Obélisque au couchant et une pizza au comptoir sur l’Avenida Corrientes."
+   ],
+   [
+    "Les quartiers du port",
+    "La Boca vers 10 h, quand elle s’anime, puis taxi pour San Telmo : le dimanche, il y a la foire. Au coucher du soleil, promenade à Puerto Madero, sur le pont et le long des docks."
+   ],
+   [
+    "Recoleta",
+    "Le cimetière le matin, puis le musée des Beaux-Arts, gratuit. Goûter à El Ateneo, la librairie du théâtre. Le soir, un spectacle de tango ou, mieux, une milonga."
+   ],
+   [
+    "Palermo côté vert",
+    "Le MALBA dès l’ouverture, puis à pied jusqu’au Rosedal et aux lacs. L’après-midi, boutiques et fresques de Palermo Soho, et une parrilla pour dîner : réservez."
+   ],
+   [
+    "Excursion dans le delta",
+    "Train depuis Retiro le matin, bateau entre les îles, déjeuner au bord de l’eau et un tour au Puerto de Frutos. Retour avant le soir."
+   ]
+  ],
+  "zones": [
+   "Le choix le plus simple : restaurants, bars et parcs, et le métro tout près. Animé jusque tard.",
+   "Élégante et calme, avec ses immeubles français et ses musées à pied. Un peu plus chère.",
+   "Ambiance d’autrefois, auberges et petits hôtels. Superbe le jour ; la nuit, restez dans les rues principales.",
+   "Près des monuments, avec des prix bas. Bondé le jour, désert le soir et le dimanche.",
+   "Moderne, sûr et silencieux, avec des hôtels de luxe au bord de l’eau. Loin de la vie de quartier.",
+   "À côté de Palermo mais plus authentique et moins cher, avec d’excellents restaurants et la ligne B du métro."
+  ],
+  "food": [
+   "De la viande grillée lentement sur la braise. Commandez un bife de chorizo ou un vacío, « a punto » si vous l’aimez rosée. Les portions sont énormes : partagez.",
+   "Saucisse grillée dans du pain avec du chimichurri. La meilleure se mange debout aux stands de la Costanera.",
+   "Garnies de viande, de jambon-fromage ou de maïs. Deux ou trois font un déjeuner.",
+   "Haute, chargée de mozzarella, à manger avec la fainá par-dessus, la galette de pois chiches venue avec les Génois.",
+   "L’escalope panée des émigrants. « A la napolitana » veut dire avec tomate, jambon et fromage : Naples n’y est pour rien.",
+   "De petits croissants sucrés à tremper dans le café con leche. Le petit déjeuner de tous.",
+   "Deux biscuits avec du dulce de leche au milieu, souvent enrobés de chocolat. À rapporter à la maison.",
+   "L’herbe amère que l’on boit à la paille de métal, en se la passant. Si l’on vous en offre, acceptez : c’est un geste d’amitié."
+  ],
+  "foodtip": "On dîne tard : avant 20 h 30, beaucoup de restaurants sont fermés. Le midi, cherchez le « menú ejecutivo », bien moins cher. Le « cubierto » sur l’addition est le couvert, pas le pourboire : celui-ci est d’environ 10 %, plutôt en espèces. Le vin à goûter est le malbec.",
+  "move": [
+   [
+    "Depuis l’aéroport d’Ezeiza",
+    "Le taxi officiel, payé au comptoir, coûte 66 000 pesos, environ 38 €, et met de 40 à 80 minutes. Le bus Tienda León, environ 16 500 pesos en ligne. Le bus 8 est le moins cher et le plus lent. Uber et Cabify fonctionnent aussi."
+   ],
+   [
+    "Depuis Aeroparque",
+    "C’est l’aéroport des vols intérieurs, presque au centre : 15-20 minutes de taxi pour Palermo ou la Recoleta."
+   ],
+   [
+    "Métro et bus",
+    "Le métro, le subte, coûte 1 966 pesos en décembre 2026, un peu plus de 1 €, et se paie aussi avec une carte bancaire sans contact. Pour les bus, la solution sûre est la carte SUBE. Les prix augmentent presque chaque mois."
+   ],
+   [
+    "Taxis et applis",
+    "Bon marché et pratiques, surtout le soir. Avec les applis, on voit le prix avant et l’on n’a pas besoin d’espèces."
+   ],
+   [
+    "Excursion en Uruguay",
+    "Colonia del Sacramento, petite ville coloniale au bord du fleuve, est à un peu plus d’une heure de ferry rapide. Prenez votre passeport : on passe la frontière."
+   ]
+  ],
+  "costs": [
+   [
+    "Économique",
+    "environ 50 €",
+    "Lit en auberge, empanadas et menus du jour, métro et musées gratuits."
+   ],
+   [
+    "Moyenne",
+    "environ 120 €",
+    "Chambre dans un bon hôtel, une parrilla avec du vin, taxis et une ou deux visites."
+   ],
+   [
+    "Haute",
+    "dès 280 €",
+    "Hôtel élégant, restaurants réputés, spectacle de tango et chauffeur."
+   ]
+  ],
+  "costnote": "Estimations par personne et par jour, hors vol, avec un euro à environ 1 720 pesos (taux officiel, décembre 2026). En Argentine, les prix changent vite : servez-vous de ces chiffres pour vous faire une idée et revérifiez avant de partir.",
+  "tips": [
+   [
+    "Cartes et espèces",
+    "Les cartes étrangères ont aujourd’hui un taux correct et passent presque partout ; choisissez toujours de payer en pesos. Gardez un peu d’espèces pour les pourboires, les marchés et les taxis. Évitez les distributeurs, aux commissions élevées."
+   ],
+   [
+    "Hôtels sans TVA",
+    "Les non-résidents qui paient avec une carte étrangère ne paient en général pas les 21 % de TVA de l’hôtel : demandez-le à la réservation et prenez votre passeport."
+   ],
+   [
+    "Sécurité",
+    "La ville est animée la nuit aussi, mais attention aux vols : téléphone en poche dans la rue et en terrasse, sac fermé dans le métro. La Boca seulement de jour, et le soir évitez les rues vides du centre."
+   ],
+   [
+    "Documents",
+    "Pour les citoyens de l’Union européenne, le passeport suffit, sans visa, jusqu’à 90 jours. Une assurance santé est vivement conseillée : dans les hôpitaux nationaux, les soins non urgents sont payants."
+   ],
+   [
+    "Jours de fermeture",
+    "Le MALBA ferme le mardi et coûte moitié prix le mercredi ; les Beaux-Arts ferment le lundi. La foire de San Telmo n’a lieu que le dimanche."
+   ],
+   [
+    "Urgences",
+    "Un seul numéro : 911 ; ambulance 107. Les prises sont souvent de type I, à deux fiches inclinées : prenez un adaptateur."
+   ]
+  ],
+  "teaser": "Tango, cafés historiques et viande sur la braise : une capitale qui vit la nuit et parle avec les mains.",
+  "facts": [
+   "3–5 jours",
+   "octobre–novembre, mars–mai",
+   "environ 120 € par jour"
+  ],
+  "src": "Moyennes 1991–2020 de l’observatoire central de Buenos Aires (service météorologique argentin).",
+  "places": {
+   "plazamayo": [
+    "La place où est passée toute l’histoire argentine, avec le palais du président peint en rose au fond.",
+    "La place est toujours ouverte. Fin 2026, les visites à l’intérieur du palais sont suspendues pour le public ; le musée à l’arrière est gratuit, du mercredi au dimanche 11 h-18 h.",
+    "Le palais rose et la place des Mères",
+    "Pourquoi rose ? On raconte que le président Sarmiento mélangea le rouge et le blanc des deux partis rivaux pour faire la paix ; une autre version parle de sang de bœuf contre l’humidité. Des balcons du palais, Evita Perón parlait à la foule. Regardez par terre : les foulards blancs peints rappellent les Mères de la place de Mai, qui depuis 1977 demandent des nouvelles de leurs enfants, disparus sous la dictature, et marchent encore en cercle chaque jeudi après-midi. Dans la cathédrale voisine repose le général San Martín, et c’était l’église du pape François quand il était archevêque."
+   ],
+   "barolo": [
+    "L’avenue la plus européenne de la ville, entre cafés historiques et immeubles Art nouveau, avec un gratte-ciel conçu d’après la Divine Comédie.",
+    "L’immeuble ne se visite qu’avec un guide, sur réservation : fin 2026, les visites à thème coûtent 17 600 pesos, environ 10 €. Le Café Tortoni est au numéro 825 : il y a presque toujours la queue, mais pas à 9 h.",
+    "Le gratte-ciel inspiré de Dante",
+    "L’architecte italien Mario Palanti le dessina pour l’entrepreneur Luis Barolo, et il ouvrit en 1923. Il mesure 100 mètres, un par chant : au rez-de-chaussée l’enfer, au milieu le purgatoire, en haut le paradis, et au sommet un phare. À son achèvement, c’était le plus haut d’Amérique du Sud. Le Tortoni, de 1858, est le café le plus célèbre du pays : Borges et Gardel y venaient. Sous l’avenue passe la ligne A du métro, ouverte en 1913, la première du continent. Parcourez-la en entier, de la Plaza de Mayo au Congrès : environ un kilomètre et demi."
+   ],
+   "obelisco": [
+    "Le symbole de la ville, au milieu de l’une des avenues les plus larges du monde. C’est ici que l’on fête chaque victoire de l’équipe nationale.",
+    "Depuis quelques mois, un ascenseur monte au sommet : 36 000 pesos pour les étrangers en avril 2026, à revérifier, sur réservation seulement. Le soir, regardez-le depuis l’Avenida Corrientes, la rue des théâtres et des pizzerias.",
+    "Le symbole de la ville, où l’on peut monter",
+    "Il fut dressé en deux mois, entre mars et mai 1936, pour les quatre cents ans de la première fondation de la ville. Il mesure 67 mètres et, au début, personne ne l’aimait : on voulut même le démolir. Pour lui faire place, on avait abattu une église où le drapeau argentin avait flotté pour la première fois dans la ville. Traverser l’avenue à pied demande souvent deux feux. Après la photo, suivez Corrientes : librairies ouvertes tard, théâtres et pizzerias historiques où l’on mange debout au comptoir."
+   ],
+   "colon": [
+    "L’un des plus beaux opéras du monde, avec une acoustique que les chanteurs redoutent, car on entend chaque erreur.",
+    "Visites guidées de 50 minutes tous les jours ; pour les étrangers, 37 000 pesos en décembre 2026, environ 21 €. En anglais à certaines heures seulement. Ou prenez un billet pour un spectacle.",
+    "Un opéra de velours rouge et d’or",
+    "Il fallut une vingtaine d’années pour le construire, et trois architectes : le premier, l’Italien Tamburini, mourut en 1891, le deuxième, Vittorio Meano, fut assassiné en 1904, et le troisième, le Belge Dormal, l’acheva. Il ouvrit le 25 mai 1908 avec Aïda. La salle en fer à cheval compte près de 2 500 places, et Pavarotti en louait l’acoustique. La visite passe par le foyer de marbre et le Salon doré, qui rappelle Versailles. La saison va à peu près de mars à décembre ; les places du haut coûtent peu, et c’est là que se trouve le public le plus passionné."
+   ],
+   "santelmo": [
+    "Le quartier le plus ancien : rues pavées, antiquaires, cours cachées et, le dimanche, un marché tout le long de la rue.",
+    "Venez un dimanche, de 10 h à 17 h : la foire remplit la Calle Defensa. Les autres jours c’est calme, et le marché couvert est ouvert. Gardez votre sac devant vous, surtout dans la foule.",
+    "Pavés, antiquaires et tango du dimanche",
+    "Au XIXe siècle, les familles riches y vivaient, jusqu’à ce qu’en 1871 une épidémie de fièvre jaune tue plus de dix mille personnes : ceux qui le pouvaient partirent vers le nord. Les maisons abandonnées devinrent des conventillos : une pièce par famille, une cuisine pour tous, souvent des émigrants italiens et espagnols. Ces cours abritent aujourd’hui boutiques et cafés. Sur la Plaza Dorrego, on danse le tango entre les tables. Le marché couvert, de 1897, a gardé sa structure de fer d’origine : arrêtez-vous pour une empanada ou un café. Au coin de la rue, on retrouve la vraie vie de quartier."
+   ],
+   "laboca": [
+    "Des maisons de tôle peintes de toutes les couleurs, près du vieux port : le quartier des émigrants génois et du stade de Boca.",
+    "Venez de jour, entre 10 h et 17 h, en taxi ou avec une appli, et restez dans les rues autour de Caminito et du stade : quelques rues plus loin, ce n’est pas sûr. Il n’y a pas de métro.",
+    "Maisons colorées et quartier génois",
+    "Les Génois arrivés au XIXe siècle travaillaient au port et, raconte-t-on, peignaient leurs maisons avec les restes de peinture des bateaux. Caminito était une voie ferrée abandonnée : dans les années 1950, le peintre Quinquela Martín, qui avait grandi ici, en colora les murs et en fit un musée en plein air. Le nom vient d’un tango de 1926. C’est touristique, avec des danseurs qui demandent un pourboire pour les photos, mais une heure suffit. Allez ensuite au musée de Quinquela, sur le port, ou au stade de Boca, la Bombonera, qui a son propre musée : le bleu et l’or viendraient du drapeau d’un navire suédois."
+   ],
+   "madero": [
+    "Les vieux entrepôts de brique du port, devenus restaurants et appartements, avec un pont blanc qui évoque un couple de danseurs.",
+    "Gratuit et toujours ouvert ; c’est le quartier le plus tranquille pour marcher le soir. La réserve Costanera Sur, juste derrière, est gratuite en journée, en général fermée le lundi et après la pluie.",
+    "Le pont de Calatrava et les vieux docks",
+    "Le port fut construit à la fin du XIXe siècle et, quelques années plus tard, il était déjà trop petit pour les nouveaux navires : il resta abandonné pendant des décennies, jusqu’aux années 1990. Le Puente de la Mujer, de Calatrava, date de 2001 : l’architecte voulait évoquer un couple qui danse le tango, et la partie centrale pivote pour laisser passer les bateaux. Le nom n’est pas un hasard : beaucoup de rues portent ici le nom de femmes argentines. Au-delà des tours, la surprise : une réserve naturelle pleine d’oiseaux face au Río de la Plata. À l’entrée, les stands de choripán."
+   ],
+   "recoleta": [
+    "Une ville miniature faite de tombes : allées, statues de marbre et près de cinq mille caveaux. Evita y repose.",
+    "Tous les jours 9 h-17 h. Pour les étrangers, 27 570 pesos en novembre 2026, environ 16 €. Allez-y le matin, quand les groupes sont rares. Pour Evita, cherchez le caveau de la famille Duarte.",
+    "Allées de marbre et tombe d’Evita",
+    "C’était le potager des frères récollets, d’où son nom ; en 1822, il devint le premier cimetière public de la ville. Le voyage d’Evita jusqu’ici est incroyable : après le coup d’État, les militaires firent disparaître son corps, qui resta des années enterré à Milan sous un autre nom et n’arriva à la Recoleta qu’en 1976. Cherchez aussi la statue de Rufina Cambaceres, la main sur la porte : la légende dit qu’à dix-neuf ans elle fut enterrée vivante. Dehors, l’église blanche du Pilar date de 1732, et le week-end la place se remplit d’étals d’artisans."
+   ],
+   "bellasartes": [
+    "Rembrandt, Goya, Monet et Van Gogh, plus le meilleur de la peinture argentine. Et l’on ne paie rien.",
+    "Gratuit. Du mardi au vendredi 11 h-20 h, samedi et dimanche 10 h-20 h, fermé le lundi. À dix minutes à pied du cimetière de la Recoleta : parfait aux heures les plus chaudes.",
+    "De grands maîtres, sans billet",
+    "Le bâtiment rouge était une station de pompage d’eau : il devint musée dans les années 1930. On y trouve plus de douze mille œuvres, mais une heure et demie suffit pour en voir beaucoup. Après les Européens du rez-de-chaussée, ne partez pas : montez voir les Argentins. Cherchez les batailles de Cándido López, un soldat qui perdit le bras droit à la guerre et apprit à peindre de la main gauche, et les grands tableaux d’Antonio Berni sur la pauvreté des banlieues. À quelques pas, par la passerelle, se trouve la Floralis Genérica, une énorme fleur d’acier au milieu d’une pelouse."
+   ],
+   "ateneo": [
+    "Une librairie dans un théâtre de 1919 : des rayonnages à la place des fauteuils, des loges dorées et un café sur la scène.",
+    "L’entrée est libre, tous les jours ; le dimanche, elle ouvre plus tard. Venez dès l’ouverture ou le soir. La meilleure photo se prend du deuxième étage, face à la scène.",
+    "Des livres dans les loges d’un théâtre",
+    "Carlos Gardel, la voix du tango, chanta ici, et en 1929 le théâtre, devenu cinéma, projeta les premiers films sonores du pays. En 2000, alors qu’il semblait promis à la démolition, une chaîne de librairies le loua et laissa tout en place : les fresques du plafond, le rideau rouge, les lumières. National Geographic l’a qualifiée de plus belle librairie du monde. Feuilletez un livre assis dans une loge : personne ne vous chassera. Buenos Aires est une ville de lecteurs, et l’on trouve des dizaines de bouquinistes sur l’Avenida Corrientes."
+   ],
+   "malba": [
+    "Frida Kahlo, Diego Rivera, Botero et les grands du XXe siècle latino-américain, dans un bâtiment lumineux que l’on parcourt en une heure et demie.",
+    "14 000 pesos fin 2026, environ 8 € ; moitié prix le mercredi. Du jeudi au lundi 12 h-20 h, mercredi 11 h-20 h, fermé le mardi.",
+    "Frida Kahlo et l’art moderne du continent",
+    "Il ouvrit en 2001 autour de la collection de l’entrepreneur Eduardo Costantini. Les deux pièces les plus recherchées sont un autoportrait de Frida Kahlo avec un singe et un perroquet et l’Abaporu de Tarsila do Amaral, le tableau préféré des Brésiliens : ils voyagent parfois pour des expositions, vérifiez donc avant si vous y tenez. C’est l’endroit idéal pour comprendre que l’art moderne ne s’est pas fait qu’à Paris et à New York. Le cinéma du musée passe des films d’auteur. Ensuite, marchez vers les parcs de Palermo : le Rosedal est à une vingtaine de minutes."
+   ],
+   "rosedal": [
+    "Le grand poumon vert de la ville : des lacs, des allées pour patiner et une roseraie aux milliers de plants avec un pont blanc.",
+    "Gratuit, en journée. Les roses sont au mieux en octobre et novembre. Le dimanche, le parc se remplit de familles avec leur maté. Tout près, le Jardin japonais, payant, et le Jardin botanique, gratuit.",
+    "Roses, lacs et familles avec leur maté",
+    "Le parc s’appelle Tres de Febrero, du jour de 1852 où fut vaincu le gouverneur Rosas : ces terrains étaient son domaine privé, et en 1875 ils devinrent un parc pour tous. Une bonne part de ce que l’on voit fut plantée par Carlos Thays, le paysagiste français qui remplit Buenos Aires d’arbres. Le Rosedal est la partie la plus soignée : traversez le pont sur le lac et le patio andalou en céramique. Si vous venez en novembre, regardez aussi les avenues alentour : les jacarandas fleurissent et la ville devient violette."
+   ],
+   "palermo": [
+    "Maisons basses, fresques murales, boutiques de créateurs et un restaurant toutes les deux portes : c’est là que sortent les porteños.",
+    "Venez en fin d’après-midi et restez dîner : ici, on mange à partir de 21 h. Métro ligne D, Plaza Italia. Le week-end, il y a des étals sur les places Serrano et Armenia.",
+    "Fresques, boutiques et dîners tardifs",
+    "C’était autrefois un quartier d’ateliers et de maisons modestes ; dans les années 1990 arrivèrent créateurs et cuisiniers, attirés par les loyers bas. Borges y passa son enfance, et une rue porte son nom. Il n’y a pas de monument à voir : le plaisir est de flâner dans les rues arborées en cherchant les fresques, souvent immenses. Les meilleures sont dans les petites rues et les passages. Au-delà de la voie ferrée commence Palermo Hollywood, avec ses studios de télévision et d’autres restaurants. Pour une vraie milonga, où l’on danse sans se donner en spectacle, demandez à l’hôtel laquelle ouvre ce soir."
+   ],
+   "tigre": [
+    "Des milliers d’îles vertes, des maisons sur pilotis et aucune route : on ne se déplace qu’en bateau. À une heure de train du centre.",
+    "Train depuis la gare de Retiro, ligne Mitre, environ une heure et moins de 1 €. Puis une lancha colectiva, le bateau de ligne, mieux que les tours. Vérifiez l’heure du dernier retour avant de descendre sur une île.",
+    "Îles, pilotis et bateaux en guise de bus",
+    "Le nom vient des jaguars, que les premiers habitants appelaient tigres. Dans le delta, même les courses arrivent en bateau : vous verrez passer le bateau-épicerie, le bateau scolaire et les facteurs sur l’eau. Descendez sur l’une des îles avec restaurants et sentiers, déjeunez sous les arbres et rentrez dans l’après-midi. En ville se trouvent les vieux clubs d’aviron de style anglais et le Puerto de Frutos, un marché d’osier, de meubles et d’artisanat, surtout animé le week-end. Prenez un anti-moustiques."
+   ]
+  }
+ }
+}
