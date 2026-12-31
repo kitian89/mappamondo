@@ -1,0 +1,1281 @@
+{
+ "checked": "2026-12-31",
+ "climate": {
+  "max": [
+   25.5,
+   25.6,
+   24.4,
+   21.7,
+   19.6,
+   17.3,
+   15.8,
+   20.1,
+   23.6,
+   25.0,
+   25.1,
+   25.5
+  ],
+  "min": [
+   14.9,
+   14.7,
+   13.4,
+   10.7,
+   7.6,
+   4.7,
+   3.5,
+   6.5,
+   9.8,
+   11.8,
+   13.1,
+   14.5
+  ],
+  "rain": [
+   131.7,
+   102.0,
+   94.8,
+   42.1,
+   20.0,
+   6.6,
+   1.7,
+   5.4,
+   16.2,
+   68.4,
+   101.1,
+   130.0
+  ],
+  "days": [
+   10.2,
+   8.4,
+   8.1,
+   4.7,
+   1.8,
+   1.1,
+   0.3,
+   0.8,
+   1.8,
+   7.0,
+   10.4,
+   12.6
+  ],
+  "sun": [
+   250.1,
+   224.8,
+   238.8,
+   236.9,
+   276.0,
+   266.9,
+   283.9,
+   284.1,
+   280.8,
+   269.5,
+   248.7,
+   263.9
+  ]
+ },
+ "when_months": [
+  [
+   4,
+   5
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   6,
+   7,
+   8
+  ],
+  [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ ],
+ "when_stars": [
+  3,
+  3,
+  2,
+  2
+ ],
+ "places": [
+  {
+   "id": "apartheid",
+   "n": {
+    "it": "Museo dell’Apartheid",
+    "en": "Apartheid Museum",
+    "es": "Museo del Apartheid",
+    "fr": "Musée de l’Apartheid"
+   },
+   "q": "Apartheid Museum",
+   "a": "Northern Parkway, Ormonde",
+   "u": "https://www.apartheidmuseum.org/"
+  },
+  {
+   "id": "consthill",
+   "n": "Constitution Hill",
+   "a": "11 Kotze Street, Braamfontein",
+   "u": "https://www.constitutionhill.org.za/"
+  },
+  {
+   "id": "mandela",
+   "n": {
+    "it": "Casa di Mandela e Vilakazi Street",
+    "en": "Mandela House and Vilakazi Street",
+    "es": "Casa de Mandela y Vilakazi Street",
+    "fr": "Maison de Mandela et Vilakazi Street"
+   },
+   "q": "Mandela House",
+   "a": "8115 Vilakazi Street, Orlando West, Soweto",
+   "u": "https://www.mandelahouse.com/"
+  },
+  {
+   "id": "pieterson",
+   "n": {
+    "it": "Memoriale Hector Pieterson",
+    "en": "Hector Pieterson Memorial",
+    "es": "Memorial Hector Pieterson",
+    "fr": "Mémorial Hector Pieterson"
+   },
+   "q": "Hector Pieterson Museum",
+   "a": "8287 Khumalo Street, Orlando West, Soweto",
+   "u": ""
+  },
+  {
+   "id": "towers",
+   "n": "Orlando Towers",
+   "q": "Orlando Towers, Soweto",
+   "a": "Chris Hani Road, Orlando, Soweto",
+   "u": "https://sowetotowers.co.za/"
+  },
+  {
+   "id": "braam",
+   "n": "Braamfontein",
+   "q": "Wits Art Museum",
+   "a": "Jorissen Street, Braamfontein",
+   "u": "https://www.wits.ac.za/wam/"
+  },
+  {
+   "id": "rosebank",
+   "n": "Rosebank",
+   "q": "Rosebank Mall, Johannesburg",
+   "a": "Bath Avenue, Rosebank",
+   "u": ""
+  },
+  {
+   "id": "sandton",
+   "n": {
+    "it": "Sandton e Nelson Mandela Square",
+    "en": "Sandton and Nelson Mandela Square",
+    "es": "Sandton y Nelson Mandela Square",
+    "fr": "Sandton et Nelson Mandela Square"
+   },
+   "q": "Nelson Mandela Square, Sandton",
+   "a": "West Street e Maude Street, Sandton",
+   "u": ""
+  },
+  {
+   "id": "goldreef",
+   "n": "Gold Reef City",
+   "q": "Gold Reef City Theme Park",
+   "a": "Northern Parkway, Ormonde",
+   "u": "https://www.goldreefcity.co.za/"
+  },
+  {
+   "id": "sisulu",
+   "n": {
+    "it": "Giardino botanico Walter Sisulu",
+    "en": "Walter Sisulu Botanical Garden",
+    "es": "Jardín botánico Walter Sisulu",
+    "fr": "Jardin botanique Walter Sisulu"
+   },
+   "q": "Walter Sisulu National Botanical Garden",
+   "a": "Malcolm Road, Poortview, Roodepoort",
+   "u": "https://www.sanbi.org/gardens/walter-sisulu/"
+  },
+  {
+   "id": "cradle",
+   "n": {
+    "it": "Culla dell’Umanità",
+    "en": "Cradle of Humankind",
+    "es": "Cuna de la Humanidad",
+    "fr": "Berceau de l’humanité"
+   },
+   "q": "Maropeng Visitor Centre",
+   "a": "R400, Mogale City",
+   "u": "https://www.maropeng.co.za/",
+   "out": true
+  },
+  {
+   "id": "pilanesberg",
+   "n": {
+    "it": "Safari al Pilanesberg",
+    "en": "Pilanesberg safari",
+    "es": "Safari en Pilanesberg",
+    "fr": "Safari au Pilanesberg"
+   },
+   "q": "Pilanesberg National Park",
+   "a": "Mogwase, North West",
+   "u": "https://www.pilanesbergnationalpark.org/",
+   "out": true
+  }
+ ],
+ "itin": [
+  [
+   "apartheid",
+   "pieterson",
+   "mandela",
+   "rosebank"
+  ],
+  [
+   "consthill",
+   "braam",
+   "rosebank"
+  ],
+  [
+   "apartheid",
+   "pieterson",
+   "mandela",
+   "towers"
+  ],
+  [
+   "sisulu",
+   "cradle"
+  ],
+  [
+   "sandtonst",
+   "pilanesberg"
+  ],
+  [
+   "goldreef",
+   "sandton"
+  ]
+ ],
+ "plans": [
+  [
+   0
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "stops": {
+  "sandtonst": {
+   "n": "Sandton (Gautrain)",
+   "q": "Sandton Gautrain Station, Johannesburg"
+  }
+ },
+ "zones": [
+  "Rosebank",
+  "Sandton",
+  "Melrose Arch",
+  "Parkhurst · Parktown North",
+  "Soweto",
+  "OR Tambo"
+ ],
+ "food": [
+  "Braai",
+  "Bunny chow",
+  "Pap & chakalaka",
+  "Boerewors",
+  "Kota",
+  "Bobotie",
+  "Biltong",
+  "Malva pudding"
+ ],
+ "quiz": {
+  "days": [
+   3,
+   5
+  ],
+  "cost_day": {
+   "low": 45,
+   "mid": 110,
+   "high": 280
+  },
+  "interests": {
+   "art": 3,
+   "food": 2,
+   "relax": 1,
+   "fun": 2
+  },
+  "company": {
+   "solo": 1,
+   "couple": 2,
+   "friends": 3,
+   "family": 2
+  },
+  "pace": "mixed",
+  "size": "big",
+  "sea": false,
+  "walkable": 0,
+  "crowds": 1,
+  "day_trips": [
+   "Pilanesberg",
+   "Cradle of Humankind",
+   "Pretoria"
+  ],
+  "months": {
+   "4": 3,
+   "5": 3,
+   "9": 3,
+   "10": 3,
+   "6": 2,
+   "7": 2,
+   "8": 2,
+   "11": 2,
+   "12": 2,
+   "1": 2,
+   "2": 2,
+   "3": 2
+  }
+ },
+ "far": "driving",
+ "it": {
+  "intro": [
+   "Johannesburg non fa la bella: è nata nel 1886 da una corsa all’oro, è cresciuta in fretta e ha una storia dura. Ma è qui che si capisce il Sudafrica, ed è qui che oggi si inventano la sua musica, la sua arte e la sua cucina.",
+   "Molti ci passano solo per prendere un altro volo. Dalle almeno due giorni: uno per Soweto e il Museo dell’Apartheid, uno per la città; con cinque aggiungi le grotte dei primi uomini e un safari. Non si gira a piedi come una città europea: ci si sposta in auto, di giorno, sapendo dove andare."
+  ],
+  "when": [
+   [
+    "Aprile e maggio",
+    "L’autunno: 20-22 gradi, cielo pulito e quasi niente pioggia. Il momento più equilibrato fra città e safari."
+   ],
+   [
+    "Settembre e ottobre",
+    "La primavera: giornate calde e secche, e in ottobre le jacarande in fiore. Gli animali si vedono ancora bene."
+   ],
+   [
+    "Da giugno ad agosto",
+    "Inverno pieno di sole, ma di notte si va vicino allo zero. È la stagione migliore per il safari."
+   ],
+   [
+    "Da novembre a marzo",
+    "L’estate: 25 gradi e temporali forti nel pomeriggio, che passano in un’ora. Fai le visite la mattina. Fra Natale e Capodanno molti locali chiudono."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera (set–nov)",
+    "Calda e luminosa. Le prime piogge arrivano a ottobre."
+   ],
+   [
+    "Estate (dic–feb)",
+    "Mai torrida, perché la città è a 1.750 metri. Temporale quasi ogni pomeriggio."
+   ],
+   [
+    "Autunno (mar–mag)",
+    "Dolce e sempre più secco. Una giacca per la sera."
+   ],
+   [
+    "Inverno (giu–ago)",
+    "Sole di giorno, molto freddo la sera e case poco riscaldate: porta strati e un piumino leggero."
+   ]
+  ],
+  "itin": [
+   [
+    "Il meglio in una giornata",
+    "Museo dell’Apartheid alle 9, poi Soweto con una guida: il memoriale di Hector Pieterson, la casa di Mandela e il pranzo in Vilakazi Street. Cena a Rosebank. Non di lunedì, quando il museo è chiuso."
+   ],
+   [
+    "La città",
+    "Constitution Hill con la visita delle 10, poi l’arte africana al Wits e il ponte di Mandela dall’auto. Pomeriggio e sera a Rosebank."
+   ],
+   [
+    "Soweto",
+    "Il Museo dell’Apartheid la mattina e Soweto dopo pranzo, a piedi o in bici con una guida. Al tramonto le torri dipinte, meglio da giovedì a domenica."
+   ],
+   [
+    "Dove siamo cominciati",
+    "Al giardino Sisulu presto, per le aquile e la cascata. Poi Maropeng e la grotta di Sterkfontein, con un pranzo in campagna. Rientra prima che faccia buio."
+   ],
+   [
+    "Il safari",
+    "Partenza all’alba per il Pilanesberg con un tour o un autista. È una giornata lunga: se puoi, dormi vicino al parco e fai due uscite."
+   ],
+   [
+    "Oro e grattacieli",
+    "La miniera di Gold Reef City la mattina, se è aperta, poi negozi e cena a Sandton, da dove il treno porta in aeroporto."
+   ]
+  ],
+  "zones": [
+   "La scelta migliore per la prima volta: si cammina di giorno, ci sono gallerie, ristoranti e il Gautrain.",
+   "Grandi hotel, negozi e treno per l’aeroporto. Sicuro e comodo, un po’ freddo.",
+   "Un quartiere chiuso e sorvegliato, con piazza e ristoranti: puoi uscire a cena a piedi.",
+   "Case con giardino e una via piena di tavolini. Per chi vuole un’aria di quartiere e usa l’app per spostarsi.",
+   "Una notte in una guesthouse di Vilakazi Street, scelta con buone recensioni: accoglienza vera e colazione in famiglia.",
+   "Gli hotel dell’aeroporto, solo per una coincidenza o un volo all’alba."
+  ],
+  "food": [
+   "La grigliata sudafricana: carne, brace e chiacchiere per ore. A Soweto cerca lo shisa nyama, dove scegli il taglio dal macellaio e te lo cuociono.",
+   "Mezza pagnotta scavata e riempita di curry. Viene da Durban, dalla comunità indiana.",
+   "Polenta bianca di mais con una salsa piccante di verdure e fagioli: il contorno di tutti.",
+   "Salsiccia arrotolata a spirale, speziata con coriandolo. La trovi a ogni braai.",
+   "Il panino di Soweto: un quarto di pane con patatine, salsiccia, formaggio e salsa.",
+   "Carne macinata dolce e speziata, coperta di uovo e cotta in forno: ricetta malese del Capo.",
+   "Carne secca tagliata a strisce, da sgranocchiare in viaggio.",
+   "Dolce caldo e spugnoso all’albicocca, con crema. Lascia un posto."
+  ],
+  "foodtip": "La mancia è attesa: 10-15% al ristorante, qualche rand a chi ti aiuta con il parcheggio. I vini sudafricani sono ottimi e costano poco anche al tavolo. L’acqua del rubinetto di norma si può bere, ma ogni tanto ci sono interruzioni: tieni una bottiglia in camera.",
+  "move": [
+   [
+    "Dall’aeroporto",
+    "Il treno Gautrain arriva a Sandton in 14 minuti, dalle 5:30 alle 20:30 circa, per 228 rand (12 €). Paghi con una carta contactless: usa la stessa in entrata e in uscita. Di sera scegli il transfer dell’hotel."
+   ],
+   [
+    "Uber e Bolt",
+    "Sono il modo normale di girare, anche per pochi isolati. Una corsa fra due punti da vedere costa in genere 120-180 rand (6-9 €). Controlla targa e nome, e aspetta l’auto dentro il locale."
+   ],
+   [
+    "Con una guida",
+    "Per Soweto e il centro storico conviene davvero: ti porta nei posti giusti, racconta e non pensi a nulla."
+   ],
+   [
+    "Auto a noleggio",
+    "Utile per il safari e la Culla dell’Umanità; si guida a sinistra. Porte chiuse, finestrini su, niente in vista e rientro prima del buio."
+   ],
+   [
+    "Da evitare",
+    "I minibus collettivi e i treni locali sono difficili per chi non è di qui. E non spostarti a piedi da un quartiere all’altro."
+   ]
+  ],
+  "costs": [
+   [
+    "Economica",
+    "circa 45 €",
+    "Ostello o guesthouse, pranzi semplici, qualche corsa in app e un museo al giorno."
+   ],
+   [
+    "Media",
+    "circa 110 €",
+    "Hotel a Rosebank, buone cene, app per spostarsi e una visita guidata."
+   ],
+   [
+    "Alta",
+    "da 280 €",
+    "Hotel di lusso a Sandton, autista privato e safari organizzato."
+   ]
+  ],
+  "costnote": "Stime a persona al giorno, volo escluso, con un euro a circa 19 rand (cambio del 29 dicembre 2026). Il safari in giornata con un tour si paga a parte: di solito è la spesa più alta del viaggio.",
+  "tips": [
+   [
+    "Sicurezza, in breve",
+    "La criminalità è alta, ma quasi mai dove dormono e girano i turisti se segui le regole di chi ci vive: di sera ci si muove solo in auto, il telefono non si tiene in mano per strada, niente gioielli e bancomat solo dentro i centri commerciali."
+   ],
+   [
+    "Dove andare e dove no",
+    "Tranquilli Rosebank, Sandton, Melrose Arch e Parkhurst. Braamfontein e Maboneng solo di giorno. Soweto e il centro storico con una guida. Evita Hillbrow, Berea, Yeoville, Joubert Park e Alexandra."
+   ],
+   [
+    "Se ti fermano",
+    "Non fare resistenza e consegna quello che chiedono. In auto tieni un po’ di distanza da chi hai davanti ai semafori. Prima di partire leggi la scheda di Viaggiare Sicuri."
+   ],
+   [
+    "Documenti",
+    "I cittadini dell’Unione europea entrano senza visto fino a 90 giorni. Il passaporto deve avere pagine libere e valere almeno 30 giorni dopo il ritorno. Con bambini, controlla prima quali certificati servono."
+   ],
+   [
+    "Salute",
+    "In città e al Pilanesberg non c’è malaria; al parco Kruger invece sì. L’altitudine e il sole si sentono: acqua, cappello e crema."
+   ],
+   [
+    "Prese ed emergenze",
+    "Prese di tipo M, a tre poli grossi, e in parte di tipo N: porta un adattatore. Polizia 10111, dal cellulare 112. Stesso orario dell’Italia d’estate, un’ora avanti d’inverno."
+   ]
+  ],
+  "teaser": "Storia, arte e brace: la città dove si capisce il Sudafrica.",
+  "facts": [
+   "3–5 giorni",
+   "aprile–maggio, settembre–ottobre",
+   "circa 110 € al giorno"
+  ],
+  "src": "Medie 1991–2020 della stazione dell’aeroporto OR Tambo.",
+  "places": {
+   "apartheid": [
+    "La visita da non saltare: racconta come nacque, come funzionava e come finì la segregazione in Sudafrica.",
+    "Da martedì a domenica, dalle 9 alle 17, chiuso il lunedì. Costa 240 rand, circa 13 €. Servono almeno due ore, meglio tre.",
+    "Come nacque e come finì la segregazione",
+    "Si comincia con un gesto che resta addosso: il biglietto ti assegna a caso l’ingresso dei «bianchi» o quello dei «non bianchi», e chi è con te può finire dall’altra parte. Dentro ci sono documenti d’identità, filmati, fotografie e un blindato della polizia; una parte è dedicata alla vita di Nelson Mandela. Il museo aprì nel 2001, sette anni dopo le prime elezioni aperte a tutti. All’entrata sette pilastri portano i valori della nuova Costituzione: democrazia, uguaglianza, riconciliazione, diversità, responsabilità, rispetto, libertà. È un posto intenso: lascia libera l’ora dopo."
+   ],
+   "consthill": [
+    "Un’ex prigione dove furono rinchiusi Gandhi e Mandela, e accanto la corte che oggi difende i diritti di tutti.",
+    "Ogni giorno dalle 9 alle 17. Visita guidata di un’ora 150 rand (8 €), quella completa di due ore 200 rand (circa 11 €), alle 10 e alle 13. L’ingresso alla corte è gratis.",
+    "La prigione diventata corte dei diritti",
+    "Il forte fu costruito alla fine dell’Ottocento e diventò subito un carcere. Qui passarono Gandhi, che nel 1906 guidava la protesta degli indiani, e Mandela, tenuto prima del processo; nella sezione delle donne fu rinchiusa Winnie Mandela. Vedrai le celle comuni e quelle d’isolamento, e le guide raccontano bene la vita di ogni giorno. Poi si esce alla luce: la Corte costituzionale, aperta nel 2004, è costruita anche con i mattoni del vecchio carcere demolito. Entra e guarda le opere d’arte alle pareti. Arriva e riparti in auto: il quartiere vicino, Hillbrow, non è da girare a piedi."
+   ],
+   "mandela": [
+    "La casetta di mattoni dove visse Mandela, nella strada più famosa di Soweto, oggi piena di ristoranti e musica.",
+    "Costa 185 rand per chi viene dall’estero, circa 10 €, e si paga solo con carta. La visita dura meno di un’ora: vieni la mattina, prima dei gruppi, e fermati a pranzo nella via.",
+    "La casetta di mattoni nel cuore di Soweto",
+    "Mandela ci entrò nel 1946 e ci abitò finché diventò latitante, all’inizio degli anni Sessanta. La famiglia restò, fra perquisizioni e spari: sui muri si vedono ancora i segni dei proiettili, e nel 1988 la casa fu bruciata. Quando uscì di prigione, nel 1990, volle tornare qui, anche se solo per pochi giorni. Le stanze sono minuscole e piene di oggetti di famiglia. Poco più in là aveva casa l’arcivescovo Desmond Tutu: due premi Nobel per la pace nella stessa strada. A Soweto vai con una guida del posto, a piedi o in bicicletta: vedi molto di più, e i soldi restano nel quartiere."
+   ],
+   "pieterson": [
+    "Ricorda i ragazzi uccisi nel 1976 mentre protestavano per la scuola. È a pochi minuti a piedi dalla casa di Mandela.",
+    "Il memoriale è all’aperto. Il museo costa circa 30 rand (meno di 2 €), di solito dalle 10 alle 17: orari e lavori nel cortile cambiano, chiedi alla tua guida.",
+    "Il coraggio dei ragazzi di Soweto",
+    "Il 16 giugno 1976 migliaia di studenti neri scesero in strada contro l’obbligo di studiare in afrikaans, la lingua di chi governava. La polizia sparò. Hector Pieterson aveva 12 anni: la foto di Sam Nzima, con il ragazzo morente in braccio a un compagno e la sorella che corre accanto, fece il giro del mondo e cambiò il modo di guardare al Sudafrica. È riprodotta davanti al museo, aperto nel 2002. Dentro parlano i testimoni di allora, con video e giornali dell’epoca. Oggi il 16 giugno è la Giornata della gioventù, festa nazionale: se sei qui in quei giorni troverai cerimonie."
+   ],
+   "towers": [
+    "Due torri di raffreddamento alte 100 metri, dipinte da cima a fondo. Le guardi da sotto, o ti ci butti con l’elastico.",
+    "Il salto costa 630 rand, circa 33 €. Aperto il giovedì dalle 12 e dal venerdì alla domenica dalle 10, fino al tramonto. Guardare chi salta è gratis e basta per divertirsi.",
+    "Le torri dipinte, e il salto con l’elastico",
+    "Facevano parte di una centrale a carbone rimasta accesa per più di cinquant’anni, fino al 1998. C’è un’ironia amara: produceva elettricità per la città, mentre gran parte delle case di Soweto intorno restava al buio. Spenta la centrale, le torri sono diventate il simbolo del quartiere: su una i murales raccontano la vita di Soweto, i musicisti, i treni, la gente. In cima, fra le due, c’è una passerella sospesa: da lì si salta. Ai piedi trovi carne alla brace e musica, soprattutto nel fine settimana. Per la foto migliore vieni nel pomeriggio, con il sole basso."
+   ],
+   "braam": [
+    "Il quartiere dell’università: arte africana gratis, caffè, murales e il ponte dedicato a Mandela.",
+    "Il Wits Art Museum è gratis, da martedì a sabato, dalle 10 alle 16. Vieni di giorno e spostati in auto fra un punto e l’altro; la sera meglio altrove.",
+    "Arte africana gratis e il ponte di Mandela",
+    "Il museo dell’università ha una delle raccolte d’arte africana più ricche del continente: perline, maschere, tessuti e pittori contemporanei, a rotazione. Poco lontano, l’Origins Centre racconta le pitture rupestri dei San, i primi abitanti di queste terre. Il ponte Nelson Mandela, sospeso ai suoi cavi bianchi, scavalca dal 2003 più di quaranta binari e porta verso il centro storico: bello da vedere al tramonto, dall’auto. Il sabato intorno a Juta Street si è tenuto per anni un mercato del cibo: le notizie sono incerte, controlla prima di andarci apposta. Con una guida puoi aggiungere i murales di Maboneng, sempre di giorno."
+   ],
+   "rosebank": [
+    "Il quartiere più comodo per dormire e passeggiare: gallerie, caffè, un mercato la domenica e la stazione del treno veloce.",
+    "La domenica, di solito dalle 9 alle 16, c’è il mercato sul tetto del centro commerciale: artigianato e cibo. Stazione Gautrain a due passi, anche per l’aeroporto.",
+    "Gallerie, caffè e il mercato della domenica",
+    "È una delle poche zone di Johannesburg dove di giorno si cammina senza pensarci. Keyes Avenue raccoglie gallerie, design e ristoranti in pochi isolati, e il giovedì sera capita di trovare inaugurazioni aperte a tutti. Il mercato della domenica è il posto giusto per i regali: cestini, tessuti, perline e oggetti da tutta l’Africa; si può contrattare, con il sorriso. Poco più a nord c’è Parkhurst, con la 4th Avenue piena di tavolini all’aperto, perfetta per cena. Guarda anche gli alberi: Johannesburg ne ha milioni, piantati in una pianura che era quasi senza, e in ottobre le jacarande tingono di viola le strade."
+   ],
+   "sandton": [
+    "Il centro degli affari, con grattacieli, negozi e una piazza dominata da un Mandela alto sei metri.",
+    "La piazza è gratis e sorvegliata, buona anche la sera. Il Gautrain arriva dall’aeroporto in 14 minuti (228 rand, 12 €): è la base più semplice per una notte sola.",
+    "I grattacieli e un Mandela alto sei metri",
+    "Lo chiamano il miglio quadrato più ricco d’Africa. Negli anni Novanta banche e uffici lasciarono il centro storico e si trasferirono qui, dove prima c’erano ville e maneggi: per questo oggi Johannesburg sembra avere due centri. La statua di Mandela, di bronzo, sorride e balla con la sua camicia larga; è del 2004, e tutti si fanno la foto accanto alle scarpe, consumate a forza di toccarle. Intorno trovi ristoranti di carne, teatro e centri commerciali enormi, collegati al coperto. Non è la città più autentica, ed è a pochi chilometri da Alexandra, uno dei quartieri più poveri: anche questo contrasto è Johannesburg."
+   ],
+   "goldreef": [
+    "Un parco divertimenti costruito su una vera miniera d’oro: montagne russe sopra, gallerie sotto.",
+    "Parco e visita in miniera insieme costano 355 rand online, circa 19 €; la sola miniera 150 rand, circa 8 €. Di solito dal giovedì alla domenica, dalle 9 alle 17: guarda il calendario online.",
+    "Scendere in una vera miniera d’oro",
+    "Johannesburg esiste per l’oro. Nel 1886 George Harrison, un cercatore, trovò la vena principale in una fattoria qui vicino; vendette la sua parte per poche sterline e sparì, mentre intorno nasceva in pochi mesi una città di tende e baracche. Il parco sta sulla vecchia Crown Mines, una delle miniere più ricche del mondo. Con il casco e la torcia si scende in ascensore in una galleria vera, dove le guide spiegano il lavoro dei minatori, quasi tutti neri e pagati pochissimo; poi si assiste alla colata dell’oro. È proprio di fronte al Museo dell’Apartheid: insieme fanno una giornata, ottima con i ragazzi."
+   ],
+   "sisulu": [
+    "Una cascata di 70 metri, prati per il picnic e una coppia di aquile nere che nidifica sulla roccia.",
+    "Ogni giorno dalle 8 alle 17. Costa 100 rand, circa 5 €, solo con carta. È a circa 30 km dal centro: conviene abbinarlo alla Culla dell’Umanità.",
+    "La cascata e le aquile, a mezz’ora di auto",
+    "È il posto dove le famiglie di Johannesburg passano la domenica, e ti fa capire com’era l’altopiano prima della città: erba alta, rocce rosse, fiori selvatici e più di duecento specie di uccelli. La cascata di Witpoortjie è più ricca fra ottobre e aprile, dopo i temporali; in inverno si riduce a un filo. Guarda in alto, a destra del salto: le aquile di Verreaux, nere con una V bianca sul dorso, hanno il nido lì. La mattina presto è il momento buono per vederle volare. Un sentiero sale fino in cima alla cascata. Il nome ricorda Walter Sisulu, amico di Mandela e suo compagno di prigione."
+   ],
+   "cradle": [
+    "Le colline dove sono stati trovati alcuni dei nostri antenati più antichi: un museo e una grotta vera da visitare.",
+    "Maropeng è aperto ogni giorno dalle 9 alle 16, le grotte di Sterkfontein da martedì a domenica: 150 rand ciascuno, 8 €. A un’ora d’auto; in grotta scale e scarpe chiuse.",
+    "Le grotte dei nostri antenati",
+    "In queste cave di calcare è uscita una parte enorme dei fossili umani conosciuti, per questo l’area è Patrimonio dell’Umanità dal 1999. A Sterkfontein nel 1947 trovarono Mrs Ples, un cranio di circa due milioni di anni, e più tardi Little Foot, uno scheletro quasi completo. Nel 2013, in una grotta vicina, due speleologi si infilarono in una fessura larga una ventina di centimetri e scoprirono le ossa di una specie mai vista, l’Homo naledi. Comincia dal centro di Maropeng, che spiega tutto in modo divertente, con una piccola barca sotterranea che piace ai bambini; poi scendi nella grotta con la guida. Intorno ci sono buoni ristoranti di campagna."
+   ],
+   "pilanesberg": [
+    "Leoni, elefanti, rinoceronti e giraffe a due ore e mezza dalla città, in un parco senza malaria.",
+    "L’ingresso costa intorno a 170 rand, circa 9 €, più il veicolo. I cancelli aprono all’alba: parti alle 5 o dormi lì. In giornata conviene un tour con guida, che pensa a tutto.",
+    "Il safari in giornata, senza malaria",
+    "Il parco sta dentro il cratere di un vulcano spento da più di un miliardo di anni: dall’alto si vedono ancora gli anelli di colline. Fino agli anni Settanta erano fattorie; poi arrivarono in camion migliaia di animali, in una delle più grandi operazioni di questo tipo mai tentate, e la natura si riprese tutto. Oggi ci vivono i «big five»: leone, leopardo, elefante, bufalo e rinoceronte. Le strade principali sono asfaltate e si possono fare con la propria auto; ci sono capanni sull’acqua dove aspettare in silenzio. Resta sempre in macchina, fuori dai punti segnati. I mesi secchi, da maggio a settembre, sono i migliori: l’erba è bassa e gli animali vanno a bere."
+   ]
+  }
+ },
+ "en": {
+  "intro": [
+   "Johannesburg does not try to look pretty: it was born from a gold rush in 1886, grew up fast and has a hard history. But this is where you understand South Africa, and where its music, its art and its food are being made today.",
+   "Many people only pass through to catch another flight. Give it at least two days: one for Soweto and the Apartheid Museum, one for the city; with five you add the caves of the first humans and a safari. You do not explore it on foot like a European city: you get around by car, by day, knowing where you are going."
+  ],
+  "when": [
+   [
+    "April and May",
+    "Autumn: 20-22 °C, clear skies and almost no rain. The best balance between city and safari."
+   ],
+   [
+    "September and October",
+    "Spring: warm dry days, and in October the jacarandas in bloom. Wildlife is still easy to see."
+   ],
+   [
+    "June to August",
+    "A sunny winter, but nights get close to freezing. The best season for a safari."
+   ],
+   [
+    "November to March",
+    "Summer: 25 °C and strong afternoon storms that pass in an hour. Visit in the morning. Between Christmas and New Year many places close."
+   ]
+  ],
+  "seasons": [
+   [
+    "Spring (Sep–Nov)",
+    "Warm and bright. The first rains come in October."
+   ],
+   [
+    "Summer (Dec–Feb)",
+    "Never scorching, because the city is at 1,750 metres. A storm almost every afternoon."
+   ],
+   [
+    "Autumn (Mar–May)",
+    "Gentle and drier by the week. A jacket for the evening."
+   ],
+   [
+    "Winter (Jun–Aug)",
+    "Sun by day, very cold evenings and poorly heated homes: bring layers and a light down jacket."
+   ]
+  ],
+  "itin": [
+   [
+    "The highlights in a day",
+    "Apartheid Museum at 9, then Soweto with a guide: the Hector Pieterson Memorial, Mandela’s house and lunch on Vilakazi Street. Dinner in Rosebank. Not on a Monday, when the museum is closed."
+   ],
+   [
+    "The city",
+    "Constitution Hill with the 10 am tour, then African art at Wits and Mandela’s bridge from the car. Afternoon and evening in Rosebank."
+   ],
+   [
+    "Soweto",
+    "The Apartheid Museum in the morning and Soweto after lunch, on foot or by bike with a guide. At sunset the painted towers, best from Thursday to Sunday."
+   ],
+   [
+    "Where we began",
+    "The Sisulu garden early, for the eagles and the waterfall. Then Maropeng and the Sterkfontein cave, with lunch in the country. Get back before dark."
+   ],
+   [
+    "The safari",
+    "Leave at dawn for the Pilanesberg with a tour or a driver. It is a long day: if you can, sleep near the park and go out twice."
+   ],
+   [
+    "Gold and skyscrapers",
+    "The Gold Reef City mine in the morning, if it is open, then shops and dinner in Sandton, where the train leaves for the airport."
+   ]
+  ],
+  "zones": [
+   "The best choice for a first visit: walkable by day, with galleries, restaurants and the Gautrain.",
+   "Big hotels, shops and the airport train. Safe and handy, a little cold.",
+   "A closed, guarded district with a square and restaurants: you can walk to dinner.",
+   "Houses with gardens and a street full of outdoor tables. For those who want a neighbourhood feel and use an app to get around.",
+   "A night in a well-reviewed guesthouse on Vilakazi Street: a real welcome and a family breakfast.",
+   "The airport hotels, only for a connection or a dawn flight."
+  ],
+  "food": [
+   "The South African barbecue: meat, embers and hours of talk. In Soweto look for a shisa nyama, where you pick your cut at the butcher’s and they grill it.",
+   "Half a loaf hollowed out and filled with curry. It comes from Durban’s Indian community.",
+   "White maize porridge with a spicy sauce of vegetables and beans: everyone’s side dish.",
+   "Sausage coiled in a spiral and spiced with coriander. You find it at every braai.",
+   "Soweto’s sandwich: a quarter loaf with chips, sausage, cheese and sauce.",
+   "Sweet, spiced minced meat topped with egg and baked: a Cape Malay recipe.",
+   "Dried meat cut into strips, to nibble on the road.",
+   "A warm, spongy apricot pudding with custard. Leave room."
+  ],
+  "foodtip": "Tips are expected: 10-15% in restaurants, a few rand for whoever helps you park. South African wines are excellent and good value even at the table. Tap water is normally fine to drink, but there are cuts now and then: keep a bottle in your room.",
+  "move": [
+   [
+    "From the airport",
+    "The Gautrain reaches Sandton in 14 minutes, from about 5:30 am to 8:30 pm, for 228 rand (€12). Pay with a contactless card: use the same one going in and out. In the evening choose the hotel transfer."
+   ],
+   [
+    "Uber and Bolt",
+    "The normal way to get around, even for a few blocks. A ride between two sights usually costs 120-180 rand (€6-9). Check the plate and the name, and wait for the car inside."
+   ],
+   [
+    "With a guide",
+    "For Soweto and the old centre it is really worth it: they take you to the right places, tell the stories and you relax."
+   ],
+   [
+    "Hire car",
+    "Useful for the safari and the Cradle of Humankind; they drive on the left. Doors locked, windows up, nothing on show and back before dark."
+   ],
+   [
+    "What to avoid",
+    "Shared minibuses and local trains are hard for visitors. And do not walk from one district to another."
+   ]
+  ],
+  "costs": [
+   [
+    "Budget",
+    "about €45",
+    "Hostel or guesthouse, simple lunches, a few app rides and one museum a day."
+   ],
+   [
+    "Mid-range",
+    "about €110",
+    "Hotel in Rosebank, good dinners, app rides and a guided visit."
+   ],
+   [
+    "High-end",
+    "from €280",
+    "Luxury hotel in Sandton, private driver and an organised safari."
+   ]
+  ],
+  "costnote": "Estimates per person per day, flight not included, at about 19 rand to the euro (rate of 29 December 2026). A day safari with a tour is extra: it is usually the biggest expense of the trip.",
+  "tips": [
+   [
+    "Safety, in short",
+    "Crime is high, but rarely touches the areas where visitors stay if you follow the locals’ rules: in the evening go everywhere by car, keep your phone out of your hand in the street, no jewellery, and cash machines only inside shopping malls."
+   ],
+   [
+    "Where to go and where not",
+    "Rosebank, Sandton, Melrose Arch and Parkhurst are relaxed. Braamfontein and Maboneng by day only. Soweto and the old centre with a guide. Avoid Hillbrow, Berea, Yeoville, Joubert Park and Alexandra."
+   ],
+   [
+    "If you are robbed",
+    "Do not resist, and hand over what they ask for. When driving, leave some room behind the car in front at traffic lights. Read your government’s travel advice before you go."
+   ],
+   [
+    "Documents",
+    "EU citizens, and many others, enter without a visa for up to 90 days: check yours. Your passport needs blank pages and must be valid for at least 30 days after you leave. With children, check first which certificates you need."
+   ],
+   [
+    "Health",
+    "There is no malaria in the city or in the Pilanesberg; in the Kruger park there is. You will feel the altitude and the sun: water, hat and sunscreen."
+   ],
+   [
+    "Sockets and emergencies",
+    "Type M sockets, with three large pins, and some type N: bring an adapter. Police 10111, from a mobile 112. The time is GMT+2 all year."
+   ]
+  ],
+  "teaser": "History, art and barbecue: the city where South Africa makes sense.",
+  "facts": [
+   "3–5 days",
+   "April–May, September–October",
+   "about €110 a day"
+  ],
+  "src": "1991–2020 averages from OR Tambo airport.",
+  "places": {
+   "apartheid": [
+    "The visit not to skip: it tells how segregation in South Africa was born, how it worked and how it ended.",
+    "Tuesday to Sunday, 9 am to 5 pm, closed on Mondays. It costs 240 rand, about €13. Allow at least two hours, better three.",
+    "How segregation began, and how it ended",
+    "It opens with something that stays with you: your ticket assigns you at random to the “whites” or the “non-whites” entrance, and the person you came with may end up on the other side. Inside are identity papers, films, photographs and a police armoured vehicle; one section is devoted to the life of Nelson Mandela. The museum opened in 2001, seven years after the first elections open to everyone. At the entrance seven pillars bear the values of the new Constitution: democracy, equality, reconciliation, diversity, responsibility, respect, freedom. It is an intense place: keep the next hour free."
+   ],
+   "consthill": [
+    "A former prison that held Gandhi and Mandela, next to the court that now defends everyone’s rights.",
+    "Every day from 9 am to 5 pm. The one-hour guided tour is 150 rand (€8), the full two-hour one 200 rand (about €11), at 10 am and 1 pm. Entry to the court is free.",
+    "The prison that became a court of rights",
+    "The fort was built at the end of the nineteenth century and soon became a jail. Gandhi passed through here, leading the protest of the Indian community in 1906, and so did Mandela, held before trial; Winnie Mandela was locked up in the women’s section. You see the communal cells and the isolation ones, and the guides explain daily life well. Then you come out into the light: the Constitutional Court, opened in 2004, is partly built with bricks from the demolished jail. Go in and look at the art on the walls. Arrive and leave by car: neighbouring Hillbrow is not a place to walk around."
+   ],
+   "mandela": [
+    "The small brick house where Mandela lived, on Soweto’s most famous street, now full of restaurants and music.",
+    "It costs 185 rand for visitors from abroad, about €10, card only. The visit takes under an hour: come in the morning, before the groups, and stay for lunch on the street.",
+    "The little brick house in the heart of Soweto",
+    "Mandela moved in in 1946 and lived here until he went underground in the early sixties. The family stayed on, through searches and gunfire: the walls still show bullet marks, and in 1988 the house was burnt down. When he left prison in 1990 he wanted to come back here, if only for a few days. The rooms are tiny and full of family belongings. A little further on was the home of Archbishop Desmond Tutu: two Nobel Peace laureates on the same street. Visit Soweto with a local guide, on foot or by bike: you see far more, and the money stays in the neighbourhood."
+   ],
+   "pieterson": [
+    "It remembers the young people killed in 1976 while protesting about their schooling. It is a few minutes’ walk from Mandela’s house.",
+    "The memorial is outdoors. The museum costs about 30 rand (under €2), usually 10 am to 5 pm: hours change and there have been works in the courtyard, so ask your guide.",
+    "The courage of Soweto’s schoolchildren",
+    "On 16 June 1976 thousands of black students took to the streets against being made to study in Afrikaans, the language of those in power. The police opened fire. Hector Pieterson was 12: Sam Nzima’s photograph, with the dying boy in a fellow student’s arms and his sister running alongside, went round the world and changed how South Africa was seen. It is reproduced in front of the museum, opened in 2002. Inside, the witnesses of the time speak, with videos and newspapers of the day. Today 16 June is Youth Day, a national holiday: if you are here around then you will find ceremonies."
+   ],
+   "towers": [
+    "Two 100-metre cooling towers, painted from top to bottom. Look at them from below, or jump off them on a bungee cord.",
+    "The jump costs 630 rand, about €33. Open Thursday from noon and Friday to Sunday from 10 am, until sunset. Watching the jumpers is free, and fun enough.",
+    "The painted towers, and the bungee jump",
+    "They were part of a coal power station that ran for more than fifty years, until 1998. There is a bitter irony here: it made electricity for the city, while most of the houses around it in Soweto stayed dark. Once the station closed, the towers became the symbol of the neighbourhood: on one of them the murals tell of life in Soweto, its musicians, its trains, its people. At the top, between the two, hangs a walkway: that is where you jump. At the foot you find grilled meat and music, above all at weekends. For the best photo come in the afternoon, with the sun low."
+   ],
+   "braam": [
+    "The university district: free African art, cafés, murals and the bridge named after Mandela.",
+    "The Wits Art Museum is free, Tuesday to Saturday, 10 am to 4 pm. Come by day and take a car from one spot to the next; in the evening go elsewhere.",
+    "Free African art and Mandela’s bridge",
+    "The university’s museum has one of the richest collections of African art on the continent: beadwork, masks, textiles and contemporary painters, in rotation. Nearby, the Origins Centre is about the rock paintings of the San, the first people of these lands. The Nelson Mandela Bridge, hung from its white cables, has crossed more than forty railway tracks since 2003 and leads towards the old centre: lovely at sunset, from the car. For years there was a Saturday food market around Juta Street: reports are uncertain, so check before going specially. With a guide you can add the murals of Maboneng, again by day."
+   ],
+   "rosebank": [
+    "The easiest area to stay and stroll in: galleries, cafés, a Sunday market and the fast train station.",
+    "On Sundays, usually 9 am to 4 pm, there is a market on the roof of the mall: crafts and food. The Gautrain station is steps away, for the airport too.",
+    "Galleries, cafés and the Sunday market",
+    "It is one of the few areas of Johannesburg where by day you walk around without a second thought. Keyes Avenue packs galleries, design and restaurants into a few blocks, and on Thursday evenings you may come across openings anyone can join. The Sunday market is the place for presents: baskets, textiles, beads and objects from all over Africa; you can bargain, with a smile. A little further north is Parkhurst, where 4th Avenue is lined with outdoor tables, perfect for dinner. Look at the trees too: Johannesburg has millions, planted on a plain that had almost none, and in October the jacarandas turn the streets purple."
+   ],
+   "sandton": [
+    "The business centre, with skyscrapers, shops and a square dominated by a six-metre Mandela.",
+    "The square is free and guarded, fine in the evening too. The Gautrain gets here from the airport in 14 minutes (228 rand, €12): the simplest base for a single night.",
+    "Skyscrapers and a six-metre Mandela",
+    "They call it Africa’s richest square mile. In the nineties banks and offices left the old centre and moved here, where there used to be villas and riding stables: that is why Johannesburg now seems to have two centres. The bronze statue of Mandela smiles and dances in his loose shirt; it dates from 2004, and everyone has their picture taken by the shoes, worn shiny by all the touching. Around it are steakhouses, a theatre and huge shopping malls linked under cover. It is not the most authentic side of the city, and it lies a few kilometres from Alexandra, one of the poorest districts: that contrast is Johannesburg too."
+   ],
+   "goldreef": [
+    "An amusement park built on a real gold mine: roller coasters above, tunnels below.",
+    "The park and the mine tour together cost 355 rand online, about €19; the mine alone 150 rand, about €8. Usually Thursday to Sunday, 9 am to 5 pm: check the online calendar.",
+    "Go down into a real gold mine",
+    "Johannesburg exists because of gold. In 1886 George Harrison, a prospector, found the main reef on a farm near here; he sold his claim for a few pounds and vanished, while within months a town of tents and shacks sprang up around it. The park sits on the old Crown Mines, among the richest in the world. With helmet and lamp you take the lift down to a real tunnel, where guides explain the work of the miners, nearly all of them black and paid very little; then you watch molten gold being poured. It is right across from the Apartheid Museum: together they make a day, great with older children."
+   ],
+   "sisulu": [
+    "A 70-metre waterfall, lawns for a picnic and a pair of black eagles nesting on the cliff.",
+    "Every day from 8 am to 5 pm. It costs 100 rand, about €5, card only. It is about 30 km from the centre: pair it with the Cradle of Humankind.",
+    "A waterfall and eagles, half an hour away",
+    "This is where Johannesburg families spend their Sundays, and it shows you what the highveld was like before the city: tall grass, red rock, wild flowers and more than two hundred kinds of birds. The Witpoortjie Falls are fullest from October to April, after the storms; in winter they shrink to a thread. Look up beside the drop: Verreaux’s eagles, black with a white V on their backs, have their nest there. Early morning is the time to see them fly. A path climbs to the top of the falls. The name honours Walter Sisulu, Mandela’s friend and fellow prisoner."
+   ],
+   "cradle": [
+    "The hills where some of our oldest ancestors were found: a museum and a real cave to visit.",
+    "Maropeng is open every day from 9 am to 4 pm, the Sterkfontein Caves Tuesday to Sunday: 150 rand each, €8. An hour by car; the cave has steps, so wear closed shoes.",
+    "The caves of our ancestors",
+    "A huge share of the human fossils we know came out of these limestone caves, which is why the area has been a World Heritage Site since 1999. At Sterkfontein in 1947 they found Mrs Ples, a skull about two million years old, and later Little Foot, an almost complete skeleton. In 2013, in a cave nearby, two cavers squeezed through a crack some twenty centimetres wide and discovered the bones of a species never seen before, Homo naledi. Start at the Maropeng centre, which explains it all in an entertaining way, with a little underground boat ride children love; then go down into the cave with the guide. There are good country restaurants around."
+   ],
+   "pilanesberg": [
+    "Lions, elephants, rhinos and giraffes two and a half hours from the city, in a malaria-free park.",
+    "Entry costs around 170 rand, about €9, plus the vehicle. The gates open at sunrise: leave at 5 am or sleep there. For a day trip a guided tour is best, and takes care of everything.",
+    "A safari in a day, malaria-free",
+    "The park lies inside the crater of a volcano extinct for more than a billion years: from above you can still see the rings of hills. Until the seventies these were farms; then thousands of animals arrived by truck, in one of the largest operations of its kind ever tried, and nature took it all back. Today the big five live here: lion, leopard, elephant, buffalo and rhino. The main roads are paved and you can drive them in your own car; there are hides by the water where you wait in silence. Always stay in the car, except at the marked spots. The dry months, May to September, are best: the grass is short and the animals come to drink."
+   ]
+  }
+ },
+ "es": {
+  "intro": [
+   "Johannesburgo no presume de guapa: nació en 1886 de una fiebre del oro, creció deprisa y tiene una historia dura. Pero aquí es donde se entiende Sudáfrica, y donde hoy se inventan su música, su arte y su cocina.",
+   "Muchos solo pasan para coger otro vuelo. Dale al menos dos días: uno para Soweto y el Museo del Apartheid, otro para la ciudad; con cinco añades las cuevas de los primeros humanos y un safari. No se recorre a pie como una ciudad europea: te mueves en coche, de día, sabiendo adónde vas."
+  ],
+  "when": [
+   [
+    "Abril y mayo",
+    "El otoño: 20-22 grados, cielo limpio y casi nada de lluvia. El mejor equilibrio entre ciudad y safari."
+   ],
+   [
+    "Septiembre y octubre",
+    "La primavera: días cálidos y secos, y en octubre las jacarandas en flor. Los animales aún se ven bien."
+   ],
+   [
+    "De junio a agosto",
+    "Invierno lleno de sol, pero de noche se acerca a cero. Es la mejor temporada para el safari."
+   ],
+   [
+    "De noviembre a marzo",
+    "El verano: 25 grados y tormentas fuertes por la tarde, que pasan en una hora. Haz las visitas por la mañana. Entre Navidad y Año Nuevo muchos locales cierran."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera (sep–nov)",
+    "Cálida y luminosa. Las primeras lluvias llegan en octubre."
+   ],
+   [
+    "Verano (dic–feb)",
+    "Nunca abrasador, porque la ciudad está a 1.750 metros. Tormenta casi cada tarde."
+   ],
+   [
+    "Otoño (mar–may)",
+    "Suave y cada vez más seco. Una chaqueta para la noche."
+   ],
+   [
+    "Invierno (jun–ago)",
+    "Sol de día, mucho frío por la noche y casas poco calentadas: lleva capas y un plumífero ligero."
+   ]
+  ],
+  "itin": [
+   [
+    "Lo mejor en un día",
+    "Museo del Apartheid a las 9, luego Soweto con un guía: el memorial de Hector Pieterson, la casa de Mandela y comida en Vilakazi Street. Cena en Rosebank. No en lunes, cuando el museo cierra."
+   ],
+   [
+    "La ciudad",
+    "Constitution Hill con la visita de las 10, luego el arte africano del Wits y el puente de Mandela desde el coche. Tarde y noche en Rosebank."
+   ],
+   [
+    "Soweto",
+    "El Museo del Apartheid por la mañana y Soweto después de comer, a pie o en bici con un guía. Al atardecer, las torres pintadas, mejor de jueves a domingo."
+   ],
+   [
+    "Donde empezamos",
+    "El jardín Sisulu temprano, por las águilas y la cascada. Luego Maropeng y la cueva de Sterkfontein, con comida en el campo. Vuelve antes de que oscurezca."
+   ],
+   [
+    "El safari",
+    "Salida al amanecer hacia Pilanesberg con un tour o un conductor. Es un día largo: si puedes, duerme cerca del parque y haz dos salidas."
+   ],
+   [
+    "Oro y rascacielos",
+    "La mina de Gold Reef City por la mañana, si abre, luego tiendas y cena en Sandton, de donde sale el tren al aeropuerto."
+   ]
+  ],
+  "zones": [
+   "La mejor opción para la primera vez: se camina de día, hay galerías, restaurantes y el Gautrain.",
+   "Grandes hoteles, tiendas y tren al aeropuerto. Seguro y práctico, algo frío.",
+   "Un barrio cerrado y vigilado, con plaza y restaurantes: puedes salir a cenar a pie.",
+   "Casas con jardín y una calle llena de terrazas. Para quien quiere ambiente de barrio y usa la app para moverse.",
+   "Una noche en una guesthouse de Vilakazi Street con buenas reseñas: acogida de verdad y desayuno en familia.",
+   "Los hoteles del aeropuerto, solo para una conexión o un vuelo al amanecer."
+  ],
+  "food": [
+   "La parrillada sudafricana: carne, brasas y horas de charla. En Soweto busca un shisa nyama, donde eliges el corte en la carnicería y te lo asan.",
+   "Medio pan vaciado y relleno de curry. Viene de la comunidad india de Durban.",
+   "Polenta blanca de maíz con una salsa picante de verduras y alubias: la guarnición de todos.",
+   "Salchicha enrollada en espiral, con cilantro. Está en todos los braai.",
+   "El bocadillo de Soweto: un cuarto de pan con patatas fritas, salchicha, queso y salsa.",
+   "Carne picada dulce y especiada, cubierta de huevo y horneada: receta malaya del Cabo.",
+   "Carne seca en tiras, para picar en el viaje.",
+   "Bizcocho caliente de albaricoque con crema. Deja sitio."
+  ],
+  "foodtip": "La propina se espera: 10-15% en el restaurante, unos rands a quien te ayuda a aparcar. Los vinos sudafricanos son excelentes y baratos incluso en la mesa. El agua del grifo normalmente se puede beber, pero a veces hay cortes: ten una botella en la habitación.",
+  "move": [
+   [
+    "Desde el aeropuerto",
+    "El tren Gautrain llega a Sandton en 14 minutos, de 5:30 a 20:30 aproximadamente, por 228 rands (12 €). Pagas con tarjeta contactless: usa la misma al entrar y al salir. De noche elige el traslado del hotel."
+   ],
+   [
+    "Uber y Bolt",
+    "Son la forma normal de moverse, incluso para pocas manzanas. Un trayecto entre dos lugares suele costar 120-180 rands (6-9 €). Comprueba matrícula y nombre, y espera el coche dentro del local."
+   ],
+   [
+    "Con un guía",
+    "Para Soweto y el centro histórico vale mucho la pena: te lleva a los sitios adecuados, te lo cuenta y no te preocupas de nada."
+   ],
+   [
+    "Coche de alquiler",
+    "Útil para el safari y la Cuna de la Humanidad; se conduce por la izquierda. Puertas cerradas, ventanillas subidas, nada a la vista y vuelta antes de oscurecer."
+   ],
+   [
+    "Qué evitar",
+    "Los minibuses colectivos y los trenes locales son difíciles para quien no es de aquí. Y no vayas a pie de un barrio a otro."
+   ]
+  ],
+  "costs": [
+   [
+    "Económico",
+    "unos 45 €",
+    "Hostal o guesthouse, comidas sencillas, algunos viajes en app y un museo al día."
+   ],
+   [
+    "Medio",
+    "unos 110 €",
+    "Hotel en Rosebank, buenas cenas, app para moverse y una visita guiada."
+   ],
+   [
+    "Alto",
+    "desde 280 €",
+    "Hotel de lujo en Sandton, conductor privado y safari organizado."
+   ]
+  ],
+  "costnote": "Estimaciones por persona y día, sin el vuelo, con un euro a unos 19 rands (cambio del 29 de diciembre de 2026). El safari de un día con un tour se paga aparte: suele ser el mayor gasto del viaje.",
+  "tips": [
+   [
+    "Seguridad, en breve",
+    "La delincuencia es alta, pero rara vez afecta a las zonas donde duermen los visitantes si sigues las reglas de quien vive aquí: de noche siempre en coche, el móvil fuera de la mano en la calle, nada de joyas y cajeros solo dentro de los centros comerciales."
+   ],
+   [
+    "Dónde ir y dónde no",
+    "Tranquilos Rosebank, Sandton, Melrose Arch y Parkhurst. Braamfontein y Maboneng solo de día. Soweto y el centro histórico con un guía. Evita Hillbrow, Berea, Yeoville, Joubert Park y Alexandra."
+   ],
+   [
+    "Si te atracan",
+    "No te resistas y entrega lo que pidan. En coche, deja algo de distancia con el de delante en los semáforos. Antes de salir lee las recomendaciones de viaje de tu gobierno."
+   ],
+   [
+    "Documentos",
+    "Los ciudadanos de la Unión Europea entran sin visado hasta 90 días. El pasaporte debe tener páginas libres y valer al menos 30 días después de la salida. Con niños, comprueba antes qué certificados hacen falta."
+   ],
+   [
+    "Salud",
+    "En la ciudad y en Pilanesberg no hay malaria; en el parque Kruger sí. La altitud y el sol se notan: agua, gorra y crema."
+   ],
+   [
+    "Enchufes y emergencias",
+    "Enchufes de tipo M, con tres clavijas gruesas, y algunos de tipo N: lleva un adaptador. Policía 10111, desde el móvil 112. La misma hora que España en verano, una más en invierno."
+   ]
+  ],
+  "teaser": "Historia, arte y brasas: la ciudad donde se entiende Sudáfrica.",
+  "facts": [
+   "3–5 días",
+   "abril–mayo, septiembre–octubre",
+   "unos 110 € al día"
+  ],
+  "src": "Medias 1991–2020 de la estación del aeropuerto OR Tambo.",
+  "places": {
+   "apartheid": [
+    "La visita imprescindible: cuenta cómo nació, cómo funcionaba y cómo acabó la segregación en Sudáfrica.",
+    "De martes a domingo, de 9 a 17, cerrado los lunes. Cuesta 240 rands, unos 13 €. Calcula al menos dos horas, mejor tres.",
+    "Cómo nació y cómo acabó la segregación",
+    "Empieza con algo que no se olvida: la entrada te asigna al azar la puerta de los «blancos» o la de los «no blancos», y quien va contigo puede acabar al otro lado. Dentro hay documentos de identidad, películas, fotografías y un blindado de la policía; una parte está dedicada a la vida de Nelson Mandela. El museo abrió en 2001, siete años después de las primeras elecciones abiertas a todos. En la entrada, siete pilares llevan los valores de la nueva Constitución: democracia, igualdad, reconciliación, diversidad, responsabilidad, respeto, libertad. Es un lugar intenso: deja libre la hora siguiente."
+   ],
+   "consthill": [
+    "Una antigua cárcel donde estuvieron Gandhi y Mandela, y al lado el tribunal que hoy defiende los derechos de todos.",
+    "Todos los días de 9 a 17. La visita guiada de una hora cuesta 150 rands (8 €); la completa, de dos horas, 200 rands (unos 11 €), a las 10 y a las 13. La entrada al tribunal es gratis.",
+    "La cárcel que hoy es corte de derechos",
+    "El fuerte se construyó a finales del siglo XIX y pronto fue una cárcel. Por aquí pasaron Gandhi, que en 1906 encabezaba la protesta de los indios, y Mandela, detenido antes del juicio; en la sección de mujeres estuvo Winnie Mandela. Verás las celdas comunes y las de aislamiento, y los guías explican bien la vida diaria. Luego se sale a la luz: el Tribunal Constitucional, inaugurado en 2004, está hecho en parte con ladrillos de la cárcel derribada. Entra y mira las obras de arte de las paredes. Llega y vete en coche: el barrio vecino, Hillbrow, no es para pasear."
+   ],
+   "mandela": [
+    "La casita de ladrillo donde vivió Mandela, en la calle más famosa de Soweto, hoy llena de restaurantes y música.",
+    "Cuesta 185 rands para quien viene del extranjero, unos 10 €, y se paga solo con tarjeta. La visita dura menos de una hora: ven por la mañana, antes de los grupos, y come en la misma calle.",
+    "La casita de ladrillo en el corazón de Soweto",
+    "Mandela llegó en 1946 y vivió aquí hasta que pasó a la clandestinidad, a principios de los sesenta. La familia se quedó, entre registros y disparos: en las paredes aún se ven marcas de bala, y en 1988 la casa fue incendiada. Al salir de la cárcel, en 1990, quiso volver aquí, aunque fuera unos días. Las habitaciones son diminutas y están llenas de objetos familiares. Un poco más allá tenía su casa el arzobispo Desmond Tutu: dos premios Nobel de la Paz en la misma calle. Visita Soweto con un guía local, a pie o en bici: ves mucho más y el dinero se queda en el barrio."
+   ],
+   "pieterson": [
+    "Recuerda a los jóvenes asesinados en 1976 mientras protestaban por su escuela. Está a pocos minutos a pie de la casa de Mandela.",
+    "El memorial está al aire libre. El museo cuesta unos 30 rands (menos de 2 €), normalmente de 10 a 17: los horarios cambian y ha habido obras en el patio, pregunta a tu guía.",
+    "El valor de los estudiantes de Soweto",
+    "El 16 de junio de 1976 miles de estudiantes negros salieron a la calle contra la obligación de estudiar en afrikáans, la lengua de quienes gobernaban. La policía disparó. Hector Pieterson tenía 12 años: la foto de Sam Nzima, con el chico moribundo en brazos de un compañero y su hermana corriendo al lado, dio la vuelta al mundo y cambió la forma de mirar a Sudáfrica. Está reproducida ante el museo, abierto en 2002. Dentro hablan los testigos de entonces, con vídeos y periódicos de la época. Hoy el 16 de junio es el Día de la Juventud, fiesta nacional: si estás aquí esos días habrá ceremonias."
+   ],
+   "towers": [
+    "Dos torres de refrigeración de 100 metros, pintadas de arriba abajo. Míralas desde abajo, o salta desde ellas con la cuerda elástica.",
+    "El salto cuesta 630 rands, unos 33 €. Abierto el jueves desde las 12 y de viernes a domingo desde las 10, hasta el atardecer. Mirar a los que saltan es gratis y ya divierte.",
+    "Las torres pintadas y el salto al vacío",
+    "Eran parte de una central de carbón que funcionó más de cincuenta años, hasta 1998. Hay una ironía amarga: producía electricidad para la ciudad mientras la mayoría de las casas de Soweto, alrededor, seguían a oscuras. Apagada la central, las torres se convirtieron en el símbolo del barrio: en una de ellas los murales cuentan la vida de Soweto, sus músicos, sus trenes, su gente. Arriba, entre las dos, cuelga una pasarela: desde allí se salta. Al pie hay carne a la brasa y música, sobre todo el fin de semana. Para la mejor foto ven por la tarde, con el sol bajo."
+   ],
+   "braam": [
+    "El barrio de la universidad: arte africano gratis, cafés, murales y el puente dedicado a Mandela.",
+    "El Wits Art Museum es gratis, de martes a sábado, de 10 a 16. Ven de día y muévete en coche de un punto a otro; por la noche, mejor en otra parte.",
+    "Arte africano gratis y el puente de Mandela",
+    "El museo de la universidad tiene una de las colecciones de arte africano más ricas del continente: abalorios, máscaras, tejidos y pintores contemporáneos, en rotación. Cerca, el Origins Centre habla de las pinturas rupestres de los san, los primeros habitantes de estas tierras. El puente Nelson Mandela, colgado de sus cables blancos, cruza desde 2003 más de cuarenta vías de tren y lleva hacia el centro histórico: precioso al atardecer, desde el coche. Durante años hubo los sábados un mercado de comida cerca de Juta Street: las noticias son inciertas, compruébalo antes de ir a propósito. Con un guía puedes añadir los murales de Maboneng, siempre de día."
+   ],
+   "rosebank": [
+    "El barrio más cómodo para dormir y pasear: galerías, cafés, un mercado los domingos y la estación del tren rápido.",
+    "Los domingos, normalmente de 9 a 16, hay mercado en la azotea del centro comercial: artesanía y comida. La estación del Gautrain está a dos pasos, también para el aeropuerto.",
+    "Galerías, cafés y el mercado del domingo",
+    "Es una de las pocas zonas de Johannesburgo donde de día se camina sin pensarlo. Keyes Avenue reúne galerías, diseño y restaurantes en pocas manzanas, y los jueves por la noche a veces hay inauguraciones abiertas a todos. El mercado del domingo es el lugar para los regalos: cestas, telas, abalorios y objetos de toda África; se puede regatear, con una sonrisa. Algo más al norte está Parkhurst, con la 4th Avenue llena de terrazas, perfecta para cenar. Mira también los árboles: Johannesburgo tiene millones, plantados en una llanura que casi no los tenía, y en octubre las jacarandas tiñen las calles de violeta."
+   ],
+   "sandton": [
+    "El centro de los negocios, con rascacielos, tiendas y una plaza dominada por un Mandela de seis metros.",
+    "La plaza es gratis y está vigilada, bien también de noche. El Gautrain llega desde el aeropuerto en 14 minutos (228 rands, 12 €): es la base más sencilla para una sola noche.",
+    "Rascacielos y un Mandela de seis metros",
+    "La llaman la milla cuadrada más rica de África. En los noventa, bancos y oficinas dejaron el centro histórico y se mudaron aquí, donde antes había villas y picaderos: por eso hoy Johannesburgo parece tener dos centros. La estatua de Mandela, de bronce, sonríe y baila con su camisa ancha; es de 2004, y todos se hacen la foto junto a los zapatos, gastados de tanto tocarlos. Alrededor hay restaurantes de carne, un teatro y enormes centros comerciales unidos bajo techo. No es la ciudad más auténtica, y está a pocos kilómetros de Alexandra, uno de los barrios más pobres: ese contraste también es Johannesburgo."
+   ],
+   "goldreef": [
+    "Un parque de atracciones construido sobre una mina de oro de verdad: montañas rusas arriba, galerías abajo.",
+    "Parque y visita a la mina juntos cuestan 355 rands en la web, unos 19 €; solo la mina, 150 rands, unos 8 €. Normalmente de jueves a domingo, de 9 a 17: mira el calendario en la web.",
+    "Bajar a una mina de oro de verdad",
+    "Johannesburgo existe por el oro. En 1886 George Harrison, un buscador, encontró la veta principal en una granja cercana; vendió su parte por unas pocas libras y desapareció, mientras alrededor nacía en pocos meses una ciudad de tiendas y barracas. El parque está sobre la antigua Crown Mines, una de las minas más ricas del mundo. Con casco y linterna se baja en ascensor a una galería real, donde los guías explican el trabajo de los mineros, casi todos negros y muy mal pagados; luego se ve verter el oro fundido. Está justo enfrente del Museo del Apartheid: juntos llenan un día, ideal con chicos."
+   ],
+   "sisulu": [
+    "Una cascada de 70 metros, césped para el pícnic y una pareja de águilas negras que anida en la roca.",
+    "Todos los días de 8 a 17. Cuesta 100 rands, unos 5 €, solo con tarjeta. Está a unos 30 km del centro: combínalo con la Cuna de la Humanidad.",
+    "La cascada y las águilas, a media hora",
+    "Es donde las familias de Johannesburgo pasan el domingo, y te enseña cómo era el altiplano antes de la ciudad: hierba alta, roca roja, flores silvestres y más de doscientas especies de aves. La cascada de Witpoortjie lleva más agua entre octubre y abril, tras las tormentas; en invierno queda en un hilo. Mira arriba, junto al salto: las águilas de Verreaux, negras con una V blanca en el lomo, tienen allí su nido. A primera hora es cuando mejor se las ve volar. Un sendero sube hasta lo alto de la cascada. El nombre recuerda a Walter Sisulu, amigo de Mandela y compañero de cárcel."
+   ],
+   "cradle": [
+    "Las colinas donde se hallaron algunos de nuestros antepasados más antiguos: un museo y una cueva de verdad para visitar.",
+    "Maropeng abre todos los días de 9 a 16, las cuevas de Sterkfontein de martes a domingo: 150 rands cada uno, 8 €. A una hora en coche; en la cueva hay escaleras, lleva calzado cerrado.",
+    "Las cuevas de nuestros antepasados",
+    "De estas cuevas de caliza ha salido una parte enorme de los fósiles humanos conocidos, y por eso la zona es Patrimonio de la Humanidad desde 1999. En Sterkfontein hallaron en 1947 a Mrs Ples, un cráneo de unos dos millones de años, y más tarde a Little Foot, un esqueleto casi completo. En 2013, en una cueva cercana, dos espeleólogos se colaron por una grieta de unos veinte centímetros y descubrieron los huesos de una especie nunca vista, el Homo naledi. Empieza por el centro de Maropeng, que lo explica todo de forma divertida, con un pequeño paseo en barca subterráneo que encanta a los niños; luego baja a la cueva con el guía. Alrededor hay buenos restaurantes de campo."
+   ],
+   "pilanesberg": [
+    "Leones, elefantes, rinocerontes y jirafas a dos horas y media de la ciudad, en un parque sin malaria.",
+    "La entrada cuesta unos 170 rands, unos 9 €, más el vehículo. Las puertas abren al amanecer: sal a las 5 o duerme allí. Para un día conviene un tour con guía, que se ocupa de todo.",
+    "Un safari en un día, sin malaria",
+    "El parque está dentro del cráter de un volcán apagado hace más de mil millones de años: desde arriba aún se ven los anillos de colinas. Hasta los setenta eran granjas; luego llegaron en camión miles de animales, en una de las mayores operaciones de este tipo jamás intentadas, y la naturaleza lo recuperó todo. Hoy viven aquí los «cinco grandes»: león, leopardo, elefante, búfalo y rinoceronte. Las carreteras principales están asfaltadas y puedes ir con tu coche; hay miradores junto al agua donde esperar en silencio. No salgas nunca del coche fuera de los puntos señalados. Los meses secos, de mayo a septiembre, son los mejores: la hierba está baja y los animales van a beber."
+   ]
+  }
+ },
+ "fr": {
+  "intro": [
+   "Johannesburg ne cherche pas à être belle : née d’une ruée vers l’or en 1886, elle a grandi vite et porte une histoire dure. Mais c’est ici qu’on comprend l’Afrique du Sud, et que s’inventent aujourd’hui sa musique, son art et sa cuisine.",
+   "Beaucoup n’y passent que pour prendre un autre vol. Accordez-lui au moins deux jours : un pour Soweto et le musée de l’Apartheid, un pour la ville ; avec cinq, on ajoute les grottes des premiers humains et un safari. On ne la parcourt pas à pied comme une ville européenne : on se déplace en voiture, de jour, en sachant où l’on va."
+  ],
+  "when": [
+   [
+    "Avril et mai",
+    "L’automne : 20-22 degrés, ciel clair et presque pas de pluie. Le meilleur équilibre entre ville et safari."
+   ],
+   [
+    "Septembre et octobre",
+    "Le printemps : journées chaudes et sèches, et en octobre les jacarandas en fleurs. Les animaux se voient encore bien."
+   ],
+   [
+    "De juin à août",
+    "Un hiver ensoleillé, mais les nuits approchent de zéro. La meilleure saison pour le safari."
+   ],
+   [
+    "De novembre à mars",
+    "L’été : 25 degrés et de gros orages l’après-midi, qui passent en une heure. Visitez le matin. Entre Noël et le Nouvel An, beaucoup d’adresses ferment."
+   ]
+  ],
+  "seasons": [
+   [
+    "Printemps (sept–nov)",
+    "Chaud et lumineux. Les premières pluies arrivent en octobre."
+   ],
+   [
+    "Été (déc–févr)",
+    "Jamais étouffant, car la ville est à 1 750 mètres. Un orage presque chaque après-midi."
+   ],
+   [
+    "Automne (mars–mai)",
+    "Doux et de plus en plus sec. Une veste pour le soir."
+   ],
+   [
+    "Hiver (juin–août)",
+    "Soleil le jour, soirées très froides et maisons peu chauffées : prévoyez plusieurs couches et une doudoune légère."
+   ]
+  ],
+  "itin": [
+   [
+    "L’essentiel en une journée",
+    "Musée de l’Apartheid à 9 h, puis Soweto avec un guide : le mémorial Hector Pieterson, la maison de Mandela et déjeuner dans Vilakazi Street. Dîner à Rosebank. Pas le lundi, jour de fermeture du musée."
+   ],
+   [
+    "La ville",
+    "Constitution Hill avec la visite de 10 h, puis l’art africain du Wits et le pont de Mandela depuis la voiture. Après-midi et soirée à Rosebank."
+   ],
+   [
+    "Soweto",
+    "Le musée de l’Apartheid le matin et Soweto après le déjeuner, à pied ou à vélo avec un guide. Au coucher du soleil, les tours peintes, plutôt du jeudi au dimanche."
+   ],
+   [
+    "Là où tout a commencé",
+    "Le jardin Sisulu tôt, pour les aigles et la cascade. Puis Maropeng et la grotte de Sterkfontein, avec un déjeuner à la campagne. Rentrez avant la nuit."
+   ],
+   [
+    "Le safari",
+    "Départ à l’aube pour le Pilanesberg avec un circuit ou un chauffeur. La journée est longue : si possible, dormez près du parc et faites deux sorties."
+   ],
+   [
+    "Or et gratte-ciel",
+    "La mine de Gold Reef City le matin, si elle est ouverte, puis boutiques et dîner à Sandton, d’où le train part pour l’aéroport."
+   ]
+  ],
+  "zones": [
+   "Le meilleur choix pour une première fois : on y marche de jour, avec galeries, restaurants et le Gautrain.",
+   "Grands hôtels, boutiques et train pour l’aéroport. Sûr et pratique, un peu froid.",
+   "Un quartier fermé et surveillé, avec une place et des restaurants : on peut aller dîner à pied.",
+   "Des maisons avec jardin et une rue pleine de terrasses. Pour une ambiance de quartier, avec l’appli pour se déplacer.",
+   "Une nuit dans une guesthouse bien notée de Vilakazi Street : un vrai accueil et un petit déjeuner en famille.",
+   "Les hôtels de l’aéroport, seulement pour une correspondance ou un vol à l’aube."
+  ],
+  "food": [
+   "Le barbecue sud-africain : viande, braises et longues conversations. À Soweto, cherchez un shisa nyama, où l’on choisit son morceau chez le boucher avant qu’il soit grillé.",
+   "Une demi-miche évidée et remplie de curry. Elle vient de la communauté indienne de Durban.",
+   "Bouillie blanche de maïs avec une sauce pimentée de légumes et de haricots : l’accompagnement de tous.",
+   "Saucisse enroulée en spirale, parfumée à la coriandre. Elle est de tous les braais.",
+   "Le sandwich de Soweto : un quart de pain avec frites, saucisse, fromage et sauce.",
+   "Viande hachée douce et épicée, couverte d’œuf et cuite au four : une recette malaise du Cap.",
+   "Viande séchée en lanières, à grignoter en route.",
+   "Gâteau chaud et moelleux à l’abricot, avec de la crème. Gardez de la place."
+  ],
+  "foodtip": "Le pourboire est attendu : 10 à 15 % au restaurant, quelques rands à qui vous aide à vous garer. Les vins sud-africains sont excellents et bon marché, même à table. L’eau du robinet est normalement potable, mais il y a parfois des coupures : gardez une bouteille dans la chambre.",
+  "move": [
+   [
+    "Depuis l’aéroport",
+    "Le train Gautrain rejoint Sandton en 14 minutes, de 5 h 30 à 20 h 30 environ, pour 228 rands (12 €). On paie avec une carte sans contact : la même à l’entrée et à la sortie. Le soir, prenez le transfert de l’hôtel."
+   ],
+   [
+    "Uber et Bolt",
+    "La façon normale de circuler, même pour quelques rues. Un trajet entre deux sites coûte en général 120 à 180 rands (6 à 9 €). Vérifiez la plaque et le nom, et attendez la voiture à l’intérieur."
+   ],
+   [
+    "Avec un guide",
+    "Pour Soweto et le vieux centre, cela vaut vraiment la peine : il vous mène aux bons endroits, raconte, et vous êtes tranquille."
+   ],
+   [
+    "Voiture de location",
+    "Utile pour le safari et le Berceau de l’humanité ; on roule à gauche. Portes verrouillées, vitres fermées, rien en vue et retour avant la nuit."
+   ],
+   [
+    "À éviter",
+    "Les minibus collectifs et les trains locaux sont difficiles pour les visiteurs. Et n’allez pas à pied d’un quartier à l’autre."
+   ]
+  ],
+  "costs": [
+   [
+    "Économique",
+    "environ 45 €",
+    "Auberge ou guesthouse, déjeuners simples, quelques courses en appli et un musée par jour."
+   ],
+   [
+    "Moyen",
+    "environ 110 €",
+    "Hôtel à Rosebank, bons dîners, appli pour circuler et une visite guidée."
+   ],
+   [
+    "Élevé",
+    "dès 280 €",
+    "Hôtel de luxe à Sandton, chauffeur privé et safari organisé."
+   ]
+  ],
+  "costnote": "Estimations par personne et par jour, hors vol, avec un euro à environ 19 rands (cours du 29 décembre 2026). Le safari d’une journée avec un circuit se paie à part : c’est souvent la plus grosse dépense du voyage.",
+  "tips": [
+   [
+    "La sécurité, en bref",
+    "La criminalité est élevée, mais touche rarement les quartiers où logent les visiteurs si l’on suit les règles des habitants : le soir, toujours en voiture, pas de téléphone à la main dans la rue, pas de bijoux, et des distributeurs seulement dans les centres commerciaux."
+   ],
+   [
+    "Où aller, où ne pas aller",
+    "Rosebank, Sandton, Melrose Arch et Parkhurst sont tranquilles. Braamfontein et Maboneng de jour seulement. Soweto et le vieux centre avec un guide. Évitez Hillbrow, Berea, Yeoville, Joubert Park et Alexandra."
+   ],
+   [
+    "En cas d’agression",
+    "Ne résistez pas et donnez ce qu’on vous demande. En voiture, gardez de la distance au feu rouge. Avant de partir, lisez les conseils aux voyageurs de votre gouvernement."
+   ],
+   [
+    "Papiers",
+    "Les citoyens de l’Union européenne entrent sans visa jusqu’à 90 jours. Le passeport doit avoir des pages vierges et être valable au moins 30 jours après le départ. Avec des enfants, vérifiez d’abord quels certificats il faut."
+   ],
+   [
+    "Santé",
+    "Pas de paludisme en ville ni au Pilanesberg ; au parc Kruger, si. L’altitude et le soleil se font sentir : eau, chapeau et crème."
+   ],
+   [
+    "Prises et urgences",
+    "Prises de type M, à trois grosses broches, et parfois de type N : prenez un adaptateur. Police 10111, depuis un portable 112. Même heure que la France en été, une heure de plus en hiver."
+   ]
+  ],
+  "teaser": "Histoire, art et braises : la ville où l’on comprend l’Afrique du Sud.",
+  "facts": [
+   "3–5 jours",
+   "avril–mai, septembre–octobre",
+   "environ 110 € par jour"
+  ],
+  "src": "Moyennes 1991–2020 de la station de l’aéroport OR Tambo.",
+  "places": {
+   "apartheid": [
+    "La visite à ne pas manquer : elle raconte comment la ségrégation est née en Afrique du Sud, comment elle marchait et comment elle a pris fin.",
+    "Du mardi au dimanche, de 9 h à 17 h, fermé le lundi. Entrée : 240 rands, environ 13 €. Prévoyez au moins deux heures, plutôt trois.",
+    "Naissance et fin de la ségrégation",
+    "Tout commence par un geste qui marque : le billet vous attribue au hasard l’entrée des « Blancs » ou celle des « non-Blancs », et la personne qui vous accompagne peut se retrouver de l’autre côté. À l’intérieur, papiers d’identité, films, photographies et un blindé de la police ; une partie est consacrée à la vie de Nelson Mandela. Le musée a ouvert en 2001, sept ans après les premières élections ouvertes à tous. À l’entrée, sept piliers portent les valeurs de la nouvelle Constitution : démocratie, égalité, réconciliation, diversité, responsabilité, respect, liberté. Le lieu est intense : gardez l’heure suivante libre."
+   ],
+   "consthill": [
+    "Une ancienne prison où furent enfermés Gandhi et Mandela, et à côté la cour qui défend aujourd’hui les droits de tous.",
+    "Tous les jours de 9 h à 17 h. La visite guidée d’une heure coûte 150 rands (8 €), la complète de deux heures 200 rands (environ 11 €), à 10 h et 13 h. L’entrée de la cour est gratuite.",
+    "La prison devenue cour des droits",
+    "Le fort fut construit à la fin du XIXe siècle et devint vite une prison. Gandhi y passa, à la tête de la protestation des Indiens en 1906, tout comme Mandela, détenu avant son procès ; Winnie Mandela fut enfermée dans la section des femmes. On voit les cellules communes et celles d’isolement, et les guides racontent bien la vie quotidienne. Puis on ressort à la lumière : la Cour constitutionnelle, ouverte en 2004, est en partie bâtie avec les briques de la prison démolie. Entrez regarder les œuvres aux murs. Venez et repartez en voiture : Hillbrow, le quartier voisin, ne se visite pas à pied."
+   ],
+   "mandela": [
+    "La petite maison de brique où vécut Mandela, dans la rue la plus célèbre de Soweto, aujourd’hui pleine de restaurants et de musique.",
+    "Entrée : 185 rands pour les visiteurs étrangers, environ 10 €, par carte uniquement. La visite dure moins d’une heure : venez le matin, avant les groupes, et déjeunez dans la rue.",
+    "La petite maison de brique à Soweto",
+    "Mandela s’y installa en 1946 et y vécut jusqu’à son passage dans la clandestinité, au début des années soixante. La famille resta, entre perquisitions et coups de feu : les murs portent encore des impacts de balles, et la maison fut incendiée en 1988. À sa sortie de prison, en 1990, il voulut y revenir, même pour quelques jours. Les pièces sont minuscules et pleines d’objets de famille. Un peu plus loin se trouve la maison de l’archevêque Desmond Tutu : deux prix Nobel de la paix dans la même rue. Visitez Soweto avec un guide du quartier, à pied ou à vélo : on voit bien plus de choses, et l’argent reste sur place."
+   ],
+   "pieterson": [
+    "Il rappelle les jeunes tués en 1976 alors qu’ils manifestaient pour leur école. Il est à quelques minutes à pied de la maison de Mandela.",
+    "Le mémorial est en plein air. Le musée coûte environ 30 rands (moins de 2 €), en général de 10 h à 17 h : les horaires changent et la cour a été en travaux, demandez à votre guide.",
+    "Le courage des écoliers de Soweto",
+    "Le 16 juin 1976, des milliers d’élèves noirs descendirent dans la rue contre l’obligation d’étudier en afrikaans, la langue du pouvoir. La police tira. Hector Pieterson avait 12 ans : la photo de Sam Nzima, avec le garçon mourant dans les bras d’un camarade et sa sœur qui court à côté, fit le tour du monde et changea le regard porté sur l’Afrique du Sud. Elle est reproduite devant le musée, ouvert en 2002. À l’intérieur, les témoins de l’époque parlent, avec des vidéos et des journaux. Le 16 juin est aujourd’hui la Journée de la jeunesse, un jour férié : si vous êtes là à ce moment, vous verrez des cérémonies."
+   ],
+   "towers": [
+    "Deux tours de refroidissement de 100 mètres, peintes de haut en bas. Regardez-les d’en bas, ou sautez à l’élastique.",
+    "Le saut coûte 630 rands, environ 33 €. Ouvert le jeudi dès midi et du vendredi au dimanche dès 10 h, jusqu’au coucher du soleil. Regarder les autres sauter est gratuit, et déjà amusant.",
+    "Les tours peintes et le saut à l’élastique",
+    "Elles faisaient partie d’une centrale à charbon restée en service plus de cinquante ans, jusqu’en 1998. L’ironie est amère : elle produisait de l’électricité pour la ville, tandis que la plupart des maisons de Soweto, tout autour, restaient dans le noir. Une fois la centrale éteinte, les tours sont devenues le symbole du quartier : sur l’une d’elles, les fresques racontent la vie de Soweto, ses musiciens, ses trains, ses habitants. Au sommet, entre les deux, une passerelle est suspendue : c’est de là qu’on saute. En bas, grillades et musique, surtout le week-end. Pour la meilleure photo, venez l’après-midi, quand le soleil est bas."
+   ],
+   "braam": [
+    "Le quartier de l’université : art africain gratuit, cafés, fresques et le pont dédié à Mandela.",
+    "Le Wits Art Museum est gratuit, du mardi au samedi, de 10 h à 16 h. Venez de jour et déplacez-vous en voiture d’un point à l’autre ; le soir, allez plutôt ailleurs.",
+    "Art africain gratuit et pont de Mandela",
+    "Le musée de l’université possède l’une des plus riches collections d’art africain du continent : perles, masques, tissus et peintres contemporains, par roulement. Tout près, l’Origins Centre raconte les peintures rupestres des San, premiers habitants de ces terres. Le pont Nelson Mandela, suspendu à ses câbles blancs, enjambe depuis 2003 plus de quarante voies ferrées et mène vers le vieux centre : très beau au coucher du soleil, depuis la voiture. Un marché de cuisine s’est longtemps tenu le samedi près de Juta Street : les informations sont incertaines, vérifiez avant d’y aller exprès. Avec un guide, on peut ajouter les fresques de Maboneng, toujours de jour."
+   ],
+   "rosebank": [
+    "Le quartier le plus pratique pour dormir et flâner : galeries, cafés, un marché le dimanche et la gare du train rapide.",
+    "Le dimanche, en général de 9 h à 16 h, un marché occupe le toit du centre commercial : artisanat et cuisine. La gare du Gautrain est à deux pas, aussi pour l’aéroport.",
+    "Galeries, cafés et marché du dimanche",
+    "C’est l’un des rares quartiers de Johannesburg où l’on marche de jour sans y penser. Keyes Avenue réunit galeries, design et restaurants en quelques pâtés de maisons, et le jeudi soir on tombe parfois sur des vernissages ouverts à tous. Le marché du dimanche est l’endroit pour les cadeaux : paniers, tissus, perles et objets de toute l’Afrique ; on peut marchander, avec le sourire. Un peu plus au nord, Parkhurst aligne ses terrasses sur la 4th Avenue, parfaite pour dîner. Regardez aussi les arbres : Johannesburg en compte des millions, plantés sur une plaine qui n’en avait presque pas, et en octobre les jacarandas teintent les rues de violet."
+   ],
+   "sandton": [
+    "Le centre des affaires, avec gratte-ciel, boutiques et une place dominée par un Mandela de six mètres.",
+    "La place est gratuite et surveillée, agréable aussi le soir. Le Gautrain y arrive de l’aéroport en 14 minutes (228 rands, 12 €) : la base la plus simple pour une seule nuit.",
+    "Des gratte-ciel et un Mandela de six mètres",
+    "On l’appelle le mile carré le plus riche d’Afrique. Dans les années quatre-vingt-dix, banques et bureaux quittèrent le vieux centre pour s’installer ici, où il y avait des villas et des manèges : voilà pourquoi Johannesburg semble avoir deux centres. La statue de Mandela, en bronze, sourit et danse dans sa chemise ample ; elle date de 2004, et chacun se fait photographier près des chaussures, usées à force d’être touchées. Autour, des restaurants de viande, un théâtre et d’immenses centres commerciaux reliés à couvert. Ce n’est pas la ville la plus authentique, et Alexandra, l’un des quartiers les plus pauvres, est à quelques kilomètres : ce contraste aussi, c’est Johannesburg."
+   ],
+   "goldreef": [
+    "Un parc d’attractions construit sur une vraie mine d’or : montagnes russes en haut, galeries en bas.",
+    "Le parc et la visite de la mine ensemble coûtent 355 rands en ligne, environ 19 € ; la mine seule 150 rands, environ 8 €. En général du jeudi au dimanche, de 9 h à 17 h : voyez le calendrier en ligne.",
+    "Descendre dans une vraie mine d’or",
+    "Johannesburg existe grâce à l’or. En 1886, George Harrison, un prospecteur, trouva le filon principal dans une ferme voisine ; il vendit sa part pour quelques livres et disparut, tandis qu’une ville de tentes et de baraques naissait autour en quelques mois. Le parc occupe l’ancienne Crown Mines, l’une des mines les plus riches du monde. Casque et lampe, on descend en ascenseur dans une vraie galerie, où les guides expliquent le travail des mineurs, presque tous noirs et très mal payés ; puis on assiste à la coulée de l’or. C’est juste en face du musée de l’Apartheid : les deux remplissent une journée, parfaite avec des enfants déjà grands."
+   ],
+   "sisulu": [
+    "Une cascade de 70 mètres, des pelouses pour pique-niquer et un couple d’aigles noirs qui niche sur la falaise.",
+    "Tous les jours de 8 h à 17 h. Entrée : 100 rands, environ 5 €, par carte uniquement. À une trentaine de kilomètres du centre : associez-le au Berceau de l’humanité.",
+    "La cascade et les aigles, à une demi-heure",
+    "C’est là que les familles de Johannesburg passent le dimanche, et l’on comprend à quoi ressemblait le haut plateau avant la ville : herbes hautes, roche rouge, fleurs sauvages et plus de deux cents espèces d’oiseaux. La cascade de Witpoortjie est plus fournie d’octobre à avril, après les orages ; en hiver, elle se réduit à un filet. Levez les yeux près de la chute : les aigles de Verreaux, noirs avec un V blanc sur le dos, y ont leur nid. Tôt le matin, on les voit voler. Un sentier monte en haut de la cascade. Le nom rappelle Walter Sisulu, ami de Mandela et compagnon de prison."
+   ],
+   "cradle": [
+    "Les collines où l’on a trouvé certains de nos plus anciens ancêtres : un musée et une vraie grotte à visiter.",
+    "Maropeng ouvre tous les jours de 9 h à 16 h, les grottes de Sterkfontein du mardi au dimanche : 150 rands chacun, 8 €. À une heure de route ; la grotte a des marches, mettez des chaussures fermées.",
+    "Les grottes de nos ancêtres",
+    "Une part énorme des fossiles humains connus est sortie de ces grottes calcaires, d’où leur inscription au patrimoine mondial en 1999. À Sterkfontein, on trouva en 1947 Mrs Ples, un crâne d’environ deux millions d’années, puis Little Foot, un squelette presque complet. En 2013, dans une grotte voisine, deux spéléologues se glissèrent dans une fissure d’une vingtaine de centimètres et découvrirent les os d’une espèce jamais vue, l’Homo naledi. Commencez par le centre de Maropeng, qui explique tout de façon amusante, avec un petit tour en barque souterrain que les enfants adorent ; puis descendez dans la grotte avec le guide. On trouve de bons restaurants de campagne autour."
+   ],
+   "pilanesberg": [
+    "Lions, éléphants, rhinocéros et girafes à deux heures et demie de la ville, dans un parc sans paludisme.",
+    "L’entrée coûte autour de 170 rands, environ 9 €, plus le véhicule. Les portes ouvrent au lever du soleil : partez à 5 h ou dormez sur place. Pour une journée, préférez un circuit guidé, qui s’occupe de tout.",
+    "Un safari en une journée, sans paludisme",
+    "Le parc occupe le cratère d’un volcan éteint depuis plus d’un milliard d’années : d’en haut, on voit encore les anneaux de collines. Jusqu’aux années soixante-dix, c’étaient des fermes ; puis des milliers d’animaux arrivèrent par camion, dans l’une des plus grandes opérations du genre jamais tentées, et la nature reprit ses droits. Les « big five » y vivent aujourd’hui : lion, léopard, éléphant, buffle et rhinocéros. Les routes principales sont goudronnées et se font avec sa propre voiture ; des affûts au bord de l’eau permettent d’attendre en silence. Ne descendez jamais de voiture hors des points signalés. Les mois secs, de mai à septembre, sont les meilleurs : l’herbe est basse et les animaux viennent boire."
+   ]
+  }
+ }
+}

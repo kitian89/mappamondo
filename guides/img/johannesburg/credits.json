@@ -1,0 +1,99 @@
+{
+ "apartheid": {
+  "author": "Justin Hall",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Apartheid_Museum_Segregated_Entrance.jpg",
+  "w": 640,
+  "h": 429,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "consthill": {
+  "author": "Olaniyan Olushola",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Constitutional_Court,_Constitution_Hill,_Johannesburg10.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "mandela": {
+  "author": "Richard Matthews",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mandela_House_8115.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "pieterson": {
+  "author": "Ina96",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:HectorPietersonMemorial1030632.JPG",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "towers": {
+  "author": "Pierre André Leclercq",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Soweto,_Orlando_Towers..jpg",
+  "w": 640,
+  "h": 437,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "braam": {
+  "author": "South African Tourism",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mandela_Bridge,_Johannesburg,_Gauteng,_South_Africa.jpg",
+  "w": 640,
+  "h": 426,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "rosebank": {
+  "author": "Jeppestown",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rosebank,_Johannesburg.jpg",
+  "w": 640,
+  "h": 541,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "sandton": {
+  "author": "Wikiguy1101",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sandton_Skyline.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "goldreef": {
+  "author": "Dan Brown",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pouring_Liquid_Gold.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "sisulu": {
+  "author": "Derek Keats",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Witpoortjie_Falls_at_the_Walter_Sisulu_National_Botanic_Garden,_Johannesburg._(6827382586).jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "cradle": {
+  "author": "flowcomm",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cradle_of_Humankind_landscape_(4258449669).jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "pilanesberg": {
+  "author": "Derek Keats",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pilanesberg_National_Park_(3476665629).jpg",
+  "w": 640,
+  "h": 736,
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "edited": true
+ }
+}
