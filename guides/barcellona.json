@@ -192,6 +192,20 @@
    "q": "Turó de la Rovira",
    "a": "Carrer de Marià Labèrnia, s/n",
    "u": ""
+  },
+  {
+   "id": "santpau",
+   "n": "Recinte Modernista de Sant Pau",
+   "a": "Carrer de Sant Antoni Maria Claret, 167",
+   "u": "https://santpaubarcelona.org/"
+  },
+  {
+   "id": "montserrat",
+   "n": "Montserrat",
+   "q": "Monestir de Montserrat",
+   "a": "08199 Montserrat",
+   "u": "https://www.montserratvisita.com/",
+   "out": true
   }
  ],
  "itin": [
@@ -250,10 +264,6 @@
   ]
  ],
  "stops": {
-  "santpau": {
-   "n": "Recinte Modernista de Sant Pau",
-   "q": "Recinte Modernista de Sant Pau, Barcelona"
-  },
   "ciutadella": {
    "n": "Parc de la Ciutadella",
    "q": "Parc de la Ciutadella, Barcelona"
@@ -269,11 +279,6 @@
   "espanya": {
    "n": "Plaça d'Espanya (FGC R5)",
    "q": "Barcelona Plaça Espanya FGC"
-  },
-  "montserrat": {
-   "n": "Monestir de Montserrat",
-   "q": "Monestir de Montserrat",
-   "transit": true
   },
   "santjoan": {
    "n": "Funicular de Sant Joan",
@@ -351,6 +356,14 @@
    "bunkers": [
     "Una vecchia postazione antiaerea della guerra civile, a 262 metri, con la vista a 360 gradi più bella della città. L’ingresso è gratuito.",
     "Chiude presto: alle 17:30 da ottobre ad aprile e alle 19:30 da maggio a settembre. Si arriva con i bus 22 o 119 e un tratto in salita. Attorno vivono persone: niente rumore."
+   ],
+   "santpau": [
+    "Un ospedale costruito come una piccola città giardino da Lluís Domènech i Montaner, lo stesso architetto del Palau de la Música: padiglioni di mattoni, cupole di ceramica, mosaici e gallerie sotterranee. È patrimonio dell’umanità.",
+    "È a dieci minuti a piedi dalla Sagrada Família, quindi le due visite stanno bene insieme. Apre alle 10; chiude alle 18:30 da aprile a ottobre e alle 17 negli altri mesi. Il biglietto intero costa 16 €."
+   ],
+   "montserrat": [
+    "Il monastero benedettino fra le rocce, a circa un’ora e mezza dalla città: la basilica con la Madonna nera, il museo e i sentieri con vista su mezza Catalogna. È la gita di un giorno più classica.",
+    "La visita alla Madonna nera va prenotata online. Il coro dei ragazzi canta quasi tutti i giorni ma non il sabato né durante le vacanze scolastiche: controlla il calendario. In alto fa più fresco che in città."
    ]
   },
   "when": [
@@ -542,6 +555,14 @@
    "bunkers": [
     "A former anti-aircraft position from the Civil War, 262 metres up, with the city’s finest 360-degree view. Entry is free.",
     "It closes early: 17:30 from October to April and 19:30 from May to September. Take bus 22 or 119, then walk uphill. People live around here, so keep the noise down."
+   ],
+   "santpau": [
+    "A hospital laid out like a small garden city by Lluís Domènech i Montaner, the architect of the Palau de la Música: brick pavilions, ceramic domes, mosaics and underground passages. It is a World Heritage Site.",
+    "It is a ten-minute walk from the Sagrada Família, so the two visits go well together. Opens at 10:00; closes at 18:30 from April to October and at 17:00 the rest of the year. Full ticket €16."
+   ],
+   "montserrat": [
+    "The Benedictine monastery among the rocks, about an hour and a half from the city: the basilica with the Black Madonna, the museum and trails with views over half of Catalonia. It is the classic day trip.",
+    "Visits to the Black Madonna must be booked online. The boys’ choir sings most days, but not on Saturdays or during school holidays: check the calendar. It is cooler up there than in the city."
    ]
   },
   "when": [
@@ -733,6 +754,14 @@
    "bunkers": [
     "Una antigua batería antiaérea de la Guerra Civil, a 262 metros de altura, con las mejores vistas de 360 grados de la ciudad. La entrada es gratuita.",
     "Cierra pronto: a las 17:30 de octubre a abril y a las 19:30 de mayo a septiembre. Se llega con los buses 22 o 119 y un tramo de subida. Alrededor viven vecinos: no hagas ruido."
+   ],
+   "santpau": [
+    "Un hospital construido como una pequeña ciudad jardín por Lluís Domènech i Montaner, el mismo arquitecto del Palau de la Música: pabellones de ladrillo, cúpulas de cerámica, mosaicos y galerías subterráneas. Es Patrimonio de la Humanidad.",
+    "Está a diez minutos a pie de la Sagrada Família, así que las dos visitas combinan bien. Abre a las 10; cierra a las 18:30 de abril a octubre y a las 17 el resto del año. La entrada general cuesta 16 €."
+   ],
+   "montserrat": [
+    "El monasterio benedictino entre las rocas, a una hora y media de la ciudad, más o menos: la basílica con la Moreneta, el museo y senderos con vistas a media Cataluña. Es la excursión de un día más clásica.",
+    "La visita a la Moreneta se reserva por internet. La Escolania canta casi todos los días, pero no los sábados ni en vacaciones escolares: consulta el calendario. Arriba hace más fresco que en la ciudad."
    ]
   },
   "when": [
@@ -924,6 +953,14 @@
    "bunkers": [
     "Une ancienne batterie antiaérienne de la guerre civile, à 262 mètres d’altitude, avec la plus belle vue à 360 degrés de la ville. L’entrée est gratuite.",
     "Le site ferme tôt : à 17 h 30 d’octobre à avril et à 19 h 30 de mai à septembre. On y va avec les bus 22 ou 119, puis une montée à pied. Des gens habitent autour : évitez le bruit."
+   ],
+   "santpau": [
+    "Un hôpital bâti comme une petite cité-jardin par Lluís Domènech i Montaner, l’architecte du Palau de la Música : pavillons de brique, coupoles de céramique, mosaïques et galeries souterraines. Il est classé au patrimoine mondial.",
+    "Il se trouve à dix minutes à pied de la Sagrada Família : les deux visites vont bien ensemble. Ouvre à 10 h ; ferme à 18 h 30 d’avril à octobre et à 17 h le reste de l’année. Plein tarif : 16 €."
+   ],
+   "montserrat": [
+    "Le monastère bénédictin au milieu des rochers, à environ une heure et demie de la ville : la basilique et sa Vierge noire, le musée et des sentiers avec vue sur la moitié de la Catalogne. C’est l’excursion d’une journée la plus classique.",
+    "La visite de la Vierge noire se réserve en ligne. Le chœur de garçons chante presque tous les jours, mais pas le samedi ni pendant les vacances scolaires : consultez le calendrier. Il fait plus frais là-haut qu’en ville."
    ]
   },
   "when": [

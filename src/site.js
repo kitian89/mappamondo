@@ -65,6 +65,9 @@
       var i=tabs.indexOf(document.activeElement),n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
       if(e.key===' '&&i>-1){e.preventDefault();pick(tabs[i]);return}
       if(i<0||n===undefined)return;e.preventDefault();n=tabs[(n+tabs.length)%tabs.length];pick(n);n.focus({preventScroll:true})});
+    // la freccia a destra dice che ci sono altre tab fuori schermo
+    var more=function(){gt.classList.toggle('more',gt.scrollWidth-gt.clientWidth-gt.scrollLeft>8)};
+    gt.addEventListener('scroll',more,{passive:true});addEventListener('resize',more);more();
     addEventListener('hashchange',function(){if(!fromHash()&&!location.hash)showTab(tabs[0])});
     if(!fromHash())showTab(tabs[0]);
   }

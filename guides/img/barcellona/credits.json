@@ -97,5 +97,21 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_Rovira.jpg",
   "w": 960,
   "h": 720
+ },
+ "santpau": {
+  "author": "Thomas Ledl",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hospital_Sant_Pau,_main_facade.jpg",
+  "w": 960,
+  "h": 593
+ },
+ "montserrat": {
+  "author": "Imaginepascal",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Montserrat_Overview_(2025).jpg",
+  "w": 960,
+  "h": 640
  }
 }

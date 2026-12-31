@@ -60,13 +60,13 @@ def images(cid, g):
 
 
 def maps(p, city):
-    return 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': f'{p.get("q", p["n"])}, {p["a"]}, {city}'})
+    return 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': f'{p.get("q", p["n"])}, {p["a"]}' + ('' if p.get('out') else f', {city}')})
 
 
 def route(ps, city):
     # le tappe extra ("stops") hanno gia' il nome completo; una gita fuori citta' va con i mezzi fino alla meta
-    q = [f'{p.get("q", p["n"])}, {city}' if 'id' in p else p['q'] for p in ps]
-    far = [x for x, p in zip(q, ps) if p.get('transit')]
+    q = [f'{p.get("q", p["n"])}, {city}' if 'id' in p and not p.get('out') else p['q'] for p in ps]
+    far = [x for x, p in zip(q, ps) if p.get('out')]
     if far:
         return 'https://www.google.com/maps/dir/?' + urlencode({'api': 1, 'origin': q[0], 'destination': far[0], 'travelmode': 'transit'})
     a = {'api': 1, 'origin': q[0], 'destination': q[-1]}
