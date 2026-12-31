@@ -423,7 +423,7 @@ for c in D:
         n = c['n'][l]
         crumb = f'<a class="back" href="{path(l)}">{e(t["back"])}</a>'
         if c['c']:
-            grid = '<div class="grid">' + ''.join(tile(city_path(l, c, ci), ci['n'][l], '') for ci in c['c']) + '</div>'
+            grid = '<div class="grid">' + ''.join(guide_page.card(ci['id'], GUIDES[ci['id']], l, city_path(l, c, ci), ci['n'][l], BASE) if ci['id'] in GUIDES else tile(city_path(l, c, ci), ci['n'][l], '') for ci in c['c']) + '</div>'
         else:
             grid = f'<p class="note">{e(t["noGuideC"])}</p>'
         body = f'{crumb}<h1>{e(n)}</h1><h2>{e(t["cities"])}</h2>{grid}'
@@ -438,7 +438,7 @@ for c in D:
         def city_builder(l, alts, c=c, ci=ci):
             t = T[l]
             n, cn = ci['n'][l], c['n'][l]
-            d = desc_of(ci, l)
+            d = GUIDES[ci['id']][l]['teaser'] if ci['id'] in GUIDES else desc_of(ci, l)
             places = ''.join(f'<div class="place"><span>📍 {e(p)}</span></div>' for p in ci['p'])
             body = (f'<a class="back" href="{country_path(l, c)}">{e(t["back"])} {e(cn)}</a><h1>{e(n)}</h1><p>{e(d)}</p>'
                     f'<p><button type="button" class="ic" id="sharebtn" data-title="{e(n + ", " + cn)}" data-quote="{e(d)}">↗ {e(t["shT"])}</button> <button type="button" class="ic" id="fav" data-id="{e(ci["id"])}">{e(NEW[l]["saveB"])}</button></p>'
@@ -447,7 +447,7 @@ for c in D:
             g = GUIDES.get(ci['id'])
             if g:                                                # guida completa: guides/<id>.json
                 toc, secs = guide_page.render(ci['id'], g, l, ci['n']['es' if c['id'] == 'spagna' else 'en'], BASE)
-                body = (f'<a class="back" href="{country_path(l, c)}">{e(t["back"])} {e(cn)}</a><h1>{e(n)}</h1>' + ''.join(f'<p>{e(x)}</p>' for x in g[l]['intro'])
+                body = (f'<a class="back" href="{country_path(l, c)}">{e(t["back"])} {e(cn)}</a><h1>{e(n)}</h1>' + guide_page.intro(g, l)
                         + f'<p><button type="button" class="ic" id="sharebtn" data-title="{e(n + ", " + cn)}" data-quote="{e(d)}">↗ {e(t["shT"])}</button> <button type="button" class="ic" id="fav" data-id="{e(ci["id"])}">{e(NEW[l]["saveB"])}</button></p>'
                         + toc + secs + f'<div id="city-sum"></div><div id="exp-share" data-city="{e(ci["id"])}"></div><h2>{e(t["comm"])}</h2><div id="exp-city" data-city="{e(ci["id"])}"></div>')
             ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
@@ -799,6 +799,10 @@ for l in LANGS:
         idx.append({'n': c['n'][l], 'u': country_path(l, c), 'k': ' '.join(norm(c['n'][k]) for k in LANGS)})
         for ci in c['c']:
             idx.append({'n': f'{ci["n"][l]}, {c["n"][l]}', 'u': city_path(l, c, ci), 'k': ' '.join(norm(ci['n'][k]) for k in LANGS)})
+    for c in D:                                                 # i posti delle guide complete, dopo stati e citta'
+        for ci in c['c']:
+            for p in GUIDES.get(ci['id'], {}).get('places', []):
+                idx.append({'n': f'{p["n"]}, {ci["n"][l]}', 'u': f'{city_path(l, c, ci)}#p-{p["id"]}', 'k': norm(p['n'] + ' ' + p.get('q', '')).replace(' · ', ' ')})
     write(f'assets/search-{l}.json', json.dumps(idx, ensure_ascii=False))
 
 os.makedirs(os.path.join(OUT, 'assets'), exist_ok=True)
@@ -812,9 +816,9 @@ for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'd
     shutil.copy(os.path.join(HERE, 'src', f), os.path.join(OUT, 'assets', f))
 
 for cid, g in GUIDES.items():
-    for f in guide_page.images(cid, g):
-        dst = os.path.join(OUT, 'assets', 'guides', cid)
-        os.makedirs(dst, exist_ok=True)
+    for f, to in guide_page.images(cid, g):
+        dst = os.path.join(OUT, 'assets', 'guides', cid, to)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copy(f, dst)
 
 # ---------------------------------------------------------------- app installabile (PWA)

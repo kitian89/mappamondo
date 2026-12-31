@@ -23,14 +23,14 @@
       load(function(){
         var r=hits(q.value);sr.innerHTML='';
         if(!r.length){var n=document.createElement('a');n.style.color='var(--mute)';n.textContent=C.none||'—';sr.appendChild(n)}
-        r.forEach(function(x){var a=document.createElement('a');a.href=x.u;a.textContent=x.n;a.setAttribute('role','option');sr.appendChild(a)});sr.setAttribute('role','listbox');
+        r.forEach(function(x){var a=document.createElement('a');a.href=x.u;a.textContent=x.n;a.setAttribute('role','option');a.onclick=function(){sr.hidden=true;if(location.hash&&a.href===location.href)dispatchEvent(new Event('hashchange'))};sr.appendChild(a)});sr.setAttribute('role','listbox');
         sr.hidden=false;
       });
     };
     q.onkeydown=function(e){
       var items=[].slice.call(sr.querySelectorAll('a[href]')),cur=items.indexOf(document.activeElement);
       if((e.key==='ArrowDown'||e.key==='ArrowUp')&&items.length){e.preventDefault();var n=e.key==='ArrowDown'?cur+1:cur-1;if(n<0){q.focus()}else items[Math.min(n,items.length-1)].focus();return}
-      if(e.key==='Enter'&&idx){var r=hits(q.value);if(r[0])location.href=r[0].u}
+      if(e.key==='Enter'&&idx){var r=hits(q.value);if(r[0])sr.firstChild.click()}
       else if(e.key==='Escape'){q.value='';sr.hidden=true}
     };
     sr.onkeydown=function(e){var items=[].slice.call(sr.querySelectorAll('a[href]')),cur=items.indexOf(document.activeElement);
@@ -40,36 +40,49 @@
     document.addEventListener('click',function(e){if(!e.target.closest('.srch'))sr.hidden=true});
   }
 
-  /* ---------- guida città: sezioni come tab (senza JavaScript restano link) ---------- */
+  /* ---------- guida città: sezioni come tab, su due livelli (senza JavaScript restano link) ---------- */
   var gt=document.querySelector('.gtoc');
   if(gt){
-    var tabs=[].slice.call(gt.querySelectorAll('a')),sec=function(a){return $(a.getAttribute('href').slice(1))};
-    gt.setAttribute('role','tablist');
-    var hd=document.querySelector('header'),hh=function(){document.documentElement.style.setProperty('--hh',(getComputedStyle(hd).position==='sticky'?hd.offsetHeight:0)+'px')};
+    var all=function(s){return [].slice.call(document.querySelectorAll(s))},hd=document.querySelector('header');
+    // --hh: altezza dell'intestazione quando resta fissa in alto
+    var hh=function(){document.documentElement.style.setProperty('--hh',(getComputedStyle(hd).position==='sticky'?hd.offsetHeight:0)+'px')};
     hh();if(window.ResizeObserver)new ResizeObserver(hh).observe(hd);addEventListener('resize',hh);
-    tabs.forEach(function(a){var p=sec(a);a.setAttribute('role','tab');a.setAttribute('aria-controls',p.id);p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',a.id);p.tabIndex=-1});
-    var showTab=function(a){
-      tabs.forEach(function(x){var on=x===a;x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;sec(x).classList.toggle('on',on)});
-      gt.scrollLeft=a.offsetLeft-(gt.clientWidth-a.offsetWidth)/2;
+    var sec=function(a){return $(a.hash.slice(1))};
+    var show=function(a){
+      [].forEach.call(a.parentNode.children,function(x){var on=x===a;x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;sec(x).classList.toggle('on',on)});
+      if(a.parentNode===gt)gt.scrollLeft=a.offsetLeft-(gt.clientWidth-a.offsetWidth)/2;
     };
-    // porta in cima l'inizio della sezione, ma solo se la pagina è già scesa oltre
-    var toStart=function(a){var y=sec(a).getBoundingClientRect().top+scrollY-gt.offsetHeight-(parseFloat(getComputedStyle(gt).top)||0);if(scrollY>y)scrollTo(0,y)};
-    // #g-… apre una tab, #p-… apre la tab che contiene quel posto e ci scorre
+    // apre la tab (e la parte di Consigli) che contiene l'elemento
+    var reveal=function(el){['.gu','.gs'].forEach(function(c){var p=el.closest(c);if(p)show($('t-'+p.id.slice(2)))})};
+    // porta in cima l'inizio della tab, ma solo se la pagina è già scesa oltre
+    var toStart=function(el){var y=el.closest('.gs').getBoundingClientRect().top+scrollY-gt.offsetHeight-(parseFloat(getComputedStyle(gt).top)||0);if(scrollY>y)scrollTo(0,y)};
+    var pick=function(h){var el=$(h.slice(1));reveal(el);history.replaceState(null,'',h);toStart(el);return el};
+    all('.gtoc,.gsub').forEach(function(nv){
+      nv.setAttribute('role','tablist');
+      var tabs=[].slice.call(nv.children);
+      tabs.forEach(function(a){var p=sec(a);a.setAttribute('role','tab');a.setAttribute('aria-controls',p.id);p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',a.id);p.tabIndex=-1});
+      nv.addEventListener('click',function(e){var a=e.target.closest('a');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();pick(a.hash)});
+      nv.addEventListener('keydown',function(e){
+        var i=tabs.indexOf(document.activeElement),n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1,' ':i}[e.key];
+        if(i<0||n===undefined)return;e.preventDefault();n=tabs[(n+tabs.length)%tabs.length];pick(n.hash);n.focus({preventScroll:true})});
+      show(tabs[0]);
+    });
+    // sul telefono i posti sono righe compatte che si aprono con un tocco
+    var openP=function(g,on){g.classList.toggle('open',on);g.querySelector('.gph').setAttribute('aria-expanded',on?'true':'false')};
+    all('.gph').forEach(function(b){b.onclick=function(){openP(b.parentNode,!b.parentNode.classList.contains('open'))}});
+    all('.gn a').forEach(function(b){b.onclick=function(e){e.preventDefault();pick(b.hash).focus({preventScroll:true})}});
+    var gi=$('gi'),gim=$('gim'),moreT=gim.textContent;gim.hidden=false;
+    gim.onclick=function(){var on=gi.classList.toggle('open');gim.setAttribute('aria-expanded',on?'true':'false');gim.textContent=on?gim.getAttribute('data-less'):moreT};
+    // #g-… apre una tab o una parte di Consigli, #p-… apre il posto e ci scorre
     var fromHash=function(){
-      var el=location.hash.length>1&&$(location.hash.slice(1)),p=el&&el.closest('.gs');if(!p)return false;
-      showTab(tabs.filter(function(a){return sec(a)===p})[0]);el.scrollIntoView();return true;
+      var el=location.hash.length>1&&$(location.hash.slice(1));if(!el||!el.closest('.gs'))return false;
+      reveal(el);var g=el.closest('.gp');if(g)openP(g,true);(el.classList.contains('gu')?el.closest('.gs'):el).scrollIntoView();return true;
     };
-    var pick=function(a){showTab(a);history.replaceState(null,'',a.getAttribute('href'));toStart(a)};
-    gt.addEventListener('click',function(e){var a=e.target.closest('a');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();pick(a)});
-    gt.addEventListener('keydown',function(e){
-      var i=tabs.indexOf(document.activeElement),n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
-      if(e.key===' '&&i>-1){e.preventDefault();pick(tabs[i]);return}
-      if(i<0||n===undefined)return;e.preventDefault();n=tabs[(n+tabs.length)%tabs.length];pick(n);n.focus({preventScroll:true})});
     // la freccia a destra dice che ci sono altre tab fuori schermo
     var more=function(){gt.classList.toggle('more',gt.scrollWidth-gt.clientWidth-gt.scrollLeft>8)};
     gt.addEventListener('scroll',more,{passive:true});addEventListener('resize',more);more();
-    addEventListener('hashchange',function(){if(!fromHash()&&!location.hash)showTab(tabs[0])});
-    if(!fromHash())showTab(tabs[0]);
+    addEventListener('hashchange',function(){if(!fromHash()&&!location.hash)show(gt.firstElementChild)});
+    fromHash();
   }
 
   /* ---------- preferiti salvati su questo dispositivo ---------- */

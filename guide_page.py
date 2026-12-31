@@ -10,36 +10,36 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 e = lambda s: html.escape(str(s), quote=True)
 
 L = {
-    'it': dict(days1='1 giorno', daysN='{n} giorni', dayN='Giorno {n}', places='Da vedere', when='Quando andare', weather='Meteo durante l’anno', itin='Itinerari pronti', zones='Dove dormire', food='Cosa mangiare', move='Arrivare e muoversi',
+    'it': dict(next='Avanti', more='Leggi tutto', less='Mostra meno', full='Guida completa', facts='Durata consigliata|Periodo migliore|Spesa media a persona', days1='1 giorno', daysN='{n} giorni', dayN='Giorno {n}', places='Da vedere', when='Quando andare', weather='Meteo durante l’anno', itin='Itinerari pronti', zones='Dove dormire', food='Cosa mangiare', move='Arrivare e muoversi',
                costs='Quanto costa', tips='Consigli pratici', map='Apri in Google Maps', route='Percorso su Google Maps', site='Sito ufficiale', tip='Consiglio', toc='In questa guida',
                temp='Temperature medie (°C)', tempS='Minima della notte e massima del giorno', rain='Pioggia (mm al mese)', table='Tutti i dati, mese per mese', month='Mese', mn='Min °C', mx='Max °C',
                rd='Giorni di pioggia', sun='Ore di sole', sea='Mare °C', season='Stagione', src='Medie 1991–2020 della stazione dell’aeroporto. Temperatura del mare indicativa.', perday='a persona al giorno',
                checked='Prezzi, orari e biglietti controllati il {d}. Possono cambiare: verifica sul sito ufficiale prima di partire.', photo='Foto', cut='ritagliata', stars=['Possibile', 'Buono', 'Ideale'],
                m='gen feb mar apr mag giu lug ago set ott nov dic'),
-    'en': dict(days1='1 day', daysN='{n} days', dayN='Day {n}', places='What to see', when='When to go', weather='Weather through the year', itin='Ready-made itineraries', zones='Where to stay', food='What to eat', move='Getting there and around',
+    'en': dict(next='Next', more='Read more', less='Show less', full='Full guide', facts='Suggested stay|Best time|Average cost per person', days1='1 day', daysN='{n} days', dayN='Day {n}', places='What to see', when='When to go', weather='Weather through the year', itin='Ready-made itineraries', zones='Where to stay', food='What to eat', move='Getting there and around',
                costs='What it costs', tips='Practical tips', map='Open in Google Maps', route='Route on Google Maps', site='Official site', tip='Tip', toc='In this guide',
                temp='Average temperatures (°C)', tempS='Night-time low and daytime high', rain='Rainfall (mm per month)', table='All the data, month by month', month='Month', mn='Low °C', mx='High °C',
                rd='Rainy days', sun='Hours of sun', sea='Sea °C', season='Season', src='1991–2020 averages from the airport weather station. Sea temperatures are approximate.', perday='per person per day',
                checked='Prices, hours and tickets checked on {d}. They can change: check the official site before you go.', photo='Photo', cut='cropped', stars=['Possible', 'Good', 'Ideal'],
                m='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'),
-    'es': dict(days1='1 día', daysN='{n} días', dayN='Día {n}', places='Qué ver', when='Cuándo ir', weather='El tiempo durante el año', itin='Itinerarios listos', zones='Dónde dormir', food='Qué comer', move='Llegar y moverse',
+    'es': dict(next='Siguiente', more='Leer más', less='Mostrar menos', full='Guía completa', facts='Estancia recomendada|Mejor época|Gasto medio por persona', days1='1 día', daysN='{n} días', dayN='Día {n}', places='Qué ver', when='Cuándo ir', weather='El tiempo durante el año', itin='Itinerarios listos', zones='Dónde dormir', food='Qué comer', move='Llegar y moverse',
                costs='Cuánto cuesta', tips='Consejos prácticos', map='Abrir en Google Maps', route='Ruta en Google Maps', site='Web oficial', tip='Consejo', toc='En esta guía',
                temp='Temperaturas medias (°C)', tempS='Mínima de la noche y máxima del día', rain='Lluvia (mm al mes)', table='Todos los datos, mes a mes', month='Mes', mn='Mín. °C', mx='Máx. °C',
                rd='Días de lluvia', sun='Horas de sol', sea='Mar °C', season='Estación', src='Medias 1991–2020 de la estación del aeropuerto. Temperatura del mar orientativa.', perday='por persona y día',
                checked='Precios, horarios y billetes comprobados el {d}. Pueden cambiar: consulta la web oficial antes de viajar.', photo='Foto', cut='recortada', stars=['Posible', 'Bueno', 'Ideal'],
                m='ene feb mar abr may jun jul ago sep oct nov dic'),
-    'fr': dict(days1='1 jour', daysN='{n} jours', dayN='Jour {n}', places='À voir', when='Quand partir', weather='La météo au fil de l’année', itin='Itinéraires tout prêts', zones='Où dormir', food='Que manger', move='Arriver et se déplacer',
+    'fr': dict(next='Suivant', more='Lire la suite', less='Réduire', full='Guide complet', facts='Durée conseillée|Meilleure période|Budget moyen par personne', days1='1 jour', daysN='{n} jours', dayN='Jour {n}', places='À voir', when='Quand partir', weather='La météo au fil de l’année', itin='Itinéraires tout prêts', zones='Où dormir', food='Que manger', move='Arriver et se déplacer',
                costs='Combien ça coûte', tips='Conseils pratiques', map='Ouvrir dans Google Maps', route='Trajet sur Google Maps', site='Site officiel', tip='Conseil', toc='Dans ce guide',
                temp='Températures moyennes (°C)', tempS='Minimale de la nuit et maximale du jour', rain='Pluie (mm par mois)', table='Toutes les données, mois par mois', month='Mois', mn='Min °C', mx='Max °C',
                rd='Jours de pluie', sun='Heures de soleil', sea='Mer °C', season='Saison', src='Moyennes 1991–2020 de la station de l’aéroport. Température de la mer indicative.', perday='par personne et par jour',
                checked='Prix, horaires et billets vérifiés le {d}. Ils peuvent changer : consultez le site officiel avant de partir.', photo='Photo', cut='recadrée', stars=['Possible', 'Bien', 'Idéal'],
                m='janv févr mars avr mai juin juil août sept oct nov déc'),
 }
-TABS = {   # etichette brevi delle tab, nell'ordine delle sezioni
-    'it': 'Da vedere|Quando|Meteo|Itinerari|Dormire|Mangiare|Muoversi|Costi|Consigli',
-    'en': 'See|When|Weather|Itineraries|Stay|Eat|Transport|Costs|Tips',
-    'es': 'Qué ver|Cuándo|Tiempo|Itinerarios|Dormir|Comer|Moverse|Costes|Consejos',
-    'fr': 'À voir|Quand|Météo|Itinéraires|Dormir|Manger|Transports|Coûts|Conseils',
+TABS = {   # etichette brevi: prime quattro tab, poi la tab Consigli | e le parti che contiene
+    'it': ('Da vedere|Quando|Meteo|Itinerari', 'Consigli', 'Dormire|Mangiare|Muoversi|Costi|Pratici'),
+    'en': ('See|When|Weather|Itineraries', 'Tips', 'Stay|Eat|Transport|Costs|Practical'),
+    'es': ('Qué ver|Cuándo|Tiempo|Itinerarios', 'Consejos', 'Dormir|Comer|Moverse|Costes|Prácticos'),
+    'fr': ('À voir|Quand|Météo|Itinéraires', 'Conseils', 'Dormir|Manger|Transports|Coûts|Pratiques'),
 }
 SEASONS = [(2, 3, 4), (5, 6, 7), (8, 9, 10), (11, 0, 1)]
 
@@ -55,8 +55,23 @@ def load(cid):
 
 
 def images(cid, g):
-    """File delle foto da copiare: solo quelle con i crediti."""
-    return [os.path.join(HERE, 'guides', 'img', cid, k + '.webp') for k in g['credits']]
+    """Foto da copiare, solo quelle con i crediti: (file, percorso di arrivo). In s/ le miniature quadrate per il telefono."""
+    return [(os.path.join(HERE, 'guides', 'img', cid, d, k + '.webp'), os.path.join(d, k + '.webp')) for k in g['credits'] for d in ('', 's')]
+
+
+def intro(g, l):
+    """Riepilogo a colpo d'occhio e introduzione (sul telefono accorciata da site.js)."""
+    t, tx = L[l], g[l]
+    facts = ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in zip(t['facts'].split('|'), tx['facts'], strict=True))
+    return (f'<div id="gi">{"".join(f"<p>{e(x)}</p>" for x in tx["intro"])}</div><button type="button" id="gim" aria-controls="gi" aria-expanded="false" data-less="{e(t["less"])}" hidden>{e(t["more"])}</button>'
+            f'<dl class="gf">{facts}</dl>')
+
+
+def card(cid, g, l, href, name, base):
+    """Scheda della citta' nella pagina dello stato."""
+    k = g['places'][0]['id']
+    img = f'<img src="{base}/assets/guides/{cid}/{k}.webp" alt="" width="{g["credits"][k]["w"]}" height="{g["credits"][k]["h"]}">' if k in g['credits'] else ''
+    return f'<a class="ctile" href="{href}">{img}<span><b>{e(name)}</b><span>{e(g[l]["teaser"])}</span><em>{e(L[l]["full"])} →</em></span></a>'
 
 
 def maps(p, city):
@@ -121,14 +136,16 @@ def render(cid, g, l, city, base):
 
     out = ''
     for p in g['places']:
-        d, tip = tx['places'][p['id']]
-        cr, fig = g['credits'].get(p['id']), ''
+        d, tip, short = tx['places'][p['id']]
+        cr, fig, th = g['credits'].get(p['id']), '', ''
         if cr:
             lic = f'<a href="{e(cr["license_url"])}" rel="noopener" target="_blank">{e(cr["license"])}</a>' if cr.get('license_url') else e(cr['license'])
             fig = (f'<figure><img src="{base}/assets/guides/{cid}/{p["id"]}.webp" alt="{e(p["n"])}" width="{cr["w"]}" height="{cr["h"]}" loading="lazy" decoding="async">'
                    f'<figcaption>{e(t["photo"])} · <a href="{e(cr["source"])}" rel="noopener" target="_blank">{e(cr["author"])}</a>, {lic}{" (" + t["cut"] + ")" if cr.get("edited") else ""}</figcaption></figure>')
+        if cr:
+            th = f'<img src="{base}/assets/guides/{cid}/s/{p["id"]}.webp" alt="" width="192" height="192" loading="lazy" decoding="async">'
         site = f'<a href="{e(p["u"])}" rel="noopener" target="_blank">{e(t["site"])}</a>' if p['u'] else ''
-        out += (f'<article class="gp" id="p-{p["id"]}">{fig}<div class="gb2"><h3>{e(p["n"])}</h3><p>{e(d)}</p><p class="gt"><b>{e(t["tip"])}.</b> {e(tip)}</p>'
+        out += (f'<article class="gp" id="p-{p["id"]}"><button type="button" class="gph" aria-expanded="false">{th}<span><b>{e(p["n"])}</b><small>{e(short)}</small></span></button>{fig}<div class="gb2"><h3>{e(p["n"])}</h3><p>{e(d)}</p><p class="gt"><b>{e(t["tip"])}.</b> {e(tip)}</p>'
                 f'<p class="ga">📍 {e(p["a"])}</p><p class="gl2"><a href="{e(maps(p, city))}" rel="noopener" target="_blank">{e(t["map"])}</a>{site}</p></div></article>')
     sec.append(('places', f'<div class="gps">{out}</div>'))
 
@@ -162,9 +179,22 @@ def render(cid, g, l, city, base):
     sec.append(('costs', '<div class="g2 g3">' + ''.join(f'<div class="box"><h3>{e(a)}</h3><p class="wn">{e(b)}</p><p class="note">{e(t["perday"])}</p><p>{e(c)}</p></div>' for a, b, c in tx['costs']) + f'</div><p>{e(tx["costnote"])}</p>'))
     sec.append(('tips', '<dl class="box gd">' + ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in tx['tips']) + '</dl>'))
 
-    # senza JavaScript restano link alle sezioni, tutte visibili; site.js li trasforma in tab
+    # senza JavaScript restano link alle sezioni, tutte visibili; site.js li trasforma in tab.
+    # Le ultime cinque sezioni stanno dentro la tab Consigli (#g-info), con un secondo gruppo di tab.
+    tabs, info, parts = TABS[l][0].split('|'), TABS[l][1], TABS[l][2].split('|')
+    names = tabs + parts
+    assert len(names) == len(sec)
+    on = lambda i: ' class="on"' if i == 0 else ''
+    links = lambda xs: ''.join(f'<a id="t-{k}" href="#g-{k}"{on(i)}>{e(n)}</a>' for i, (k, n) in enumerate(xs))
+
+    def block(i, cls):
+        k, h = sec[i]
+        nx = f'<p class="gn"><a href="#g-{sec[i + 1][0]}">{e(t["next"])}{chr(160) if l == "fr" else ""}: {e(names[i + 1])} →</a></p>' if i + 1 < len(sec) else ''
+        return f'<section class="{cls}" id="g-{k}"><h2>{e(t[k])}</h2>{h}{nx}</section>'
+    n = len(tabs)
     toc = ("<script>document.documentElement.classList.add('js')</script>"
-           f'<nav class="gtoc" aria-label="{e(t["toc"])}">' + ''.join(
-               f'<a id="t-{k}" href="#g-{k}"{" class=\"on\"" if i == 0 else ""}>{e(n)}</a>' for i, ((k, _), n) in enumerate(zip(sec, TABS[l].split('|'), strict=True))) + '</nav>')
-    body = ''.join(f'<section class="gs{" on" if i == 0 else ""}" id="g-{k}"><h2>{e(t[k])}</h2>{h}</section>' for i, (k, h) in enumerate(sec))
+           f'<nav class="gtoc" aria-label="{e(t["toc"])}">{links([(sec[i][0], tabs[i]) for i in range(n)] + [("info", info)])}</nav>')
+    body = (''.join(block(i, 'gs on' if i == 0 else 'gs') for i in range(n))
+            + f'<section class="gs" id="g-info"><nav class="seg gsub" aria-label="{e(info)}">{links([(sec[n + i][0], p) for i, p in enumerate(parts)])}</nav>'
+            + ''.join(block(n + i, 'gu on' if i == 0 else 'gu') for i in range(len(parts))) + '</section>')
     return toc, body + f'<p class="note">{e(t["checked"].format(d=fmt_date(g["checked"], l)))}</p>'
