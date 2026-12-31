@@ -105,7 +105,7 @@ def fmt_date(iso, l):
 
 
 def r0(x):
-    return math.floor(x + .5)
+    return str(math.floor(x + .5)).replace('-', '−')
 
 
 def num(x, l):
@@ -115,7 +115,8 @@ def num(x, l):
 
 def weather(g, t, tx, l):
     c, ms = g['climate'], t['m'].split()
-    lo, hi = min(0, min(c['min'])), max(c['max'])
+    lo, hi = min(c['min']), max(c['max'])
+    lo = lo - (hi - lo) * .12 if lo < 0 else 0   # sotto zero serve spazio per i numeri sotto le barre
     top, sea = max(c['rain']), c.get('sea')  # 'sea' manca per le città lontane dal mare
     cols = rains = rows = ''
     for i, m in enumerate(ms):
@@ -130,7 +131,7 @@ def weather(g, t, tx, l):
     for (name, txt), idx in zip(tx['seasons'], SEASONS[2:] + SEASONS[:2] if south else SEASONS):
         av = lambda k: sum(c[k][i] for i in idx) / 3
         ms_ = f' · {t["sea"].split(" ")[0]}{sep} {r0(av("sea"))} °C' if sea else ''
-        ss += (f'<div class="box"><h3>{e(name)}</h3><p class="wn">{r0(av("min"))}–{r0(av("max"))} °C</p><p>{e(txt)}</p>'
+        ss += (f'<div class="box"><h3>{e(name)}</h3><p class="wn">{r0(av("min"))}{"–" if av("min") >= 0 else " / "}{r0(av("max"))} °C</p><p>{e(txt)}</p>'
                f'<p class="note">{t["rain"].split(" (")[0]}{sep} {sum(c["rain"][i] for i in idx):.0f} mm{ms_}</p></div>')
     th = f'<th scope="col">{e(t["sea"])}</th>' if sea else ''
     return (f'<div class="g2">{ss}</div>'

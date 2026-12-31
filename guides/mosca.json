@@ -1,0 +1,1408 @@
+{
+ "checked": "2026-12-31",
+ "climate": {
+  "max": [
+   -3.9,
+   -3.0,
+   3.0,
+   11.7,
+   19.0,
+   22.4,
+   24.7,
+   22.7,
+   16.4,
+   8.9,
+   1.6,
+   -2.3
+  ],
+  "min": [
+   -8.7,
+   -8.8,
+   -4.2,
+   2.3,
+   8.1,
+   12.2,
+   14.8,
+   13.0,
+   8.0,
+   3.0,
+   -2.4,
+   -6.5
+  ],
+  "rain": [
+   53,
+   44,
+   39,
+   37,
+   61,
+   78,
+   84,
+   78,
+   66,
+   70,
+   52,
+   51
+  ],
+  "days": [
+   8,
+   6,
+   9,
+   15,
+   16,
+   16,
+   15,
+   16,
+   16,
+   17,
+   13,
+   8
+  ],
+  "sun": [
+   33,
+   72,
+   128,
+   170,
+   265,
+   279,
+   271,
+   238,
+   147,
+   78,
+   32,
+   18
+  ]
+ },
+ "when_months": [
+  [
+   5,
+   6
+  ],
+  [
+   9
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   12,
+   1,
+   2
+  ]
+ ],
+ "when_stars": [
+  3,
+  3,
+  2,
+  2
+ ],
+ "places": [
+  {
+   "id": "stbasil",
+   "n": {
+    "it": "Piazza Rossa e San Basilio",
+    "en": "Red Square and St Basil’s",
+    "es": "Plaza Roja y San Basilio",
+    "fr": "Place Rouge et Saint-Basile"
+   },
+   "q": "Saint Basil's Cathedral, Moscow",
+   "a": "Red Square",
+   "u": "https://en.shm.ru/"
+  },
+  {
+   "id": "kremlin",
+   "n": {
+    "it": "Cremlino",
+    "en": "Kremlin",
+    "es": "Kremlin",
+    "fr": "Kremlin"
+   },
+   "q": "Moscow Kremlin",
+   "a": "Aleksandrovskij Sad",
+   "u": "https://www.kreml.ru/en-Us/visit-to-kremlin/"
+  },
+  {
+   "id": "metro",
+   "n": {
+    "it": "La metropolitana",
+    "en": "The metro",
+    "es": "El metro",
+    "fr": "Le métro"
+   },
+   "q": "Komsomolskaya metro station, Moscow",
+   "a": "Komsomolskaya, Mayakovskaya, Ploshchad Revolyutsii",
+   "u": ""
+  },
+  {
+   "id": "bolshoi",
+   "n": {
+    "it": "Teatro Bol’šoj",
+    "en": "Bolshoi Theatre",
+    "es": "Teatro Bolshói",
+    "fr": "Théâtre Bolchoï"
+   },
+   "q": "Bolshoi Theatre, Moscow",
+   "a": "Teatralnaya ploshchad 1",
+   "u": "https://bolshoi.ru/en"
+  },
+  {
+   "id": "zaryadye",
+   "n": {
+    "it": "Parco Zaryadye",
+    "en": "Zaryadye Park",
+    "es": "Parque Zaryadye",
+    "fr": "Parc Zaryadye"
+   },
+   "q": "Zaryadye Park, Moscow",
+   "a": "Varvarka 6",
+   "u": "https://www.zaryadyepark.ru/en/"
+  },
+  {
+   "id": "tretyakov",
+   "n": {
+    "it": "Galleria Tret’jakov",
+    "en": "Tretyakov Gallery",
+    "es": "Galería Tretiakov",
+    "fr": "Galerie Tretiakov"
+   },
+   "q": "State Tretyakov Gallery, Moscow",
+   "a": "Lavrushinsky pereulok 10",
+   "u": "https://www.tretyakovgallery.ru/en/"
+  },
+  {
+   "id": "pushkin",
+   "n": {
+    "it": "Museo Puškin",
+    "en": "Pushkin Museum",
+    "es": "Museo Pushkin",
+    "fr": "Musée Pouchkine"
+   },
+   "q": "Pushkin State Museum of Fine Arts",
+   "a": "Volkhonka 12",
+   "u": "https://pushkinmuseum.art/?lang=en"
+  },
+  {
+   "id": "arbat",
+   "n": {
+    "it": "Vecchio Arbat",
+    "en": "Old Arbat",
+    "es": "Viejo Arbat",
+    "fr": "Vieil Arbat"
+   },
+   "q": "Arbat Street, Moscow",
+   "a": "Ulitsa Arbat",
+   "u": ""
+  },
+  {
+   "id": "novodevichy",
+   "n": {
+    "it": "Monastero di Novodevičij",
+    "en": "Novodevichy Convent",
+    "es": "Convento de Novodévichi",
+    "fr": "Couvent de Novodievitchi"
+   },
+   "q": "Novodevichy Convent, Moscow",
+   "a": "Novodevichy proezd 1",
+   "u": ""
+  },
+  {
+   "id": "gorky",
+   "n": {
+    "it": "Parco Gor’kij",
+    "en": "Gorky Park",
+    "es": "Parque Gorki",
+    "fr": "Parc Gorki"
+   },
+   "q": "Gorky Park, Moscow",
+   "a": "Krymsky Val 9",
+   "u": ""
+  },
+  {
+   "id": "vdnkh",
+   "n": {
+    "it": "VDNKh e il museo dello spazio",
+    "en": "VDNKh and the space museum",
+    "es": "VDNKh y el museo del espacio",
+    "fr": "VDNKh et le musée de l’Espace"
+   },
+   "q": "VDNKh, Moscow",
+   "a": "Prospekt Mira 119",
+   "u": "https://vdnh.ru/en/"
+  },
+  {
+   "id": "kolomenskoye",
+   "n": {
+    "it": "Kolomenskoe",
+    "en": "Kolomenskoye",
+    "es": "Kolómenskoye",
+    "fr": "Kolomenskoïe"
+   },
+   "q": "Kolomenskoye, Moscow",
+   "a": "Prospekt Andropova 39",
+   "u": ""
+  },
+  {
+   "id": "izmailovo",
+   "n": {
+    "it": "Mercato di Izmajlovo",
+    "en": "Izmailovo Market",
+    "es": "Mercado de Izmáilovo",
+    "fr": "Marché d’Izmaïlovo"
+   },
+   "q": "Izmailovo Kremlin, Moscow",
+   "a": "Izmailovskoe shosse 73",
+   "u": ""
+  },
+  {
+   "id": "lavra",
+   "n": {
+    "it": "Monastero di Sergiev Posad",
+    "en": "Sergiyev Posad monastery",
+    "es": "Monasterio de Sérguiev Posad",
+    "fr": "Monastère de Serguiev Possad"
+   },
+   "q": "Trinity Lavra of St. Sergius",
+   "a": "Sergiyev Posad",
+   "u": "",
+   "out": true
+  }
+ ],
+ "itin": [
+  [
+   "stbasil",
+   "kremlin",
+   "zaryadye",
+   "metro"
+  ],
+  [
+   "stbasil",
+   "kremlin",
+   "zaryadye",
+   "bolshoi"
+  ],
+  [
+   "tretyakov",
+   "gorky",
+   "novodevichy"
+  ],
+  [
+   "metro",
+   "vdnkh",
+   "izmailovo"
+  ],
+  [
+   "yarosl",
+   "lavra"
+  ],
+  [
+   "pushkin",
+   "arbat",
+   "kolomenskoye"
+  ]
+ ],
+ "plans": [
+  [
+   0
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "stops": {
+  "yarosl": {
+   "n": "Yaroslavsky (Moscow)",
+   "q": "Yaroslavsky railway station, Moscow"
+  }
+ },
+ "zones": [
+  "Kitay-Gorod · Tverskaya",
+  "Zamoskvorechye",
+  "Arbat · Smolenskaya",
+  "Patriarch Ponds",
+  "Krasnoselskaya",
+  "Izmailovo"
+ ],
+ "food": [
+  "Borsch",
+  "Pelmeni",
+  "Blini",
+  "Pirozhki",
+  "Syrniki",
+  "Khachapuri",
+  "Medovik",
+  "Kvas"
+ ],
+ "quiz": {
+  "advise_against": true,
+  "days": [
+   3,
+   5
+  ],
+  "cost_day": {
+   "low": 45,
+   "mid": 110,
+   "high": 280
+  },
+  "interests": {
+   "art": 3,
+   "food": 1,
+   "relax": 1,
+   "fun": 2
+  },
+  "company": {
+   "solo": 2,
+   "couple": 2,
+   "friends": 2,
+   "family": 1
+  },
+  "pace": "lively",
+  "size": "big",
+  "sea": false,
+  "walkable": 2,
+  "crowds": 2,
+  "day_trips": [
+   "Sergiyev Posad",
+   "Vladimir",
+   "Suzdal"
+  ],
+  "months": {
+   "5": 3,
+   "6": 3,
+   "9": 3,
+   "7": 2,
+   "8": 2,
+   "12": 2,
+   "1": 2,
+   "2": 2
+  }
+ },
+ "it": {
+  "notice": {
+   "title": "Prima di tutto: oggi il viaggio è sconsigliato",
+   "text": [
+    "Situazione al 31 dicembre 2026. Per la guerra contro l’Ucraina la Farnesina raccomanda di rimandare tutti i viaggi in Russia; altri governi, fra cui Francia, Regno Unito e Stati Uniti, li sconsigliano del tutto. Ci sono stati attacchi di droni anche a Mosca.",
+    "Non ci sono voli diretti dall’Italia, le carte Visa e Mastercard emesse all’estero non funzionano, internet sul telefono si interrompe spesso e serve un visto. Chi ha anche il passaporto russo rischia l’arruolamento. Usa questa guida per conoscere la città o per un viaggio futuro."
+   ],
+   "link": "Leggi la scheda aggiornata di Viaggiare Sicuri",
+   "url": "https://www.viaggiaresicuri.it/find-country/country/RUS"
+  },
+  "intro": [
+   "Mosca è enorme e teatrale: viali larghi come fiumi, chiese che sembrano dolci, grattacieli di Stalin e una metropolitana che pare un palazzo. Basta girare l’angolo per trovare un cortile silenzioso con i gatti e le betulle.",
+   "In tre giorni vedi la Piazza Rossa, i grandi musei e i parchi; con cinque aggiungi il monastero di Sergiev Posad e la tenuta degli zar. È una città che cambia faccia con le stagioni: d’estate si vive fuori fino a tardi, d’inverno è bianca e scintillante."
+  ],
+  "when": [
+   [
+    "Maggio e giugno",
+    "Il momento migliore: 19-22 gradi, meli in fiore e luce fino alle dieci di sera. Attorno al 9 maggio, la festa della Vittoria, il centro chiude per le parate."
+   ],
+   [
+    "Settembre",
+    "Aria fresca, foglie gialle nei parchi e teatri che riaprono. Dura poco: da ottobre fa già freddo."
+   ],
+   [
+    "Luglio e agosto",
+    "Caldo piacevole con qualche temporale. I moscoviti sono in campagna, i teatri quasi tutti in pausa."
+   ],
+   [
+    "Da dicembre a febbraio",
+    "Neve, luci e pattinaggio. Si sta spesso sotto zero e a dicembre il sole si vede pochissimo: con i vestiti giusti è magico."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Fino ad aprile è lunga e fangosa, poi a maggio esplode tutto insieme."
+   ],
+   [
+    "Estate",
+    "Mite, con giornate lunghissime e temporali veloci. Porta un ombrello."
+   ],
+   [
+    "Autunno",
+    "Settembre dorato, poi grigio e pioggia fino alla neve di novembre."
+   ],
+   [
+    "Inverno",
+    "Neve quasi ogni giorno e gelo. Servono scarponi, berretto e guanti; in casa fa molto caldo."
+   ]
+  ],
+  "itin": [
+   [
+    "Il meglio in una giornata",
+    "Piazza Rossa presto e San Basilio all’apertura, poi le cattedrali del Cremlino, che è chiuso il giovedì. Tramonto dal ponte di Zaryadye e la sera un giro nelle stazioni più belle della metro."
+   ],
+   [
+    "Il centro",
+    "Piazza Rossa e Cremlino con calma, pranzo da GUM o nel mercato sotto Zaryadye. La sera il Bol’šoj, se hai trovato i biglietti."
+   ],
+   [
+    "Arte e fiume",
+    "La Tret’jakov all’apertura, poi il parco Muzeon con le statue cadute e il Gor’kij. Verso sera il laghetto di Novodevičij."
+   ],
+   [
+    "La Mosca sovietica",
+    "Le stazioni della metro la mattina, il museo dello spazio e i padiglioni di VDNKh. Se è sabato o domenica comincia da Izmajlovo, che chiude prima."
+   ],
+   [
+    "Il monastero delle stelle",
+    "Treno la mattina presto per Sergiev Posad, visita con calma e ritorno nel pomeriggio."
+   ],
+   [
+    "Impressionisti e meleti",
+    "Il Puškin e la galleria accanto, una passeggiata sul Vecchio Arbat e poi in metro fino a Kolomenskoe, per finire con il fiume."
+   ]
+  ],
+  "zones": [
+   "A piedi dalla Piazza Rossa, fra ristoranti e vicoli antichi. La scelta più comoda la prima volta.",
+   "Oltre il fiume, accanto alla Tret’jakov: chiese, caffè e strade tranquille.",
+   "Centrale e ben collegato, con molti hotel nei palazzi storici.",
+   "Il quartiere elegante di Bulgakov, con i locali migliori della città. Caro.",
+   "Vicino alle tre grandi stazioni: pratico per i treni, senza fascino.",
+   "I grandi hotel dell’Olimpiade del 1980: economici, a venti minuti di metro."
+  ],
+  "food": [
+   "Zuppa di barbabietola con carne e panna acida. È nata in Ucraina, ma qui la trovi in ogni menù.",
+   "Ravioli siberiani ripieni di carne, con burro o panna acida. Il piatto della fame dopo il freddo.",
+   "Crespelle sottili, dolci o con salmone e uova di pesce. A febbraio c’è una settimana di festa dedicata a loro.",
+   "Panini ripieni di cavolo, carne, patate o mele, da mangiare per strada.",
+   "Frittelle di formaggio fresco con marmellata: la colazione migliore.",
+   "Pane georgiano pieno di formaggio e uovo. La cucina georgiana è la preferita dei moscoviti: provala.",
+   "Torta al miele a strati sottilissimi, con crema. Va via subito.",
+   "Bibita di pane di segale fermentato, appena alcolica e un po’ acida. D’estate si beve ghiacciata."
+  ],
+  "foodtip": "Nei bar e ristoranti si lascia di solito il 10%, in contanti. Per spendere poco cerca le stolovaya, le mense self-service in stile sovietico, e i menù di mezzogiorno, chiamati business lunch. L’acqua del rubinetto è meglio non berla.",
+  "move": [
+   [
+    "Come si arriva",
+    "Dall’Italia non ci sono voli diretti: si passa per Istanbul, Belgrado, Yerevan, Dubai o Il Cairo. Gli aeroporti di Mosca possono chiudere per ore quando c’è un allarme: non prendere coincidenze strette."
+   ],
+   [
+    "Dall’aeroporto",
+    "Il treno Aeroexpress costa intorno a 500 rubli, circa 6 €. Un taxi con l’app Yandex Go sta di solito fra 1.000 e 3.000 rubli: ignora chi ti avvicina agli arrivi."
+   ],
+   [
+    "Metro",
+    "Il modo migliore: un treno ogni due minuti, dalle 5:30 all’1. Compra una tessera Troika in contanti. Le indicazioni sono anche in alfabeto latino."
+   ],
+   [
+    "Taxi con l’app",
+    "Economici, ma l’app vuole un numero e internet, che può mancare: tieni scritto l’indirizzo dell’hotel in cirillico."
+   ],
+   [
+    "A piedi",
+    "Le distanze ingannano: ciò che sulla mappa sembra vicino è mezz’ora di viale. I grandi incroci si passano dai sottopassaggi."
+   ]
+  ],
+  "costs": [
+   [
+    "Economica",
+    "circa 45 €",
+    "Ostello, mense self-service, metro e un museo al giorno."
+   ],
+   [
+    "Media",
+    "circa 110 €",
+    "Hotel centrale, buoni ristoranti, musei e qualche taxi."
+   ],
+   [
+    "Alta",
+    "da 280 €",
+    "Hotel sulla Piazza Rossa, Bol’šoj in platea e cene eleganti."
+   ]
+  ],
+  "costnote": "Stime a persona al giorno, volo e visto esclusi, con un euro a circa 88 rubli (31 dicembre 2026). Il cambio si muove molto, e senza carte devi portare tutto in contanti: calcola un margine.",
+  "tips": [
+   [
+    "Soldi",
+    "Le carte straniere non funzionano e nemmeno i bancomat con la tua. Porta contanti da cambiare in banca. Sopra i 10.000 dollari si dichiarano all’arrivo; sull’uscita di banconote in euro dall’Europa ci sono limiti dovuti alle sanzioni, controllali prima."
+   ],
+   [
+    "Visto",
+    "Per l’Italia e molti altri paesi c’è il visto elettronico: un solo ingresso, fino a 30 giorni, pronto in quattro giorni. Serve il passaporto valido sei mesi e un’assicurazione sanitaria. L’hotel registra il tuo arrivo: tieni la ricevuta."
+   ],
+   [
+    "Telefono e internet",
+    "La rete mobile può sparire per ore, e una SIM straniera all’inizio può non avere dati. Facebook, Instagram e altri servizi sono bloccati. Scarica mappe e traduttore prima di partire."
+   ],
+   [
+    "Prudenza con le parole",
+    "Criticare la guerra o l’esercito, anche sui social, è un reato con pene pesanti, e alla frontiera possono controllare il telefono. Stai lontano da manifestazioni e assembramenti."
+   ],
+   [
+    "Foto",
+    "Mai a militari, polizia, stazioni sensibili, infrastrutture o danni di attacchi: è vietato. Nei musei e nelle chiese chiedi prima."
+   ],
+   [
+    "Emergenze",
+    "Numero unico 112. In caso di allarme segui il personale e scendi nella metro. Segna il numero dell’ambasciata e registra il viaggio su Dove Siamo nel Mondo. Prese come in Europa."
+   ]
+  ],
+  "teaser": "Cupole, grattacieli e metro da palazzo. Oggi il viaggio è sconsigliato: leggi l’avviso.",
+  "facts": [
+   "3–5 giorni",
+   "maggio–giugno, settembre",
+   "circa 110 € al giorno"
+  ],
+  "src": "Medie 1991–2020 della stazione VDNKh di Mosca. D’inverno i millimetri comprendono la neve sciolta; i giorni contano solo la pioggia.",
+  "places": {
+   "stbasil": [
+    "La piazza più famosa della Russia e la cattedrale a cipolle colorate che tutti hanno in mente.",
+    "La piazza è gratis, salvo cerimonie. San Basilio costa 2.000 rubli per gli stranieri, circa 23 €: d’estate dalle 10 alle 19, d’inverno dalle 11 alle 17, chiusa il primo mercoledì del mese.",
+    "Le cupole colorate che tutti hanno in mente",
+    "Rossa, in russo antico, voleva dire anche «bella»: il nome viene da lì, non dal comunismo. La cattedrale fu voluta da Ivan il Terribile per la vittoria su Kazan e costruita fra il 1555 e il 1561: sono nove chiese strette insieme, ognuna con la sua cupola, e dentro non c’è una grande navata ma un labirinto di cappelle dipinte. Si racconta che lo zar fece accecare l’architetto perché non ne facesse un’altra uguale: quasi di sicuro è una leggenda. Sul lato opposto ci sono i grandi magazzini GUM, con i tetti di vetro. Nel mausoleo di Lenin, gratis, si entra solo alcune mattine: ci sono restauri, controlla che sia aperto."
+   ],
+   "kremlin": [
+    "La fortezza da cui la Russia è governata da secoli: cattedrali dorate, tesori degli zar e uffici del presidente.",
+    "Piazza delle cattedrali 1.100 rubli (12 €), Armeria 1.400 (16 €) con orario fisso. Chiuso il giovedì; d’estate 9:30-18, d’inverno 10-17. Può chiudere senza preavviso per eventi ufficiali.",
+    "Cattedrali d’oro dentro la fortezza",
+    "Cremlino vuol dire «fortezza»: ce n’è uno in molte città russe, ma questo è il Cremlino. Le mura rosse, lunghe più di due chilometri, sono opera di architetti italiani chiamati da Ivan III alla fine del Quattrocento; Aristotele Fioravanti, di Bologna, costruì la cattedrale della Dormizione, dove venivano incoronati gli zar. Nella piazza trovi anche la Campana dello Zar, 200 tonnellate, che si ruppe prima di suonare, e un cannone enorme mai usato in guerra. L’Armeria custodisce troni, carrozze e uova di Fabergé: prendi il primo turno. Da fuori, la vista migliore è di sera dal ponte sulla Moscova."
+   ],
+   "metro": [
+    "Lampadari, mosaici e marmi sottoterra: le stazioni più belle del mondo, al prezzo di un biglietto.",
+    "Una corsa costa circa 75 rubli, meno di 1 €, con la tessera Troika. Aperta dalle 5:30 all’1. Per guardare le stazioni con calma vai la sera dopo le 20 o la domenica mattina.",
+    "Palazzi sottoterra al prezzo di un biglietto",
+    "Aprì nel 1935 e doveva essere il «palazzo del popolo»: la propaganda voleva che un operaio, andando al lavoro, attraversasse sale degne di uno zar. Komsomolskaya ha un soffitto giallo da salone da ballo e otto mosaici di battaglie. A Mayakovskaya alza gli occhi: 34 mosaici raccontano una giornata nel cielo sovietico; nel 1941 servì da rifugio dalle bombe. A Ploshchad Revolyutsii ci sono 76 statue di bronzo: tutti toccano il muso del cane della guardia di frontiera, per fortuna, ed è diventato d’oro. Con la linea circolare, la marrone, ne vedi molte in un’ora senza mai uscire."
+   ],
+   "bolshoi": [
+    "Il tempio del balletto, con le colonne bianche e la quadriga di Apollo sul tetto.",
+    "La stagione va da settembre a luglio. I biglietti partono da circa 3.000 rubli (34 €) e per i balletti più noti finiscono subito: compra solo sul sito del teatro, con il passaporto alla mano.",
+    "Una sera nel tempio del balletto",
+    "La compagnia è nata nel 1776; l’edificio che vedi è del 1825, rifatto dopo un incendio nel 1853. Qui nel 1877 andò in scena per la prima volta Il lago dei cigni di Čajkovskij, e il pubblico non ne fu affatto entusiasta. Durante i lavori conclusi nel 2011 scoprirono che le colonne stavano quasi in piedi per miracolo: oggi l’acustica è tornata quella di una volta. La sala, sei piani di rosso e oro, vale da sola la serata. Se non trovi posto guarda il programma della Scena Nuova, accanto: stessi artisti, prezzi più bassi. Ci si veste bene, ma non serve l’abito lungo."
+   ],
+   "zaryadye": [
+    "Un parco moderno accanto alla Piazza Rossa, con un ponte sospeso che esce sopra il fiume e torna indietro.",
+    "Gratis, giorno e notte. Il ponte può chiudere con il ghiaccio o il maltempo. Vieni al tramonto: Cremlino e San Basilio si accendono insieme.",
+    "Il ponte sospeso con vista sul Cremlino",
+    "Qui per quarant’anni c’era l’hotel Rossija, uno dei più grandi del mondo, un blocco di cemento da oltre 3.000 stanze. Demolito quello, invece dei soliti grattacieli hanno fatto un parco, aperto nel 2017 dallo studio americano che ha disegnato la High Line di New York. In pochi passi attraversi quattro paesaggi russi: steppa, bosco, palude e tundra. Il ponte, a forma di boomerang, si allunga per 70 metri sul fiume senza nessun pilone in acqua. Sotto ci sono una sala da concerti e un mercato con cucina delle regioni russe, buono per pranzo. Lungo la via Varvarka, sul bordo, si allineano piccole chiese antiche."
+   ],
+   "tretyakov": [
+    "La più grande raccolta d’arte russa, dalle icone medievali ai grandi ritratti dell’Ottocento.",
+    "Costa 700 rubli, circa 8 €. Da martedì a domenica dalle 10 alle 21. La Nuova Tret’jakov, con le avanguardie, è un altro edificio e un altro biglietto da 700 rubli.",
+    "Mille anni di arte russa in un museo",
+    "Pavel Tret’jakov era un mercante di tessuti che comprava quadri di pittori russi quando quasi nessuno li considerava; nel 1892 regalò tutto alla città, casa compresa. La facciata da fiaba, disegnata dal pittore Vasnecov, è del primo Novecento. Dentro cerca la Trinità di Rublëv, l’icona russa più amata: se n’è discusso molto, perché è stata data alla Chiesa, quindi chiedi se è in mostra. Poi fermati davanti a Ivan il Terribile che stringe il figlio appena colpito, di Repin: è un quadro così forte che due visitatori lo hanno aggredito. Il quartiere intorno, Zamoskvorečje, è pieno di chiese e caffè."
+   ],
+   "pushkin": [
+    "Il grande museo di arte europea: antichi egizi, Rembrandt e, a due passi, impressionisti e Matisse.",
+    "L’edificio principale costa 700 rubli (8 €), la galleria dell’Ottocento e Novecento, al numero 14, altri 700. Chiuso il lunedì. Diverse sale sono in restauro da anni: guarda sul sito cosa è aperto.",
+    "Gli impressionisti che non ti aspetti",
+    "Fu voluto da Ivan Cvetaev, padre della poetessa Marina, e aprì nel 1912 per mostrare agli studenti copie delle statue famose: il David di gesso è ancora lì. I pezzi veri arrivarono dopo la rivoluzione, tolti ai collezionisti privati. I più belli erano di Sergej Ščukin e Ivan Morozov, due mercanti di Mosca che compravano Matisse, Picasso e Gauguin quando a Parigi li prendevano ancora in giro. Se hai poco tempo vai diretto alla galleria accanto. Di fronte c’è la cattedrale di Cristo Salvatore: Stalin la fece saltare in aria nel 1931, al suo posto per anni ci fu una piscina, ed è stata rifatta negli anni Novanta."
+   ],
+   "arbat": [
+    "La via pedonale dei pittori, dei musicisti e dei souvenir, con le vecchie case degli scrittori.",
+    "Sempre aperta e gratis, circa un chilometro fra due stazioni della metro. Per mangiare, le trattorie migliori sono nelle strade laterali, non sulla via.",
+    "La via pedonale di artisti e scrittori",
+    "È una delle strade più antiche della città, sulla via per Smolensk. Nell’Ottocento ci abitavano i nobili e gli artisti: al numero 53 visse Puškin appena sposato, e la casa oggi è un museo. Negli anni Ottanta, con la perestrojka, fu la prima a diventare pedonale e si riempì di chitarre e poesie: il muro coperto di scritte per Viktor Coj, il cantante rock morto a 28 anni, è di quel periodo. Oggi è turistica, ma se entri nei cortili e nei vicoli ritrovi le case basse e il silenzio. In fondo spunta uno dei sette grattacieli di Stalin, il ministero degli Esteri: è un edificio ufficiale, meglio non fotografare guardie e ingressi."
+   ],
+   "novodevichy": [
+    "Un monastero fortificato che si specchia in un laghetto, e accanto il cimitero dei grandi russi.",
+    "Il cimitero è gratis; il museo del monastero costa 1.000 rubli, circa 11 €. Metro Sportivnaya e dieci minuti a piedi. La foto più bella è dall’altra riva del laghetto, verso sera.",
+    "Il monastero che si specchia nel lago",
+    "Fondato nel 1524, serviva anche a togliere di mezzo le donne scomode: Pietro il Grande ci chiuse la sorella Sofia, che aveva governato al posto suo, e fece impiccare i suoi alleati davanti alle finestre. Dal 2004 è Patrimonio dell’Umanità. Il cimitero accanto è una passeggiata nella storia: Čechov, Bulgakov, Gogol’, Šostakovič, Chruščëv con la sua tomba metà bianca e metà nera, Eltsin sotto una bandiera di pietra. All’ingresso c’è una mappa. Si racconta che Čajkovskij, camminando intorno al laghetto, abbia pensato al Lago dei cigni: non ci sono prove, ma sulla riva ci si crede volentieri."
+   ],
+   "gorky": [
+    "Il parco dove Mosca va a rilassarsi: lungofiume, bici, sdraio d’estate e pattinaggio d’inverno.",
+    "Gratis. D’inverno la pista di ghiaccio si paga a parte, con noleggio dei pattini. Da qui si cammina lungo il fiume fino alle colline dei Passeri, circa due ore.",
+    "Il parco sul fiume, estate e inverno",
+    "Aprì nel 1928 come parco della cultura per i lavoratori, con sport, altoparlanti e giostre; per molti in Occidente è il titolo di un giallo e l’inizio di una canzone degli Scorpions. Dopo anni di abbandono, nel 2011 hanno tolto le giostre arrugginite e il biglietto, e i moscoviti se lo sono ripreso. Il portale con le colonne, alto quanto un palazzo, è del 1955. Dall’altra parte della strada c’è il parco Muzeon, dove sono finite le statue sovietiche abbattute nel 1991: Lenin, Stalin con il naso rotto e Dzeržinskij, il fondatore della polizia segreta. Accanto trovi la Nuova Tret’jakov, con Malevič e Kandinskij."
+   ],
+   "vdnkh": [
+    "Un enorme parco sovietico con padiglioni come templi e fontane d’oro, e accanto il museo dei cosmonauti.",
+    "Il parco è gratis. Il Museo della Cosmonautica costa 500 rubli, circa 6 €, chiuso il lunedì; giovedì e sabato fino alle 21. Le fontane funzionano da fine aprile a ottobre.",
+    "Fontane d’oro e razzi veri",
+    "Doveva mostrare le meraviglie dell’Unione Sovietica: aprì nel 1939, e ogni repubblica aveva il suo padiglione. La fontana dell’Amicizia dei Popoli ha sedici donne dorate, una per repubblica di allora. In fondo al viale c’è un razzo Vostok, uguale a quello che portò Gagarin nello spazio nel 1961. Fuori, un monumento di titanio alto 107 metri disegna la scia di un razzo: sotto c’è il museo, con le capsule bruciate dal rientro, le tute e Belka e Strelka, le cagnette che tornarono vive dall’orbita, oggi impagliate. Lì vicino guarda anche L’operaio e la kolchoziana, 24 metri d’acciaio. Calcola mezza giornata e scarpe comode."
+   ],
+   "kolomenskoye": [
+    "La tenuta estiva degli zar, con una chiesa bianca a punta sopra il fiume e grandi meleti.",
+    "Il parco è gratis; si paga solo l’ingresso ai musei. Metro Kolomenskaya, venti minuti dal centro. A maggio i meli sono in fiore, ed è il momento più bello.",
+    "I meleti e la chiesa bianca degli zar",
+    "La chiesa dell’Ascensione fu costruita nel 1532, si dice per festeggiare la nascita del futuro Ivan il Terribile. È tra le prime in pietra con il tetto a tenda, una punta alta 62 metri che imita le chiese di legno del nord: per questo è Patrimonio dell’Umanità. Da lì il prato scende verso il fiume e la città sembra lontana. Il palazzo di legno dello zar Alessio, che i visitatori del Seicento chiamavano l’ottava meraviglia, andò in rovina e fu demolito da Caterina la Grande; quello che vedi dall’altra parte del parco è una ricostruzione del 2010. Porta qualcosa da mangiare e fai come le famiglie russe: una coperta sull’erba."
+   ],
+   "izmailovo": [
+    "Un cremlino da fiaba, tutto di legno e colori, con il mercato dell’usato più divertente della città.",
+    "Ingresso gratis, circa dalle 9 alle 21, ma il mercato vero è il sabato e la domenica fino al pomeriggio. Metro Partizanskaya. Porta contanti e contratta con garbo.",
+    "Matrioske, samovar e il cremlino di fiaba",
+    "Il castello colorato sembra antico, invece è degli anni Duemila: un’invenzione allegra, ispirata alla residenza degli zar che stava da queste parti, dove il giovane Pietro il Grande imparò ad andare in barca. Dentro ci sono piccoli musei del pane, della vodka e dei giocattoli. Il bello però è il mercato: matrioske, scialli e colbacchi al piano di sotto, e al piano di sopra i banchi dell’usato, con samovar, macchine fotografiche sovietiche, spille e vecchie cartoline. Attenzione agli oggetti antichi: icone e pezzi di oltre cento anni non possono uscire dal paese, e per altri serve un permesso. A pranzo prendi gli spiedini alla brace, gli šašlyk."
+   ],
+   "lavra": [
+    "Cupole blu con le stelle d’oro, monaci e pellegrini: il cuore della Chiesa russa, a un’ora e mezza di treno.",
+    "L’ingresso è gratis, si pagano solo i musei interni. Treni dalla stazione Yaroslavsky, circa un’ora e mezza e pochi euro. Spalle e gambe coperte; per le donne un foulard.",
+    "Cupole blu e stelle d’oro, in giornata",
+    "Lo fondò nel Trecento san Sergio, un eremita che viveva nel bosco e che i russi considerano il loro protettore. Le mura bianche resistettero sedici mesi all’assedio dei polacchi, nel Seicento. Oggi è un monastero vivo, Patrimonio dell’Umanità, con decine di monaci e una scuola per sacerdoti: non è una messa in scena, quindi parla piano e non fotografare chi prega. Entra nella piccola chiesa della Trinità, dove riposa il santo: di solito c’è un canto a bassa voce che non finisce mai. La cattedrale della Dormizione, con le stelle, la volle Ivan il Terribile. Il campanile settecentesco supera gli 80 metri. Per pranzo cerca i dolci al miele dei monaci."
+   ]
+  }
+ },
+ "en": {
+  "notice": {
+   "title": "First of all: travel here is currently advised against",
+   "text": [
+    "Situation on 31 December 2026. Because of the war against Ukraine, the United Kingdom, the United States, Canada, Australia and France advise against all travel to Russia, and Italy recommends postponing every trip. There have been drone attacks in Moscow too.",
+    "There are no direct flights from most of Europe, Visa and Mastercard cards issued abroad do not work, mobile internet is often cut and you need a visa. Foreigners have been detained arbitrarily, and anyone who also holds Russian citizenship risks conscription. Use this guide to get to know the city, or for a future trip."
+   ],
+   "link": "Read the latest UK government travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/russia"
+  },
+  "intro": [
+   "Moscow is huge and theatrical: avenues as wide as rivers, churches that look like cakes, Stalin’s skyscrapers and a metro like a palace. Turn a corner and you find a silent courtyard with cats and birch trees.",
+   "In three days you see Red Square, the great museums and the parks; with five you add the monastery of Sergiyev Posad and the tsars’ estate. The city changes face with the seasons: in summer life goes on outdoors until late, in winter it is white and glittering."
+  ],
+  "when": [
+   [
+    "May and June",
+    "The best time: 19-22 °C, apple trees in bloom and light until ten at night. Around 9 May, Victory Day, the centre closes for the parades."
+   ],
+   [
+    "September",
+    "Cool air, yellow leaves in the parks and theatres reopening. It is short: by October it is already cold."
+   ],
+   [
+    "July and August",
+    "Pleasantly warm with a few storms. Muscovites are in the country, and most theatres are on a break."
+   ],
+   [
+    "December to February",
+    "Snow, lights and skating. It is often below zero and in December you barely see the sun: with the right clothes it is magical."
+   ]
+  ],
+  "seasons": [
+   [
+    "Spring",
+    "Long and muddy until April, then in May everything bursts out at once."
+   ],
+   [
+    "Summer",
+    "Mild, with very long days and quick storms. Bring an umbrella."
+   ],
+   [
+    "Autumn",
+    "A golden September, then grey and rain until the November snow."
+   ],
+   [
+    "Winter",
+    "Snow almost every day, and frost. You need boots, a hat and gloves; indoors it is very warm."
+   ]
+  ],
+  "itin": [
+   [
+    "The highlights in a day",
+    "Red Square early and St Basil’s at opening, then the Kremlin cathedrals, closed on Thursdays. Sunset from the Zaryadye bridge and in the evening a tour of the finest metro stations."
+   ],
+   [
+    "The centre",
+    "Red Square and the Kremlin at leisure, lunch at GUM or in the food hall below Zaryadye. In the evening the Bolshoi, if you found tickets."
+   ],
+   [
+    "Art and river",
+    "The Tretyakov at opening, then Muzeon park with the fallen statues, and Gorky Park. Towards evening the pond at Novodevichy."
+   ],
+   [
+    "Soviet Moscow",
+    "The metro stations in the morning, the space museum and the pavilions of VDNKh. On a Saturday or Sunday start with Izmailovo, which closes earlier."
+   ],
+   [
+    "The monastery of stars",
+    "An early train to Sergiyev Posad, an unhurried visit and back in the afternoon."
+   ],
+   [
+    "Impressionists and orchards",
+    "The Pushkin and the gallery next door, a stroll on the Old Arbat and then the metro to Kolomenskoye, ending by the river."
+   ]
+  ],
+  "zones": [
+   "Walking distance from Red Square, among restaurants and old lanes. The handiest choice for a first visit.",
+   "Across the river by the Tretyakov: churches, cafés and quiet streets.",
+   "Central and well connected, with many hotels in historic buildings.",
+   "Bulgakov’s elegant district, with the city’s best places to eat and drink. Expensive.",
+   "Near the three big stations: practical for trains, without charm.",
+   "The big hotels of the 1980 Olympics: cheap, twenty minutes away by metro."
+  ],
+  "food": [
+   "Beetroot soup with meat and sour cream. It was born in Ukraine, but it is on every menu here.",
+   "Siberian dumplings filled with meat, with butter or sour cream. What you want after the cold.",
+   "Thin pancakes, sweet or with salmon and fish roe. A whole week of celebrations is devoted to them in February.",
+   "Buns filled with cabbage, meat, potato or apple, to eat in the street.",
+   "Fried fresh-cheese cakes with jam: the best breakfast.",
+   "Georgian bread full of cheese and egg. Georgian cooking is Muscovites’ favourite: try it.",
+   "Honey cake in the thinnest layers, with cream. It disappears at once.",
+   "A drink of fermented rye bread, barely alcoholic and slightly sour. Drunk ice cold in summer."
+  ],
+  "foodtip": "In cafés and restaurants people usually leave 10%, in cash. To spend little look for a stolovaya, a Soviet-style self-service canteen, and for the midday menus called business lunch. Tap water is better avoided.",
+  "move": [
+   [
+    "Getting there",
+    "There are no direct flights from most of Europe: people connect through Istanbul, Belgrade, Yerevan, Dubai or Cairo. Moscow’s airports can close for hours during an alert: avoid tight connections."
+   ],
+   [
+    "From the airport",
+    "The Aeroexpress train costs around 500 roubles, about €6. A taxi with the Yandex Go app is usually between 1,000 and 3,000 roubles: ignore anyone who approaches you at arrivals."
+   ],
+   [
+    "Metro",
+    "The best way: a train every two minutes, from 5:30 am to 1 am. Buy a Troika card with cash. Signs are in the Latin alphabet too."
+   ],
+   [
+    "App taxis",
+    "Cheap, but the app needs a phone number and internet, which may be missing: keep the hotel’s address written in Cyrillic."
+   ],
+   [
+    "On foot",
+    "Distances deceive: what looks close on the map is half an hour of avenue. Cross the big junctions by the underpasses."
+   ]
+  ],
+  "costs": [
+   [
+    "Budget",
+    "about €45",
+    "Hostel, self-service canteens, metro and one museum a day."
+   ],
+   [
+    "Mid-range",
+    "about €110",
+    "Central hotel, good restaurants, museums and the odd taxi."
+   ],
+   [
+    "High-end",
+    "from €280",
+    "Hotel on Red Square, Bolshoi stalls and elegant dinners."
+   ]
+  ],
+  "costnote": "Estimates per person per day, flight and visa not included, at about 88 roubles to the euro (31 December 2026). The rate moves a lot, and without cards you must carry everything in cash: allow a margin.",
+  "tips": [
+   [
+    "Money",
+    "Foreign cards do not work, nor do cash machines with yours. Bring cash to change at a bank. Over 10,000 dollars must be declared on arrival; sanctions limit taking euro banknotes from the EU into Russia, so check first."
+   ],
+   [
+    "Visa",
+    "Citizens of the EU and many other countries can get an e-visa: single entry, up to 30 days, ready in four days. British, American, Canadian and Australian citizens should check, as they may need a traditional visa. You need a passport valid for six months and health insurance. The hotel registers your arrival: keep the slip."
+   ],
+   [
+    "Phone and internet",
+    "The mobile network can vanish for hours, and a foreign SIM may have no data at first. Facebook, Instagram and other services are blocked. Download maps and a translator before you go."
+   ],
+   [
+    "Careful what you say",
+    "Criticising the war or the army, even on social media, is a crime with heavy penalties, and phones may be checked at the border. Keep away from protests and gatherings."
+   ],
+   [
+    "Photos",
+    "Never of soldiers, police, sensitive stations, infrastructure or attack damage: it is forbidden. In museums and churches ask first."
+   ],
+   [
+    "Emergencies",
+    "Single number 112. In an alert follow the staff and go down into the metro. Note your embassy’s number: its help may be limited. European-style sockets."
+   ]
+  ],
+  "teaser": "Domes, skyscrapers and a palace-like metro. Travel is currently advised against: read the notice.",
+  "facts": [
+   "3–5 days",
+   "May–June, September",
+   "about €110 a day"
+  ],
+  "src": "1991–2020 averages from Moscow’s VDNKh station. In winter the millimetres include melted snow; the days count rain only.",
+  "places": {
+   "stbasil": [
+    "Russia’s most famous square and the cathedral of coloured onion domes that everyone pictures.",
+    "The square is free, except during ceremonies. St Basil’s costs 2,000 roubles for foreigners, about €23: 10 am to 7 pm in summer, 11 am to 5 pm in winter, closed on the first Wednesday of the month.",
+    "The coloured domes everyone has in mind",
+    "In old Russian the word for red also meant “beautiful”: that is where the name comes from, not from communism. Ivan the Terrible ordered the cathedral to mark his victory over Kazan, and it was built between 1555 and 1561: nine churches pressed together, each with its own dome, and inside not one great nave but a maze of painted chapels. The story goes that the tsar had the architect blinded so he could never build another like it: almost certainly a legend. Across the square is the GUM department store, with its glass roofs. Lenin’s mausoleum, free, opens only on some mornings: restoration is under way, so check it is open."
+   ],
+   "kremlin": [
+    "The fortress from which Russia has been ruled for centuries: golden cathedrals, the tsars’ treasures and the president’s offices.",
+    "Cathedral Square 1,100 roubles (€12), Armoury 1,400 (€16) with a timed entry. Closed on Thursdays; summer 9:30 am-6 pm, winter 10 am-5 pm. It can close without notice for official events.",
+    "Golden cathedrals inside the fortress",
+    "Kremlin means “fortress”: many Russian cities have one, but this is the Kremlin. The red walls, over two kilometres long, are the work of Italian architects summoned by Ivan III at the end of the fifteenth century; Aristotele Fioravanti, from Bologna, built the Dormition Cathedral, where the tsars were crowned. In the square you also find the Tsar Bell, 200 tonnes, which cracked before it ever rang, and a huge cannon never used in war. The Armoury holds thrones, carriages and Fabergé eggs: take the first slot. From outside, the best view is in the evening from the bridge over the Moskva."
+   ],
+   "metro": [
+    "Chandeliers, mosaics and marble underground: the most beautiful stations in the world, for the price of a ticket.",
+    "A ride costs about 75 roubles, under €1, with a Troika card. Open 5:30 am to 1 am. To look at the stations in peace, go after 8 pm or on a Sunday morning.",
+    "Underground palaces for the price of a ride",
+    "It opened in 1935 and was meant to be the “people’s palace”: the propaganda wanted a labourer on the way to work to cross halls fit for a tsar. Komsomolskaya has a yellow ballroom ceiling and eight mosaics of battles. At Mayakovskaya look up: 34 mosaics tell of a day in the Soviet sky; in 1941 it was used as a bomb shelter. At Ploshchad Revolyutsii there are 76 bronze statues: everyone strokes the nose of the border guard’s dog for luck, and it has turned to gold. On the circle line, the brown one, you can see many of them in an hour without ever leaving."
+   ],
+   "bolshoi": [
+    "The temple of ballet, with white columns and Apollo’s chariot on the roof.",
+    "The season runs from September to July. Tickets start at about 3,000 roubles (€34) and the best-known ballets sell out at once: buy only on the theatre’s site, with your passport to hand.",
+    "An evening in the temple of ballet",
+    "The company was born in 1776; the building you see dates from 1825 and was rebuilt after a fire in 1853. Tchaikovsky’s Swan Lake was first performed here in 1877, and the audience was not at all impressed. During the works that ended in 2011 they found the columns were standing almost by a miracle: today the acoustics are back to what they were. The auditorium, six tiers of red and gold, is worth the evening by itself. If you cannot find a seat, look at the New Stage next door: the same artists, lower prices. People dress up, but you do not need evening wear."
+   ],
+   "zaryadye": [
+    "A modern park beside Red Square, with a floating bridge that swings out over the river and back.",
+    "Free, day and night. The bridge may close with ice or bad weather. Come at sunset: the Kremlin and St Basil’s light up together.",
+    "The floating bridge with a Kremlin view",
+    "For forty years the Rossiya hotel stood here, one of the biggest in the world, a concrete block of over 3,000 rooms. Once it was demolished, instead of the usual towers they made a park, opened in 2017 by the American studio that designed New York’s High Line. In a few steps you cross four Russian landscapes: steppe, forest, marsh and tundra. The boomerang-shaped bridge stretches 70 metres over the river with no pillar in the water. Below are a concert hall and a food hall with dishes from the Russian regions, good for lunch. Along Varvarka street, at the edge, stands a row of small old churches."
+   ],
+   "tretyakov": [
+    "The greatest collection of Russian art, from medieval icons to the great portraits of the nineteenth century.",
+    "It costs 700 roubles, about €8. Tuesday to Sunday, 10 am to 9 pm. The New Tretyakov, with the avant-garde, is another building and another 700-rouble ticket.",
+    "A thousand years of Russian art",
+    "Pavel Tretyakov was a textile merchant who bought paintings by Russian artists when hardly anyone rated them; in 1892 he gave the lot to the city, house included. The fairy-tale façade, designed by the painter Vasnetsov, dates from the early twentieth century. Inside look for Rublev’s Trinity, the best-loved Russian icon: there has been much argument about it, because it was handed to the Church, so ask whether it is on show. Then stop before Repin’s Ivan the Terrible clutching the son he has just struck: a painting so powerful that two visitors have attacked it. The district around it, Zamoskvorechye, is full of churches and cafés."
+   ],
+   "pushkin": [
+    "The great museum of European art: ancient Egyptians, Rembrandt and, next door, Impressionists and Matisse.",
+    "The main building costs 700 roubles (€8), the nineteenth and twentieth-century gallery, at number 14, another 700. Closed on Mondays. Several rooms have been under restoration for years: check the site for what is open.",
+    "The Impressionists you did not expect",
+    "It was the idea of Ivan Tsvetaev, father of the poet Marina, and opened in 1912 to show students copies of famous statues: the plaster David is still there. The real pieces came after the revolution, taken from private collectors. The finest belonged to Sergei Shchukin and Ivan Morozov, two Moscow merchants who bought Matisse, Picasso and Gauguin when Paris was still laughing at them. If time is short, go straight to the gallery next door. Opposite is the Cathedral of Christ the Saviour: Stalin had it blown up in 1931, for years a swimming pool took its place, and it was rebuilt in the nineties."
+   ],
+   "arbat": [
+    "The pedestrian street of painters, musicians and souvenirs, with old writers’ houses.",
+    "Always open and free, about a kilometre between two metro stations. To eat, the better places are in the side streets, not on the street itself.",
+    "The pedestrian street of artists and writers",
+    "It is one of the city’s oldest streets, on the road to Smolensk. In the nineteenth century nobles and artists lived here: Pushkin stayed at number 53 when newly married, and the house is now a museum. In the eighties, with perestroika, it was the first to be closed to traffic and filled with guitars and poems: the wall covered in writing for Viktor Tsoi, the rock singer who died at 28, dates from then. Today it is touristy, but step into the courtyards and lanes and you find the low houses and the quiet again. At the end rises one of Stalin’s seven skyscrapers, the Foreign Ministry: it is an official building, so better not to photograph guards and entrances."
+   ],
+   "novodevichy": [
+    "A fortified convent mirrored in a small lake, and beside it the cemetery of great Russians.",
+    "The cemetery is free; the convent museum costs 1,000 roubles, about €11. Sportivnaya metro and ten minutes on foot. The best photo is from the far bank of the pond, towards evening.",
+    "The convent mirrored in its lake",
+    "Founded in 1524, it was also a way of removing inconvenient women: Peter the Great shut up his sister Sophia here, who had ruled in his place, and had her allies hanged outside her windows. It has been a World Heritage Site since 2004. The cemetery next door is a walk through history: Chekhov, Bulgakov, Gogol, Shostakovich, Khrushchev with his half-white, half-black tomb, Yeltsin under a flag of stone. There is a map at the entrance. They say Tchaikovsky thought of Swan Lake while walking round the pond: there is no proof, but on the bank you are happy to believe it."
+   ],
+   "gorky": [
+    "The park where Moscow goes to relax: riverside, bikes, deckchairs in summer and skating in winter.",
+    "Free. In winter the ice rink is paid separately, with skates for hire. From here you can walk along the river to Sparrow Hills, about two hours.",
+    "The riverside park, summer and winter",
+    "It opened in 1928 as a park of culture for the workers, with sport, loudspeakers and rides; for many in the West it is the title of a thriller and the start of a Scorpions song. After years of neglect, in 2011 they removed the rusty rides and the ticket, and Muscovites took it back. The columned gateway, as tall as a block of flats, dates from 1955. Across the road is Muzeon park, where the Soviet statues pulled down in 1991 ended up: Lenin, Stalin with a broken nose and Dzerzhinsky, founder of the secret police. Next to it is the New Tretyakov, with Malevich and Kandinsky."
+   ],
+   "vdnkh": [
+    "A vast Soviet park with temple-like pavilions and golden fountains, and beside it the cosmonauts’ museum.",
+    "The park is free. The Museum of Cosmonautics costs 500 roubles, about €6, closed on Mondays; Thursday and Saturday until 9 pm. The fountains run from late April to October.",
+    "Golden fountains and real rockets",
+    "It was meant to show off the wonders of the Soviet Union: it opened in 1939, and each republic had its own pavilion. The Friendship of Peoples fountain has sixteen golden women, one for each republic of the time. At the end of the avenue stands a Vostok rocket like the one that took Gagarin into space in 1961. Outside, a 107-metre titanium monument traces a rocket’s trail: below it is the museum, with capsules scorched on re-entry, spacesuits and Belka and Strelka, the dogs that came back alive from orbit, now stuffed. Nearby, look too at the Worker and Kolkhoz Woman, 24 metres of steel. Allow half a day and comfortable shoes."
+   ],
+   "kolomenskoye": [
+    "The tsars’ summer estate, with a pointed white church above the river and large apple orchards.",
+    "The park is free; you pay only for the museums. Kolomenskaya metro, twenty minutes from the centre. In May the apple trees bloom, and that is the best moment.",
+    "Apple orchards and the tsars’ white church",
+    "The Church of the Ascension was built in 1532, it is said to celebrate the birth of the future Ivan the Terrible. It is among the first in stone with a tent roof, a 62-metre spire that copies the wooden churches of the north: that is why it is a World Heritage Site. From there the meadow runs down to the river and the city seems far away. Tsar Alexis’s wooden palace, which seventeenth-century visitors called the eighth wonder, fell into ruin and was pulled down under Catherine the Great; the one you see across the park is a reconstruction from 2010. Bring something to eat and do as Russian families do: a blanket on the grass."
+   ],
+   "izmailovo": [
+    "A fairy-tale kremlin, all wood and colours, with the city’s most entertaining flea market.",
+    "Free entry, about 9 am to 9 pm, but the real market is on Saturdays and Sundays until the afternoon. Partizanskaya metro. Bring cash and bargain politely.",
+    "Matryoshkas, samovars and a toy kremlin",
+    "The coloured castle looks ancient but dates from the 2000s: a cheerful invention inspired by the tsars’ residence that stood nearby, where the young Peter the Great learnt to sail. Inside are small museums of bread, vodka and toys. The real fun is the market, though: matryoshkas, shawls and fur hats downstairs, and upstairs the flea stalls, with samovars, Soviet cameras, badges and old postcards. Be careful with antiques: icons and items over a hundred years old may not leave the country, and others need a permit. For lunch have the skewers grilled over charcoal, shashlik."
+   ],
+   "lavra": [
+    "Blue domes with golden stars, monks and pilgrims: the heart of the Russian Church, an hour and a half by train.",
+    "Entry is free, you pay only for the museums inside. Trains from Yaroslavsky station take about an hour and a half and cost a few euros. Cover shoulders and legs; a headscarf for women.",
+    "Blue domes and golden stars, a day trip",
+    "It was founded in the fourteenth century by St Sergius, a hermit who lived in the forest and whom Russians see as their protector. The white walls held out sixteen months against a Polish siege in the seventeenth century. Today it is a living monastery and a World Heritage Site, with dozens of monks and a school for priests: it is not a show, so speak softly and do not photograph people praying. Go into the small Trinity church where the saint lies: there is usually a low chant that never seems to end. The starry Dormition Cathedral was commissioned by Ivan the Terrible. The eighteenth-century bell tower rises over 80 metres. For lunch look for the monks’ honey cakes."
+   ]
+  }
+ },
+ "es": {
+  "notice": {
+   "title": "Antes de nada: hoy se desaconseja este viaje",
+   "text": [
+    "Situación a 31 de diciembre de 2026. Por la guerra contra Ucrania, gobiernos como los de Francia, Reino Unido y Estados Unidos desaconsejan cualquier viaje a Rusia, e Italia recomienda aplazarlos todos. Ha habido ataques con drones también en Moscú.",
+    "No hay vuelos directos desde la Unión Europea, las tarjetas Visa y Mastercard emitidas en el extranjero no funcionan, internet en el móvil se corta a menudo y hace falta visado. Quien también tiene pasaporte ruso se arriesga a ser reclutado. Usa esta guía para conocer la ciudad o para un viaje futuro."
+   ],
+   "link": "Lee las recomendaciones del Ministerio de Asuntos Exteriores",
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx"
+  },
+  "intro": [
+   "Moscú es enorme y teatral: avenidas anchas como ríos, iglesias que parecen pasteles, rascacielos de Stalin y un metro que parece un palacio. Basta doblar la esquina para encontrar un patio silencioso con gatos y abedules.",
+   "En tres días ves la Plaza Roja, los grandes museos y los parques; con cinco añades el monasterio de Sérguiev Posad y la finca de los zares. Es una ciudad que cambia de cara con las estaciones: en verano se vive fuera hasta tarde, en invierno es blanca y brillante."
+  ],
+  "when": [
+   [
+    "Mayo y junio",
+    "El mejor momento: 19-22 grados, manzanos en flor y luz hasta las diez de la noche. Alrededor del 9 de mayo, el Día de la Victoria, el centro se cierra por los desfiles."
+   ],
+   [
+    "Septiembre",
+    "Aire fresco, hojas amarillas en los parques y teatros que reabren. Dura poco: en octubre ya hace frío."
+   ],
+   [
+    "Julio y agosto",
+    "Calor agradable con alguna tormenta. Los moscovitas están en el campo y casi todos los teatros, de pausa."
+   ],
+   [
+    "De diciembre a febrero",
+    "Nieve, luces y patinaje. A menudo se está bajo cero y en diciembre apenas se ve el sol: con la ropa adecuada es mágico."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Larga y embarrada hasta abril; luego en mayo estalla todo a la vez."
+   ],
+   [
+    "Verano",
+    "Suave, con días larguísimos y tormentas rápidas. Lleva paraguas."
+   ],
+   [
+    "Otoño",
+    "Septiembre dorado, luego gris y lluvia hasta la nieve de noviembre."
+   ],
+   [
+    "Invierno",
+    "Nieve casi a diario y hielo. Hacen falta botas, gorro y guantes; en casa hace mucho calor."
+   ]
+  ],
+  "itin": [
+   [
+    "Lo mejor en un día",
+    "Plaza Roja temprano y San Basilio a la apertura, luego las catedrales del Kremlin, que cierra los jueves. Atardecer desde el puente de Zaryadye y por la noche una vuelta por las estaciones más bonitas del metro."
+   ],
+   [
+    "El centro",
+    "Plaza Roja y Kremlin con calma, comida en GUM o en el mercado bajo Zaryadye. Por la noche el Bolshói, si has encontrado entradas."
+   ],
+   [
+    "Arte y río",
+    "La Tretiakov a la apertura, luego el parque Muzeon con las estatuas caídas y el Gorki. Hacia el atardecer, el lago de Novodévichi."
+   ],
+   [
+    "El Moscú soviético",
+    "Las estaciones del metro por la mañana, el museo del espacio y los pabellones de VDNKh. Si es sábado o domingo empieza por Izmáilovo, que cierra antes."
+   ],
+   [
+    "El monasterio de las estrellas",
+    "Tren a primera hora a Sérguiev Posad, visita con calma y vuelta por la tarde."
+   ],
+   [
+    "Impresionistas y manzanos",
+    "El Pushkin y la galería de al lado, un paseo por el Viejo Arbat y luego en metro a Kolómenskoye, para acabar junto al río."
+   ]
+  ],
+  "zones": [
+   "A pie de la Plaza Roja, entre restaurantes y callejones antiguos. La opción más cómoda la primera vez.",
+   "Al otro lado del río, junto a la Tretiakov: iglesias, cafés y calles tranquilas.",
+   "Céntrico y bien comunicado, con muchos hoteles en edificios históricos.",
+   "El barrio elegante de Bulgákov, con los mejores locales de la ciudad. Caro.",
+   "Cerca de las tres grandes estaciones: práctico para los trenes, sin encanto.",
+   "Los grandes hoteles de los Juegos de 1980: baratos, a veinte minutos de metro."
+  ],
+  "food": [
+   "Sopa de remolacha con carne y nata agria. Nació en Ucrania, pero aquí está en todas las cartas.",
+   "Raviolis siberianos rellenos de carne, con mantequilla o nata agria. Lo que pide el cuerpo tras el frío.",
+   "Crepes finas, dulces o con salmón y huevas. En febrero hay una semana de fiesta dedicada a ellas.",
+   "Bollos rellenos de col, carne, patata o manzana, para comer por la calle.",
+   "Tortitas de queso fresco con mermelada: el mejor desayuno.",
+   "Pan georgiano lleno de queso y huevo. La cocina georgiana es la favorita de los moscovitas: pruébala.",
+   "Tarta de miel en capas finísimas, con crema. Vuela.",
+   "Bebida de pan de centeno fermentado, apenas alcohólica y algo ácida. En verano se toma helada."
+  ],
+  "foodtip": "En bares y restaurantes se suele dejar un 10%, en efectivo. Para gastar poco busca las stolovaya, comedores de autoservicio al estilo soviético, y los menús de mediodía, llamados business lunch. Mejor no beber agua del grifo.",
+  "move": [
+   [
+    "Cómo se llega",
+    "No hay vuelos directos desde la Unión Europea: se pasa por Estambul, Belgrado, Ereván, Dubái o El Cairo. Los aeropuertos de Moscú pueden cerrar durante horas si hay una alerta: evita las conexiones justas."
+   ],
+   [
+    "Desde el aeropuerto",
+    "El tren Aeroexpress cuesta unos 500 rublos, cerca de 6 €. Un taxi con la app Yandex Go suele costar entre 1.000 y 3.000 rublos: ignora a quien se te acerque en llegadas."
+   ],
+   [
+    "Metro",
+    "La mejor forma: un tren cada dos minutos, de 5:30 a 1. Compra una tarjeta Troika en efectivo. Los carteles están también en alfabeto latino."
+   ],
+   [
+    "Taxi con app",
+    "Baratos, pero la app pide un número e internet, que puede faltar: lleva escrita la dirección del hotel en cirílico."
+   ],
+   [
+    "A pie",
+    "Las distancias engañan: lo que en el mapa parece cerca es media hora de avenida. Los grandes cruces se pasan por los pasos subterráneos."
+   ]
+  ],
+  "costs": [
+   [
+    "Económico",
+    "unos 45 €",
+    "Hostal, comedores de autoservicio, metro y un museo al día."
+   ],
+   [
+    "Medio",
+    "unos 110 €",
+    "Hotel céntrico, buenos restaurantes, museos y algún taxi."
+   ],
+   [
+    "Alto",
+    "desde 280 €",
+    "Hotel en la Plaza Roja, Bolshói en platea y cenas elegantes."
+   ]
+  ],
+  "costnote": "Estimaciones por persona y día, sin vuelo ni visado, con un euro a unos 88 rublos (31 de diciembre de 2026). El cambio se mueve mucho, y sin tarjetas hay que llevarlo todo en efectivo: calcula un margen.",
+  "tips": [
+   [
+    "Dinero",
+    "Las tarjetas extranjeras no funcionan, ni los cajeros con la tuya. Lleva efectivo para cambiar en un banco. Más de 10.000 dólares se declaran al llegar; por las sanciones hay límites para sacar billetes de euro de la UE hacia Rusia, compruébalos antes."
+   ],
+   [
+    "Visado",
+    "Los ciudadanos de la Unión Europea y de otros países pueden pedir el visado electrónico: una entrada, hasta 30 días, listo en cuatro días. Hace falta un pasaporte válido seis meses y seguro médico. El hotel registra tu llegada: guarda el comprobante."
+   ],
+   [
+    "Teléfono e internet",
+    "La red móvil puede desaparecer durante horas, y una SIM extranjera puede no tener datos al principio. Facebook, Instagram y otros servicios están bloqueados. Descarga mapas y traductor antes de salir."
+   ],
+   [
+    "Cuidado con lo que dices",
+    "Criticar la guerra o al ejército, incluso en redes, es un delito con penas duras, y en la frontera pueden revisar el teléfono. Mantente lejos de manifestaciones y aglomeraciones."
+   ],
+   [
+    "Fotos",
+    "Nunca a militares, policía, estaciones sensibles, infraestructuras o daños de ataques: está prohibido. En museos e iglesias pregunta antes."
+   ],
+   [
+    "Emergencias",
+    "Número único 112. Si hay alerta sigue al personal y baja al metro. Apunta el teléfono de tu embajada e inscribe el viaje en su registro de viajeros. Enchufes como en Europa."
+   ]
+  ],
+  "teaser": "Cúpulas, rascacielos y un metro de palacio. Hoy se desaconseja el viaje: lee el aviso.",
+  "facts": [
+   "3–5 días",
+   "mayo–junio, septiembre",
+   "unos 110 € al día"
+  ],
+  "src": "Medias 1991–2020 de la estación VDNKh de Moscú. En invierno los milímetros incluyen la nieve fundida; los días cuentan solo la lluvia.",
+  "places": {
+   "stbasil": [
+    "La plaza más famosa de Rusia y la catedral de cúpulas de colores que todos tienen en la cabeza.",
+    "La plaza es gratis, salvo ceremonias. San Basilio cuesta 2.000 rublos para extranjeros, unos 23 €: en verano de 10 a 19, en invierno de 11 a 17, cerrada el primer miércoles del mes.",
+    "Las cúpulas de colores que todos conocen",
+    "Roja, en ruso antiguo, también quería decir «bella»: de ahí viene el nombre, no del comunismo. Iván el Terrible mandó hacer la catedral por la victoria sobre Kazán, y se construyó entre 1555 y 1561: son nueve iglesias apretadas, cada una con su cúpula, y dentro no hay una gran nave sino un laberinto de capillas pintadas. Se cuenta que el zar mandó cegar al arquitecto para que no hiciera otra igual: casi seguro es una leyenda. Enfrente están los grandes almacenes GUM, con sus techos de cristal. En el mausoleo de Lenin, gratis, solo se entra algunas mañanas: hay obras de restauración, comprueba que esté abierto."
+   ],
+   "kremlin": [
+    "La fortaleza desde la que se gobierna Rusia desde hace siglos: catedrales doradas, tesoros de los zares y despachos del presidente.",
+    "Plaza de las Catedrales 1.100 rublos (12 €), Armería 1.400 (16 €) con hora fija. Cerrado los jueves; en verano 9:30-18, en invierno 10-17. Puede cerrar sin aviso por actos oficiales.",
+    "Catedrales de oro dentro de la fortaleza",
+    "Kremlin significa «fortaleza»: hay uno en muchas ciudades rusas, pero este es el Kremlin. Las murallas rojas, de más de dos kilómetros, son obra de arquitectos italianos llamados por Iván III a finales del siglo XV; Aristotele Fioravanti, de Bolonia, construyó la catedral de la Dormición, donde se coronaba a los zares. En la plaza está también la Campana del Zar, de 200 toneladas, que se rompió antes de sonar, y un cañón enorme que nunca se usó en la guerra. La Armería guarda tronos, carrozas y huevos de Fabergé: coge el primer turno. Desde fuera, la mejor vista es de noche desde el puente sobre el Moscova."
+   ],
+   "metro": [
+    "Lámparas de araña, mosaicos y mármol bajo tierra: las estaciones más bonitas del mundo por lo que cuesta un billete.",
+    "Un viaje cuesta unos 75 rublos, menos de 1 €, con la tarjeta Troika. Abierto de 5:30 a 1. Para mirar las estaciones con calma ve después de las 20 o el domingo por la mañana.",
+    "Palacios bajo tierra por un billete",
+    "Se inauguró en 1935 y debía ser el «palacio del pueblo»: la propaganda quería que un obrero, de camino al trabajo, cruzara salas dignas de un zar. Komsomolskaya tiene un techo amarillo de salón de baile y ocho mosaicos de batallas. En Mayakovskaya levanta la vista: 34 mosaicos cuentan un día en el cielo soviético; en 1941 sirvió de refugio contra las bombas. En Ploshchad Revolyutsii hay 76 estatuas de bronce: todos tocan el hocico del perro del guardia de frontera, para tener suerte, y ha quedado dorado. Con la línea circular, la marrón, ves muchas en una hora sin salir nunca."
+   ],
+   "bolshoi": [
+    "El templo del ballet, con columnas blancas y la cuadriga de Apolo en el tejado.",
+    "La temporada va de septiembre a julio. Las entradas empiezan en unos 3.000 rublos (34 €) y para los ballets más famosos vuelan: compra solo en la web del teatro, con el pasaporte a mano.",
+    "Una noche en el templo del ballet",
+    "La compañía nació en 1776; el edificio que ves es de 1825, rehecho tras un incendio en 1853. Aquí se estrenó en 1877 El lago de los cisnes de Chaikovski, y al público no le entusiasmó nada. Durante las obras terminadas en 2011 descubrieron que las columnas se sostenían casi de milagro: hoy la acústica vuelve a ser la de antes. La sala, seis pisos de rojo y oro, vale por sí sola la noche. Si no encuentras sitio, mira la Escena Nueva, al lado: los mismos artistas, precios más bajos. La gente se arregla, pero no hace falta traje de noche."
+   ],
+   "zaryadye": [
+    "Un parque moderno junto a la Plaza Roja, con un puente flotante que sale sobre el río y vuelve.",
+    "Gratis, día y noche. El puente puede cerrar con hielo o mal tiempo. Ven al atardecer: el Kremlin y San Basilio se iluminan a la vez.",
+    "El puente flotante con vistas al Kremlin",
+    "Aquí estuvo durante cuarenta años el hotel Rossiya, uno de los más grandes del mundo, un bloque de hormigón de más de 3.000 habitaciones. Una vez derribado, en lugar de los rascacielos de siempre hicieron un parque, abierto en 2017 por el estudio estadounidense que diseñó la High Line de Nueva York. En pocos pasos cruzas cuatro paisajes rusos: estepa, bosque, pantano y tundra. El puente, con forma de bumerán, se estira 70 metros sobre el río sin ningún pilar en el agua. Debajo hay una sala de conciertos y un mercado con cocina de las regiones rusas, bueno para comer. En el borde, por la calle Varvarka, se alinean pequeñas iglesias antiguas."
+   ],
+   "tretyakov": [
+    "La mayor colección de arte ruso, de los iconos medievales a los grandes retratos del siglo XIX.",
+    "Cuesta 700 rublos, unos 8 €. De martes a domingo de 10 a 21. La Nueva Tretiakov, con las vanguardias, es otro edificio y otra entrada de 700 rublos.",
+    "Mil años de arte ruso en un museo",
+    "Pável Tretiakov era un comerciante de telas que compraba cuadros de pintores rusos cuando casi nadie los valoraba; en 1892 lo regaló todo a la ciudad, casa incluida. La fachada de cuento, dibujada por el pintor Vasnetsov, es de principios del siglo XX. Dentro busca la Trinidad de Rubliov, el icono ruso más querido: se ha discutido mucho, porque fue entregado a la Iglesia, así que pregunta si está expuesto. Luego detente ante Iván el Terrible abrazando al hijo al que acaba de golpear, de Repin: un cuadro tan fuerte que dos visitantes lo atacaron. El barrio de alrededor, Zamoskvorechie, está lleno de iglesias y cafés."
+   ],
+   "pushkin": [
+    "El gran museo de arte europeo: antiguos egipcios, Rembrandt y, al lado, impresionistas y Matisse.",
+    "El edificio principal cuesta 700 rublos (8 €); la galería de los siglos XIX y XX, en el número 14, otros 700. Cerrado los lunes. Varias salas llevan años en obras: mira en la web qué está abierto.",
+    "Los impresionistas que no te esperas",
+    "Lo impulsó Iván Tsvetáiev, padre de la poeta Marina, y abrió en 1912 para enseñar a los estudiantes copias de las estatuas famosas: el David de yeso sigue ahí. Las piezas auténticas llegaron tras la revolución, quitadas a coleccionistas privados. Las mejores eran de Serguéi Shchukin e Iván Morózov, dos comerciantes de Moscú que compraban Matisse, Picasso y Gauguin cuando en París aún se reían de ellos. Si tienes poco tiempo, ve directo a la galería de al lado. Enfrente está la catedral de Cristo Salvador: Stalin la voló en 1931, durante años hubo allí una piscina, y se rehízo en los noventa."
+   ],
+   "arbat": [
+    "La calle peatonal de pintores, músicos y recuerdos, con viejas casas de escritores.",
+    "Siempre abierta y gratis, cerca de un kilómetro entre dos estaciones de metro. Para comer, los mejores sitios están en las calles laterales, no en la propia calle.",
+    "La calle peatonal de artistas y escritores",
+    "Es una de las calles más antiguas de la ciudad, en el camino a Smolensk. En el siglo XIX vivían aquí nobles y artistas: en el número 53 estuvo Pushkin recién casado, y la casa es hoy un museo. En los ochenta, con la perestroika, fue la primera en hacerse peatonal y se llenó de guitarras y poemas: el muro cubierto de pintadas por Víktor Tsoi, el cantante de rock muerto a los 28 años, es de entonces. Hoy es turística, pero si entras en los patios y callejones vuelves a encontrar las casas bajas y el silencio. Al fondo asoma uno de los siete rascacielos de Stalin, el Ministerio de Exteriores: es un edificio oficial, mejor no fotografiar guardias ni entradas."
+   ],
+   "novodevichy": [
+    "Un convento fortificado que se refleja en un pequeño lago, y al lado el cementerio de los grandes rusos.",
+    "El cementerio es gratis; el museo del convento cuesta 1.000 rublos, unos 11 €. Metro Sportivnaya y diez minutos a pie. La mejor foto es desde la otra orilla, hacia el atardecer.",
+    "El convento que se refleja en el lago",
+    "Fundado en 1524, servía también para apartar a las mujeres incómodas: Pedro el Grande encerró aquí a su hermana Sofía, que había gobernado en su lugar, e hizo ahorcar a sus aliados delante de sus ventanas. Desde 2004 es Patrimonio de la Humanidad. El cementerio de al lado es un paseo por la historia: Chéjov, Bulgákov, Gógol, Shostakóvich, Jruschov con su tumba mitad blanca y mitad negra, Yeltsin bajo una bandera de piedra. En la entrada hay un mapa. Se cuenta que Chaikovski, paseando alrededor del lago, pensó en El lago de los cisnes: no hay pruebas, pero en la orilla uno se lo cree con gusto."
+   ],
+   "gorky": [
+    "El parque donde Moscú va a relajarse: ribera, bicis, tumbonas en verano y patinaje en invierno.",
+    "Gratis. En invierno la pista de hielo se paga aparte, con alquiler de patines. Desde aquí se camina junto al río hasta las colinas de los Gorriones, unas dos horas.",
+    "El parque del río, en verano e invierno",
+    "Abrió en 1928 como parque de la cultura para los trabajadores, con deporte, altavoces y atracciones; para muchos en Occidente es el título de una novela negra y el principio de una canción de Scorpions. Tras años de abandono, en 2011 quitaron las atracciones oxidadas y la entrada, y los moscovitas lo recuperaron. El pórtico de columnas, alto como un edificio, es de 1955. Al otro lado de la calle está el parque Muzeon, adonde fueron a parar las estatuas soviéticas derribadas en 1991: Lenin, Stalin con la nariz rota y Dzerzhinski, fundador de la policía secreta. Al lado está la Nueva Tretiakov, con Malévich y Kandinski."
+   ],
+   "vdnkh": [
+    "Un enorme parque soviético con pabellones como templos y fuentes doradas, y al lado el museo de los cosmonautas.",
+    "El parque es gratis. El Museo de la Cosmonáutica cuesta 500 rublos, unos 6 €, cerrado los lunes; jueves y sábado hasta las 21. Las fuentes funcionan de finales de abril a octubre.",
+    "Fuentes doradas y cohetes de verdad",
+    "Debía enseñar las maravillas de la Unión Soviética: abrió en 1939, y cada república tenía su pabellón. La fuente de la Amistad de los Pueblos tiene dieciséis mujeres doradas, una por cada república de entonces. Al fondo de la avenida hay un cohete Vostok, como el que llevó a Gagarin al espacio en 1961. Fuera, un monumento de titanio de 107 metros dibuja la estela de un cohete: debajo está el museo, con cápsulas quemadas por la reentrada, trajes y Belka y Strelka, las perras que volvieron vivas de la órbita, hoy disecadas. Cerca, mira también El obrero y la koljosiana, 24 metros de acero. Calcula medio día y calzado cómodo."
+   ],
+   "kolomenskoye": [
+    "La finca de verano de los zares, con una iglesia blanca y puntiaguda sobre el río y grandes manzanales.",
+    "El parque es gratis; solo se pagan los museos. Metro Kolomenskaya, veinte minutos desde el centro. En mayo florecen los manzanos, y es el mejor momento.",
+    "Los manzanos y la iglesia blanca del zar",
+    "La iglesia de la Ascensión se construyó en 1532, se dice que para celebrar el nacimiento del futuro Iván el Terrible. Es de las primeras de piedra con tejado en forma de tienda, una aguja de 62 metros que imita las iglesias de madera del norte: por eso es Patrimonio de la Humanidad. Desde allí el prado baja hasta el río y la ciudad parece lejos. El palacio de madera del zar Alejo, que los visitantes del siglo XVII llamaban la octava maravilla, se arruinó y fue derribado con Catalina la Grande; el que ves al otro lado del parque es una reconstrucción de 2010. Lleva algo de comer y haz como las familias rusas: una manta en la hierba."
+   ],
+   "izmailovo": [
+    "Un kremlin de cuento, todo madera y colores, con el rastro más divertido de la ciudad.",
+    "Entrada gratis, de 9 a 21 aproximadamente, pero el mercado de verdad es el sábado y el domingo hasta la tarde. Metro Partizanskaya. Lleva efectivo y regatea con educación.",
+    "Matrioskas, samovares y un kremlin de cuento",
+    "El castillo de colores parece antiguo, pero es de los años 2000: una invención alegre, inspirada en la residencia de los zares que estaba por aquí, donde el joven Pedro el Grande aprendió a navegar. Dentro hay pequeños museos del pan, del vodka y de los juguetes. Lo mejor es el mercado: matrioskas, chales y gorros de piel abajo, y arriba los puestos de segunda mano, con samovares, cámaras soviéticas, insignias y postales viejas. Cuidado con las antigüedades: los iconos y las piezas de más de cien años no pueden salir del país, y otras necesitan permiso. Para comer, pide las brochetas a la brasa, los shashlik."
+   ],
+   "lavra": [
+    "Cúpulas azules con estrellas de oro, monjes y peregrinos: el corazón de la Iglesia rusa, a una hora y media en tren.",
+    "La entrada es gratis, solo se pagan los museos de dentro. Trenes desde la estación Yaroslavsky, cerca de hora y media y pocos euros. Hombros y piernas cubiertos; las mujeres, un pañuelo.",
+    "Cúpulas azules y estrellas de oro, en el día",
+    "Lo fundó en el siglo XIV san Sergio, un ermitaño que vivía en el bosque y al que los rusos consideran su protector. Las murallas blancas resistieron dieciséis meses el asedio polaco, en el siglo XVII. Hoy es un monasterio vivo, Patrimonio de la Humanidad, con decenas de monjes y una escuela de sacerdotes: no es un decorado, así que habla bajo y no fotografíes a quien reza. Entra en la pequeña iglesia de la Trinidad, donde descansa el santo: suele oírse un canto en voz baja que no acaba nunca. La catedral de la Dormición, la de las estrellas, la encargó Iván el Terrible. El campanario del siglo XVIII pasa de los 80 metros. Para comer busca los dulces de miel de los monjes."
+   ]
+  }
+ },
+ "fr": {
+  "notice": {
+   "title": "Avant tout : ce voyage est aujourd’hui déconseillé",
+   "text": [
+    "Situation au 31 décembre 2026. En raison de la guerre contre l’Ukraine, la France déconseille formellement tout déplacement en Russie, comme le Royaume-Uni et les États-Unis ; l’Italie recommande de reporter tous les voyages. Des attaques de drones ont aussi touché Moscou.",
+    "Il n’y a pas de vol direct depuis l’Union européenne, les cartes Visa et Mastercard émises à l’étranger ne fonctionnent pas, l’internet mobile est souvent coupé et il faut un visa. Toute personne ayant aussi la nationalité russe risque d’être enrôlée. Servez-vous de ce guide pour découvrir la ville ou préparer un voyage futur."
+   ],
+   "link": "Lire les conseils à jour de France Diplomatie",
+   "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/russie/"
+  },
+  "intro": [
+   "Moscou est immense et théâtrale : des avenues larges comme des fleuves, des églises qui ressemblent à des gâteaux, les gratte-ciel de Staline et un métro aux allures de palais. Au coin de la rue, on tombe sur une cour silencieuse avec des chats et des bouleaux.",
+   "En trois jours, on voit la place Rouge, les grands musées et les parcs ; avec cinq, on ajoute le monastère de Serguiev Possad et le domaine des tsars. La ville change de visage avec les saisons : l’été, on vit dehors jusque tard, l’hiver, elle est blanche et scintillante."
+  ],
+  "when": [
+   [
+    "Mai et juin",
+    "Le meilleur moment : 19-22 degrés, pommiers en fleurs et lumière jusqu’à dix heures du soir. Autour du 9 mai, jour de la Victoire, le centre ferme pour les défilés."
+   ],
+   [
+    "Septembre",
+    "Air frais, feuilles jaunes dans les parcs et théâtres qui rouvrent. C’est court : dès octobre, il fait déjà froid."
+   ],
+   [
+    "Juillet et août",
+    "Chaleur agréable avec quelques orages. Les Moscovites sont à la campagne et presque tous les théâtres font relâche."
+   ],
+   [
+    "De décembre à février",
+    "Neige, lumières et patinage. Il fait souvent sous zéro et en décembre on voit à peine le soleil : bien couvert, c’est magique."
+   ]
+  ],
+  "seasons": [
+   [
+    "Printemps",
+    "Long et boueux jusqu’en avril, puis en mai tout éclate d’un coup."
+   ],
+   [
+    "Été",
+    "Doux, avec de très longues journées et des orages rapides. Prenez un parapluie."
+   ],
+   [
+    "Automne",
+    "Septembre doré, puis gris et pluie jusqu’à la neige de novembre."
+   ],
+   [
+    "Hiver",
+    "Neige presque chaque jour et gel. Il faut bottes, bonnet et gants ; à l’intérieur, il fait très chaud."
+   ]
+  ],
+  "itin": [
+   [
+    "L’essentiel en une journée",
+    "La place Rouge tôt et Saint-Basile à l’ouverture, puis les cathédrales du Kremlin, fermé le jeudi. Coucher du soleil depuis le pont de Zaryadye et, le soir, un tour des plus belles stations de métro."
+   ],
+   [
+    "Le centre",
+    "Place Rouge et Kremlin sans se presser, déjeuner au GUM ou dans la halle sous Zaryadye. Le soir, le Bolchoï, si vous avez trouvé des billets."
+   ],
+   [
+    "Art et fleuve",
+    "La Tretiakov à l’ouverture, puis le parc Mouzeon avec ses statues déchues et le parc Gorki. Vers le soir, le lac de Novodievitchi."
+   ],
+   [
+    "Le Moscou soviétique",
+    "Les stations de métro le matin, le musée de l’Espace et les pavillons de VDNKh. Le samedi ou le dimanche, commencez par Izmaïlovo, qui ferme plus tôt."
+   ],
+   [
+    "Le monastère aux étoiles",
+    "Train tôt le matin pour Serguiev Possad, visite tranquille et retour dans l’après-midi."
+   ],
+   [
+    "Impressionnistes et vergers",
+    "Le Pouchkine et la galerie voisine, une promenade sur le Vieil Arbat, puis le métro jusqu’à Kolomenskoïe pour finir au bord du fleuve."
+   ]
+  ],
+  "zones": [
+   "À pied de la place Rouge, entre restaurants et vieilles ruelles. Le choix le plus pratique pour une première fois.",
+   "De l’autre côté du fleuve, près de la Tretiakov : églises, cafés et rues calmes.",
+   "Central et bien relié, avec beaucoup d’hôtels dans des immeubles anciens.",
+   "Le quartier élégant de Boulgakov, avec les meilleures adresses de la ville. Cher.",
+   "Près des trois grandes gares : pratique pour les trains, sans charme.",
+   "Les grands hôtels des Jeux de 1980 : bon marché, à vingt minutes de métro."
+  ],
+  "food": [
+   "Soupe de betterave avec viande et crème aigre. Elle est née en Ukraine, mais figure ici sur toutes les cartes.",
+   "Raviolis sibériens farcis de viande, au beurre ou à la crème aigre. Le plat qu’on veut après le froid.",
+   "Crêpes fines, sucrées ou au saumon et aux œufs de poisson. En février, une semaine de fête leur est consacrée.",
+   "Petits pains farcis au chou, à la viande, à la pomme de terre ou à la pomme, à manger dans la rue.",
+   "Galettes de fromage frais à la confiture : le meilleur petit déjeuner.",
+   "Pain géorgien plein de fromage et d’œuf. La cuisine géorgienne est la préférée des Moscovites : goûtez-la.",
+   "Gâteau au miel en couches très fines, avec de la crème. Il disparaît aussitôt.",
+   "Boisson de pain de seigle fermenté, à peine alcoolisée et un peu acide. L’été, on la boit glacée."
+  ],
+  "foodtip": "Dans les cafés et restaurants, on laisse en général 10 %, en liquide. Pour dépenser peu, cherchez les stolovaïa, cantines en libre-service de style soviétique, et les menus de midi appelés business lunch. Mieux vaut éviter l’eau du robinet.",
+  "move": [
+   [
+    "Comment y aller",
+    "Pas de vol direct depuis l’Union européenne : on passe par Istanbul, Belgrade, Erevan, Dubaï ou Le Caire. Les aéroports de Moscou peuvent fermer pendant des heures en cas d’alerte : évitez les correspondances serrées."
+   ],
+   [
+    "Depuis l’aéroport",
+    "Le train Aeroexpress coûte autour de 500 roubles, environ 6 €. Un taxi avec l’appli Yandex Go revient en général à 1 000-3 000 roubles : ignorez ceux qui vous abordent aux arrivées."
+   ],
+   [
+    "Métro",
+    "Le meilleur moyen : une rame toutes les deux minutes, de 5 h 30 à 1 h. Achetez une carte Troïka en liquide. Les panneaux sont aussi en alphabet latin."
+   ],
+   [
+    "Taxi par appli",
+    "Bon marché, mais l’appli demande un numéro et internet, qui peut manquer : gardez l’adresse de l’hôtel écrite en cyrillique."
+   ],
+   [
+    "À pied",
+    "Les distances trompent : ce qui paraît proche sur le plan, c’est une demi-heure d’avenue. Les grands carrefours se passent par les souterrains."
+   ]
+  ],
+  "costs": [
+   [
+    "Économique",
+    "environ 45 €",
+    "Auberge, cantines en libre-service, métro et un musée par jour."
+   ],
+   [
+    "Moyen",
+    "environ 110 €",
+    "Hôtel central, bons restaurants, musées et quelques taxis."
+   ],
+   [
+    "Élevé",
+    "dès 280 €",
+    "Hôtel sur la place Rouge, Bolchoï à l’orchestre et dîners élégants."
+   ]
+  ],
+  "costnote": "Estimations par personne et par jour, hors vol et visa, avec un euro à environ 88 roubles (31 décembre 2026). Le cours bouge beaucoup, et sans carte il faut tout emporter en liquide : prévoyez une marge.",
+  "tips": [
+   [
+    "Argent",
+    "Les cartes étrangères ne fonctionnent pas, ni les distributeurs avec la vôtre. Emportez du liquide à changer en banque. Au-delà de 10 000 dollars, il faut le déclarer à l’arrivée ; les sanctions limitent la sortie de billets en euros de l’UE vers la Russie, vérifiez avant."
+   ],
+   [
+    "Visa",
+    "Les citoyens de l’Union européenne et d’autres pays peuvent demander le visa électronique : une entrée, jusqu’à 30 jours, prêt en quatre jours. Il faut un passeport valable six mois et une assurance santé. L’hôtel enregistre votre arrivée : gardez le reçu."
+   ],
+   [
+    "Téléphone et internet",
+    "Le réseau mobile peut disparaître pendant des heures, et une SIM étrangère peut ne pas avoir de données au début. Facebook, Instagram et d’autres services sont bloqués. Téléchargez cartes et traducteur avant de partir."
+   ],
+   [
+    "Prudence dans les propos",
+    "Critiquer la guerre ou l’armée, même sur les réseaux, est un délit lourdement puni, et le téléphone peut être contrôlé à la frontière. Restez loin des manifestations et des rassemblements."
+   ],
+   [
+    "Photos",
+    "Jamais de militaires, de policiers, de gares sensibles, d’infrastructures ni de dégâts d’attaques : c’est interdit. Dans les musées et les églises, demandez d’abord."
+   ],
+   [
+    "Urgences",
+    "Numéro unique 112. En cas d’alerte, suivez le personnel et descendez dans le métro. Notez le numéro de votre ambassade et inscrivez-vous sur Ariane. Prises comme en Europe."
+   ]
+  ],
+  "teaser": "Bulbes, gratte-ciel et métro de palais. Voyage déconseillé aujourd’hui : lisez l’avis.",
+  "facts": [
+   "3–5 jours",
+   "mai–juin, septembre",
+   "environ 110 € par jour"
+  ],
+  "src": "Moyennes 1991–2020 de la station VDNKh de Moscou. L’hiver, les millimètres comprennent la neige fondue ; les jours ne comptent que la pluie.",
+  "places": {
+   "stbasil": [
+    "La place la plus célèbre de Russie et la cathédrale aux bulbes colorés que tout le monde a en tête.",
+    "La place est gratuite, sauf cérémonies. Saint-Basile coûte 2 000 roubles pour les étrangers, environ 23 € : de 10 h à 19 h l’été, de 11 h à 17 h l’hiver, fermée le premier mercredi du mois.",
+    "Les bulbes colorés que tout le monde connaît",
+    "En russe ancien, le mot « rouge » voulait aussi dire « belle » : le nom vient de là, pas du communisme. Ivan le Terrible fit bâtir la cathédrale après sa victoire sur Kazan, entre 1555 et 1561 : neuf églises serrées l’une contre l’autre, chacune avec son bulbe, et à l’intérieur non pas une grande nef mais un labyrinthe de chapelles peintes. On raconte que le tsar fit aveugler l’architecte pour qu’il ne refasse jamais la même : c’est presque sûrement une légende. En face, les grands magasins GUM et leurs verrières. Le mausolée de Lénine, gratuit, n’ouvre que certains matins : des travaux sont en cours, vérifiez qu’il est ouvert."
+   ],
+   "kremlin": [
+    "La forteresse d’où la Russie est gouvernée depuis des siècles : cathédrales dorées, trésors des tsars et bureaux du président.",
+    "Place des Cathédrales 1 100 roubles (12 €), palais des Armures 1 400 (16 €) à heure fixe. Fermé le jeudi ; l’été 9 h 30-18 h, l’hiver 10 h-17 h. Peut fermer sans préavis pour des cérémonies officielles.",
+    "Des cathédrales d’or dans la forteresse",
+    "Kremlin veut dire « forteresse » : bien des villes russes en ont un, mais celui-ci est le Kremlin. Les murailles rouges, longues de plus de deux kilomètres, sont l’œuvre d’architectes italiens appelés par Ivan III à la fin du XVe siècle ; Aristotele Fioravanti, de Bologne, bâtit la cathédrale de la Dormition, où l’on couronnait les tsars. Sur la place se trouve aussi la Reine des cloches, 200 tonnes, fêlée avant d’avoir sonné, et un canon énorme qui n’a jamais servi à la guerre. Le palais des Armures conserve trônes, carrosses et œufs de Fabergé : prenez le premier créneau. De l’extérieur, la plus belle vue est le soir, depuis le pont sur la Moskova."
+   ],
+   "metro": [
+    "Lustres, mosaïques et marbres sous terre : les plus belles stations du monde, pour le prix d’un ticket.",
+    "Un trajet coûte environ 75 roubles, moins de 1 €, avec la carte Troïka. Ouvert de 5 h 30 à 1 h. Pour regarder les stations tranquillement, allez-y après 20 h ou le dimanche matin.",
+    "Des palais sous terre au prix d’un ticket",
+    "Il ouvrit en 1935 et devait être le « palais du peuple » : la propagande voulait qu’un ouvrier, en allant travailler, traverse des salles dignes d’un tsar. Komsomolskaïa a un plafond jaune de salle de bal et huit mosaïques de batailles. À Maïakovskaïa, levez les yeux : 34 mosaïques racontent une journée dans le ciel soviétique ; en 1941, la station servit d’abri contre les bombes. À Plochtchad Revolioutsii, il y a 76 statues de bronze : chacun touche le museau du chien du garde-frontière pour la chance, et il est devenu doré. Avec la ligne circulaire, la marron, on en voit beaucoup en une heure sans jamais sortir."
+   ],
+   "bolshoi": [
+    "Le temple du ballet, avec ses colonnes blanches et le quadrige d’Apollon sur le toit.",
+    "La saison va de septembre à juillet. Les billets commencent vers 3 000 roubles (34 €) et les ballets les plus connus partent aussitôt : achetez seulement sur le site du théâtre, passeport à la main.",
+    "Une soirée au temple du ballet",
+    "La troupe est née en 1776 ; le bâtiment que l’on voit date de 1825 et fut refait après un incendie en 1853. C’est ici que Le Lac des cygnes de Tchaïkovski fut créé en 1877, et le public n’en fut pas du tout enthousiaste. Pendant les travaux achevés en 2011, on découvrit que les colonnes tenaient presque par miracle : l’acoustique a retrouvé aujourd’hui sa qualité d’antan. La salle, six étages de rouge et d’or, vaut la soirée à elle seule. Si c’est complet, regardez la Nouvelle Scène, à côté : mêmes artistes, prix plus bas. On s’habille bien, sans qu’il faille une tenue de soirée."
+   ],
+   "zaryadye": [
+    "Un parc moderne près de la place Rouge, avec un pont flottant qui s’avance au-dessus du fleuve et revient.",
+    "Gratuit, jour et nuit. Le pont peut fermer en cas de verglas ou de mauvais temps. Venez au coucher du soleil : le Kremlin et Saint-Basile s’allument ensemble.",
+    "Le pont flottant avec vue sur le Kremlin",
+    "Pendant quarante ans se dressait ici l’hôtel Rossia, l’un des plus grands du monde, un bloc de béton de plus de 3 000 chambres. Après sa démolition, au lieu des tours habituelles, on a fait un parc, ouvert en 2017 par l’agence américaine qui a dessiné la High Line de New York. En quelques pas, on traverse quatre paysages russes : steppe, forêt, marais et toundra. Le pont en forme de boomerang s’étire sur 70 mètres au-dessus du fleuve sans aucun pilier dans l’eau. En dessous, une salle de concert et une halle avec la cuisine des régions russes, bonne adresse pour déjeuner. En bordure, rue Varvarka, s’alignent de petites églises anciennes."
+   ],
+   "tretyakov": [
+    "La plus grande collection d’art russe, des icônes médiévales aux grands portraits du XIXe siècle.",
+    "Entrée : 700 roubles, environ 8 €. Du mardi au dimanche, de 10 h à 21 h. La Nouvelle Tretiakov, avec les avant-gardes, est un autre bâtiment et un autre billet à 700 roubles.",
+    "Mille ans d’art russe dans un musée",
+    "Pavel Tretiakov était un marchand de tissus qui achetait des tableaux de peintres russes quand presque personne ne les estimait ; en 1892, il offrit le tout à la ville, maison comprise. La façade de conte de fées, dessinée par le peintre Vasnetsov, date du début du XXe siècle. À l’intérieur, cherchez la Trinité de Roublev, l’icône russe la plus aimée : elle a fait beaucoup débat, car elle a été remise à l’Église, demandez donc si elle est exposée. Puis arrêtez-vous devant Ivan le Terrible serrant le fils qu’il vient de frapper, de Répine : un tableau si fort que deux visiteurs l’ont attaqué. Le quartier autour, Zamoskvoretchie, est plein d’églises et de cafés."
+   ],
+   "pushkin": [
+    "Le grand musée d’art européen : Égyptiens anciens, Rembrandt et, juste à côté, impressionnistes et Matisse.",
+    "Le bâtiment principal coûte 700 roubles (8 €), la galerie des XIXe et XXe siècles, au numéro 14, 700 de plus. Fermé le lundi. Plusieurs salles sont en travaux depuis des années : voyez sur le site ce qui est ouvert.",
+    "Les impressionnistes qu’on n’attend pas",
+    "Il fut voulu par Ivan Tsvetaïev, père de la poétesse Marina, et ouvrit en 1912 pour montrer aux étudiants des copies de statues célèbres : le David en plâtre est toujours là. Les vraies pièces arrivèrent après la révolution, prises aux collectionneurs privés. Les plus belles appartenaient à Sergueï Chtchoukine et Ivan Morozov, deux marchands de Moscou qui achetaient Matisse, Picasso et Gauguin quand Paris se moquait encore d’eux. Si le temps manque, allez droit à la galerie voisine. En face, la cathédrale du Christ-Sauveur : Staline la fit dynamiter en 1931, une piscine la remplaça pendant des années, et elle fut rebâtie dans les années quatre-vingt-dix."
+   ],
+   "arbat": [
+    "La rue piétonne des peintres, des musiciens et des souvenirs, avec de vieilles maisons d’écrivains.",
+    "Toujours ouverte et gratuite, environ un kilomètre entre deux stations de métro. Pour manger, les meilleures adresses sont dans les rues voisines, pas sur la rue elle-même.",
+    "La rue piétonne des artistes et écrivains",
+    "C’est l’une des plus anciennes rues de la ville, sur la route de Smolensk. Au XIXe siècle y vivaient nobles et artistes : Pouchkine, jeune marié, habita au numéro 53, devenu un musée. Dans les années quatre-vingt, avec la perestroïka, ce fut la première rue rendue aux piétons, et elle se remplit de guitares et de poèmes : le mur couvert d’inscriptions pour Viktor Tsoï, le chanteur de rock mort à 28 ans, date de là. Elle est touristique aujourd’hui, mais dans les cours et les ruelles on retrouve les maisons basses et le silence. Au bout se dresse l’un des sept gratte-ciel de Staline, le ministère des Affaires étrangères : c’est un bâtiment officiel, évitez de photographier gardes et entrées."
+   ],
+   "novodevichy": [
+    "Un couvent fortifié qui se reflète dans un petit lac, et à côté le cimetière des grands Russes.",
+    "Le cimetière est gratuit ; le musée du couvent coûte 1 000 roubles, environ 11 €. Métro Sportivnaïa et dix minutes à pied. La plus belle photo se prend de l’autre rive, vers le soir.",
+    "Le couvent qui se reflète dans le lac",
+    "Fondé en 1524, il servait aussi à écarter les femmes gênantes : Pierre le Grand y enferma sa sœur Sophie, qui avait gouverné à sa place, et fit pendre ses alliés devant ses fenêtres. Il est inscrit au patrimoine mondial depuis 2004. Le cimetière voisin est une promenade dans l’histoire : Tchekhov, Boulgakov, Gogol, Chostakovitch, Khrouchtchev avec sa tombe mi-blanche mi-noire, Eltsine sous un drapeau de pierre. Un plan se trouve à l’entrée. On raconte que Tchaïkovski, en marchant autour du lac, aurait pensé au Lac des cygnes : rien ne le prouve, mais sur la rive on y croit volontiers."
+   ],
+   "gorky": [
+    "Le parc où Moscou vient se détendre : berges, vélos, transats l’été et patinage l’hiver.",
+    "Gratuit. L’hiver, la patinoire se paie à part, avec location de patins. D’ici, on marche le long du fleuve jusqu’au mont des Moineaux, environ deux heures.",
+    "Le parc au bord du fleuve, été comme hiver",
+    "Il ouvrit en 1928 comme parc de la culture pour les travailleurs, avec sport, haut-parleurs et manèges ; pour beaucoup, en Occident, c’est le titre d’un polar et le début d’une chanson de Scorpions. Après des années d’abandon, on supprima en 2011 les manèges rouillés et le billet d’entrée, et les Moscovites se le réapproprièrent. Le portail à colonnes, haut comme un immeuble, date de 1955. De l’autre côté de la rue, le parc Mouzeon a recueilli les statues soviétiques abattues en 1991 : Lénine, Staline au nez cassé et Dzerjinski, fondateur de la police secrète. À côté se trouve la Nouvelle Tretiakov, avec Malevitch et Kandinsky."
+   ],
+   "vdnkh": [
+    "Un immense parc soviétique aux pavillons comme des temples et aux fontaines dorées, avec à côté le musée des cosmonautes.",
+    "Le parc est gratuit. Le musée de la Cosmonautique coûte 500 roubles, environ 6 €, fermé le lundi ; jeudi et samedi jusqu’à 21 h. Les fontaines marchent de fin avril à octobre.",
+    "Fontaines dorées et vraies fusées",
+    "Il devait montrer les merveilles de l’Union soviétique : il ouvrit en 1939, et chaque république avait son pavillon. La fontaine de l’Amitié des peuples compte seize femmes dorées, une par république d’alors. Au bout de l’allée se dresse une fusée Vostok, semblable à celle qui emporta Gagarine dans l’espace en 1961. Dehors, un monument de titane de 107 mètres dessine le sillage d’une fusée : dessous, le musée, avec des capsules brûlées par la rentrée, des combinaisons et Belka et Strelka, les chiennes revenues vivantes de l’orbite, aujourd’hui naturalisées. Tout près, voyez aussi L’Ouvrier et la Kolkhozienne, 24 mètres d’acier. Comptez une demi-journée et de bonnes chaussures."
+   ],
+   "kolomenskoye": [
+    "Le domaine d’été des tsars, avec une église blanche en flèche au-dessus du fleuve et de grands vergers de pommiers.",
+    "Le parc est gratuit ; seuls les musées se paient. Métro Kolomenskaïa, vingt minutes du centre. En mai, les pommiers sont en fleurs, et c’est le plus beau moment.",
+    "Les pommiers et l’église blanche des tsars",
+    "L’église de l’Ascension fut bâtie en 1532, dit-on pour fêter la naissance du futur Ivan le Terrible. C’est l’une des premières en pierre à toit en tente, une flèche de 62 mètres qui imite les églises en bois du Nord : d’où son inscription au patrimoine mondial. De là, la prairie descend vers le fleuve et la ville semble loin. Le palais en bois du tsar Alexis, que les visiteurs du XVIIe siècle appelaient la huitième merveille, tomba en ruine et fut démoli sous Catherine la Grande ; celui qu’on voit de l’autre côté du parc est une reconstruction de 2010. Apportez de quoi manger et faites comme les familles russes : une couverture sur l’herbe."
+   ],
+   "izmailovo": [
+    "Un kremlin de conte de fées, tout en bois et en couleurs, avec les puces les plus amusantes de la ville.",
+    "Entrée gratuite, de 9 h à 21 h environ, mais le vrai marché a lieu le samedi et le dimanche jusqu’à l’après-midi. Métro Partizanskaïa. Prévoyez du liquide et marchandez poliment.",
+    "Matriochkas, samovars et kremlin de conte",
+    "Le château coloré paraît ancien, mais il date des années 2000 : une invention joyeuse, inspirée de la résidence des tsars qui se trouvait par ici, où le jeune Pierre le Grand apprit à naviguer. À l’intérieur, de petits musées du pain, de la vodka et des jouets. Le plus amusant reste le marché : matriochkas, châles et chapkas en bas, et à l’étage les puces, avec samovars, appareils photo soviétiques, insignes et vieilles cartes postales. Attention aux antiquités : les icônes et les pièces de plus de cent ans ne peuvent pas quitter le pays, et d’autres exigent un permis. À midi, prenez les brochettes grillées, les chachliks."
+   ],
+   "lavra": [
+    "Bulbes bleus aux étoiles d’or, moines et pèlerins : le cœur de l’Église russe, à une heure et demie de train.",
+    "L’entrée est gratuite, seuls les musées intérieurs se paient. Trains depuis la gare de Iaroslavl, environ une heure et demie et quelques euros. Épaules et jambes couvertes ; un foulard pour les femmes.",
+    "Bulbes bleus et étoiles d’or, à la journée",
+    "Il fut fondé au XIVe siècle par saint Serge, un ermite qui vivait dans la forêt et que les Russes tiennent pour leur protecteur. Les murs blancs résistèrent seize mois au siège des Polonais, au XVIIe siècle. C’est aujourd’hui un monastère vivant, inscrit au patrimoine mondial, avec des dizaines de moines et une école de prêtres : ce n’est pas un décor, parlez donc bas et ne photographiez pas ceux qui prient. Entrez dans la petite église de la Trinité, où repose le saint : on y entend souvent un chant à voix basse qui ne finit jamais. La cathédrale de la Dormition, celle aux étoiles, fut voulue par Ivan le Terrible. Le clocher du XVIIIe siècle dépasse 80 mètres. À midi, cherchez les gâteaux au miel des moines."
+   ]
+  }
+ }
+}

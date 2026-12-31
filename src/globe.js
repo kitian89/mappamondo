@@ -2,7 +2,7 @@
 var D=(window.SITE&&SITE.countries)||[];
 function nm(c){return c.name}
 var LAND=[[[-168,66],[-140,70],[-95,72],[-80,70],[-62,60],[-55,50],[-67,44],[-76,35],[-81,25],[-97,26],[-105,20],[-95,16],[-83,9],[-80,8],[-90,15],[-105,22],[-115,30],[-124,40],[-125,49],[-138,58],[-150,60],[-165,60]],[[-80,8],[-60,10],[-50,0],[-35,-6],[-40,-22],[-55,-35],[-65,-42],[-70,-54],[-75,-48],[-72,-30],[-70,-18],[-81,-5]],[[-10,36],[-9,43],[-2,48],[5,52],[10,57],[20,60],[30,70],[60,70],[100,77],[140,72],[170,68],[180,65],[160,58],[140,52],[142,46],[130,35],[122,30],[120,22],[108,18],[104,10],[100,3],[98,15],[92,22],[80,10],[72,20],[58,25],[50,30],[36,36],[28,36],[22,38],[16,40],[8,44],[3,43],[-5,36]],[[-17,21],[-6,36],[10,37],[32,31],[43,12],[51,12],[40,-5],[40,-15],[33,-26],[20,-35],[12,-18],[9,-1],[-8,4],[-17,14]],[[114,-22],[130,-12],[142,-11],[153,-26],[146,-39],[135,-35],[115,-34]],[[-55,60],[-20,70],[-20,82],[-60,82],[-70,76]],[[130,31],[135,34],[141,38],[142,44],[140,41],[135,36]]];
-var ISO={italia:'IT',francia:'FR',spagna:'ES',giappone:'JP',usa:'US','regno-unito':'GB',germania:'DE',grecia:'GR',turchia:'TR',portogallo:'PT',thailandia:'TH',messico:'MX',argentina:'AR',sudafrica:'ZA',egitto:'EG',australia:'AU',austria:'AT',marocco:'MA'};
+var ISO={italia:'IT',francia:'FR',spagna:'ES',giappone:'JP',usa:'US','regno-unito':'GB',germania:'DE',grecia:'GR',turchia:'TR',portogallo:'PT',thailandia:'TH',messico:'MX',argentina:'AR',russia:'RU',sudafrica:'ZA',egitto:'EG',australia:'AU',austria:'AT',marocco:'MA'};
 var GL={lon:12,lat:24,scale:1,rings:null,real:false,loading:false,vx:0,vy:0,idle:9999};
 function vec(lon,lat){var a=lon*Math.PI/180,b=lat*Math.PI/180;return[Math.cos(b)*Math.sin(a),Math.sin(b),Math.cos(b)*Math.cos(a)]}
 function prep(ring,id){

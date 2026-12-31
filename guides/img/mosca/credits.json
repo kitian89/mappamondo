@@ -1,0 +1,113 @@
+{
+ "stbasil": {
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint_Basil's_Cathedral,_Red_Square,_Moscow,_Russia.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "kremlin": {
+  "author": "Sofi Kan",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Moscow_river._Kremlin_and_river_at_night.jpg",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "metro": {
+  "author": "A.Savin",
+  "license": "Free Art License",
+  "source": "https://commons.wikimedia.org/wiki/File:MosMetro_KomsomolskayaKL_img2_asv2018-01.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://artlibre.org/licence/lal/en/"
+ },
+ "bolshoi": {
+  "author": "DmitriyGuryanov",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Moscow-Bolshoi-Theare-1.jpg",
+  "w": 640,
+  "h": 533,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "zaryadye": {
+  "author": "Bestalex",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Moscow._View_to_The_Kremlin_from_Floating_bridge_in_Zaryadye_Park.jpg",
+  "w": 640,
+  "h": 451,
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "tretyakov": {
+  "author": "A.Savin",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Moscow_05-2012_TretyakovGallery.jpg",
+  "w": 640,
+  "h": 329,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pushkin": {
+  "author": "Mike1979 Russia",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pushkin_Museum_of_Fine_Arts_Volkhonka_str_12_str_1_2016-04-12_2387.jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "arbat": {
+  "author": "Fisss",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_Arbat_Street,_Moscow.JPG",
+  "w": 640,
+  "h": 480
+ },
+ "novodevichy": {
+  "author": "Ivtorov",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Novodevichy_Convent_in_Moscow.jpg",
+  "w": 640,
+  "h": 357,
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "gorky": {
+  "author": "A.Savin",
+  "license": "Free Art License",
+  "source": "https://commons.wikimedia.org/wiki/File:Moscow_Gorky_Park_main_portal_08-2016_img1.jpg",
+  "w": 640,
+  "h": 360,
+  "license_url": "https://artlibre.org/licence/lal/en/"
+ },
+ "vdnkh": {
+  "author": "Gennady Grachev",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Moscow,_VDNKh,_Friendship_of_Nations_fountain_(10656732243).jpg",
+  "w": 640,
+  "h": 427,
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "kolomenskoye": {
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Church_of_the_Ascension_2,_Kolomenskoye,_Moscow,_Russia.jpg",
+  "w": 640,
+  "h": 425,
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "izmailovo": {
+  "author": "Simm",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Kremlin_in_Izmaylovo.JPG",
+  "w": 640,
+  "h": 480,
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "lavra": {
+  "author": "Александр Гришин",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Сергиев_Посад._Троице-Сергиева_лавра._1.jpg",
+  "w": 640,
+  "h": 475,
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ }
+}
