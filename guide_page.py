@@ -35,11 +35,11 @@ L = {
                checked='Prix, horaires et billets vérifiés le {d}. Ils peuvent changer : consultez le site officiel avant de partir.', photo='Photo', cut='recadrée', stars=['Possible', 'Bien', 'Idéal'],
                m='janv févr mars avr mai juin juil août sept oct nov déc'),
 }
-TABS = {   # etichette brevi: prime quattro tab, poi la tab Consigli | e le parti che contiene
-    'it': ('Da vedere|Quando|Meteo|Itinerari', 'Consigli', 'Dormire|Mangiare|Muoversi|Costi|Pratici'),
-    'en': ('See|When|Weather|Itineraries', 'Tips', 'Stay|Eat|Transport|Costs|Practical'),
-    'es': ('Qué ver|Cuándo|Tiempo|Itinerarios', 'Consejos', 'Dormir|Comer|Moverse|Costes|Prácticos'),
-    'fr': ('À voir|Quand|Météo|Itinéraires', 'Conseils', 'Dormir|Manger|Transports|Coûts|Pratiques'),
+TABS = {   # etichette brevi: prime tre tab, poi la tab Consigli | e le parti che contiene
+    'it': ('Da vedere|Quando|Itinerari', 'Consigli', 'Dormire|Mangiare|Muoversi|Costi|Pratici'),
+    'en': ('See|When|Itineraries', 'Tips', 'Stay|Eat|Transport|Costs|Practical'),
+    'es': ('Qué ver|Cuándo|Itinerarios', 'Consejos', 'Dormir|Comer|Moverse|Costes|Prácticos'),
+    'fr': ('À voir|Quand|Itinéraires', 'Conseils', 'Dormir|Manger|Transports|Coûts|Pratiques'),
 }
 SEASONS = [(2, 3, 4), (5, 6, 7), (8, 9, 10), (11, 0, 1)]
 
@@ -150,8 +150,9 @@ def render(cid, g, l, city, base):
     sec.append(('places', f'<div class="gps">{out}</div>'))
 
     sec.append(('when', '<div class="g2">' + ''.join(
-        f'<div class="box"><span class="pill{" best" if s == 3 else ""}">{e(t["stars"][s - 1])}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for (a, b), s in zip(tx['when'], g['when_stars'])) + '</div>'))
-    sec.append(('weather', weather(g, t, tx, l)))
+        f'<div class="box"><span class="pill{" best" if s == 3 else ""}">{e(t["stars"][s - 1])}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for (a, b), s in zip(tx['when'], g['when_stars'])) + '</div>'
+                # il meteo e' un di piu': chiuso, si apre con un tocco o con il link #g-weather
+                + f'<details class="wx" id="g-weather"><summary>{e(t["weather"])}</summary>{weather(g, t, tx, l)}</details>'))
     # un blocco solo: si sceglie la durata e si vede l'itinerario completo, giorno per giorno (niente JavaScript)
     allst = {**g.get('stops', {}), **by}
 

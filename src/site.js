@@ -76,7 +76,7 @@
     // #g-… apre una tab o una parte di Consigli, #p-… apre il posto e ci scorre
     var fromHash=function(){
       var el=location.hash.length>1&&$(location.hash.slice(1));if(!el||!el.closest('.gs'))return false;
-      reveal(el);var g=el.closest('.gp');if(g)openP(g,true);(el.classList.contains('gu')?el.closest('.gs'):el).scrollIntoView();return true;
+      reveal(el);var g=el.closest('.gp');if(g)openP(g,true);if(el.tagName==='DETAILS')el.open=true;(el.classList.contains('gu')?el.closest('.gs'):el).scrollIntoView();return true;
     };
     // la freccia a destra dice che ci sono altre tab fuori schermo
     var more=function(){gt.classList.toggle('more',gt.scrollWidth-gt.clientWidth-gt.scrollLeft>8)};
