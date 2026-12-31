@@ -136,7 +136,7 @@ def render(cid, g, l, city, base):
 
     out = ''
     for p in g['places']:
-        d, tip, short = tx['places'][p['id']]
+        d, tip, short, more = tx['places'][p['id']]
         cr, fig, th = g['credits'].get(p['id']), '', ''
         if cr:
             lic = f'<a href="{e(cr["license_url"])}" rel="noopener" target="_blank">{e(cr["license"])}</a>' if cr.get('license_url') else e(cr['license'])
@@ -145,7 +145,7 @@ def render(cid, g, l, city, base):
         if cr:
             th = f'<img src="{base}/assets/guides/{cid}/s/{p["id"]}.webp" alt="" width="192" height="192" loading="lazy" decoding="async">'
         site = f'<a href="{e(p["u"])}" rel="noopener" target="_blank">{e(t["site"])}</a>' if p['u'] else ''
-        out += (f'<article class="gp" id="p-{p["id"]}"><button type="button" class="gph" aria-expanded="false">{th}<span><b>{e(p["n"])}</b><small>{e(short)}</small></span></button>{fig}<div class="gb2"><h3>{e(p["n"])}</h3><p>{e(d)}</p><p class="gt"><b>{e(t["tip"])}.</b> {e(tip)}</p>'
+        out += (f'<article class="gp" id="p-{p["id"]}"><button type="button" class="gph" aria-expanded="false">{th}<span><b>{e(p["n"])}</b><small>{e(short)}</small></span></button>{fig}<div class="gb2"><h3>{e(p["n"])}</h3><p>{e(d)}</p><p>{e(more)}</p><p class="gt"><b>{e(t["tip"])}.</b> {e(tip)}</p>'
                 f'<p class="ga">📍 {e(p["a"])}</p><p class="gl2"><a href="{e(maps(p, city))}" rel="noopener" target="_blank">{e(t["map"])}</a>{site}</p></div></article>')
     sec.append(('places', f'<div class="gps">{out}</div>'))
 
