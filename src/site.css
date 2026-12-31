@@ -211,7 +211,15 @@ footer a{display:block;color:#cfdbe5;text-decoration:none;padding:3px 0}footer a
 .wc small{display:block;margin-top:6px;font-size:.75rem;color:var(--mute)}.wc:not(.wcr) .wp{height:190px}
 details.box summary{cursor:pointer;font-weight:600}.wtb{overflow-x:auto;margin-top:10px}.wtb table{border-collapse:collapse;width:100%;font-size:.88rem;font-variant-numeric:tabular-nums}
 .wtb th,.wtb td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--line)}.wtb th:first-child{text-align:left}.wtb thead th{color:var(--mute);font-weight:500}
-.stops{display:flex;flex-wrap:wrap;gap:6px 22px;margin:.6em 0;padding-left:1.2em}.stops li{padding-right:4px}
+.plans{position:relative}.plans>input{position:absolute;opacity:0;pointer-events:none}
+.seg{display:inline-flex;gap:4px;padding:4px;background:var(--wash);border:1px solid var(--line);border-radius:12px}.seg label{padding:8px 18px;border-radius:9px;font-weight:600;color:var(--mute);cursor:pointer}.seg label:hover{color:var(--ink)}
+#pl-1:checked~.seg [for=pl-1],#pl-2:checked~.seg [for=pl-2],#pl-3:checked~.seg [for=pl-3]{background:var(--acc);color:var(--onacc)}
+#pl-1:focus-visible~.seg [for=pl-1],#pl-2:focus-visible~.seg [for=pl-2],#pl-3:focus-visible~.seg [for=pl-3]{outline:3px solid var(--beacon);outline-offset:2px}
+.plan{display:none;list-style:none;margin:0;padding:0}#pl-1:checked~.box .plan:nth-child(1),#pl-2:checked~.box .plan:nth-child(2),#pl-3:checked~.box .plan:nth-child(3){display:block}
+.iday{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:8px 32px;padding:20px 0;border-top:1px solid var(--line)}.iday:first-child{border:0;padding-top:2px}.iday:last-child{padding-bottom:2px}
+.dn{display:block;font:600 .85rem/1.5 "Figtree",system-ui,sans-serif;color:var(--acc)}
+.stops{list-style:none;counter-reset:s;margin:0;padding:0}.stops li{counter-increment:s;position:relative;padding:3px 0 13px 38px}.stops li::before{content:counter(s);position:absolute;left:0;top:2px;z-index:1;width:26px;height:26px;border-radius:50%;background:var(--wash);color:var(--ink);font:600 .85rem/26px "Figtree",system-ui,sans-serif;text-align:center}
+.stops li:not(:last-child)::after{content:"";position:absolute;left:12px;top:28px;bottom:-2px;width:2px;background:var(--line)}.stops li:last-child{padding-bottom:0}
 .gd{margin:0;padding:6px 20px}.gd>div{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:4px 20px;padding:12px 0;border-bottom:1px solid var(--line)}.gd>div:last-child{border:0}.gd dt{font-weight:600}.gd dd{margin:0;max-width:66ch}
-@media(max-width:700px){.gp,.gd>div{grid-template-columns:1fr}.gp img{flex:none;min-height:0;aspect-ratio:3/2}.wp b,.wp em{font-size:.7rem}.wc small{font-size:.64rem}}
+@media(max-width:700px){.gp,.iday,.gd>div{grid-template-columns:1fr}.gp img{flex:none;min-height:0;aspect-ratio:3/2}.wp b,.wp em{font-size:.7rem}.wc small{font-size:.64rem}}
 @media print{.gtoc{display:none!important}.gp{break-inside:avoid}}

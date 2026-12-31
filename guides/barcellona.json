@@ -219,8 +219,67 @@
   [
    "bunkers",
    "montjuic"
+  ],
+  [
+   "santpau",
+   "ciutadella",
+   "rpoblenou",
+   "bogatell"
+  ],
+  [
+   "espanya",
+   "montserrat",
+   "santjoan"
   ]
  ],
+ "plans": [
+  [
+   0
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "stops": {
+  "santpau": {
+   "n": "Recinte Modernista de Sant Pau",
+   "q": "Recinte Modernista de Sant Pau, Barcelona"
+  },
+  "ciutadella": {
+   "n": "Parc de la Ciutadella",
+   "q": "Parc de la Ciutadella, Barcelona"
+  },
+  "rpoblenou": {
+   "n": "Rambla del Poblenou",
+   "q": "Rambla del Poblenou, Barcelona"
+  },
+  "bogatell": {
+   "n": "Platja del Bogatell",
+   "q": "Platja del Bogatell, Barcelona"
+  },
+  "espanya": {
+   "n": "Plaça d'Espanya (FGC R5)",
+   "q": "Barcelona Plaça Espanya FGC"
+  },
+  "montserrat": {
+   "n": "Monestir de Montserrat",
+   "q": "Monestir de Montserrat",
+   "transit": true
+  },
+  "santjoan": {
+   "n": "Funicular de Sant Joan",
+   "q": "Funicular de Sant Joan, Montserrat"
+  }
+ },
  "zones": [
   "Eixample",
   "Gràcia",
@@ -332,20 +391,28 @@
   ],
   "itin": [
    [
-    "In 1 giorno",
-    "Il meglio in una giornata piena: Sagrada Família appena apre, passeggiata sul Passeig de Gràcia, pranzo, vicoli del Gòtic, aperitivo al Born e cena vicino al mare."
+    "Il meglio in una giornata",
+    "Una giornata piena: Sagrada Família appena apre, passeggiata sul Passeig de Gràcia, pranzo, vicoli del Gòtic, aperitivo al Born e cena vicino al mare."
    ],
    [
-    "In 2 giorni · Giorno 1: centro storico e mare",
+    "Centro storico e mare",
     "Cattedrale e Barri Gòtic la mattina, Boqueria per uno spuntino, Palau de la Música, poi Museu Picasso e Santa Maria del Mar. Chiudi sulla spiaggia della Barceloneta."
    ],
    [
-    "In 2 giorni · Giorno 2: Gaudí",
+    "Gaudí",
     "Sagrada Família al primo turno, poi La Pedrera e Casa Batlló sul Passeig de Gràcia. Park Güell nel pomeriggio, entro le 17:30, e cena nelle piazze di Gràcia."
    ],
    [
-    "In 3 giorni · aggiungi: colline e panorami",
+    "Colline e panorami",
     "Bunkers del Carmel la mattina, con poca gente, poi Montjuïc: Fondazione Miró o MNAC, giardini, castello e tramonto dalla terrazza del museo. Cena a tapas a Poble-sec."
+   ],
+   [
+    "Quartieri e mare",
+    "Recinte Modernista de Sant Pau all’apertura: un ospedale modernista fatto di padiglioni e giardini, spesso più tranquillo delle case di Gaudí. Poi in metro al Parc de la Ciutadella, pranzo sulla Rambla del Poblenou e pomeriggio sulla spiaggia del Bogatell, più larga della Barceloneta."
+   ],
+   [
+    "Gita a Montserrat",
+    "Un monastero fra rocce a forma di dita, a circa un’ora e mezza dalla città. Treno R5 da Plaça d’Espanya, poi cremagliera da Monistrol. Prenota online la visita alla Madonna nera. Se la funicolare di Sant Joan è in funzione, sali per i sentieri panoramici. Rientro la sera."
    ]
   ],
   "zones": [
@@ -515,20 +582,28 @@
   ],
   "itin": [
    [
-    "In 1 day",
-    "The highlights in one full day: Sagrada Família at opening time, a walk down Passeig de Gràcia, lunch, the lanes of the Gòtic, drinks in El Born and dinner near the sea."
+    "The highlights in a day",
+    "One full day: Sagrada Família at opening time, a walk down Passeig de Gràcia, lunch, the lanes of the Gòtic, drinks in El Born and dinner near the sea."
    ],
    [
-    "In 2 days · Day 1: old town and sea",
+    "Old town and sea",
     "The cathedral and Barri Gòtic in the morning, La Boqueria for a snack, Palau de la Música, then the Museu Picasso and Santa Maria del Mar. End on Barceloneta beach."
    ],
    [
-    "In 2 days · Day 2: Gaudí",
+    "Gaudí",
     "Sagrada Família in the first slot, then La Pedrera and Casa Batlló on Passeig de Gràcia. Park Güell in the afternoon, before 17:30, and dinner in the squares of Gràcia."
    ],
    [
-    "In 3 days · add: hills and views",
+    "Hills and views",
     "Bunkers del Carmel in the morning, when it is quiet, then Montjuïc: the Miró Foundation or the MNAC, gardens, the castle and sunset from the museum terrace. Tapas dinner in Poble-sec."
+   ],
+   [
+    "Neighbourhoods and sea",
+    "Recinte Modernista de Sant Pau at opening time: an Art Nouveau hospital of pavilions and gardens, often quieter than Gaudí’s houses. Then the metro to Parc de la Ciutadella, lunch on Rambla del Poblenou and an afternoon on Bogatell beach, wider than Barceloneta."
+   ],
+   [
+    "Day trip to Montserrat",
+    "A monastery among finger-shaped rocks, about an hour and a half from the city. Take the R5 train from Plaça d’Espanya, then the rack railway from Monistrol. Book your visit to the Black Madonna online. If the Sant Joan funicular is running, ride it up to the panoramic trails. Back in the evening."
    ]
   ],
   "zones": [
@@ -698,20 +773,28 @@
   ],
   "itin": [
    [
-    "En 1 día",
-    "Lo mejor en un día completo: la Sagrada Família a la hora de apertura, paseo por el Passeig de Gràcia, comida, callejuelas del Gòtic, algo de beber en el Born y cena cerca del mar."
+    "Lo mejor en un día",
+    "Un día completo: la Sagrada Família a la hora de apertura, paseo por el Passeig de Gràcia, comida, callejuelas del Gòtic, algo de beber en el Born y cena cerca del mar."
    ],
    [
-    "En 2 días · Día 1: centro histórico y mar",
+    "Centro histórico y mar",
     "La catedral y el Barri Gòtic por la mañana, la Boqueria para picar algo, el Palau de la Música y luego el Museu Picasso y Santa Maria del Mar. Termina en la playa de la Barceloneta."
    ],
    [
-    "En 2 días · Día 2: Gaudí",
+    "Gaudí",
     "La Sagrada Família en el primer turno y después La Pedrera y la Casa Batlló en el Passeig de Gràcia. Park Güell por la tarde, antes de las 17:30, y cena en las plazas de Gràcia."
    ],
    [
-    "En 3 días · añade: colinas y vistas",
+    "Colinas y vistas",
     "Bunkers del Carmel por la mañana, con poca gente, y luego Montjuïc: Fundació Miró o MNAC, jardines, castillo y atardecer desde la terraza del museo. Cena de tapas en el Poble-sec."
+   ],
+   [
+    "Barrios y mar",
+    "Recinte Modernista de Sant Pau a la hora de abrir: un hospital modernista de pabellones y jardines, a menudo más tranquilo que las casas de Gaudí. Luego, en metro al Parc de la Ciutadella, comida en la Rambla del Poblenou y tarde en la playa del Bogatell, más ancha que la Barceloneta."
+   ],
+   [
+    "Excursión a Montserrat",
+    "Un monasterio entre rocas con forma de dedos, a una hora y media de la ciudad, más o menos. Tren R5 desde Plaça d’Espanya y luego cremallera desde Monistrol. Reserva por internet la visita a la Moreneta. Si el funicular de Sant Joan funciona, sube a los senderos panorámicos. Vuelta por la tarde."
    ]
   ],
   "zones": [
@@ -881,20 +964,28 @@
   ],
   "itin": [
    [
-    "En 1 jour",
-    "Le meilleur en une journée bien remplie : la Sagrada Família dès l’ouverture, une promenade sur le Passeig de Gràcia, le déjeuner, les ruelles du Gòtic, un verre au Born et un dîner près de la mer."
+    "Le meilleur en une journée",
+    "Une journée bien remplie : la Sagrada Família dès l’ouverture, une promenade sur le Passeig de Gràcia, le déjeuner, les ruelles du Gòtic, un verre au Born et un dîner près de la mer."
    ],
    [
-    "En 2 jours · Jour 1 : vieille ville et mer",
+    "Vieille ville et mer",
     "La cathédrale et le Barri Gòtic le matin, la Boqueria pour grignoter, le Palau de la Música, puis le Museu Picasso et Santa Maria del Mar. Terminez sur la plage de la Barceloneta."
    ],
    [
-    "En 2 jours · Jour 2 : Gaudí",
+    "Gaudí",
     "La Sagrada Família au premier créneau, puis La Pedrera et la Casa Batlló sur le Passeig de Gràcia. Park Güell l’après-midi, avant 17 h 30, et dîner sur les places de Gràcia."
    ],
    [
-    "En 3 jours · ajoutez : collines et panoramas",
+    "Collines et panoramas",
     "Les Bunkers del Carmel le matin, au calme, puis Montjuïc : Fondation Miró ou MNAC, jardins, château et coucher de soleil depuis la terrasse du musée. Dîner de tapas au Poble-sec."
+   ],
+   [
+    "Quartiers et mer",
+    "Recinte Modernista de Sant Pau dès l’ouverture : un hôpital Art nouveau fait de pavillons et de jardins, souvent plus calme que les maisons de Gaudí. Puis métro jusqu’au Parc de la Ciutadella, déjeuner sur la Rambla del Poblenou et après-midi sur la plage du Bogatell, plus large que la Barceloneta."
+   ],
+   [
+    "Excursion à Montserrat",
+    "Un monastère au milieu de rochers en forme de doigts, à environ une heure et demie de la ville. Train R5 depuis la Plaça d’Espanya, puis train à crémaillère depuis Monistrol. Réservez en ligne la visite de la Vierge noire. Si le funiculaire de Sant Joan fonctionne, montez vers les sentiers panoramiques. Retour le soir."
    ]
   ],
   "zones": [
