@@ -1,0 +1,1356 @@
+{
+ "checked": "2026-12-31",
+ "climate": {
+  "max": [
+   12.0,
+   13.0,
+   15.8,
+   18.8,
+   22.3,
+   28.1,
+   31.0,
+   31.6,
+   26.7,
+   22.2,
+   16.9,
+   12.7
+  ],
+  "min": [
+   3.4,
+   3.4,
+   5.9,
+   8.6,
+   12.6,
+   16.7,
+   19.3,
+   19.8,
+   16.0,
+   12.4,
+   8.5,
+   4.7
+  ],
+  "rain": [
+   65.6,
+   62.8,
+   58.6,
+   68.6,
+   56.9,
+   30.1,
+   19.8,
+   30.2,
+   64.9,
+   88.1,
+   108.2,
+   98.3
+  ],
+  "days": [
+   7.4,
+   7.5,
+   6.9,
+   7.4,
+   5.5,
+   3.4,
+   2.2,
+   2.2,
+   6.0,
+   7.3,
+   8.8,
+   9.4
+  ],
+  "sun": [
+   156,
+   172,
+   203,
+   221,
+   277,
+   299,
+   338,
+   320,
+   238,
+   201,
+   153,
+   147
+  ],
+  "sea": [
+   14,
+   14,
+   14,
+   15,
+   19,
+   23,
+   24,
+   25,
+   24,
+   21,
+   19,
+   16
+  ]
+ },
+ "when_months": [
+  [
+   4,
+   5
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  [
+   6,
+   7,
+   8
+  ]
+ ],
+ "when_stars": [
+  3,
+  3,
+  2,
+  1
+ ],
+ "places": [
+  {
+   "id": "colosseo",
+   "n": {
+    "it": "Colosseo",
+    "en": "Colosseum",
+    "es": "Coliseo",
+    "fr": "Colisée"
+   },
+   "q": "Colosseo",
+   "a": "Piazza del Colosseo, 1",
+   "u": "https://colosseo.it/"
+  },
+  {
+   "id": "foro",
+   "n": {
+    "it": "Foro Romano e Palatino",
+    "en": "Roman Forum and Palatine",
+    "es": "Foro Romano y Palatino",
+    "fr": "Forum romain et Palatin"
+   },
+   "q": "Foro Romano",
+   "a": "Via dei Fori Imperiali",
+   "u": "https://colosseo.it/"
+  },
+  {
+   "id": "capitolini",
+   "n": {
+    "it": "Campidoglio e Musei Capitolini",
+    "en": "Capitoline Hill and Museums",
+    "es": "Campidoglio y Museos Capitolinos",
+    "fr": "Capitole et musées du Capitole"
+   },
+   "q": "Musei Capitolini",
+   "a": "Piazza del Campidoglio, 1",
+   "u": "https://www.museicapitolini.org/"
+  },
+  {
+   "id": "pantheon",
+   "n": "Pantheon",
+   "a": "Piazza della Rotonda",
+   "u": "https://direzionemuseiroma.cultura.gov.it/"
+  },
+  {
+   "id": "navona",
+   "n": "Piazza Navona",
+   "a": "Piazza Navona",
+   "u": ""
+  },
+  {
+   "id": "trevi",
+   "n": {
+    "it": "Fontana di Trevi",
+    "en": "Trevi Fountain",
+    "es": "Fontana de Trevi",
+    "fr": "Fontaine de Trevi"
+   },
+   "q": "Fontana di Trevi",
+   "a": "Piazza di Trevi",
+   "u": ""
+  },
+  {
+   "id": "spagna",
+   "n": {
+    "it": "Piazza di Spagna e Pincio",
+    "en": "Spanish Steps and Pincio",
+    "es": "Plaza de España y Pincio",
+    "fr": "Place d’Espagne et Pincio"
+   },
+   "q": "Piazza di Spagna",
+   "a": "Piazza di Spagna",
+   "u": ""
+  },
+  {
+   "id": "vaticani",
+   "n": {
+    "it": "Musei Vaticani e Cappella Sistina",
+    "en": "Vatican Museums and Sistine Chapel",
+    "es": "Museos Vaticanos y Capilla Sixtina",
+    "fr": "Musées du Vatican et chapelle Sixtine"
+   },
+   "q": "Musei Vaticani",
+   "a": "Viale Vaticano",
+   "u": "https://www.museivaticani.va/"
+  },
+  {
+   "id": "sanpietro",
+   "n": {
+    "it": "Basilica di San Pietro",
+    "en": "St Peter’s Basilica",
+    "es": "Basílica de San Pedro",
+    "fr": "Basilique Saint-Pierre"
+   },
+   "q": "Basilica di San Pietro",
+   "a": "Piazza San Pietro",
+   "u": "https://www.basilicasanpietro.va/"
+  },
+  {
+   "id": "santangelo",
+   "n": "Castel Sant’Angelo",
+   "q": "Castel Sant'Angelo",
+   "a": "Lungotevere Castello, 50",
+   "u": "https://direzionemuseiroma.cultura.gov.it/"
+  },
+  {
+   "id": "borghese",
+   "n": {
+    "it": "Galleria Borghese",
+    "en": "Borghese Gallery",
+    "es": "Galería Borghese",
+    "fr": "Galerie Borghèse"
+   },
+   "q": "Galleria Borghese",
+   "a": "Piazzale Scipione Borghese, 5",
+   "u": "https://galleriaborghese.cultura.gov.it/"
+  },
+  {
+   "id": "trastevere",
+   "n": "Trastevere",
+   "q": "Piazza di Santa Maria in Trastevere",
+   "a": "Piazza di Santa Maria in Trastevere",
+   "u": ""
+  },
+  {
+   "id": "appia",
+   "n": {
+    "it": "Via Appia Antica",
+    "en": "Appian Way",
+    "es": "Vía Apia Antigua",
+    "fr": "Voie Appienne"
+   },
+   "q": "Mausoleo di Cecilia Metella",
+   "a": "Via Appia Antica, 161",
+   "u": "https://www.parcoarcheologicoappiaantica.it/"
+  },
+  {
+   "id": "ostia",
+   "n": "Ostia Antica",
+   "q": "Parco archeologico di Ostia Antica",
+   "a": "Viale dei Romagnoli, 717",
+   "u": "https://ostiaantica.cultura.gov.it/",
+   "out": true
+  }
+ ],
+ "itin": [
+  [
+   "colosseo",
+   "foro",
+   "trevi",
+   "pantheon",
+   "navona"
+  ],
+  [
+   "colosseo",
+   "foro",
+   "capitolini",
+   "trastevere"
+  ],
+  [
+   "vaticani",
+   "sanpietro",
+   "santangelo",
+   "navona"
+  ],
+  [
+   "borghese",
+   "spagna",
+   "trevi",
+   "pantheon"
+  ],
+  [
+   "caracalla",
+   "appia",
+   "testaccio"
+  ],
+  [
+   "psp",
+   "ostia",
+   "testaccio"
+  ]
+ ],
+ "plans": [
+  [
+   0
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "stops": {
+  "caracalla": {
+   "n": "Terme di Caracalla",
+   "q": "Terme di Caracalla, Roma"
+  },
+  "testaccio": {
+   "n": "Testaccio",
+   "q": "Piazza Testaccio, Roma"
+  },
+  "psp": {
+   "n": "Porta San Paolo (Metromare)",
+   "q": "Stazione Roma Porta San Paolo"
+  }
+ },
+ "zones": [
+  "Monti",
+  "Centro storico",
+  "Trastevere",
+  "Prati",
+  "Termini · Esquilino",
+  "Testaccio · Ostiense"
+ ],
+ "food": [
+  "Cacio e pepe",
+  "Carbonara",
+  "Amatriciana",
+  "Carciofi alla giudia",
+  "Supplì",
+  "Saltimbocca alla romana",
+  "Pizza al taglio",
+  "Maritozzo"
+ ],
+ "quiz": {
+  "days": [
+   3,
+   5
+  ],
+  "cost_day": {
+   "low": 75,
+   "mid": 170,
+   "high": 380
+  },
+  "interests": {
+   "art": 3,
+   "food": 3,
+   "relax": 1,
+   "fun": 2
+  },
+  "company": {
+   "solo": 2,
+   "couple": 3,
+   "friends": 3,
+   "family": 3
+  },
+  "pace": "lively",
+  "size": "big",
+  "sea": false,
+  "walkable": 3,
+  "crowds": 3,
+  "day_trips": [
+   "Ostia Antica"
+  ],
+  "months": {
+   "4": 3,
+   "5": 3,
+   "9": 3,
+   "10": 3,
+   "11": 2,
+   "12": 2,
+   "1": 2,
+   "2": 2,
+   "3": 2,
+   "6": 1,
+   "7": 1,
+   "8": 1
+  }
+ },
+ "it": {
+  "intro": [
+   "Roma è una città cresciuta a strati: un tempio romano dentro una piazza barocca, una chiesa sopra un’altra chiesa, uno stadio sotto i tavolini dei caffè. Il centro si attraversa a piedi, e spesso il ricordo migliore è un vicolo trovato fra un monumento e l’altro.",
+   "Al suo interno c’è un altro Stato, il Vaticano. Con tre giorni vedi l’antica Roma, San Pietro e le piazze del centro. Con cinque aggiungi la via Appia, i quartieri dove i romani mangiano e la città antica di Ostia."
+  ],
+  "when": [
+   [
+    "Aprile e maggio",
+    "Il periodo più bello: 18-22 gradi, giornate lunghe, glicini e azalee in fiore. Il 21 aprile Roma festeggia il suo compleanno. A Pasqua e nei ponti c’è molta gente e i prezzi salgono."
+   ],
+   [
+    "Settembre e ottobre",
+    "A settembre fa ancora caldo, a ottobre arrivano le “ottobrate”: cielo limpido, luce dorata, cene all’aperto. Porta un ombrello, verso la fine del mese piove di più."
+   ],
+   [
+    "Da novembre a marzo",
+    "Meno code e alberghi più economici, tranne a Natale e Capodanno. Di giorno si sta fra 12 e 16 gradi, e quando esce il sole si pranza fuori. Novembre e dicembre sono i mesi più piovosi."
+   ],
+   [
+    "Da giugno ad agosto",
+    "Si superano spesso i 30 gradi e nei Fori non c’è ombra. Se vieni ora, visita all’alba e la sera, e riposa nel primo pomeriggio. Attorno a Ferragosto molte trattorie chiudono."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Mite, con serate fresche. A marzo serve ancora un cappotto leggero, a maggio basta una felpa."
+   ],
+   [
+    "Estate",
+    "Calda e secca, con notti attorno ai 20 gradi. Riempi la borraccia alle fontanelle, i nasoni: l’acqua è potabile."
+   ],
+   [
+    "Autunno",
+    "Settembre è quasi estate, novembre è il mese più piovoso dell’anno."
+   ],
+   [
+    "Inverno",
+    "Freddo ma raramente sotto zero. La neve è un evento."
+   ]
+  ],
+  "itin": [
+   [
+    "Il meglio in una giornata",
+    "Colosseo appena apre, poi il Foro Romano. Pranzo a Monti e, nel pomeriggio, a piedi fra Fontana di Trevi, Pantheon e Piazza Navona. È la Roma dei simboli: il Vaticano richiede un altro giorno."
+   ],
+   [
+    "Roma antica",
+    "Colosseo la mattina, poi Foro e Palatino con lo stesso biglietto. Nel pomeriggio i Musei Capitolini e la terrazza sul Foro. La sera attraversa il fiume e cena a Trastevere."
+   ],
+   [
+    "Vaticano e fiume",
+    "Musei Vaticani al primo ingresso, poi San Pietro e, se hai energie, la cupola. Castel Sant’Angelo nel tardo pomeriggio, il ponte degli angeli al tramonto e la sera a Piazza Navona. Evita il mercoledì mattina e la domenica."
+   ],
+   [
+    "Piazze e capolavori",
+    "Galleria Borghese con la prenotazione del mattino, passeggiata nel parco fino al Pincio, poi Piazza di Spagna. Nel pomeriggio Fontana di Trevi e Pantheon, con una sosta per il caffè."
+   ],
+   [
+    "Roma verde",
+    "Terme di Caracalla, poi la via Appia Antica a piedi o in bici, con una catacomba lungo la strada. La sera cena a Testaccio, il quartiere della cucina romana vera."
+   ],
+   [
+    "Gita a Ostia Antica",
+    "Treno da Porta San Paolo e mezza giornata fra le strade della città antica. Porta il pranzo o mangia nel borgo medievale accanto agli scavi. Rientro nel pomeriggio e ultima passeggiata a Testaccio."
+   ]
+  ],
+  "zones": [
+   "Vicoli, botteghe e ristorantini a due passi dal Colosseo. La scelta migliore per la prima volta: ci arrivi con la metro e giri a piedi.",
+   "Fra Pantheon, Navona e Campo de’ Fiori: tutto a piedi, atmosfera unica, ma è la zona più cara e la metro è lontana.",
+   "Bella e viva, piena di ristoranti. La sera è rumorosa: chiedi una camera sul cortile. Ci si muove con il tram 8 e a piedi.",
+   "Elegante e ordinata, accanto al Vaticano, con la metro A. Tranquilla la sera, adatta alle famiglie.",
+   "Comoda per treni e aeroporto, con molti hotel economici. Scegli bene la strada: attorno alla stazione la sera è meno piacevole.",
+   "Quartieri di romani, con ottime trattorie e la metro B. Per chi è già stato a Roma o vuole spendere il giusto."
+  ],
+  "food": [
+   "Pasta con pecorino romano e pepe nero: tre ingredienti, difficilissima da fare bene.",
+   "Uova, guanciale, pecorino e pepe. La panna non c’entra.",
+   "Pomodoro, guanciale e pecorino: è nata ad Amatrice e adottata da Roma.",
+   "Carciofi fritti interi, croccanti come patatine: sono un piatto della cucina ebraica romana. Da provare al Ghetto, fra l’inverno e la primavera.",
+   "Crocchetta di riso al sugo con il cuore di mozzarella che fila. Si mangia in piedi.",
+   "Fettine di vitello con prosciutto crudo e salvia, cotte nel burro e nel vino bianco.",
+   "Pizza in teglia venduta a peso: indichi quanto ne vuoi. Il pranzo più veloce ed economico.",
+   "Panino dolce e soffice, riempito di panna montata. È una colazione."
+  ],
+  "foodtip": "Al bar il caffè costa molto meno al banco che al tavolo. Nel conto possono comparire “pane e coperto”: è normale, ma deve essere scritto nel menù. Si pranza verso le 13 e si cena dalle 20. Evita i locali con le foto dei piatti accanto ai monumenti.",
+  "move": [
+   [
+    "Dall’aeroporto di Fiumicino",
+    "Il Leonardo Express arriva a Termini in 32 minuti senza fermate, ogni 15 minuti circa (14 €). Il treno regionale FL1 costa 8 € e ferma a Trastevere, Ostiense e Tiburtina. Il taxi ha un prezzo fisso, 55 € fino al centro dentro le Mura Aureliane."
+   ],
+   [
+    "Dall’aeroporto di Ciampino",
+    "Autobus fino a Termini, oppure taxi a prezzo fisso, 40 € fino al centro."
+   ],
+   [
+    "In città",
+    "Tre linee di metro più bus e tram. Il centro storico si gira a piedi: la metro lo sfiora soltanto. Dal dicembre 2025 la linea C arriva al Colosseo, in una stazione che è anche un museo. La metro chiude alle 23:30, più tardi il venerdì e il sabato."
+   ],
+   [
+    "Quale biglietto",
+    "Un biglietto costa 1,50 € e vale 100 minuti, con un solo viaggio in metro. Puoi pagare ai tornelli con la carta contactless: in un giorno non spendi più di 8,50 €. Ci sono anche i biglietti da 48 ore (15 €) e 72 ore (22 €)."
+   ]
+  ],
+  "costs": [
+   [
+    "Economica",
+    "circa 75 €",
+    "Letto in ostello, pizza al taglio, mezzi e una visita a pagamento."
+   ],
+   [
+    "Media",
+    "circa 170 €",
+    "Camera in un hotel medio, trattoria la sera e una o due visite al giorno."
+   ],
+   [
+    "Alta",
+    "da 380 €",
+    "Hotel di lusso in centro, taxi, ristoranti importanti e guide private."
+   ]
+  ],
+  "costnote": "Stime a persona al giorno, viaggio escluso. A parte si paga la tassa di soggiorno: in un 4 stelle 7,50 € a persona a notte, per un massimo di 10 notti. Molte cose belle sono gratis: le chiese, le piazze, i parchi e, la prima domenica del mese, i musei statali.",
+  "tips": [
+   [
+    "Prenota prima",
+    "Colosseo, Musei Vaticani e Galleria Borghese vanno prenotati sui siti ufficiali. La Borghese in alta stagione si esaurisce con settimane di anticipo."
+   ],
+   [
+    "Lunedì e domenica",
+    "Il lunedì sono chiusi Galleria Borghese, Castel Sant’Angelo e Ostia Antica. La domenica sono chiusi i Musei Vaticani, tranne l’ultima del mese."
+   ],
+   [
+    "Occhio ai borseggiatori",
+    "I punti critici sono la metro A, Termini, i bus affollati verso il Vaticano e la zona di Trevi. Attenzione ai finti centurioni e a chi ti lega un braccialetto al polso: poi chiedono soldi. Emergenze: 112."
+   ],
+   [
+    "Acqua gratis",
+    "In tutta la città ci sono più di duemila fontanelle, i nasoni. L’acqua è buona e fresca: porta una borraccia."
+   ],
+   [
+    "In chiesa",
+    "Spalle e ginocchia coperte, soprattutto a San Pietro, dove controllano all’ingresso. Tieni un foulard nello zaino."
+   ],
+   [
+    "Le strade",
+    "I sampietrini mettono alla prova piedi, tacchi e valigie: scarpe con la suola spessa. Attraversa sulle strisce con decisione, ma guardando."
+   ]
+  ],
+  "teaser": "Il Colosseo, il Vaticano e le piazze barocche: 2.700 anni di storia da girare a piedi, fra una trattoria e l’altra.",
+  "facts": [
+   "3–5 giorni",
+   "aprile–maggio, settembre–ottobre",
+   "circa 170 € al giorno"
+  ],
+  "places": {
+   "colosseo": [
+    "L’anfiteatro più grande del mondo romano, inaugurato nell’80 d.C. Poteva accogliere circa 50.000 spettatori per combattimenti di gladiatori e cacce agli animali.",
+    "I biglietti escono online 30 giorni prima, sono nominativi e a orario: porta un documento. Vale 24 ore e comprende Foro e Palatino. In inverno chiude alle 16:30.",
+    "L’arena dei gladiatori, simbolo di Roma",
+    "Gli archi numerati servivano a far uscire il pubblico in pochi minuti, un po’ come negli stadi di oggi. Sotto l’arena si vedono i corridoi da cui gli animali salivano con gli ascensori a mano. Il lato più basso non è crollato soltanto per i terremoti: per secoli Roma ha usato il Colosseo come cava di pietra. Con il biglietto base entri nei primi due anelli; arena e sotterranei hanno un biglietto a parte."
+   ],
+   "foro": [
+    "Il centro della vita pubblica dell’antica Roma: templi, tribunali e archi di trionfo lungo la Via Sacra. Sopra c’è il Palatino, il colle dei palazzi imperiali.",
+    "C’è poca ombra e si cammina sui sassi: scarpe chiuse, acqua e cappello. Vai la mattina presto o nelle ultime due ore. Il biglietto è lo stesso del Colosseo.",
+    "Templi, archi e i palazzi degli imperatori",
+    "Senza un’idea di cosa guardare sembra solo un campo di rovine, quindi scegli pochi punti: l’arco di Tito, la Curia dove si riuniva il Senato, la casa delle Vestali, le tre enormi volte della basilica di Massenzio. Poi sali al Palatino, dove la leggenda mette la nascita di Roma con Romolo. Dagli Orti Farnesiani hai tutto il Foro ai tuoi piedi, e di solito molta più pace."
+   ],
+   "capitolini": [
+    "Una piazza disegnata da Michelangelo in cima al colle più sacro di Roma e, ai lati, i musei pubblici più antichi del mondo.",
+    "La terrazza dietro il Palazzo Senatorio dà sul Foro ed è gratuita: il momento migliore è il tramonto. I musei aprono tutti i giorni, 9:30-19:30; intero 15 €.",
+    "La piazza di Michelangelo e la Lupa",
+    "Il nucleo dei musei è il dono di alcuni bronzi antichi fatto da papa Sisto IV nel 1471, fra cui la Lupa, simbolo della città. La statua di Marco Aurelio in mezzo alla piazza è una copia: l’originale, uno dei pochi grandi bronzi romani arrivati fino a noi, è dentro, in una sala luminosa. Cerca anche i pezzi della statua gigante di Costantino, con la mano e la testa più alte di una persona, e i due Caravaggio della pinacoteca."
+   ],
+   "pantheon": [
+    "Il tempio meglio conservato dell’antica Roma, ricostruito dall’imperatore Adriano intorno al 125. L’unica luce entra dal foro al centro della cupola.",
+    "Il biglietto costa 7 €, 2 € per i cittadini UE da 18 a 25 anni. È anche una chiesa: spalle coperte, e durante le messe non si visita.",
+    "Una cupola perfetta da quasi 1.900 anni",
+    "La cupola è larga e alta uguale, 43,3 metri: dentro ci starebbe una sfera perfetta. È ancora oggi la più grande mai fatta in calcestruzzo senza armatura, e diventa più leggera salendo. Quando piove l’acqua entra davvero, e scivola via dai piccoli fori nel pavimento. Qui è sepolto Raffaello. Torna fuori la sera, quando la piazza si svuota e la facciata illuminata sembra ancora più grande."
+   ],
+   "navona": [
+    "La piazza barocca più bella di Roma, lunga e stretta perché segue la pista dello stadio di Domiziano, che sta ancora lì sotto.",
+    "I tavolini sulla piazza costano molto: per mangiare spostati di due strade, verso via del Governo Vecchio. La mattina prima delle 9 è quasi vuota.",
+    "Fontane barocche sopra un antico stadio",
+    "Al centro c’è la Fontana dei Quattro Fiumi di Bernini, del 1651: quattro giganti per il Nilo, il Gange, il Danubio e il Rio della Plata, sotto un obelisco che sembra appoggiato sul vuoto. Si racconta che uno alzi la mano per paura che crolli la chiesa di fronte, opera del rivale Borromini, ma la fontana fu finita prima della chiesa. A due passi, in San Luigi dei Francesi, ci sono tre Caravaggio che si vedono gratis."
+   ],
+   "trevi": [
+    "La fontana più famosa del mondo occupa tutta la facciata di un palazzo: Oceano guida il suo carro fra scogli e cavalli marini.",
+    "Per scendere vicino alla vasca, di giorno e fino alle 22, si pagano 2 €. Dalla piazza si guarda gratis. All’alba c’è pochissima gente.",
+    "La moneta, l’acqua e il carro di Oceano",
+    "La progettò Nicola Salvi e fu finita nel 1762, dopo trent’anni di lavori. L’acqua arriva ancora dal percorso dell’Acqua Vergine, un acquedotto voluto da Agrippa nel 19 a.C. La tradizione dice di lanciare una moneta con la mano destra sopra la spalla sinistra per tornare a Roma: i soldi vengono raccolti e vanno alla Caritas. Nelle strade attorno gelati e ristoranti sono fra i più cari della città."
+   ],
+   "spagna": [
+    "La scalinata più celebre di Roma sale dalla fontana della Barcaccia alla chiesa di Trinità dei Monti. Da lì una passeggiata in piano porta alla terrazza del Pincio.",
+    "Sedersi sui gradini è vietato e si rischia una multa. Per il tramonto vai sul Pincio, sopra Piazza del Popolo.",
+    "La scalinata e il tramonto dalla terrazza",
+    "La scalinata è del Settecento e prende il nome dall’ambasciata di Spagna, che si affaccia sulla piazza. In primavera di solito si copre di azalee. La Barcaccia, la fontana a forma di barca mezza affondata, è di Pietro Bernini, il padre del più famoso Gian Lorenzo. La casa rosa accanto ai gradini è quella dove morì il poeta John Keats, oggi un piccolo museo. Le vie di fronte, a partire da via dei Condotti, sono quelle della moda."
+   ],
+   "vaticani": [
+    "Chilometri di gallerie con le collezioni dei papi: statue antiche, arazzi, carte geografiche, le Stanze di Raffaello e, alla fine, la Cappella Sistina.",
+    "Prenota sul sito ufficiale: dal 1° gennaio 2027 il biglietto costa 22 € alla cassa e 27 € online. Chiusi la domenica, tranne l’ultima del mese (gratis, ma con code lunghe).",
+    "Raffaello, statue antiche e la Sistina",
+    "Tutto è cominciato nel 1506 con una sola statua, il Laocoonte, che si trova ancora nel cortile Ottagono. Michelangelo dipinse la volta della Sistina in quattro anni, fra il 1508 e il 1512, e tornò più di vent’anni dopo per il Giudizio Universale. Nella cappella si sta in silenzio e non si fanno foto. Non cercare di vedere tutto: scegli prima due o tre sezioni e tieni energie per la fine. Con calma servono almeno tre ore."
+   ],
+   "sanpietro": [
+    "La chiesa più grande del mondo cattolico, sopra la tomba di san Pietro. Dentro ci sono la Pietà di Michelangelo e il baldacchino di bronzo di Bernini.",
+    "L’ingresso è gratuito, la coda è per i controlli: vai prima delle 8:30. Spalle e ginocchia coperte. Il mercoledì mattina c’è l’udienza del papa e di solito si entra dopo le 12:30.",
+    "La Pietà, la cupola e la piazza di Bernini",
+    "I lavori durarono più di un secolo, dal 1506 al 1626, e ci misero mano Bramante, Raffaello e Michelangelo, che disegnò la cupola. Salirci merita la fatica: a piedi sono 551 gradini, con l’ascensore ne restano circa 320, e gli ultimi sono stretti e inclinati. In piazza cerca il disco di pietra vicino a ciascuna fontana: da lì le quattro file di colonne sembrano una sola."
+   ],
+   "santangelo": [
+    "Nato come tomba dell’imperatore Adriano, è stato fortezza, prigione e rifugio dei papi. La terrazza guarda il Tevere e la cupola di San Pietro.",
+    "Intero 18 €. Chiuso il lunedì, salvo aperture speciali. Anche se non entri, attraversa il ponte degli angeli: la sera è uno dei posti più belli di Roma.",
+    "Tomba, fortezza e una vista sul Tevere",
+    "Si sale per la rampa a spirale romana, larga come una strada, che portava alla camera funeraria. In cima cambia tutto: appartamenti dei papi affrescati, cortili e palle di cannone. Un corridoio sopraelevato, il Passetto, lo collega al Vaticano: papa Clemente VII ci scappò durante il Sacco di Roma del 1527. Gli angeli del ponte furono disegnati da Bernini. Chi ama l’opera ricorderà la terrazza: è qui che finisce la Tosca."
+   ],
+   "borghese": [
+    "Una villa del Seicento piena di capolavori in poche sale: le sculture di Bernini, i quadri di Caravaggio, Raffaello e Tiziano.",
+    "Si entra solo con prenotazione e a orario: prenota appena hai le date. Chiusa il lunedì. Dopo la visita fermati nel parco, al laghetto o in bici.",
+    "Bernini e Caravaggio in una villa nel parco",
+    "La volle il cardinale Scipione Borghese, collezionista senza scrupoli che per avere un’opera era pronto a tutto. Il cuore sono i marmi di Bernini, scolpiti quando non aveva ancora trent’anni: in Apollo e Dafne le dita della ninfa diventano foglie, nel Ratto di Proserpina la mano affonda nella coscia come fosse carne. C’è anche Paolina Bonaparte, sorella di Napoleone, ritratta da Canova quasi nuda. È il museo giusto anche per chi si stanca nei musei."
+   ],
+   "trastevere": [
+    "Il quartiere “al di là del Tevere”: vicoli di sampietrini, edera sui muri, panni stesi e trattorie una accanto all’altra.",
+    "La sera nel fine settimana è pieno e rumoroso. Vieni al mattino per vederlo vivere, o cena presto nelle strade a est di viale Trastevere, più tranquille.",
+    "Vicoli, edera e trattorie oltre il fiume",
+    "Il centro è la piazza di Santa Maria in Trastevere: entra nella chiesa, una delle più antiche di Roma dedicate alla Madonna, per i mosaici d’oro del XII secolo. A Santa Cecilia c’è la statua di Maderno che mostra la santa come fu ritrovata nella tomba. Se hai ancora gambe sali al Gianicolo, venti minuti a piedi, per il panorama sulla città; a mezzogiorno in punto sparano un colpo di cannone. La domenica mattina c’è il grande mercato di Porta Portese."
+   ],
+   "appia": [
+    "La strada più famosa dell’antichità, fra pini, tombe romane e campi con le pecore, a pochi chilometri dal Colosseo.",
+    "Il tratto più bello comincia dal mausoleo di Cecilia Metella. La domenica c’è meno traffico; una bici a noleggio è il modo migliore. Porta acqua.",
+    "L’antica strada romana, a piedi o in bici",
+    "Fu iniziata nel 312 a.C. e arrivava fino a Brindisi: i romani la chiamavano la regina delle strade, e dal 2024 è patrimonio dell’umanità. In alcuni tratti cammini sui grandi lastroni di basalto originali, con i solchi lasciati dai carri. Lungo il primo pezzo ci sono le catacombe di San Callisto e San Sebastiano, chilometri di gallerie sotterranee con le tombe dei primi cristiani, che si visitano solo con una guida. È la Roma verde e silenziosa che pochi si aspettano."
+   ],
+   "ostia": [
+    "Il porto dell’antica Roma: una città intera con strade, terme, case a più piani, osterie e un teatro, a mezz’ora di treno.",
+    "Si va con il treno Metromare da Porta San Paolo (metro B Piramide), con un normale biglietto da 1,50 €. Ingresso 18 €, chiuso il lunedì. Porta acqua e cappello.",
+    "Una città romana intera, senza folla",
+    "È il posto dove capisci meglio come vivevano i romani comuni. Ci sono un bar con il bancone di marmo e il menù dipinto sul muro, i mulini di un forno, le latrine pubbliche e, nel piazzale delle Corporazioni, i mosaici che facevano da insegna alle compagnie di navigazione. Quando il fiume si è insabbiato la città è stata abbandonata, e il fango l’ha conservata. È grande: calcola almeno tre ore e segui il viale principale, il Decumano, fino in fondo."
+   ]
+  }
+ },
+ "en": {
+  "intro": [
+   "Rome grew in layers: a Roman temple on a Baroque square, a church on top of another church, a stadium beneath the café tables. You can cross the centre on foot, and often the best memory is a lane found between one monument and the next.",
+   "Inside it lies another state, the Vatican. In three days you can see ancient Rome, St Peter’s and the squares of the centre. With five you can add the Appian Way, the neighbourhoods where Romans eat and the ancient town of Ostia."
+  ],
+  "when": [
+   [
+    "April and May",
+    "The loveliest time: 18-22 °C, long days, wisteria and azaleas in bloom. On 21 April Rome celebrates its birthday. At Easter and on long weekends it is crowded and prices go up."
+   ],
+   [
+    "September and October",
+    "September is still hot; October brings the “ottobrate”: clear skies, golden light, dinners outdoors. Pack an umbrella, as it rains more towards the end of the month."
+   ],
+   [
+    "November to March",
+    "Shorter queues and cheaper hotels, except at Christmas and New Year. Daytime is 12-16 °C, and when the sun comes out people have lunch outside. November and December are the wettest months."
+   ],
+   [
+    "June to August",
+    "It often goes above 30 °C and there is no shade in the Forum. If you come now, sightsee at dawn and in the evening and rest in the early afternoon. Around mid-August many trattorias close."
+   ]
+  ],
+  "seasons": [
+   [
+    "Spring",
+    "Mild, with cool evenings. In March you still need a light coat, in May a sweatshirt is enough."
+   ],
+   [
+    "Summer",
+    "Hot and dry, with nights around 20 °C. Fill your bottle at the street fountains, the nasoni: the water is safe to drink."
+   ],
+   [
+    "Autumn",
+    "September is almost summer, November is the wettest month of the year."
+   ],
+   [
+    "Winter",
+    "Cold but rarely below zero. Snow is an event."
+   ]
+  ],
+  "itin": [
+   [
+    "The highlights in a day",
+    "The Colosseum as soon as it opens, then the Roman Forum. Lunch in Monti and, in the afternoon, a walk between the Trevi Fountain, the Pantheon and Piazza Navona. This is the Rome of icons: the Vatican needs another day."
+   ],
+   [
+    "Ancient Rome",
+    "The Colosseum in the morning, then the Forum and the Palatine on the same ticket. In the afternoon the Capitoline Museums and the terrace over the Forum. In the evening cross the river and have dinner in Trastevere."
+   ],
+   [
+    "The Vatican and the river",
+    "The Vatican Museums at opening time, then St Peter’s and, if you have the energy, the dome. Castel Sant’Angelo in the late afternoon, the bridge of angels at sunset and Piazza Navona in the evening. Avoid Wednesday mornings and Sundays."
+   ],
+   [
+    "Squares and masterpieces",
+    "The Borghese Gallery with a morning booking, a walk through the park to the Pincio, then the Spanish Steps. In the afternoon the Trevi Fountain and the Pantheon, with a coffee stop."
+   ],
+   [
+    "Green Rome",
+    "The Baths of Caracalla, then the Appian Way on foot or by bike, with a catacomb along the road. Dinner in Testaccio, the home of true Roman cooking."
+   ],
+   [
+    "Day trip to Ostia Antica",
+    "A train from Porta San Paolo and half a day in the streets of the ancient town. Bring lunch or eat in the medieval village next to the ruins. Back in the afternoon for a last stroll in Testaccio."
+   ]
+  ],
+  "zones": [
+   "Lanes, workshops and small restaurants a short walk from the Colosseum. The best choice for a first visit: you arrive by metro and get around on foot.",
+   "Between the Pantheon, Navona and Campo de’ Fiori: everything on foot and a unique atmosphere, but it is the dearest area and far from the metro.",
+   "Pretty and lively, full of restaurants. It is noisy at night: ask for a room on the courtyard. You get around by tram 8 and on foot.",
+   "Elegant and orderly, next to the Vatican, on metro line A. Quiet in the evening, good for families.",
+   "Handy for trains and the airport, with many budget hotels. Choose the street carefully: around the station evenings are less pleasant.",
+   "Neighbourhoods where Romans live, with excellent trattorias and metro line B. For those who have been before or want good value."
+  ],
+  "food": [
+   "Pasta with pecorino romano and black pepper: three ingredients, and very hard to get right.",
+   "Eggs, cured pork cheek, pecorino and pepper. No cream.",
+   "Tomato, cured pork cheek and pecorino: born in Amatrice, adopted by Rome.",
+   "Whole artichokes deep-fried until crisp as chips: a dish of Roman Jewish cooking. Try them in the Ghetto between winter and spring.",
+   "A rice croquette in tomato sauce with a heart of stringy mozzarella. Eaten standing up.",
+   "Thin slices of veal with cured ham and sage, cooked in butter and white wine.",
+   "Pizza baked in trays and sold by weight: you point to how much you want. The quickest and cheapest lunch.",
+   "A soft sweet bun filled with whipped cream. It counts as breakfast."
+  ],
+  "foodtip": "In cafés, coffee costs much less at the counter than at a table. The bill may include “pane e coperto”, a cover charge: it is normal, but must be written on the menu. Lunch is around 13:00 and dinner from 20:00. Avoid places with photos of the dishes next to the monuments.",
+  "move": [
+   [
+    "From Fiumicino airport",
+    "The Leonardo Express reaches Termini in 32 minutes non-stop, about every 15 minutes (€14). The FL1 regional train costs €8 and stops at Trastevere, Ostiense and Tiburtina. Taxis have a fixed price, €55 to the centre inside the Aurelian Walls."
+   ],
+   [
+    "From Ciampino airport",
+    "Bus to Termini, or a fixed-price taxi, €40 to the centre."
+   ],
+   [
+    "Around the city",
+    "Three metro lines plus buses and trams. The historic centre is for walking: the metro only skirts it. Since December 2025 line C has reached the Colosseum, at a station that is also a museum. The metro closes at 23:30, later on Fridays and Saturdays."
+   ],
+   [
+    "Which ticket",
+    "A ticket costs €1.50 and lasts 100 minutes, with one metro ride. You can pay at the gates with a contactless card: in one day you never spend more than €8.50. There are also 48-hour (€15) and 72-hour (€22) tickets."
+   ]
+  ],
+  "costs": [
+   [
+    "Budget",
+    "about €75",
+    "Hostel bed, pizza by the slice, public transport and one paid sight."
+   ],
+   [
+    "Mid-range",
+    "about €170",
+    "A mid-range hotel room, a trattoria in the evening and one or two sights a day."
+   ],
+   [
+    "High-end",
+    "from €380",
+    "A luxury hotel in the centre, taxis, fine dining and private guides."
+   ]
+  ],
+  "costnote": "Estimates per person per day, excluding travel. The tourist tax is extra: in a 4-star hotel €7.50 per person per night, for up to 10 nights. Many fine things are free: churches, squares, parks and, on the first Sunday of the month, state museums.",
+  "tips": [
+   [
+    "Book ahead",
+    "The Colosseum, the Vatican Museums and the Borghese Gallery should be booked on their official websites. In high season the Borghese sells out weeks ahead."
+   ],
+   [
+    "Mondays and Sundays",
+    "On Mondays the Borghese Gallery, Castel Sant’Angelo and Ostia Antica are closed. On Sundays the Vatican Museums are closed, except the last one of the month."
+   ],
+   [
+    "Watch out for pickpockets",
+    "Hot spots are metro line A, Termini, the crowded buses to the Vatican and the Trevi area. Beware of fake centurions and of anyone tying a bracelet round your wrist: they ask for money afterwards. Emergencies: 112."
+   ],
+   [
+    "Free water",
+    "The city has more than two thousand street fountains, the nasoni. The water is good and cool: bring a bottle."
+   ],
+   [
+    "In churches",
+    "Shoulders and knees covered, above all at St Peter’s, where they check at the entrance. Keep a scarf in your bag."
+   ],
+   [
+    "The streets",
+    "The cobbles are hard on feet, heels and suitcases: wear thick-soled shoes. At crossings step out with confidence, but keep looking."
+   ]
+  ],
+  "teaser": "The Colosseum, the Vatican and Baroque squares: 2,700 years of history to explore on foot, between one trattoria and the next.",
+  "facts": [
+   "3–5 days",
+   "April–May, September–October",
+   "about €170 a day"
+  ],
+  "places": {
+   "colosseo": [
+    "The largest amphitheatre of the Roman world, opened in AD 80. It could hold around 50,000 spectators for gladiator fights and animal hunts.",
+    "Tickets go on sale online 30 days ahead; they carry your name and a time slot, so bring ID. Valid for 24 hours, they include the Forum and the Palatine. In winter it closes at 16:30.",
+    "The gladiators’ arena, symbol of Rome",
+    "The numbered arches let the crowd leave within minutes, much like a modern stadium. Below the arena you can see the corridors from which animals were raised in hand-operated lifts. The lower side is not only the work of earthquakes: for centuries Rome used the Colosseum as a quarry. The basic ticket covers the first two tiers; the arena floor and the underground need a separate one."
+   ],
+   "foro": [
+    "The centre of public life in ancient Rome: temples, courts and triumphal arches along the Via Sacra. Above it rises the Palatine, the hill of the imperial palaces.",
+    "There is little shade and you walk on stones: closed shoes, water and a hat. Go early in the morning or in the last two hours. The ticket is the same as for the Colosseum.",
+    "Temples, arches and the emperors’ palaces",
+    "Without knowing what to look for it is just a field of ruins, so pick a few points: the Arch of Titus, the Curia where the Senate met, the House of the Vestals, the three huge vaults of the Basilica of Maxentius. Then climb the Palatine, where legend places the birth of Rome with Romulus. From the Farnese Gardens the whole Forum lies at your feet, usually in much greater peace."
+   ],
+   "capitolini": [
+    "A square designed by Michelangelo on top of Rome’s most sacred hill, flanked by the oldest public museums in the world.",
+    "The terrace behind Palazzo Senatorio overlooks the Forum and is free: sunset is the best moment. The museums open daily, 9:30-19:30; full ticket €15.",
+    "Michelangelo’s square and the She-wolf",
+    "The museums grew from a gift of ancient bronzes made by Pope Sixtus IV in 1471, among them the She-wolf, symbol of the city. The statue of Marcus Aurelius in the middle of the square is a copy: the original, one of the few large Roman bronzes to have survived, is inside in a bright hall. Look out too for the pieces of the giant statue of Constantine, with a hand and a head bigger than a person, and for the two Caravaggios in the picture gallery."
+   ],
+   "pantheon": [
+    "The best-preserved temple of ancient Rome, rebuilt by the emperor Hadrian around 125. The only light comes through the opening at the centre of the dome.",
+    "The ticket costs €7, or €2 for EU citizens aged 18 to 25. It is also a church: cover your shoulders, and no visits during Mass.",
+    "A perfect dome, almost 1,900 years old",
+    "The dome is as wide as it is high, 43.3 metres: a perfect sphere would fit inside. It is still the largest ever made in unreinforced concrete, and it gets lighter towards the top. When it rains the water really does come in, and drains away through small holes in the floor. Raphael is buried here. Come back in the evening, when the square empties and the floodlit front looks even bigger."
+   ],
+   "navona": [
+    "Rome’s loveliest Baroque square, long and narrow because it follows the track of Domitian’s stadium, which is still down there.",
+    "Tables on the square are expensive: to eat, move two streets away, towards Via del Governo Vecchio. Before 9 in the morning it is almost empty.",
+    "Baroque fountains above an ancient stadium",
+    "In the middle is Bernini’s Fountain of the Four Rivers, from 1651: four giants for the Nile, the Ganges, the Danube and the Río de la Plata, beneath an obelisk that seems to rest on thin air. The story goes that one raises his hand for fear the church opposite, by his rival Borromini, will collapse, but the fountain was finished before the church. A short walk away, in San Luigi dei Francesi, are three Caravaggios you can see for free."
+   ],
+   "trevi": [
+    "The most famous fountain in the world fills the whole front of a palace: Oceanus drives his chariot among rocks and sea horses.",
+    "Going down to the basin costs €2 during the day and until 22:00. Looking from the square is free. At dawn there is hardly anyone.",
+    "The coin, the water and Oceanus’ chariot",
+    "It was designed by Nicola Salvi and finished in 1762, after thirty years of work. The water still arrives along the route of the Aqua Virgo, an aqueduct commissioned by Agrippa in 19 BC. Tradition says to throw a coin with your right hand over your left shoulder to return to Rome: the money is collected and goes to the charity Caritas. The ice cream and restaurants in the streets around it are among the dearest in town."
+   ],
+   "spagna": [
+    "Rome’s most famous staircase climbs from the Barcaccia fountain to the church of Trinità dei Monti. From there a level walk leads to the Pincio terrace.",
+    "Sitting on the steps is forbidden and can earn you a fine. For sunset go to the Pincio, above Piazza del Popolo.",
+    "The steps and sunset from the terrace",
+    "The staircase dates from the 18th century, and the square takes its name from the Spanish embassy that looks onto it. In spring the steps are usually covered in azaleas. The Barcaccia, the fountain shaped like a half-sunken boat, is by Pietro Bernini, father of the more famous Gian Lorenzo. The pink house beside the steps is where the poet John Keats died, now a small museum. The streets opposite, starting with Via dei Condotti, are the ones for fashion."
+   ],
+   "vaticani": [
+    "Miles of galleries with the popes’ collections: ancient statues, tapestries, maps, the Raphael Rooms and, at the end, the Sistine Chapel.",
+    "Book on the official website: from 1 January 2027 the ticket costs €22 at the desk and €27 online. Closed on Sundays, except the last of the month (free, but with long queues).",
+    "Raphael, ancient statues and the Sistine",
+    "It all began in 1506 with a single statue, the Laocoön, which still stands in the Octagonal Court. Michelangelo painted the Sistine ceiling in four years, between 1508 and 1512, and came back more than twenty years later for the Last Judgement. In the chapel you must be silent and may not take photos. Do not try to see everything: choose two or three sections beforehand and save some energy for the end. At an easy pace, allow at least three hours."
+   ],
+   "sanpietro": [
+    "The largest church in the Catholic world, built over the tomb of St Peter. Inside are Michelangelo’s Pietà and Bernini’s bronze canopy.",
+    "Entry is free, the queue is for security: go before 8:30. Shoulders and knees covered. On Wednesday mornings the pope holds his audience and you can usually enter only after 12:30.",
+    "The Pietà, the dome and Bernini’s square",
+    "Work lasted more than a century, from 1506 to 1626, and passed through the hands of Bramante, Raphael and Michelangelo, who designed the dome. Climbing it is worth the effort: 551 steps on foot, or about 320 after the lift, and the last ones are narrow and slanting. In the square look for the stone disc near each fountain: from there the four rows of columns look like one."
+   ],
+   "santangelo": [
+    "Built as the tomb of the emperor Hadrian, it has been a fortress, a prison and a refuge for popes. The terrace looks over the Tiber and the dome of St Peter’s.",
+    "Full ticket €18. Closed on Mondays, apart from special openings. Even if you do not go in, cross the bridge of angels: in the evening it is one of the loveliest spots in Rome.",
+    "Tomb, fortress and a view of the Tiber",
+    "You climb the Roman spiral ramp, as wide as a street, that led to the burial chamber. At the top everything changes: frescoed papal apartments, courtyards and cannonballs. A raised corridor, the Passetto, links it to the Vatican: Pope Clement VII fled along it during the Sack of Rome in 1527. The angels on the bridge were designed by Bernini. Opera lovers will remember the terrace: this is where Tosca ends."
+   ],
+   "borghese": [
+    "A 17th-century villa packed with masterpieces in just a few rooms: Bernini’s sculptures and paintings by Caravaggio, Raphael and Titian.",
+    "Entry is by booking and time slot only: reserve as soon as you have your dates. Closed on Mondays. Afterwards linger in the park, by the lake or on a bike.",
+    "Bernini and Caravaggio in a villa in the park",
+    "It was the creation of Cardinal Scipione Borghese, a ruthless collector who would do anything to get a work he wanted. The heart of it is Bernini’s marbles, carved before he was thirty: in Apollo and Daphne the nymph’s fingers turn into leaves, in the Rape of Proserpina a hand sinks into the thigh as if it were flesh. There is also Pauline Bonaparte, Napoleon’s sister, portrayed almost nude by Canova. It is the right museum even for people who tire of museums."
+   ],
+   "trastevere": [
+    "The neighbourhood “across the Tiber”: cobbled lanes, ivy on the walls, washing on the line and one trattoria after another.",
+    "On weekend evenings it is packed and noisy. Come in the morning to see its daily life, or have an early dinner in the quieter streets east of Viale Trastevere.",
+    "Lanes, ivy and trattorias across the river",
+    "The heart is the square of Santa Maria in Trastevere: step into the church, one of the oldest in Rome dedicated to the Virgin, for its golden 12th-century mosaics. At Santa Cecilia is Maderno’s statue showing the saint as she was found in her tomb. If your legs allow, climb the Janiculum, twenty minutes on foot, for the view over the city; at noon sharp they fire a cannon. On Sunday mornings there is the big Porta Portese flea market."
+   ],
+   "appia": [
+    "The most famous road of antiquity, among pines, Roman tombs and fields with sheep, a few kilometres from the Colosseum.",
+    "The finest stretch begins at the mausoleum of Cecilia Metella. On Sundays there is less traffic; a rented bike is the best way. Bring water.",
+    "The ancient Roman road, on foot or by bike",
+    "It was begun in 312 BC and ran all the way to Brindisi: the Romans called it the queen of roads, and since 2024 it has been a World Heritage Site. On some stretches you walk on the original great basalt slabs, with the ruts left by carts. Along the first part are the catacombs of San Callisto and San Sebastiano, kilometres of underground galleries with the tombs of early Christians, which can only be visited with a guide. It is the green, silent Rome few people expect."
+   ],
+   "ostia": [
+    "The port of ancient Rome: a whole town with streets, baths, multi-storey houses, taverns and a theatre, half an hour away by train.",
+    "Take the Metromare train from Porta San Paolo (metro B, Piramide) with an ordinary €1.50 ticket. Entry €18, closed on Mondays. Bring water and a hat.",
+    "A whole Roman town, without the crowds",
+    "This is where you best understand how ordinary Romans lived. There is a bar with a marble counter and the menu painted on the wall, the mills of a bakery, public latrines and, in the square of the Guilds, the mosaics that served as signs for the shipping companies. When the river silted up the town was abandoned, and the mud preserved it. It is big: allow at least three hours and follow the main street, the Decumanus, to the end."
+   ]
+  }
+ },
+ "es": {
+  "intro": [
+   "Roma es una ciudad crecida por capas: un templo romano en una plaza barroca, una iglesia encima de otra, un estadio bajo las mesas de los cafés. El centro se cruza a pie, y a menudo el mejor recuerdo es un callejón encontrado entre un monumento y otro.",
+   "Dentro hay otro Estado, el Vaticano. En tres días ves la Roma antigua, San Pedro y las plazas del centro. Con cinco añades la Vía Apia, los barrios donde comen los romanos y la antigua ciudad de Ostia."
+  ],
+  "when": [
+   [
+    "Abril y mayo",
+    "La mejor época: 18-22 grados, días largos, glicinas y azaleas en flor. El 21 de abril Roma celebra su cumpleaños. En Semana Santa y los puentes hay mucha gente y suben los precios."
+   ],
+   [
+    "Septiembre y octubre",
+    "En septiembre aún hace calor; en octubre llegan las «ottobrate»: cielo limpio, luz dorada, cenas al aire libre. Lleva paraguas, hacia final de mes llueve más."
+   ],
+   [
+    "De noviembre a marzo",
+    "Menos colas y hoteles más baratos, salvo en Navidad y Fin de Año. De día se está entre 12 y 16 grados, y cuando sale el sol se come fuera. Noviembre y diciembre son los meses más lluviosos."
+   ],
+   [
+    "De junio a agosto",
+    "A menudo se superan los 30 grados y en los Foros no hay sombra. Si vienes ahora, visita al amanecer y por la noche, y descansa a primera hora de la tarde. Hacia el 15 de agosto cierran muchas trattorias."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Suave, con noches frescas. En marzo aún hace falta un abrigo ligero, en mayo basta una sudadera."
+   ],
+   [
+    "Verano",
+    "Caluroso y seco, con noches en torno a 20 grados. Llena la botella en las fuentes de la calle, los nasoni: el agua es potable."
+   ],
+   [
+    "Otoño",
+    "Septiembre es casi verano, noviembre es el mes más lluvioso del año."
+   ],
+   [
+    "Invierno",
+    "Frío pero rara vez bajo cero. La nieve es un acontecimiento."
+   ]
+  ],
+  "itin": [
+   [
+    "Lo mejor en un día",
+    "El Coliseo en cuanto abre, luego el Foro Romano. Comida en Monti y, por la tarde, a pie entre la Fontana de Trevi, el Panteón y Piazza Navona. Es la Roma de los símbolos: el Vaticano necesita otro día."
+   ],
+   [
+    "Roma antigua",
+    "El Coliseo por la mañana, luego el Foro y el Palatino con la misma entrada. Por la tarde, los Museos Capitolinos y la terraza sobre el Foro. Por la noche cruza el río y cena en Trastevere."
+   ],
+   [
+    "Vaticano y río",
+    "Museos Vaticanos a la hora de abrir, luego San Pedro y, si te quedan fuerzas, la cúpula. Castel Sant’Angelo a última hora de la tarde, el puente de los ángeles al atardecer y la noche en Piazza Navona. Evita el miércoles por la mañana y el domingo."
+   ],
+   [
+    "Plazas y obras maestras",
+    "Galería Borghese con reserva por la mañana, paseo por el parque hasta el Pincio y luego Plaza de España. Por la tarde, Fontana de Trevi y Panteón, con una parada para el café."
+   ],
+   [
+    "Roma verde",
+    "Termas de Caracalla, luego la Vía Apia Antigua a pie o en bici, con una catacumba en el camino. Cena en Testaccio, el barrio de la verdadera cocina romana."
+   ],
+   [
+    "Excursión a Ostia Antica",
+    "Tren desde Porta San Paolo y medio día por las calles de la ciudad antigua. Lleva la comida o come en el pueblo medieval junto a las ruinas. Vuelta por la tarde y último paseo por Testaccio."
+   ]
+  ],
+  "zones": [
+   "Callejuelas, talleres y pequeños restaurantes a dos pasos del Coliseo. La mejor opción para la primera vez: llegas en metro y te mueves a pie.",
+   "Entre el Panteón, Navona y Campo de’ Fiori: todo a pie y un ambiente único, pero es la zona más cara y el metro queda lejos.",
+   "Bonito y animado, lleno de restaurantes. De noche hay ruido: pide una habitación al patio. Se va en el tranvía 8 y a pie.",
+   "Elegante y ordenado, junto al Vaticano, con el metro A. Tranquilo por la noche, bueno para familias.",
+   "Práctico para trenes y aeropuerto, con muchos hoteles económicos. Elige bien la calle: alrededor de la estación la noche es menos agradable.",
+   "Barrios de romanos, con trattorias excelentes y el metro B. Para quien ya conoce Roma o quiere gastar lo justo."
+  ],
+  "food": [
+   "Pasta con pecorino romano y pimienta negra: tres ingredientes, dificilísima de hacer bien.",
+   "Huevos, papada curada, pecorino y pimienta. La nata no pinta nada.",
+   "Tomate, papada curada y pecorino: nació en Amatrice y Roma la adoptó.",
+   "Alcachofas fritas enteras, crujientes como patatas: un plato de la cocina judía romana. Pruébalas en el Gueto, entre invierno y primavera.",
+   "Croqueta de arroz con tomate y corazón de mozzarella fundida. Se come de pie.",
+   "Filetes finos de ternera con jamón curado y salvia, hechos con mantequilla y vino blanco.",
+   "Pizza en bandeja vendida al peso: indicas cuánta quieres. La comida más rápida y barata.",
+   "Bollo dulce y tierno, relleno de nata montada. Es un desayuno."
+  ],
+  "foodtip": "En el bar, el café cuesta mucho menos en la barra que en la mesa. En la cuenta puede aparecer «pane e coperto», el cubierto: es normal, pero debe estar escrito en el menú. Se come hacia las 13 y se cena desde las 20. Evita los locales con fotos de los platos junto a los monumentos.",
+  "move": [
+   [
+    "Desde el aeropuerto de Fiumicino",
+    "El Leonardo Express llega a Termini en 32 minutos sin paradas, cada 15 minutos más o menos (14 €). El tren regional FL1 cuesta 8 € y para en Trastevere, Ostiense y Tiburtina. El taxi tiene precio fijo, 55 € hasta el centro dentro de las Murallas Aurelianas."
+   ],
+   [
+    "Desde el aeropuerto de Ciampino",
+    "Autobús hasta Termini, o taxi a precio fijo, 40 € hasta el centro."
+   ],
+   [
+    "En la ciudad",
+    "Tres líneas de metro, autobuses y tranvías. El centro histórico se recorre a pie: el metro solo lo roza. Desde diciembre de 2025 la línea C llega al Coliseo, en una estación que también es un museo. El metro cierra a las 23:30, más tarde viernes y sábado."
+   ],
+   [
+    "Qué billete",
+    "Un billete cuesta 1,50 € y vale 100 minutos, con un solo viaje en metro. Puedes pagar en los tornos con tarjeta contactless: en un día no gastas más de 8,50 €. También hay billetes de 48 horas (15 €) y 72 horas (22 €)."
+   ]
+  ],
+  "costs": [
+   [
+    "Económica",
+    "unos 75 €",
+    "Cama en un hostal, pizza al corte, transporte y una visita de pago."
+   ],
+   [
+    "Media",
+    "unos 170 €",
+    "Habitación en un hotel medio, trattoria por la noche y una o dos visitas al día."
+   ],
+   [
+    "Alta",
+    "desde 380 €",
+    "Hotel de lujo en el centro, taxis, buenos restaurantes y guías privados."
+   ]
+  ],
+  "costnote": "Estimaciones por persona y día, sin el viaje. Aparte se paga la tasa turística: en un 4 estrellas 7,50 € por persona y noche, con un máximo de 10 noches. Muchas cosas bonitas son gratis: iglesias, plazas, parques y, el primer domingo de mes, los museos estatales.",
+  "tips": [
+   [
+    "Reserva antes",
+    "El Coliseo, los Museos Vaticanos y la Galería Borghese se reservan en las webs oficiales. En temporada alta la Borghese se agota con semanas de antelación."
+   ],
+   [
+    "Lunes y domingos",
+    "Los lunes cierran la Galería Borghese, Castel Sant’Angelo y Ostia Antica. Los domingos cierran los Museos Vaticanos, salvo el último del mes."
+   ],
+   [
+    "Ojo con los carteristas",
+    "Los puntos críticos son el metro A, Termini, los autobuses llenos hacia el Vaticano y la zona de Trevi. Cuidado con los falsos centuriones y con quien te ata una pulsera en la muñeca: luego piden dinero. Emergencias: 112."
+   ],
+   [
+    "Agua gratis",
+    "En la ciudad hay más de dos mil fuentes, los nasoni. El agua es buena y fresca: lleva una botella."
+   ],
+   [
+    "En las iglesias",
+    "Hombros y rodillas cubiertos, sobre todo en San Pedro, donde controlan a la entrada. Lleva un pañuelo en la mochila."
+   ],
+   [
+    "Las calles",
+    "Los adoquines ponen a prueba pies, tacones y maletas: calzado de suela gruesa. Cruza por el paso de cebra con decisión, pero mirando."
+   ]
+  ],
+  "teaser": "El Coliseo, el Vaticano y las plazas barrocas: 2.700 años de historia para recorrer a pie, de trattoria en trattoria.",
+  "facts": [
+   "3–5 días",
+   "abril–mayo, septiembre–octubre",
+   "unos 170 € al día"
+  ],
+  "places": {
+   "colosseo": [
+    "El anfiteatro más grande del mundo romano, inaugurado en el año 80. Podía acoger a unos 50.000 espectadores para combates de gladiadores y cacerías de animales.",
+    "Las entradas salen por internet 30 días antes, son nominativas y con hora: lleva un documento. Valen 24 horas e incluyen el Foro y el Palatino. En invierno cierra a las 16:30.",
+    "La arena de los gladiadores, símbolo de Roma",
+    "Los arcos numerados permitían salir al público en pocos minutos, como en los estadios de hoy. Bajo la arena se ven los pasillos desde los que subían los animales en montacargas movidos a mano. El lado más bajo no se debe solo a los terremotos: durante siglos Roma usó el Coliseo como cantera. Con la entrada básica se accede a los dos primeros anillos; la arena y los subterráneos llevan otra entrada."
+   ],
+   "foro": [
+    "El centro de la vida pública de la antigua Roma: templos, tribunales y arcos de triunfo a lo largo de la Vía Sacra. Encima está el Palatino, la colina de los palacios imperiales.",
+    "Hay poca sombra y se camina sobre piedras: calzado cerrado, agua y gorra. Ve a primera hora o en las dos últimas. La entrada es la misma que la del Coliseo.",
+    "Templos, arcos y los palacios imperiales",
+    "Sin saber qué mirar parece solo un campo de ruinas, así que elige pocos puntos: el arco de Tito, la Curia donde se reunía el Senado, la casa de las Vestales, las tres enormes bóvedas de la basílica de Majencio. Luego sube al Palatino, donde la leyenda sitúa el nacimiento de Roma con Rómulo. Desde los Jardines Farnesio tienes todo el Foro a tus pies, y normalmente con mucha más calma."
+   ],
+   "capitolini": [
+    "Una plaza diseñada por Miguel Ángel en lo alto de la colina más sagrada de Roma y, a los lados, los museos públicos más antiguos del mundo.",
+    "La terraza detrás del Palacio Senatorio da al Foro y es gratis: el mejor momento es el atardecer. Los museos abren todos los días, 9:30-19:30; entrada general 15 €.",
+    "La plaza de Miguel Ángel y la Loba",
+    "El origen de los museos es la donación de unos bronces antiguos que hizo el papa Sixto IV en 1471, entre ellos la Loba, símbolo de la ciudad. La estatua de Marco Aurelio en el centro de la plaza es una copia: el original, uno de los pocos grandes bronces romanos que han llegado hasta nosotros, está dentro, en una sala luminosa. Busca también los trozos de la estatua gigante de Constantino, con la mano y la cabeza más grandes que una persona, y los dos Caravaggio de la pinacoteca."
+   ],
+   "pantheon": [
+    "El templo mejor conservado de la antigua Roma, reconstruido por el emperador Adriano hacia el año 125. La única luz entra por la abertura del centro de la cúpula.",
+    "La entrada cuesta 7 €, 2 € para ciudadanos de la UE de 18 a 25 años. También es una iglesia: hombros cubiertos, y durante las misas no se visita.",
+    "Una cúpula perfecta de casi 1.900 años",
+    "La cúpula es tan ancha como alta, 43,3 metros: dentro cabría una esfera perfecta. Sigue siendo la mayor jamás hecha en hormigón sin armar, y se vuelve más ligera a medida que sube. Cuando llueve, el agua entra de verdad y se va por los pequeños agujeros del suelo. Aquí está enterrado Rafael. Vuelve de noche, cuando la plaza se vacía y la fachada iluminada parece aún más grande."
+   ],
+   "navona": [
+    "La plaza barroca más bonita de Roma, larga y estrecha porque sigue la pista del estadio de Domiciano, que todavía está ahí debajo.",
+    "Las terrazas de la plaza son caras: para comer aléjate un par de calles, hacia Via del Governo Vecchio. Antes de las 9 de la mañana está casi vacía.",
+    "Fuentes barrocas sobre un antiguo estadio",
+    "En el centro está la Fuente de los Cuatro Ríos de Bernini, de 1651: cuatro gigantes para el Nilo, el Ganges, el Danubio y el Río de la Plata, bajo un obelisco que parece apoyado en el vacío. Se cuenta que uno levanta la mano por miedo a que se caiga la iglesia de enfrente, obra de su rival Borromini, pero la fuente se terminó antes que la iglesia. A dos pasos, en San Luigi dei Francesi, hay tres Caravaggio que se ven gratis."
+   ],
+   "trevi": [
+    "La fuente más famosa del mundo ocupa toda la fachada de un palacio: Océano conduce su carro entre rocas y caballos marinos.",
+    "Bajar junto al agua cuesta 2 € durante el día y hasta las 22. Desde la plaza se mira gratis. Al amanecer casi no hay nadie.",
+    "La moneda, el agua y el carro de Océano",
+    "La diseñó Nicola Salvi y se terminó en 1762, tras treinta años de obras. El agua llega todavía por el recorrido del Aqua Virgo, un acueducto que mandó construir Agripa en el 19 a. C. La tradición dice que hay que lanzar una moneda con la mano derecha por encima del hombro izquierdo para volver a Roma: el dinero se recoge y va a Cáritas. Los helados y restaurantes de las calles cercanas están entre los más caros de la ciudad."
+   ],
+   "spagna": [
+    "La escalinata más famosa de Roma sube de la fuente de la Barcaccia a la iglesia de Trinità dei Monti. Desde allí, un paseo llano lleva a la terraza del Pincio.",
+    "Está prohibido sentarse en los escalones y te pueden multar. Para el atardecer ve al Pincio, sobre Piazza del Popolo.",
+    "La escalinata y el atardecer en la terraza",
+    "La escalinata es del siglo XVIII y la plaza toma el nombre de la embajada de España, que da a ella. En primavera suele cubrirse de azaleas. La Barcaccia, la fuente con forma de barca medio hundida, es de Pietro Bernini, padre del más famoso Gian Lorenzo. La casa rosa junto a los escalones es donde murió el poeta John Keats, hoy un pequeño museo. Las calles de enfrente, empezando por Via dei Condotti, son las de la moda."
+   ],
+   "vaticani": [
+    "Kilómetros de galerías con las colecciones de los papas: estatuas antiguas, tapices, mapas, las Estancias de Rafael y, al final, la Capilla Sixtina.",
+    "Reserva en la web oficial: desde el 1 de enero de 2027 la entrada cuesta 22 € en taquilla y 27 € por internet. Cierran los domingos, salvo el último del mes (gratis, pero con mucha cola).",
+    "Rafael, estatuas antiguas y la Sixtina",
+    "Todo empezó en 1506 con una sola estatua, el Laocoonte, que sigue en el patio Octogonal. Miguel Ángel pintó la bóveda de la Sixtina en cuatro años, entre 1508 y 1512, y volvió más de veinte años después para el Juicio Final. En la capilla se guarda silencio y no se hacen fotos. No intentes verlo todo: elige antes dos o tres secciones y reserva energía para el final. Con calma hacen falta al menos tres horas."
+   ],
+   "sanpietro": [
+    "La iglesia más grande del mundo católico, sobre la tumba de san Pedro. Dentro están la Piedad de Miguel Ángel y el baldaquino de bronce de Bernini.",
+    "La entrada es gratuita, la cola es por los controles: ve antes de las 8:30. Hombros y rodillas cubiertos. El miércoles por la mañana hay audiencia del papa y suele entrarse después de las 12:30.",
+    "La Piedad, la cúpula y la plaza de Bernini",
+    "Las obras duraron más de un siglo, de 1506 a 1626, y pasaron por las manos de Bramante, Rafael y Miguel Ángel, que diseñó la cúpula. Subir merece el esfuerzo: a pie son 551 escalones, con ascensor quedan unos 320, y los últimos son estrechos e inclinados. En la plaza busca el disco de piedra junto a cada fuente: desde allí las cuatro filas de columnas parecen una sola."
+   ],
+   "santangelo": [
+    "Nació como tumba del emperador Adriano y ha sido fortaleza, prisión y refugio de papas. La terraza mira al Tíber y a la cúpula de San Pedro.",
+    "Entrada general 18 €. Cierra los lunes, salvo aperturas especiales. Aunque no entres, cruza el puente de los ángeles: de noche es uno de los rincones más bonitos de Roma.",
+    "Tumba, fortaleza y una vista del Tíber",
+    "Se sube por la rampa romana en espiral, ancha como una calle, que llevaba a la cámara funeraria. Arriba todo cambia: apartamentos papales con frescos, patios y balas de cañón. Un pasillo elevado, el Passetto, lo une al Vaticano: el papa Clemente VII huyó por él durante el Saco de Roma de 1527. Los ángeles del puente los diseñó Bernini. Quien ame la ópera recordará la terraza: aquí termina Tosca."
+   ],
+   "borghese": [
+    "Una villa del siglo XVII llena de obras maestras en pocas salas: las esculturas de Bernini y cuadros de Caravaggio, Rafael y Tiziano.",
+    "Solo se entra con reserva y a una hora fija: reserva en cuanto tengas las fechas. Cierra los lunes. Después quédate en el parque, junto al lago o en bici.",
+    "Bernini y Caravaggio en una villa del parque",
+    "La quiso el cardenal Scipione Borghese, coleccionista sin escrúpulos, dispuesto a todo por una obra. El corazón son los mármoles de Bernini, esculpidos cuando aún no tenía treinta años: en Apolo y Dafne los dedos de la ninfa se vuelven hojas, en el Rapto de Proserpina la mano se hunde en el muslo como si fuera carne. También está Paulina Bonaparte, hermana de Napoleón, retratada casi desnuda por Canova. Es el museo ideal incluso para quien se cansa en los museos."
+   ],
+   "trastevere": [
+    "El barrio «al otro lado del Tíber»: callejuelas de adoquines, hiedra en las paredes, ropa tendida y una trattoria tras otra.",
+    "Las noches del fin de semana está lleno y hay ruido. Ven por la mañana para ver su vida diaria, o cena pronto en las calles al este de Viale Trastevere, más tranquilas.",
+    "Callejuelas, hiedra y trattorias tras el río",
+    "El centro es la plaza de Santa Maria in Trastevere: entra en la iglesia, una de las más antiguas de Roma dedicadas a la Virgen, por los mosaicos dorados del siglo XII. En Santa Cecilia está la estatua de Maderno que muestra a la santa como la hallaron en su tumba. Si te quedan piernas, sube al Janículo, veinte minutos a pie, por la vista de la ciudad; a las doce en punto disparan un cañonazo. El domingo por la mañana está el gran mercado de Porta Portese."
+   ],
+   "appia": [
+    "La calzada más famosa de la Antigüedad, entre pinos, tumbas romanas y campos con ovejas, a pocos kilómetros del Coliseo.",
+    "El tramo más bonito empieza en el mausoleo de Cecilia Metela. Los domingos hay menos tráfico; una bici alquilada es la mejor opción. Lleva agua.",
+    "La antigua calzada romana, a pie o en bici",
+    "Se empezó en el 312 a. C. y llegaba hasta Bríndisi: los romanos la llamaban la reina de las calzadas, y desde 2024 es Patrimonio de la Humanidad. En algunos tramos caminas sobre las grandes losas de basalto originales, con los surcos de los carros. En la primera parte están las catacumbas de San Calixto y San Sebastián, kilómetros de galerías subterráneas con las tumbas de los primeros cristianos, que solo se visitan con guía. Es la Roma verde y silenciosa que pocos se esperan."
+   ],
+   "ostia": [
+    "El puerto de la antigua Roma: una ciudad entera con calles, termas, casas de varios pisos, tabernas y un teatro, a media hora en tren.",
+    "Se va con el tren Metromare desde Porta San Paolo (metro B, Piramide), con un billete normal de 1,50 €. Entrada 18 €, cierra los lunes. Lleva agua y gorra.",
+    "Una ciudad romana entera, sin multitudes",
+    "Es donde mejor se entiende cómo vivían los romanos corrientes. Hay un bar con el mostrador de mármol y el menú pintado en la pared, los molinos de una panadería, letrinas públicas y, en la plaza de las Corporaciones, los mosaicos que servían de letrero a las compañías navieras. Cuando el río se llenó de arena la ciudad fue abandonada, y el barro la conservó. Es grande: calcula al menos tres horas y sigue la calle principal, el Decumano, hasta el final."
+   ]
+  }
+ },
+ "fr": {
+  "intro": [
+   "Rome a grandi par couches : un temple romain sur une place baroque, une église au-dessus d’une autre, un stade sous les tables des cafés. Le centre se traverse à pied, et souvent le meilleur souvenir est une ruelle trouvée entre deux monuments.",
+   "Elle abrite un autre État, le Vatican. En trois jours, on voit la Rome antique, Saint-Pierre et les places du centre. Avec cinq, on ajoute la voie Appienne, les quartiers où mangent les Romains et la ville antique d’Ostie."
+  ],
+  "when": [
+   [
+    "Avril et mai",
+    "La plus belle période : 18-22 degrés, de longues journées, glycines et azalées en fleurs. Le 21 avril, Rome fête son anniversaire. À Pâques et lors des ponts, il y a du monde et les prix montent."
+   ],
+   [
+    "Septembre et octobre",
+    "En septembre il fait encore chaud ; octobre apporte les « ottobrate » : ciel limpide, lumière dorée, dîners dehors. Prenez un parapluie, il pleut davantage en fin de mois."
+   ],
+   [
+    "De novembre à mars",
+    "Moins de files et des hôtels moins chers, sauf à Noël et au Nouvel An. En journée il fait de 12 à 16 degrés, et dès que le soleil sort on déjeune dehors. Novembre et décembre sont les mois les plus pluvieux."
+   ],
+   [
+    "De juin à août",
+    "On dépasse souvent les 30 degrés et il n’y a pas d’ombre dans les Forums. Si vous venez alors, visitez à l’aube et le soir, et reposez-vous en début d’après-midi. Autour du 15 août, beaucoup de trattorias ferment."
+   ]
+  ],
+  "seasons": [
+   [
+    "Printemps",
+    "Doux, avec des soirées fraîches. En mars il faut encore un manteau léger, en mai un sweat suffit."
+   ],
+   [
+    "Été",
+    "Chaud et sec, avec des nuits autour de 20 degrés. Remplissez votre gourde aux fontaines de rue, les nasoni : l’eau est potable."
+   ],
+   [
+    "Automne",
+    "Septembre est presque l’été, novembre est le mois le plus pluvieux de l’année."
+   ],
+   [
+    "Hiver",
+    "Froid mais rarement sous zéro. La neige est un événement."
+   ]
+  ],
+  "itin": [
+   [
+    "Le meilleur en une journée",
+    "Le Colisée dès l’ouverture, puis le Forum romain. Déjeuner à Monti et, l’après-midi, à pied entre la fontaine de Trevi, le Panthéon et la Piazza Navona. C’est la Rome des symboles : le Vatican demande un autre jour."
+   ],
+   [
+    "Rome antique",
+    "Le Colisée le matin, puis le Forum et le Palatin avec le même billet. L’après-midi, les musées du Capitole et la terrasse sur le Forum. Le soir, traversez le fleuve et dînez au Trastevere."
+   ],
+   [
+    "Vatican et fleuve",
+    "Les musées du Vatican dès l’ouverture, puis Saint-Pierre et, s’il vous reste de l’énergie, la coupole. Le château Saint-Ange en fin d’après-midi, le pont des anges au couchant et la soirée Piazza Navona. Évitez le mercredi matin et le dimanche."
+   ],
+   [
+    "Places et chefs-d’œuvre",
+    "La galerie Borghèse avec une réservation le matin, promenade dans le parc jusqu’au Pincio, puis la place d’Espagne. L’après-midi, la fontaine de Trevi et le Panthéon, avec une pause café."
+   ],
+   [
+    "Rome verte",
+    "Les thermes de Caracalla, puis la voie Appienne à pied ou à vélo, avec une catacombe en chemin. Dîner à Testaccio, le quartier de la vraie cuisine romaine."
+   ],
+   [
+    "Excursion à Ostia Antica",
+    "Train depuis Porta San Paolo et une demi-journée dans les rues de la ville antique. Emportez le déjeuner ou mangez dans le bourg médiéval à côté des ruines. Retour l’après-midi et dernière promenade à Testaccio."
+   ]
+  ],
+  "zones": [
+   "Ruelles, ateliers et petits restaurants à deux pas du Colisée. Le meilleur choix pour une première fois : on arrive en métro et on circule à pied.",
+   "Entre le Panthéon, Navona et Campo de’ Fiori : tout à pied et une ambiance unique, mais c’est le quartier le plus cher et le métro est loin.",
+   "Beau et animé, plein de restaurants. Bruyant le soir : demandez une chambre sur cour. On circule avec le tram 8 et à pied.",
+   "Élégant et ordonné, à côté du Vatican, sur la ligne A du métro. Calme le soir, bien pour les familles.",
+   "Pratique pour les trains et l’aéroport, avec beaucoup d’hôtels bon marché. Choisissez bien la rue : autour de la gare, les soirées sont moins agréables.",
+   "Des quartiers de Romains, avec d’excellentes trattorias et la ligne B du métro. Pour ceux qui connaissent déjà Rome ou veulent dépenser juste ce qu’il faut."
+  ],
+  "food": [
+   "Pâtes au pecorino romano et au poivre noir : trois ingrédients, très difficile à réussir.",
+   "Œufs, joue de porc séchée, pecorino et poivre. Pas de crème.",
+   "Tomate, joue de porc séchée et pecorino : née à Amatrice, adoptée par Rome.",
+   "Artichauts frits entiers, croustillants comme des chips : un plat de la cuisine juive romaine. À goûter au Ghetto, entre l’hiver et le printemps.",
+   "Croquette de riz à la tomate au cœur de mozzarella filante. Elle se mange debout.",
+   "Fines tranches de veau au jambon cru et à la sauge, cuites au beurre et au vin blanc.",
+   "Pizza en plaque vendue au poids : vous montrez la quantité voulue. Le déjeuner le plus rapide et le moins cher.",
+   "Petit pain doux et moelleux, garni de crème fouettée. C’est un petit déjeuner."
+  ],
+  "foodtip": "Au bar, le café coûte bien moins cher au comptoir qu’à table. L’addition peut inclure « pane e coperto », le couvert : c’est normal, mais cela doit figurer au menu. On déjeune vers 13 h et on dîne à partir de 20 h. Évitez les adresses avec photos des plats à côté des monuments.",
+  "move": [
+   [
+    "Depuis l’aéroport de Fiumicino",
+    "Le Leonardo Express rejoint Termini en 32 minutes sans arrêt, environ toutes les 15 minutes (14 €). Le train régional FL1 coûte 8 € et s’arrête à Trastevere, Ostiense et Tiburtina. Le taxi a un prix fixe, 55 € jusqu’au centre, à l’intérieur du mur d’Aurélien."
+   ],
+   [
+    "Depuis l’aéroport de Ciampino",
+    "Bus jusqu’à Termini, ou taxi à prix fixe, 40 € jusqu’au centre."
+   ],
+   [
+    "En ville",
+    "Trois lignes de métro, plus bus et trams. Le centre historique se parcourt à pied : le métro ne fait que le frôler. Depuis décembre 2025, la ligne C dessert le Colisée, dans une station qui est aussi un musée. Le métro ferme à 23 h 30, plus tard le vendredi et le samedi."
+   ],
+   [
+    "Quel billet",
+    "Un billet coûte 1,50 € et vaut 100 minutes, avec un seul trajet en métro. Vous pouvez payer aux portiques par carte sans contact : en une journée, vous ne dépensez pas plus de 8,50 €. Il existe aussi des billets de 48 heures (15 €) et 72 heures (22 €)."
+   ]
+  ],
+  "costs": [
+   [
+    "Économique",
+    "environ 75 €",
+    "Lit en auberge, pizza à la coupe, transports et une visite payante."
+   ],
+   [
+    "Moyen",
+    "environ 170 €",
+    "Chambre dans un hôtel moyen, trattoria le soir et une ou deux visites par jour."
+   ],
+   [
+    "Élevé",
+    "dès 380 €",
+    "Hôtel de luxe au centre, taxis, grandes tables et guides privés."
+   ]
+  ],
+  "costnote": "Estimations par personne et par jour, hors voyage. La taxe de séjour est en plus : dans un 4 étoiles, 7,50 € par personne et par nuit, pour 10 nuits au maximum. Beaucoup de belles choses sont gratuites : les églises, les places, les parcs et, le premier dimanche du mois, les musées nationaux.",
+  "tips": [
+   [
+    "Réservez à l’avance",
+    "Le Colisée, les musées du Vatican et la galerie Borghèse se réservent sur les sites officiels. En haute saison, la Borghèse affiche complet des semaines à l’avance."
+   ],
+   [
+    "Lundi et dimanche",
+    "Le lundi, la galerie Borghèse, le château Saint-Ange et Ostia Antica sont fermés. Le dimanche, ce sont les musées du Vatican, sauf le dernier du mois."
+   ],
+   [
+    "Attention aux pickpockets",
+    "Les points sensibles sont la ligne A du métro, Termini, les bus bondés vers le Vatican et le quartier de Trevi. Méfiez-vous des faux centurions et de ceux qui vous attachent un bracelet au poignet : ils demandent ensuite de l’argent. Urgences : 112."
+   ],
+   [
+    "Eau gratuite",
+    "La ville compte plus de deux mille fontaines, les nasoni. L’eau est bonne et fraîche : prenez une gourde."
+   ],
+   [
+    "Dans les églises",
+    "Épaules et genoux couverts, surtout à Saint-Pierre, où l’on contrôle à l’entrée. Gardez un foulard dans le sac."
+   ],
+   [
+    "Les rues",
+    "Les pavés mettent à l’épreuve pieds, talons et valises : des chaussures à semelle épaisse. Aux passages piétons, avancez avec assurance, mais en regardant."
+   ]
+  ],
+  "teaser": "Le Colisée, le Vatican et les places baroques : 2 700 ans d’histoire à parcourir à pied, d’une trattoria à l’autre.",
+  "facts": [
+   "3–5 jours",
+   "avril–mai, septembre–octobre",
+   "environ 170 € par jour"
+  ],
+  "places": {
+   "colosseo": [
+    "Le plus grand amphithéâtre du monde romain, inauguré en 80 apr. J.-C. Il pouvait accueillir environ 50 000 spectateurs pour des combats de gladiateurs et des chasses aux animaux.",
+    "Les billets sortent en ligne 30 jours avant ; ils sont nominatifs et à heure fixe : prenez une pièce d’identité. Valables 24 heures, ils incluent le Forum et le Palatin. En hiver, fermeture à 16 h 30.",
+    "L’arène des gladiateurs, symbole de Rome",
+    "Les arches numérotées permettaient au public de sortir en quelques minutes, un peu comme dans nos stades. Sous l’arène, on voit les couloirs d’où les animaux montaient dans des ascenseurs actionnés à la main. Le côté le plus bas n’est pas dû qu’aux tremblements de terre : pendant des siècles, Rome s’est servie du Colisée comme carrière. Le billet de base donne accès aux deux premiers niveaux ; l’arène et les souterrains demandent un autre billet."
+   ],
+   "foro": [
+    "Le centre de la vie publique de la Rome antique : temples, tribunaux et arcs de triomphe le long de la Via Sacra. Au-dessus se dresse le Palatin, la colline des palais impériaux.",
+    "Il y a peu d’ombre et l’on marche sur des pierres : chaussures fermées, eau et chapeau. Allez-y tôt le matin ou dans les deux dernières heures. Le billet est le même que pour le Colisée.",
+    "Temples, arcs et palais des empereurs",
+    "Sans savoir quoi regarder, ce n’est qu’un champ de ruines ; choisissez donc quelques repères : l’arc de Titus, la Curie où siégeait le Sénat, la maison des Vestales, les trois immenses voûtes de la basilique de Maxence. Montez ensuite au Palatin, où la légende situe la naissance de Rome avec Romulus. Depuis les jardins Farnèse, tout le Forum est à vos pieds, en général bien plus au calme."
+   ],
+   "capitolini": [
+    "Une place dessinée par Michel-Ange au sommet de la colline la plus sacrée de Rome et, de part et d’autre, les plus anciens musées publics du monde.",
+    "La terrasse derrière le palais sénatorial donne sur le Forum et est gratuite : le meilleur moment est le coucher du soleil. Les musées ouvrent tous les jours, 9 h 30-19 h 30 ; plein tarif 15 €.",
+    "La place de Michel-Ange et la Louve",
+    "À l’origine des musées, il y a le don de bronzes antiques fait par le pape Sixte IV en 1471, dont la Louve, symbole de la ville. La statue de Marc Aurèle au centre de la place est une copie : l’original, l’un des rares grands bronzes romains parvenus jusqu’à nous, est à l’intérieur, dans une salle lumineuse. Cherchez aussi les morceaux de la statue géante de Constantin, dont la main et la tête dépassent la taille d’une personne, et les deux Caravage de la pinacothèque."
+   ],
+   "pantheon": [
+    "Le temple le mieux conservé de la Rome antique, reconstruit par l’empereur Hadrien vers 125. La seule lumière entre par l’ouverture au centre de la coupole.",
+    "Le billet coûte 7 €, 2 € pour les citoyens de l’UE de 18 à 25 ans. C’est aussi une église : épaules couvertes, et pas de visite pendant les messes.",
+    "Une coupole parfaite de presque 1 900 ans",
+    "La coupole est aussi large que haute, 43,3 mètres : une sphère parfaite y tiendrait. C’est encore aujourd’hui la plus grande jamais réalisée en béton non armé, et elle s’allège en montant. Quand il pleut, l’eau entre vraiment et s’écoule par de petits trous dans le sol. Raphaël est enterré ici. Revenez le soir, quand la place se vide et que la façade éclairée paraît encore plus grande."
+   ],
+   "navona": [
+    "La plus belle place baroque de Rome, longue et étroite parce qu’elle suit la piste du stade de Domitien, toujours là en dessous.",
+    "Les terrasses de la place sont chères : pour manger, éloignez-vous de deux rues, vers la Via del Governo Vecchio. Avant 9 h, elle est presque vide.",
+    "Des fontaines baroques sur un stade antique",
+    "Au centre se trouve la fontaine des Quatre-Fleuves du Bernin, de 1651 : quatre géants pour le Nil, le Gange, le Danube et le Río de la Plata, sous un obélisque qui semble posé sur le vide. On raconte que l’un d’eux lève la main de peur que l’église d’en face, œuvre du rival Borromini, ne s’écroule, mais la fontaine fut achevée avant l’église. À deux pas, à Saint-Louis-des-Français, trois Caravage se voient gratuitement."
+   ],
+   "trevi": [
+    "La fontaine la plus célèbre du monde occupe toute la façade d’un palais : Océan conduit son char parmi les rochers et les chevaux marins.",
+    "Descendre au bord du bassin coûte 2 € en journée et jusqu’à 22 h. Depuis la place, on regarde gratuitement. À l’aube, il n’y a presque personne.",
+    "La pièce, l’eau et le char d’Océan",
+    "Conçue par Nicola Salvi, elle fut achevée en 1762, après trente ans de travaux. L’eau arrive encore par le tracé de l’Aqua Virgo, un aqueduc voulu par Agrippa en 19 av. J.-C. La tradition veut qu’on lance une pièce de la main droite par-dessus l’épaule gauche pour revenir à Rome : l’argent est recueilli et va à Caritas. Dans les rues voisines, glaces et restaurants comptent parmi les plus chers de la ville."
+   ],
+   "spagna": [
+    "Le plus célèbre escalier de Rome monte de la fontaine de la Barcaccia à l’église de la Trinité-des-Monts. De là, une promenade à plat mène à la terrasse du Pincio.",
+    "S’asseoir sur les marches est interdit et passible d’une amende. Pour le coucher du soleil, allez au Pincio, au-dessus de la Piazza del Popolo.",
+    "L’escalier et le couchant depuis la terrasse",
+    "L’escalier date du XVIIIe siècle et la place doit son nom à l’ambassade d’Espagne, qui la borde. Au printemps, il se couvre en général d’azalées. La Barcaccia, la fontaine en forme de barque à demi coulée, est de Pietro Bernini, père du plus célèbre Gian Lorenzo. La maison rose près des marches est celle où mourut le poète John Keats, aujourd’hui un petit musée. Les rues d’en face, à commencer par la Via dei Condotti, sont celles de la mode."
+   ],
+   "vaticani": [
+    "Des kilomètres de galeries avec les collections des papes : statues antiques, tapisseries, cartes, les Chambres de Raphaël et, au bout, la chapelle Sixtine.",
+    "Réservez sur le site officiel : à partir du 1er janvier 2027, le billet coûte 22 € au guichet et 27 € en ligne. Fermés le dimanche, sauf le dernier du mois (gratuit, mais longues files).",
+    "Raphaël, statues antiques et la Sixtine",
+    "Tout a commencé en 1506 avec une seule statue, le Laocoon, toujours dans la cour Octogonale. Michel-Ange peignit la voûte de la Sixtine en quatre ans, de 1508 à 1512, et revint plus de vingt ans après pour le Jugement dernier. Dans la chapelle, on garde le silence et on ne prend pas de photos. N’essayez pas de tout voir : choisissez deux ou trois sections à l’avance et gardez de l’énergie pour la fin. Sans se presser, il faut au moins trois heures."
+   ],
+   "sanpietro": [
+    "La plus grande église du monde catholique, sur la tombe de saint Pierre. À l’intérieur, la Pietà de Michel-Ange et le baldaquin de bronze du Bernin.",
+    "L’entrée est gratuite, la file est pour les contrôles : allez-y avant 8 h 30. Épaules et genoux couverts. Le mercredi matin a lieu l’audience du pape et l’on n’entre en général qu’après 12 h 30.",
+    "La Pietà, la coupole et la place du Bernin",
+    "Les travaux durèrent plus d’un siècle, de 1506 à 1626, et passèrent entre les mains de Bramante, Raphaël et Michel-Ange, qui dessina la coupole. Y monter vaut l’effort : 551 marches à pied, environ 320 après l’ascenseur, et les dernières sont étroites et inclinées. Sur la place, cherchez le disque de pierre près de chaque fontaine : de là, les quatre rangées de colonnes n’en font plus qu’une."
+   ],
+   "santangelo": [
+    "Né comme tombeau de l’empereur Hadrien, il a été forteresse, prison et refuge des papes. La terrasse regarde le Tibre et la coupole de Saint-Pierre.",
+    "Plein tarif 18 €. Fermé le lundi, sauf ouvertures spéciales. Même sans entrer, traversez le pont des anges : le soir, c’est l’un des plus beaux endroits de Rome.",
+    "Tombeau, forteresse et vue sur le Tibre",
+    "On monte par la rampe romaine en spirale, large comme une rue, qui menait à la chambre funéraire. En haut, tout change : appartements des papes couverts de fresques, cours et boulets de canon. Un couloir surélevé, le Passetto, le relie au Vatican : le pape Clément VII s’y enfuit lors du sac de Rome de 1527. Les anges du pont furent dessinés par le Bernin. Les amateurs d’opéra se souviendront de la terrasse : c’est ici que finit la Tosca."
+   ],
+   "borghese": [
+    "Une villa du XVIIe siècle remplie de chefs-d’œuvre en quelques salles : les sculptures du Bernin, des tableaux du Caravage, de Raphaël et du Titien.",
+    "On n’entre que sur réservation et à heure fixe : réservez dès que vous avez vos dates. Fermée le lundi. Ensuite, restez dans le parc, au bord du petit lac ou à vélo.",
+    "Le Bernin et le Caravage dans un parc",
+    "Elle fut voulue par le cardinal Scipione Borghese, collectionneur sans scrupules, prêt à tout pour obtenir une œuvre. Le cœur, ce sont les marbres du Bernin, sculptés avant ses trente ans : dans Apollon et Daphné, les doigts de la nymphe deviennent feuilles ; dans l’Enlèvement de Proserpine, la main s’enfonce dans la cuisse comme dans de la chair. Il y a aussi Pauline Bonaparte, sœur de Napoléon, représentée presque nue par Canova. C’est le bon musée même pour ceux que les musées fatiguent."
+   ],
+   "trastevere": [
+    "Le quartier « au-delà du Tibre » : ruelles pavées, lierre sur les murs, linge aux fenêtres et trattorias côte à côte.",
+    "Le soir, le week-end, c’est bondé et bruyant. Venez le matin pour le voir vivre, ou dînez tôt dans les rues à l’est du Viale Trastevere, plus calmes.",
+    "Ruelles, lierre et trattorias outre-Tibre",
+    "Le centre est la place Santa Maria in Trastevere : entrez dans l’église, l’une des plus anciennes de Rome dédiées à la Vierge, pour ses mosaïques dorées du XIIe siècle. À Sainte-Cécile se trouve la statue de Maderno qui montre la sainte telle qu’on la retrouva dans sa tombe. S’il vous reste des jambes, montez au Janicule, à vingt minutes à pied, pour la vue sur la ville ; à midi pile, on y tire un coup de canon. Le dimanche matin a lieu le grand marché de Porta Portese."
+   ],
+   "appia": [
+    "La route la plus célèbre de l’Antiquité, entre pins, tombeaux romains et champs de moutons, à quelques kilomètres du Colisée.",
+    "Le plus beau tronçon commence au mausolée de Cecilia Metella. Le dimanche, il y a moins de circulation ; un vélo de location est la meilleure solution. Prenez de l’eau.",
+    "L’ancienne route romaine, à pied ou à vélo",
+    "Commencée en 312 av. J.-C., elle allait jusqu’à Brindisi : les Romains l’appelaient la reine des routes, et elle est classée au patrimoine mondial depuis 2024. Par endroits, on marche sur les grandes dalles de basalte d’origine, creusées par les chars. Le long de la première partie se trouvent les catacombes de Saint-Calixte et de Saint-Sébastien, des kilomètres de galeries souterraines avec les tombes des premiers chrétiens, qui ne se visitent qu’avec un guide. C’est la Rome verte et silencieuse à laquelle peu s’attendent."
+   ],
+   "ostia": [
+    "Le port de la Rome antique : une ville entière avec rues, thermes, immeubles à étages, tavernes et un théâtre, à une demi-heure de train.",
+    "On prend le train Metromare à Porta San Paolo (métro B, Piramide) avec un billet ordinaire à 1,50 €. Entrée 18 €, fermé le lundi. Prenez de l’eau et un chapeau.",
+    "Une ville romaine entière, sans la foule",
+    "C’est là que l’on comprend le mieux comment vivaient les Romains ordinaires. Il y a un bar avec son comptoir de marbre et le menu peint au mur, les meules d’une boulangerie, des latrines publiques et, sur la place des Corporations, les mosaïques qui servaient d’enseignes aux compagnies maritimes. Quand le fleuve s’est ensablé, la ville a été abandonnée, et la boue l’a conservée. Le site est grand : comptez au moins trois heures et suivez la rue principale, le Decumanus, jusqu’au bout."
+   ]
+  }
+ }
+}

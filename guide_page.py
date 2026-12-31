@@ -112,24 +112,27 @@ def num(x, l):
 def weather(g, t, tx, l):
     c, ms = g['climate'], t['m'].split()
     lo, hi = min(0, min(c['min'])), max(c['max'])
-    top = max(c['rain'])
+    top, sea = max(c['rain']), c.get('sea')  # 'sea' manca per le città lontane dal mare
     cols = rains = rows = ''
     for i, m in enumerate(ms):
         a, b, r = c['min'][i], c['max'][i], c['rain'][i]
         bot, h = (a - lo) / (hi - lo) * 100, (b - a) / (hi - lo) * 100
         cols += (f'<li title="{e(m)}: {num(a, l)}–{num(b, l)} °C"><span class="wp"><i class="wt" style="bottom:{bot:.1f}%;height:{h:.1f}%"><b>{r0(b)}</b><em>{r0(a)}</em></i></span><small>{e(m)}</small></li>')
         rains += (f'<li title="{e(m)}: {num(r, l)} mm"><span class="wp"><i class="wr" style="bottom:0;height:{r / top * 100:.1f}%"><b>{r0(r)}</b></i></span><small>{e(m)}</small></li>')
-        rows += (f'<tr><th scope="row">{e(m)}</th><td>{num(a, l)}</td><td>{num(b, l)}</td><td>{num(r, l)}</td><td>{num(c["days"][i], l)}</td><td>{c["sun"][i]}</td><td>{c["sea"][i]}</td></tr>')
+        td = f'<td>{c["sea"][i]}</td>' if sea else ''
+        rows += (f'<tr><th scope="row">{e(m)}</th><td>{num(a, l)}</td><td>{num(b, l)}</td><td>{num(r, l)}</td><td>{num(c["days"][i], l)}</td><td>{c["sun"][i]}</td>{td}</tr>')
     ss, sep = '', '\u00a0:' if l == 'fr' else ':'
     for (name, txt), idx in zip(tx['seasons'], SEASONS):
         av = lambda k: sum(c[k][i] for i in idx) / 3
+        ms_ = f' · {t["sea"].split(" ")[0]}{sep} {r0(av("sea"))} °C' if sea else ''
         ss += (f'<div class="box"><h3>{e(name)}</h3><p class="wn">{r0(av("min"))}–{r0(av("max"))} °C</p><p>{e(txt)}</p>'
-               f'<p class="note">{t["rain"].split(" (")[0]}{sep} {sum(c["rain"][i] for i in idx):.0f} mm · {t["sea"].split(" ")[0]}{sep} {r0(av("sea"))} °C</p></div>')
+               f'<p class="note">{t["rain"].split(" (")[0]}{sep} {sum(c["rain"][i] for i in idx):.0f} mm{ms_}</p></div>')
+    th = f'<th scope="col">{e(t["sea"])}</th>' if sea else ''
     return (f'<div class="g2">{ss}</div>'
             f'<div class="box"><h3>{e(t["temp"])}</h3><p class="note">{e(t["tempS"])}</p><ol class="wc">{cols}</ol></div>'
             f'<div class="box"><h3>{e(t["rain"])}</h3><ol class="wc wcr">{rains}</ol></div>'
             f'<details class="box"><summary>{e(t["table"])}</summary><div class="wtb"><table><thead><tr><th scope="col">{e(t["month"])}</th><th scope="col">{e(t["mn"])}</th><th scope="col">{e(t["mx"])}</th>'
-            f'<th scope="col">mm</th><th scope="col">{e(t["rd"])}</th><th scope="col">{e(t["sun"])}</th><th scope="col">{e(t["sea"])}</th></tr></thead><tbody>{rows}</tbody></table></div></details>'
+            f'<th scope="col">mm</th><th scope="col">{e(t["rd"])}</th><th scope="col">{e(t["sun"])}</th>{th}</tr></thead><tbody>{rows}</tbody></table></div></details>'
             f'<p class="note">{e(tx.get("src", t["src"]))}</p>')
 
 
