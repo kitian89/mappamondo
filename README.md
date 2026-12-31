@@ -84,6 +84,8 @@ Una città con il file `guides/<id>.json` ha la pagina completa (posti, quando a
 
 Le sezioni sono quattro tab, con il meteo richiuso dentro Quando; Consigli ne contiene altre cinque (dormire, mangiare, muoversi, costi, pratici). In ogni lingua `teaser` è la riga per la scheda e per Google, `facts` il riepilogo in alto, e ogni posto ha descrizione, consiglio, riga breve e approfondimento. Le miniature quadrate da 192 px stanno in `guides/img/<id>/s/`.
 
+Il blocco `quiz` di ogni guida raccoglie i dati per il questionario "Dove vado?", che per ora usa ancora `TAGS` in `data.json`: giorni consigliati (`days`, minimo e massimo), spesa al giorno a persona in euro (`cost_day`), voto dei mesi (`months`: 3 ideale, 2 buono, 1 possibile), interessi e compagnia da 0 a 3 (`interests`, `company`), ritmo, grandezza, mare (`sea`), quanto si gira a piedi (`walkable`, 0-3), affollamento (`crowds`, 0-3) e gite in giornata. Il clima mese per mese è in `climate`.
+
 Itinerari: `itin` elenca le tappe di ogni giornata, `plans` quali giornate formano ogni durata (oggi 1, 3 e 5 giorni), `stops` le tappe senza scheda propria.
 - I dati comuni (indirizzi, clima, tappe) stanno in cima al file, i testi nei blocchi `it`, `en`, `es`, `fr`, sempre nello stesso ordine. Dopo ogni controllo di prezzi e orari aggiorna `checked`.
 - Le foto vanno in `guides/img/<id>/<posto>.webp`, con autore, licenza, link e misure in `credits.json`: senza crediti una foto non viene pubblicata.

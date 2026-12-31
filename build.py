@@ -379,7 +379,8 @@ def home_builder(l, alts):
     t = T[l]
     countries = [{'id': c['id'], 'll': c['ll'], 'name': c['n'][l]} for c in D]
     urls = {c['id']: country_path(l, c) for c in D}
-    globe = ('<div class="gl" data-only="null"><canvas></canvas><div class="gb">'
+    lit = e(json.dumps([c['id'] for c in D if c['c']]))          # puntini solo sugli stati con almeno una citta'
+    globe = (f'<div class="gl" data-only="{lit}"><canvas></canvas><div class="gb">'
              '<button type="button" class="ic" data-z="1" aria-label="Zoom in">＋</button>'
              '<button type="button" class="ic" data-z="-1" aria-label="Zoom out">－</button></div></div>')
     hero = (f'<section class="hero"><div class="hero-t"><h1>Mappamondo</h1><p>{e(t["tag"])}</p>'

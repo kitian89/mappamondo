@@ -303,6 +303,51 @@
   "Calçots",
   "Crema catalana"
  ],
+ "quiz": {
+  "days": [
+   3,
+   5
+  ],
+  "cost_day": {
+   "low": 80,
+   "mid": 160,
+   "high": 350
+  },
+  "months": {
+   "4": 3,
+   "5": 3,
+   "6": 3,
+   "9": 3,
+   "10": 3,
+   "7": 1,
+   "8": 1,
+   "11": 2,
+   "12": 2,
+   "1": 2,
+   "2": 2,
+   "3": 2
+  },
+  "interests": {
+   "art": 3,
+   "food": 3,
+   "relax": 2,
+   "fun": 3
+  },
+  "company": {
+   "solo": 2,
+   "couple": 2,
+   "friends": 3,
+   "family": 3
+  },
+  "pace": "lively",
+  "size": "big",
+  "sea": true,
+  "walkable": 2,
+  "crowds": 3,
+  "day_trips": [
+   "Montserrat"
+  ]
+ },
  "it": {
   "intro": [
    "Barcellona mette insieme cose che altrove stanno in città diverse: le case di Gaudí, un centro medievale di vicoli stretti, una collina piena di musei e la spiaggia in fondo alla metro. Si gira bene a piedi e con i mezzi, e nel giro di un’ora si passa da una basilica a un tuffo in mare.",
