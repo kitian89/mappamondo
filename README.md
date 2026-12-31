@@ -79,6 +79,11 @@ Modifica `data.json` e rilancia `build.py`. Per ogni città servono `id`, `ll` (
 `d` (descrizione in it ed en), `p` (posti da non perdere). Per farla comparire nel quiz aggiungi le etichette in `TAGS` con lo stesso `id`.
 Gli indirizzi si ricavano dai nomi: se cambi un nome, cambia anche l'indirizzo. Le esperienze sono legate all'`id` della città: non cambiarlo.
 
+## Guide complete delle città (`guides/`)
+Una città con il file `guides/<id>.json` ha la pagina completa (posti, quando andare, meteo, itinerari, dove dormire, cibo, trasporti, costi, consigli); le altre restano nella versione breve.
+- I dati comuni (indirizzi, clima, tappe) stanno in cima al file, i testi nei blocchi `it`, `en`, `es`, `fr`, sempre nello stesso ordine. Dopo ogni controllo di prezzi e orari aggiorna `checked`.
+- Le foto vanno in `guides/img/<id>/<posto>.webp`, con autore, licenza, link e misure in `credits.json`: senza crediti una foto non viene pubblicata.
+
 ## Cosa NON c'è ancora
 - Non ho potuto provare il sito con un Supabase vero né il login Google vero: il codice è stato provato con un Supabase simulato.
   Il file SQL non è stato eseguito su un Postgres vero: se Supabase segnala un errore, va corretto.

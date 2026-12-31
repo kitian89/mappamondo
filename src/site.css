@@ -185,3 +185,29 @@ footer a{display:block;color:#cfdbe5;text-decoration:none;padding:3px 0}footer a
 
 .cs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.cs .box{margin:0}.cs ol{margin:8px 0 0;padding-left:1.2em}.cs li{padding:4px 0;overflow-wrap:anywhere}.cs li small{display:block}
 @media(max-width:560px){.dss{grid-template-columns:1fr 1fr}}
+
+/* ---- guide complete delle citta ---- */
+.gtoc,nav.gtoc{display:flex;flex-direction:row;flex:none;flex-wrap:wrap;gap:8px;margin:18px 0 6px}.gtoc .chip{text-decoration:none;font-size:.9rem;padding:7px 14px;border-radius:999px}
+.gs{scroll-margin-top:80px}.gs h2{font-size:1.55rem;margin:2em 0 .6em}.gs h3{font-size:1.1rem;line-height:1.25;margin:0 0 .35em}.gs .box p{margin:.4em 0}
+.gps{display:grid;gap:16px}
+.gp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-margin-top:80px}
+.gp>.gb2:only-child{grid-column:1/-1}.gp figure{margin:0;display:flex;flex-direction:column;background:var(--wash)}.gp img{display:block;width:100%;height:auto;flex:1;min-height:230px;object-fit:cover}
+.gp figcaption{font-size:.75rem;color:var(--mute);padding:5px 12px;overflow-wrap:anywhere}.gp figcaption a{color:inherit}
+.gb2{padding:18px 20px}.gb2 p{margin:.5em 0}.gt{font-size:.94rem;padding-left:12px;border-left:3px solid var(--beacon)}.ga{color:var(--mute);font-size:.9rem}
+.gl2{display:flex;flex-wrap:wrap;gap:6px 18px;font-weight:600;font-size:.94rem}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}.g2 .box{margin:0}.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.g2+.box{margin-top:12px}
+.pill.best{background:var(--acc);color:var(--onacc)}.g2 .pill{margin-bottom:8px}
+.wn{font:700 1.4rem "Bricolage Grotesque",system-ui,sans-serif}
+.wc{--b:#C77700;list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}.wcr{--b:#0E7C86}
+:root[data-theme="dark"] .wc{--b:#C98312}:root[data-theme="dark"] .wcr{--b:#1C9FB0}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .wc{--b:#C98312}:root:not([data-theme="light"]) .wcr{--b:#1C9FB0}}
+.wc li{text-align:center}.wp{display:block;position:relative;height:170px;border-bottom:1px solid var(--line)}.wcr .wp{height:110px}
+.wp i{position:absolute;left:50%;width:min(20px,56%);transform:translateX(-50%);background:var(--b);border-radius:4px;font-style:normal}.wp .wr{border-radius:4px 4px 0 0}
+.wp b,.wp em{position:absolute;left:50%;transform:translateX(-50%);font:600 .78rem/1 "Figtree",system-ui,sans-serif;color:var(--ink)}.wp b{bottom:calc(100% + 4px)}.wp em{top:calc(100% + 4px);color:var(--mute)}
+.wc small{display:block;margin-top:6px;font-size:.75rem;color:var(--mute)}.wc:not(.wcr) .wp{height:190px}
+details.box summary{cursor:pointer;font-weight:600}.wtb{overflow-x:auto;margin-top:10px}.wtb table{border-collapse:collapse;width:100%;font-size:.88rem;font-variant-numeric:tabular-nums}
+.wtb th,.wtb td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--line)}.wtb th:first-child{text-align:left}.wtb thead th{color:var(--mute);font-weight:500}
+.stops{display:flex;flex-wrap:wrap;gap:6px 22px;margin:.6em 0;padding-left:1.2em}.stops li{padding-right:4px}
+.gd{margin:0;padding:6px 20px}.gd>div{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:4px 20px;padding:12px 0;border-bottom:1px solid var(--line)}.gd>div:last-child{border:0}.gd dt{font-weight:600}.gd dd{margin:0;max-width:66ch}
+@media(max-width:700px){.gp,.gd>div{grid-template-columns:1fr}.gp img{flex:none;min-height:0;aspect-ratio:3/2}.wp b,.wp em{font-size:.7rem}.wc small{font-size:.64rem}}
+@media print{.gtoc{display:none!important}.gp{break-inside:avoid}}

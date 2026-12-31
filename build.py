@@ -11,6 +11,9 @@ e scrive tutte le pagine nella cartella public/.
 import argparse, datetime, html, json, os, re, shutil, sys, unicodedata, urllib.request
 import base64
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import guide_page
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # identificativo della versione: cambia quando cambia un file del sito, cosi' il browser non usa copie vecchie in cache
@@ -19,7 +22,10 @@ _h = hashlib.sha1()
 for _root in (os.path.join(HERE, 'src'),):
     for _n in sorted(os.listdir(_root)):
         _h.update(open(os.path.join(_root, _n), 'rb').read())
-for _f in ('data.json', 'build.py', 'config.js'):
+for _root, _d, _ns in sorted(os.walk(os.path.join(HERE, 'guides'))):
+    for _n in sorted(_ns):
+        _h.update(open(os.path.join(_root, _n), 'rb').read())
+for _f in ('data.json', 'build.py', 'guide_page.py', 'config.js'):
     if os.path.exists(os.path.join(HERE, _f)):
         _h.update(open(os.path.join(HERE, _f), 'rb').read())
 BUILD = _h.hexdigest()[:10]
@@ -410,6 +416,7 @@ emit(lambda l: ['destinations'], dest_builder)
 
 
 # ---------------------------------------------------------------- countries and cities
+GUIDES = {ci['id']: g for c in D for ci in c['c'] if (g := guide_page.load(ci['id']))}
 for c in D:
     def country_builder(l, alts, c=c):
         t = T[l]
@@ -437,6 +444,12 @@ for c in D:
                     f'<p><button type="button" class="ic" id="sharebtn" data-title="{e(n + ", " + cn)}" data-quote="{e(d)}">↗ {e(t["shT"])}</button> <button type="button" class="ic" id="fav" data-id="{e(ci["id"])}">{e(NEW[l]["saveB"])}</button></p>'
                     f'<div class="box"><b>{e(t["must"])}</b> <span class="lbl">{e(t["lEd"])}</span>{places}</div><div id="city-sum"></div>'
                     f'<div id="exp-share" data-city="{e(ci["id"])}"></div><h2>{e(t["comm"])}</h2><div id="exp-city" data-city="{e(ci["id"])}"></div>')
+            g = GUIDES.get(ci['id'])
+            if g:                                                # guida completa: guides/<id>.json
+                toc, secs = guide_page.render(ci['id'], g, l, ci['n']['es' if c['id'] == 'spagna' else 'en'], BASE)
+                body = (f'<a class="back" href="{country_path(l, c)}">{e(t["back"])} {e(cn)}</a><h1>{e(n)}</h1>' + ''.join(f'<p>{e(x)}</p>' for x in g[l]['intro'])
+                        + f'<p><button type="button" class="ic" id="sharebtn" data-title="{e(n + ", " + cn)}" data-quote="{e(d)}">↗ {e(t["shT"])}</button> <button type="button" class="ic" id="fav" data-id="{e(ci["id"])}">{e(NEW[l]["saveB"])}</button></p>'
+                        + toc + secs + f'<div id="city-sum"></div><div id="exp-share" data-city="{e(ci["id"])}"></div><h2>{e(t["comm"])}</h2><div id="exp-city" data-city="{e(ci["id"])}"></div>')
             ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
                       {'@type': 'ListItem', 'position': 1, 'name': 'Mappamondo', 'item': SITE + path(l)},
                       {'@type': 'ListItem', 'position': 2, 'name': cn, 'item': SITE + country_path(l, c)},
@@ -444,7 +457,7 @@ for c in D:
                   {'@context': 'https://schema.org', '@type': 'TouristDestination', 'name': n, 'description': d, 'url': SITE + alts[l],
                    'inLanguage': l, 'containedInPlace': {'@type': 'Country', 'name': cn},
                    'geo': {'@type': 'GeoCoordinates', 'latitude': ci['ll'][1], 'longitude': ci['ll'][0]},
-                   'touristType': [], 'includesAttraction': [{'@type': 'TouristAttraction', 'name': p} for p in ci['p']]}]
+                   'touristType': [], 'includesAttraction': [{'@type': 'TouristAttraction', 'name': p} for p in ([x['n'] for x in g['places']] if g else ci['p'])]}]
             ld[1].pop('touristType')
             return SEO[l]['city_t'].format(n=n, c=cn), d, 'destinations', body, dict(jsonld=ld)
 
@@ -797,6 +810,12 @@ for l in LANGS:
 shutil.copy(os.path.join(HERE, 'config.js'), os.path.join(OUT, 'assets', 'config.js'))
 for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'diaries.js', 'video.js', 'supabase.js', 'og-default.png'):
     shutil.copy(os.path.join(HERE, 'src', f), os.path.join(OUT, 'assets', f))
+
+for cid, g in GUIDES.items():
+    for f in guide_page.images(cid, g):
+        dst = os.path.join(OUT, 'assets', 'guides', cid)
+        os.makedirs(dst, exist_ok=True)
+        shutil.copy(f, dst)
 
 # ---------------------------------------------------------------- app installabile (PWA)
 # le icone sono gia' pronte in src/ (niente Pillow: sul server di GitHub non c'e')

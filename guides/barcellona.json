@@ -1,0 +1,974 @@
+{
+ "checked": "2026-12-31",
+ "climate": {
+  "max": [
+   14.0,
+   14.5,
+   16.4,
+   18.5,
+   21.7,
+   25.5,
+   28.3,
+   28.9,
+   26.0,
+   22.3,
+   17.6,
+   14.5
+  ],
+  "min": [
+   5.5,
+   5.9,
+   8.1,
+   10.4,
+   13.8,
+   17.9,
+   20.8,
+   21.3,
+   18.0,
+   14.3,
+   9.1,
+   6.2
+  ],
+  "rain": [
+   41.3,
+   30.1,
+   41.7,
+   47.3,
+   41.9,
+   26.3,
+   27.3,
+   51.2,
+   86.1,
+   82.1,
+   45.5,
+   37.3
+  ],
+  "days": [
+   4.2,
+   3.4,
+   4.4,
+   5.6,
+   4.6,
+   3.1,
+   2.1,
+   4.2,
+   6.0,
+   6.4,
+   4.6,
+   3.9
+  ],
+  "sun": [
+   136,
+   164,
+   214,
+   228,
+   257,
+   267,
+   298,
+   273,
+   222,
+   177,
+   135,
+   118
+  ],
+  "sea": [
+   13,
+   13,
+   13,
+   14,
+   17,
+   20,
+   23,
+   25,
+   23,
+   20,
+   17,
+   15
+  ]
+ },
+ "when_months": [
+  [
+   4,
+   5,
+   6
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ ],
+ "when_stars": [
+  3,
+  3,
+  1,
+  2
+ ],
+ "places": [
+  {
+   "id": "sagrada",
+   "n": "Sagrada Família",
+   "a": "Carrer de Mallorca, 401",
+   "u": "https://sagradafamilia.org/"
+  },
+  {
+   "id": "guell",
+   "n": "Park Güell",
+   "a": "Carrer d'Olot, 5",
+   "u": "https://parkguell.barcelona/"
+  },
+  {
+   "id": "batllo",
+   "n": "Casa Batlló",
+   "a": "Passeig de Gràcia, 43",
+   "u": "https://www.casabatllo.es/"
+  },
+  {
+   "id": "pedrera",
+   "n": "La Pedrera (Casa Milà)",
+   "a": "Passeig de Gràcia, 92",
+   "u": "https://www.lapedrera.com/"
+  },
+  {
+   "id": "gotic",
+   "n": "Barri Gòtic",
+   "q": "Catedral de Barcelona",
+   "a": "Pla de la Seu, 3",
+   "u": "https://catedralbcn.org/"
+  },
+  {
+   "id": "boqueria",
+   "n": "La Rambla · La Boqueria",
+   "q": "Mercat de la Boqueria",
+   "a": "La Rambla, 91",
+   "u": "https://www.boqueria.barcelona/"
+  },
+  {
+   "id": "palau",
+   "n": "Palau de la Música Catalana",
+   "a": "Carrer Palau de la Música, 4-6",
+   "u": "https://www.palaumusica.cat/"
+  },
+  {
+   "id": "born",
+   "n": "El Born · Santa Maria del Mar",
+   "q": "Basílica de Santa Maria del Mar",
+   "a": "Plaça de Santa Maria, 1",
+   "u": ""
+  },
+  {
+   "id": "picasso",
+   "n": "Museu Picasso",
+   "a": "Carrer de Montcada, 15-23",
+   "u": "https://museupicassobcn.cat/"
+  },
+  {
+   "id": "montjuic",
+   "n": "Montjuïc · MNAC",
+   "q": "Museu Nacional d'Art de Catalunya",
+   "a": "Palau Nacional, Parc de Montjuïc",
+   "u": "https://www.museunacional.cat/"
+  },
+  {
+   "id": "barceloneta",
+   "n": "La Barceloneta",
+   "q": "Platja de la Barceloneta",
+   "a": "Passeig Marítim de la Barceloneta",
+   "u": ""
+  },
+  {
+   "id": "bunkers",
+   "n": "Bunkers del Carmel (Turó de la Rovira)",
+   "q": "Turó de la Rovira",
+   "a": "Carrer de Marià Labèrnia, s/n",
+   "u": ""
+  }
+ ],
+ "itin": [
+  [
+   "sagrada",
+   "batllo",
+   "gotic",
+   "born",
+   "barceloneta"
+  ],
+  [
+   "gotic",
+   "boqueria",
+   "palau",
+   "picasso",
+   "born",
+   "barceloneta"
+  ],
+  [
+   "sagrada",
+   "pedrera",
+   "batllo",
+   "guell"
+  ],
+  [
+   "bunkers",
+   "montjuic"
+  ]
+ ],
+ "zones": [
+  "Eixample",
+  "Gràcia",
+  "El Born",
+  "Barri Gòtic",
+  "Poble-sec · Sant Antoni",
+  "Barceloneta · Poblenou"
+ ],
+ "food": [
+  "Pa amb tomàquet",
+  "Escalivada",
+  "Esqueixada",
+  "La bomba",
+  "Fideuà",
+  "Botifarra amb mongetes",
+  "Calçots",
+  "Crema catalana"
+ ],
+ "it": {
+  "intro": [
+   "Barcellona mette insieme cose che altrove stanno in città diverse: le case di Gaudí, un centro medievale di vicoli stretti, una collina piena di musei e la spiaggia in fondo alla metro. Si gira bene a piedi e con i mezzi, e nel giro di un’ora si passa da una basilica a un tuffo in mare.",
+   "È la capitale della Catalogna: accanto allo spagnolo si parla il catalano, che troverai su cartelli e menù. Tre giorni bastano per vedere l’essenziale con calma. Con quattro o cinque resta tempo per il mare e per i quartieri meno turistici."
+  ],
+  "places": {
+   "sagrada": [
+    "La basilica di Gaudí, in costruzione dal 1882. Fuori le facciate raccontano la vita di Gesù, dentro le colonne si aprono come alberi e la luce cambia colore con le vetrate. Nel 2026 la torre centrale di Gesù Cristo ha raggiunto 172,5 metri.",
+    "Prenota sul sito ufficiale con largo anticipo: si entra solo all’ora scelta. La mattina si accendono le vetrate azzurre e verdi, il pomeriggio quelle rosse e arancio."
+   ],
+   "guell": [
+    "Un parco nato come quartiere residenziale mai finito, con la panca ondulata a mosaico, la salamandra e la vista sulla città fino al mare.",
+    "La zona monumentale è a pagamento e a orario. Per chi visita, gli ingressi vanno dalle 9:30 alle 17:30: il primo turno è il più tranquillo."
+   ],
+   "batllo": [
+    "La casa più fantasiosa di Gaudí: balconi che sembrano maschere, tetto a squame di drago e interni senza una linea dritta. È uno degli edifici più fotografati del Passeig de Gràcia.",
+    "Se vuoi entrare in una sola casa di Gaudí, scegli questa per gli interni e La Pedrera per il tetto. La facciata, di sera illuminata, si vede gratis dalla strada."
+   ],
+   "pedrera": [
+    "L’ultima casa privata progettata da Gaudí, con la facciata che ondula come una cava di pietra. Sul tetto ci sono i camini a forma di guerrieri, nel sottotetto una mostra sul suo modo di costruire.",
+    "Di sera c’è una visita con luci e proiezioni sul tetto. A gennaio chiude di solito per alcuni giorni di manutenzione: controlla prima."
+   ],
+   "gotic": [
+    "Il cuore antico: vicoli medievali, resti delle mura romane, piazzette come Sant Felip Neri e la cattedrale con il chiostro dove vivono 13 oche.",
+    "Vai la mattina presto o dopo cena, quando i gruppi sono pochi. Chiesa e chiostro hanno una fascia gratuita, la visita completa con le terrazze si paga."
+   ],
+   "boqueria": [
+    "Il viale più famoso della città scende da Plaça de Catalunya al porto. A metà c’è la Boqueria, il mercato coperto con frutta, pesce e banconi dove mangiare.",
+    "Il mercato è chiuso la domenica: vai prima delle 11 ed entra oltre le prime file, dove i prezzi scendono. Sulla Rambla tieni d’occhio borsa e telefono. I lavori di rifacimento dovrebbero finire a febbraio 2027."
+   ],
+   "palau": [
+    "Una sala da concerti modernista del 1908, di Lluís Domènech i Montaner, patrimonio dell’umanità. Il lucernario di vetro colorato sembra una goccia che cade sulla platea.",
+    "Si visita di giorno, ma il modo migliore per vederla è un concerto: spesso ci sono posti a prezzi contenuti."
+   ],
+   "born": [
+    "Un quartiere di botteghe, laboratori e bar attorno a Santa Maria del Mar, la chiesa gotica costruita nel Trecento con l’aiuto degli scaricatori del porto.",
+    "È la zona giusta per l’aperitivo e la cena. A due passi c’è il Parc de la Ciutadella, comodo per una pausa sul prato."
+   ],
+   "picasso": [
+    "Oltre 4.000 opere in cinque palazzi medievali collegati. Racconta soprattutto gli anni della formazione, che Picasso passò in parte proprio qui, e la serie completa su Las Meninas.",
+    "Chiuso il lunedì. Ci sono fasce gratuite, per esempio la prima domenica del mese, ma vanno prenotate online qualche giorno prima."
+   ],
+   "montjuic": [
+    "La collina verde sopra il porto riunisce il Museo Nazionale d’Arte della Catalogna, la Fondazione Miró, i giardini, gli impianti olimpici del 1992 e il castello.",
+    "La terrazza davanti al museo è uno dei posti migliori per il tramonto. MNAC e Fondazione Miró sono di solito chiusi il lunedì."
+   ],
+   "barceloneta": [
+    "Il vecchio quartiere dei pescatori e la spiaggia più vicina al centro. Dietro il lungomare restano vie strette con i panni stesi e bar di tapas.",
+    "In estate è affollatissima: per più spazio prosegui verso Bogatell o Mar Bella. Non lasciare mai le cose incustodite mentre fai il bagno."
+   ],
+   "bunkers": [
+    "Una vecchia postazione antiaerea della guerra civile, a 262 metri, con la vista a 360 gradi più bella della città. L’ingresso è gratuito.",
+    "Chiude presto: alle 17:30 da ottobre ad aprile e alle 19:30 da maggio a settembre. Si arriva con i bus 22 o 119 e un tratto in salita. Attorno vivono persone: niente rumore."
+   ]
+  },
+  "when": [
+   [
+    "Da aprile a metà giugno",
+    "Il periodo migliore. Le giornate sono lunghe, si sta fra 18 e 25 gradi e piove poco. Il 23 aprile, Sant Jordi, la città si riempie di libri e rose. A giugno si può già fare il bagno."
+   ],
+   [
+    "Settembre e ottobre",
+    "Mare ancora caldo e meno caldo in città. Attorno al 24 settembre c’è la Mercè, la festa di Barcellona, con concerti e torri umane. Sono però i mesi più piovosi, con acquazzoni forti ma brevi."
+   ],
+   [
+    "Luglio e agosto",
+    "Per chi vuole soprattutto spiaggia e vita notturna. Fa caldo e umido, i prezzi salgono e i posti famosi sono pieni. Ad agosto alcuni locali di quartiere chiudono per ferie."
+   ],
+   [
+    "Da novembre a marzo",
+    "Meno code e di solito alberghi meno cari. Di giorno si arriva spesso a 14-17 gradi con il sole: ideale per musei e architettura, non per il mare. È la stagione dei calçots."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Mite, con sere fresche. Porta una giacca leggera: a marzo di notte si scende a 8 gradi."
+   ],
+   [
+    "Estate",
+    "Calda e umida, con notti oltre i 20 gradi ad agosto. Il mare arriva a 25 gradi."
+   ],
+   [
+    "Autunno",
+    "Settembre è ancora estivo, novembre fresco. Settembre e ottobre sono i mesi con più pioggia."
+   ],
+   [
+    "Inverno",
+    "Mite e abbastanza soleggiato. Il gelo è raro, ma la sera serve un cappotto."
+   ]
+  ],
+  "itin": [
+   [
+    "In 1 giorno",
+    "Il meglio in una giornata piena: Sagrada Família appena apre, passeggiata sul Passeig de Gràcia, pranzo, vicoli del Gòtic, aperitivo al Born e cena vicino al mare."
+   ],
+   [
+    "In 2 giorni · Giorno 1: centro storico e mare",
+    "Cattedrale e Barri Gòtic la mattina, Boqueria per uno spuntino, Palau de la Música, poi Museu Picasso e Santa Maria del Mar. Chiudi sulla spiaggia della Barceloneta."
+   ],
+   [
+    "In 2 giorni · Giorno 2: Gaudí",
+    "Sagrada Família al primo turno, poi La Pedrera e Casa Batlló sul Passeig de Gràcia. Park Güell nel pomeriggio, entro le 17:30, e cena nelle piazze di Gràcia."
+   ],
+   [
+    "In 3 giorni · aggiungi: colline e panorami",
+    "Bunkers del Carmel la mattina, con poca gente, poi Montjuïc: Fondazione Miró o MNAC, giardini, castello e tramonto dalla terrazza del museo. Cena a tapas a Poble-sec."
+   ]
+  ],
+  "zones": [
+   "Centrale, elegante e ben collegata: la scelta più semplice per la prima volta e per le famiglie. La parte attorno al Passeig de Gràcia è la più cara.",
+   "Un paese dentro la città, con piazzette e locali di quartiere. Per chi vuole un’atmosfera locale ed è disposto a prendere la metro.",
+   "Vicoli, botteghe e ristoranti, a piedi da centro e mare. Ottima per coppie. La sera nelle vie dei bar c’è rumore.",
+   "Sei in mezzo a tutto, ma le strade sono rumorose di notte e affollate di giorno. Chiedi una camera interna.",
+   "Buon rapporto fra prezzo e posizione, tante tapas e Montjuïc a due passi. Adatta agli amici e a chi spende il giusto.",
+   "Per chi mette il mare al primo posto. La Barceloneta è vivace e rumorosa d’estate, il Poblenou più tranquillo e spazioso."
+  ],
+  "food": [
+   "Pane strofinato con pomodoro, olio e sale. Accompagna quasi tutto.",
+   "Peperoni e melanzane arrosto, serviti freddi con olio.",
+   "Insalata di baccalà crudo sfilacciato, pomodoro, cipolla e olive.",
+   "Polpetta di patate e carne fritta, con salsa piccante: è nata alla Barceloneta.",
+   "Come una paella, ma con la pasta corta al posto del riso.",
+   "Salsiccia catalana alla griglia con fagioli bianchi.",
+   "Cipollotti alla brace da intingere nella salsa romesco. Solo d’inverno, fino a marzo circa.",
+   "Crema con la crosta di zucchero bruciato, profumata di limone e cannella."
+  ],
+  "foodtip": "A pranzo nei giorni feriali cerca il menú del día: più portate e una bevanda, di solito fra 13 e 20 €. Si pranza verso le 14 e si cena dalle 20:30 in poi. Diffida dei ristoranti con foto dei piatti e camerieri che ti chiamano dalla strada.",
+  "move": [
+   [
+    "Dall’aeroporto",
+    "L’Aerobús collega i due terminal a Plaça de Catalunya in circa 35 minuti, giorno e notte (7,75 € a tratta). Il treno R2 Nord parte solo dal Terminal 2 ed è il più economico. La metro L9 Sud richiede un biglietto speciale da 6,15 €. In taxi conta circa 27-39 €."
+   ],
+   [
+    "In città",
+    "La metro arriva quasi ovunque. Dal lunedì al giovedì chiude a mezzanotte, il venerdì alle 2, il sabato gira tutta la notte. Il centro si visita a piedi."
+   ],
+   [
+    "Quale biglietto",
+    "La T-casual vale 10 viaggi in zona 1 e costa 13,60 € dal 1° gennaio 2027; la usa una persona sola e non vale per la metro dell’aeroporto. Il biglietto singolo costa 3 €. Per muoverti tanto c’è la Hola Barcelona, da 1 a 5 giorni, che include la metro per l’aeroporto."
+   ]
+  ],
+  "costs": [
+   [
+    "Economica",
+    "circa 80 €",
+    "Letto in ostello, menú del día, metro e un ingresso ogni tanto."
+   ],
+   [
+    "Media",
+    "circa 160 €",
+    "Camera in un hotel medio, ristorante la sera e una o due visite al giorno."
+   ],
+   [
+    "Alta",
+    "da 350 €",
+    "Hotel di lusso, taxi, cene importanti e visite guidate."
+   ]
+  ],
+  "costnote": "Stime a persona al giorno, volo escluso. A parte si paga la tassa di soggiorno: in un 4 stelle circa 8,40 € a persona a notte. Le attrazioni pesano: Park Güell costa 18 €, la Sagrada Família di più.",
+  "tips": [
+   [
+    "Prenota prima",
+    "Sagrada Família, Park Güell, le case di Gaudí e il Museu Picasso hanno ingressi a orario. In primavera e in estate la Sagrada Família si esaurisce anche settimane prima."
+   ],
+   [
+    "Occhio ai borseggiatori",
+    "I punti critici sono la Rambla, la metro e la spiaggia. Telefono mai sul tavolino, zaino davanti. Classici: chi ti sporca e si offre di pulirti, il gioco delle tre carte, i finti aiuti alle macchinette. Emergenze: 112."
+   ],
+   [
+    "Appartamenti",
+    "Controlla che l’annuncio riporti il numero di licenza turistica (HUTB). Senza licenza è illegale."
+   ],
+   [
+    "Usanze",
+    "Due parole in catalano fanno piacere: bon dia, si us plau, gràcies. La mancia non è obbligatoria. In costume si sta solo in spiaggia: in strada si rischia la multa."
+   ],
+   [
+    "In chiesa",
+    "Nella Sagrada Família e in cattedrale servono abiti adatti: niente costume, trasparenze o pantaloncini troppo corti."
+   ]
+  ]
+ },
+ "en": {
+  "intro": [
+   "Barcelona brings together things other cities keep apart: Gaudí’s houses, a medieval centre of narrow lanes, a hill full of museums and a beach at the end of the metro line. It is easy to explore on foot and by public transport, and within an hour you can go from a basilica to a swim in the sea.",
+   "It is the capital of Catalonia: Catalan is spoken alongside Spanish, and you will see it on signs and menus. Three days are enough for the essentials at a relaxed pace. Four or five leave time for the sea and the less touristy districts."
+  ],
+  "places": {
+   "sagrada": [
+    "Gaudí’s basilica, under construction since 1882. Outside, the façades tell the life of Jesus; inside, columns branch out like trees and the stained glass changes the colour of the light. In 2026 the central tower of Jesus Christ reached 172.5 metres.",
+    "Book well ahead on the official site: you can only enter at your chosen time. The blue and green windows glow in the morning, the red and orange ones in the afternoon."
+   ],
+   "guell": [
+    "A park that began as a housing estate and was never finished, with its wavy mosaic bench, the salamander and views over the city to the sea.",
+    "The monumental area has timed, paid entry. Visitor slots run from 9:30 to 17:30, and the first one is the quietest."
+   ],
+   "batllo": [
+    "Gaudí’s most imaginative house: balconies like masks, a roof with dragon scales and interiors without a straight line. It is one of the most photographed buildings on Passeig de Gràcia.",
+    "If you only want to enter one Gaudí house, pick this one for the interiors or La Pedrera for the rooftop. The façade, lit up at night, is free to see from the street."
+   ],
+   "pedrera": [
+    "The last private house Gaudí designed, with a façade that ripples like a stone quarry. The rooftop has chimneys shaped like warriors, and the attic holds an exhibition on how he built.",
+    "There is an evening visit with lights and projections on the roof. It usually closes for a few days of maintenance in January, so check first."
+   ],
+   "gotic": [
+    "The old heart of the city: medieval lanes, remains of the Roman walls, small squares such as Sant Felip Neri, and the cathedral with 13 geese living in its cloister.",
+    "Go early in the morning or after dinner, when there are few groups. The church and cloister have free visiting times; the full visit with the rooftops is paid."
+   ],
+   "boqueria": [
+    "The city’s most famous boulevard runs from Plaça de Catalunya down to the port. Halfway along is La Boqueria, the covered market with fruit, fish and counters where you can eat.",
+    "The market is closed on Sundays. Go before 11 and walk past the first rows, where prices drop. Watch your bag and phone on La Rambla. The renovation works are due to finish in February 2027."
+   ],
+   "palau": [
+    "A Modernista concert hall from 1908 by Lluís Domènech i Montaner, and a World Heritage Site. The stained-glass skylight looks like a drop falling onto the audience.",
+    "You can visit during the day, but the best way to see it is at a concert: there are often reasonably priced seats."
+   ],
+   "born": [
+    "A district of shops, workshops and bars around Santa Maria del Mar, the Gothic church built in the 14th century with the help of the port’s dock workers.",
+    "This is the place for drinks and dinner. Parc de la Ciutadella is a short walk away, handy for a break on the grass."
+   ],
+   "picasso": [
+    "More than 4,000 works in five connected medieval palaces. It focuses on Picasso’s formative years, some of them spent here, and holds his complete Las Meninas series.",
+    "Closed on Mondays. There are free times, such as the first Sunday of the month, but you need to book online a few days ahead."
+   ],
+   "montjuic": [
+    "The green hill above the port brings together the National Art Museum of Catalonia, the Miró Foundation, gardens, the 1992 Olympic venues and the castle.",
+    "The terrace in front of the museum is one of the best sunset spots. The MNAC and the Miró Foundation are normally closed on Mondays."
+   ],
+   "barceloneta": [
+    "The old fishermen’s quarter and the beach closest to the centre. Behind the seafront there are still narrow streets with washing lines and tapas bars.",
+    "It gets very crowded in summer: for more space, continue to Bogatell or Mar Bella. Never leave your things unattended while you swim."
+   ],
+   "bunkers": [
+    "A former anti-aircraft position from the Civil War, 262 metres up, with the city’s finest 360-degree view. Entry is free.",
+    "It closes early: 17:30 from October to April and 19:30 from May to September. Take bus 22 or 119, then walk uphill. People live around here, so keep the noise down."
+   ]
+  },
+  "when": [
+   [
+    "April to mid-June",
+    "The best time. Days are long, temperatures range from 18 to 25 °C and there is little rain. On 23 April, Sant Jordi, the city fills with books and roses. By June you can already swim."
+   ],
+   [
+    "September and October",
+    "The sea is still warm and the city is less hot. Around 24 September comes La Mercè, Barcelona’s own festival, with concerts and human towers. These are also the wettest months, with heavy but short showers."
+   ],
+   [
+    "July and August",
+    "For those who mainly want beach and nightlife. It is hot and humid, prices rise and the famous sights are packed. Some neighbourhood restaurants close for holidays in August."
+   ],
+   [
+    "November to March",
+    "Shorter queues and usually cheaper hotels. Daytime often reaches 14–17 °C with sunshine: ideal for museums and architecture, not for the sea. It is calçot season."
+   ]
+  ],
+  "seasons": [
+   [
+    "Spring",
+    "Mild, with cool evenings. Bring a light jacket: March nights drop to 8 °C."
+   ],
+   [
+    "Summer",
+    "Hot and humid, with nights above 20 °C in August. The sea reaches 25 °C."
+   ],
+   [
+    "Autumn",
+    "September still feels like summer, November is cool. September and October get the most rain."
+   ],
+   [
+    "Winter",
+    "Mild and fairly sunny. Frost is rare, but you need a coat in the evening."
+   ]
+  ],
+  "itin": [
+   [
+    "In 1 day",
+    "The highlights in one full day: Sagrada Família at opening time, a walk down Passeig de Gràcia, lunch, the lanes of the Gòtic, drinks in El Born and dinner near the sea."
+   ],
+   [
+    "In 2 days · Day 1: old town and sea",
+    "The cathedral and Barri Gòtic in the morning, La Boqueria for a snack, Palau de la Música, then the Museu Picasso and Santa Maria del Mar. End on Barceloneta beach."
+   ],
+   [
+    "In 2 days · Day 2: Gaudí",
+    "Sagrada Família in the first slot, then La Pedrera and Casa Batlló on Passeig de Gràcia. Park Güell in the afternoon, before 17:30, and dinner in the squares of Gràcia."
+   ],
+   [
+    "In 3 days · add: hills and views",
+    "Bunkers del Carmel in the morning, when it is quiet, then Montjuïc: the Miró Foundation or the MNAC, gardens, the castle and sunset from the museum terrace. Tapas dinner in Poble-sec."
+   ]
+  ],
+  "zones": [
+   "Central, elegant and well connected: the easiest choice for a first visit and for families. The area around Passeig de Gràcia is the most expensive.",
+   "A village within the city, with small squares and neighbourhood bars. For those who want local atmosphere and do not mind taking the metro.",
+   "Lanes, shops and restaurants, within walking distance of the centre and the sea. Great for couples. Streets with bars are noisy at night.",
+   "You are in the middle of everything, but the streets are noisy at night and crowded by day. Ask for a room facing the courtyard.",
+   "Good value for the location, plenty of tapas and Montjuïc close by. Good for friends and for sensible budgets.",
+   "For those who put the sea first. Barceloneta is lively and noisy in summer, Poblenou quieter and more spacious."
+  ],
+  "food": [
+   "Bread rubbed with tomato, olive oil and salt. It goes with almost everything.",
+   "Roasted peppers and aubergines, served cold with olive oil.",
+   "Salad of shredded raw salt cod, tomato, onion and olives.",
+   "A fried potato and meat ball with spicy sauce, born in Barceloneta.",
+   "Like a paella, but with short noodles instead of rice.",
+   "Grilled Catalan sausage with white beans.",
+   "Chargrilled spring onions dipped in romesco sauce. Winter only, until about March.",
+   "Custard with a burnt sugar crust, scented with lemon and cinnamon."
+  ],
+  "foodtip": "At lunch on weekdays look for the menú del día: several courses and a drink, usually €13 to €20. Lunch is around 14:00 and dinner from 20:30. Be wary of restaurants with photos of the dishes and waiters calling you in from the street.",
+  "move": [
+   [
+    "From the airport",
+    "The Aerobús links both terminals to Plaça de Catalunya in about 35 minutes, day and night (€7.75 each way). The R2 Nord train leaves only from Terminal 2 and is the cheapest. Metro L9 Sud needs a special €6.15 ticket. A taxi costs roughly €27 to €39."
+   ],
+   [
+    "In the city",
+    "The metro goes almost everywhere. From Monday to Thursday it closes at midnight, on Friday at 2:00, and on Saturday it runs all night. The centre is best on foot."
+   ],
+   [
+    "Which ticket",
+    "The T-casual covers 10 trips in zone 1 and costs €13.60 from 1 January 2027; it is for one person only and is not valid on the airport metro. A single ticket costs €3. If you travel a lot there is the Hola Barcelona card, for 1 to 5 days, which includes the airport metro."
+   ]
+  ],
+  "costs": [
+   [
+    "Budget",
+    "about €80",
+    "Hostel bed, menú del día, metro and an occasional paid sight."
+   ],
+   [
+    "Mid-range",
+    "about €160",
+    "Room in a mid-range hotel, dinner out and one or two sights a day."
+   ],
+   [
+    "High-end",
+    "from €350",
+    "Luxury hotel, taxis, fine dining and guided visits."
+   ]
+  ],
+  "costnote": "Estimates per person per day, flights not included. The tourist tax is extra: about €8.40 per person per night in a 4-star hotel. Sights add up: Park Güell costs €18, and Sagrada Família more.",
+  "tips": [
+   [
+    "Book ahead",
+    "Sagrada Família, Park Güell, the Gaudí houses and the Museu Picasso have timed entry. In spring and summer Sagrada Família can sell out weeks in advance."
+   ],
+   [
+    "Watch out for pickpockets",
+    "The hot spots are La Rambla, the metro and the beach. Never leave your phone on the table, and wear your backpack in front. Classics: someone who stains your clothes and offers to clean them, street betting games, fake helpers at ticket machines. Emergencies: 112."
+   ],
+   [
+    "Apartments",
+    "Check that the listing shows the tourist licence number (HUTB). Without a licence it is illegal."
+   ],
+   [
+    "Local habits",
+    "A few words of Catalan are appreciated: bon dia, si us plau, gràcies. Tipping is optional. Swimwear is for the beach only: you can be fined for wearing it in the street."
+   ],
+   [
+    "In churches",
+    "Sagrada Família and the cathedral require suitable clothing: no swimwear, see-through clothes or very short shorts."
+   ]
+  ]
+ },
+ "es": {
+  "intro": [
+   "Barcelona reúne cosas que en otros sitios están en ciudades distintas: las casas de Gaudí, un centro medieval de callejuelas, una montaña llena de museos y la playa al final del metro. Se recorre bien a pie y en transporte público, y en una hora se pasa de una basílica a un baño en el mar.",
+   "Es la capital de Cataluña: junto al español se habla catalán, que verás en carteles y menús. Tres días bastan para ver lo esencial con calma. Con cuatro o cinco queda tiempo para el mar y los barrios menos turísticos."
+  ],
+  "places": {
+   "sagrada": [
+    "La basílica de Gaudí, en construcción desde 1882. Por fuera, las fachadas cuentan la vida de Jesús; por dentro, las columnas se abren como árboles y las vidrieras cambian el color de la luz. En 2026 la torre central de Jesucristo alcanzó los 172,5 metros.",
+    "Reserva con mucha antelación en la web oficial: solo se entra a la hora elegida. Por la mañana brillan las vidrieras azules y verdes; por la tarde, las rojas y naranjas."
+   ],
+   "guell": [
+    "Un parque que nació como urbanización y nunca se terminó, con su banco ondulado de mosaico, la salamandra y vistas de la ciudad hasta el mar.",
+    "La zona monumental es de pago y con hora. Los turnos para visitantes van de 9:30 a 17:30, y el primero es el más tranquilo."
+   ],
+   "batllo": [
+    "La casa más imaginativa de Gaudí: balcones como máscaras, tejado con escamas de dragón e interiores sin una línea recta. Es uno de los edificios más fotografiados del Passeig de Gràcia.",
+    "Si solo quieres entrar en una casa de Gaudí, elige esta por los interiores o La Pedrera por la azotea. La fachada, iluminada de noche, se ve gratis desde la calle."
+   ],
+   "pedrera": [
+    "La última casa privada que proyectó Gaudí, con una fachada que ondula como una cantera de piedra. En la azotea hay chimeneas con forma de guerreros y en el desván, una exposición sobre su manera de construir.",
+    "Por la noche hay una visita con luces y proyecciones en la azotea. En enero suele cerrar unos días por mantenimiento: compruébalo antes."
+   ],
+   "gotic": [
+    "El corazón antiguo: callejuelas medievales, restos de la muralla romana, plazas como Sant Felip Neri y la catedral, con un claustro donde viven 13 ocas.",
+    "Ve a primera hora o después de cenar, cuando hay pocos grupos. La iglesia y el claustro tienen horario gratuito; la visita completa con las terrazas es de pago."
+   ],
+   "boqueria": [
+    "El paseo más famoso de la ciudad baja de la Plaça de Catalunya al puerto. A mitad de camino está la Boqueria, el mercado cubierto con fruta, pescado y barras donde comer.",
+    "El mercado cierra los domingos: ve antes de las 11 y pasa de las primeras filas, donde los precios bajan. En la Rambla vigila el bolso y el móvil. Las obras de reforma deberían terminar en febrero de 2027."
+   ],
+   "palau": [
+    "Una sala de conciertos modernista de 1908, obra de Lluís Domènech i Montaner y Patrimonio de la Humanidad. La claraboya de vidrio de colores parece una gota que cae sobre la platea.",
+    "Se visita de día, pero la mejor forma de verla es en un concierto: suele haber entradas a precios razonables."
+   ],
+   "born": [
+    "Un barrio de tiendas, talleres y bares alrededor de Santa Maria del Mar, la iglesia gótica levantada en el siglo XIV con la ayuda de los descargadores del puerto.",
+    "Es la zona ideal para tomar algo y cenar. A un paso está el Parc de la Ciutadella, perfecto para descansar en el césped."
+   ],
+   "picasso": [
+    "Más de 4.000 obras en cinco palacios medievales conectados. Se centra en los años de formación, que Picasso pasó en parte aquí, y conserva la serie completa de Las Meninas.",
+    "Cierra los lunes. Hay horarios gratuitos, por ejemplo el primer domingo de mes, pero hay que reservar en línea unos días antes."
+   ],
+   "montjuic": [
+    "La montaña verde sobre el puerto reúne el Museu Nacional d’Art de Catalunya, la Fundació Joan Miró, jardines, las instalaciones olímpicas de 1992 y el castillo.",
+    "La terraza delante del museo es uno de los mejores sitios para ver atardecer. El MNAC y la Fundació Miró suelen cerrar los lunes."
+   ],
+   "barceloneta": [
+    "El antiguo barrio de pescadores y la playa más cercana al centro. Detrás del paseo quedan calles estrechas con ropa tendida y bares de tapas.",
+    "En verano está llenísima: si quieres más espacio, sigue hasta Bogatell o Mar Bella. No dejes nunca tus cosas solas mientras te bañas."
+   ],
+   "bunkers": [
+    "Una antigua batería antiaérea de la Guerra Civil, a 262 metros de altura, con las mejores vistas de 360 grados de la ciudad. La entrada es gratuita.",
+    "Cierra pronto: a las 17:30 de octubre a abril y a las 19:30 de mayo a septiembre. Se llega con los buses 22 o 119 y un tramo de subida. Alrededor viven vecinos: no hagas ruido."
+   ]
+  },
+  "when": [
+   [
+    "De abril a mediados de junio",
+    "La mejor época. Los días son largos, hay entre 18 y 25 grados y llueve poco. El 23 de abril, Sant Jordi, la ciudad se llena de libros y rosas. En junio ya se puede nadar."
+   ],
+   [
+    "Septiembre y octubre",
+    "El mar sigue templado y hace menos calor en la ciudad. Hacia el 24 de septiembre se celebra la Mercè, la fiesta mayor, con conciertos y torres humanas. También son los meses más lluviosos, con chubascos fuertes pero breves."
+   ],
+   [
+    "Julio y agosto",
+    "Para quien busca sobre todo playa y vida nocturna. Hace calor húmedo, los precios suben y los lugares famosos están llenos. En agosto algunos restaurantes de barrio cierran por vacaciones."
+   ],
+   [
+    "De noviembre a marzo",
+    "Menos colas y hoteles por lo general más baratos. De día se llega a menudo a 14-17 grados con sol: ideal para museos y arquitectura, no para el mar. Es temporada de calçots."
+   ]
+  ],
+  "seasons": [
+   [
+    "Primavera",
+    "Suave, con noches frescas. Lleva una chaqueta ligera: en marzo baja a 8 grados por la noche."
+   ],
+   [
+    "Verano",
+    "Caluroso y húmedo, con noches de más de 20 grados en agosto. El mar llega a 25 grados."
+   ],
+   [
+    "Otoño",
+    "Septiembre aún parece verano y noviembre es fresco. Septiembre y octubre son los meses con más lluvia."
+   ],
+   [
+    "Invierno",
+    "Suave y bastante soleado. Las heladas son raras, pero por la noche hace falta abrigo."
+   ]
+  ],
+  "itin": [
+   [
+    "En 1 día",
+    "Lo mejor en un día completo: la Sagrada Família a la hora de apertura, paseo por el Passeig de Gràcia, comida, callejuelas del Gòtic, algo de beber en el Born y cena cerca del mar."
+   ],
+   [
+    "En 2 días · Día 1: centro histórico y mar",
+    "La catedral y el Barri Gòtic por la mañana, la Boqueria para picar algo, el Palau de la Música y luego el Museu Picasso y Santa Maria del Mar. Termina en la playa de la Barceloneta."
+   ],
+   [
+    "En 2 días · Día 2: Gaudí",
+    "La Sagrada Família en el primer turno y después La Pedrera y la Casa Batlló en el Passeig de Gràcia. Park Güell por la tarde, antes de las 17:30, y cena en las plazas de Gràcia."
+   ],
+   [
+    "En 3 días · añade: colinas y vistas",
+    "Bunkers del Carmel por la mañana, con poca gente, y luego Montjuïc: Fundació Miró o MNAC, jardines, castillo y atardecer desde la terraza del museo. Cena de tapas en el Poble-sec."
+   ]
+  ],
+  "zones": [
+   "Céntrico, elegante y bien comunicado: la opción más sencilla para una primera visita y para familias. La parte del Passeig de Gràcia es la más cara.",
+   "Un pueblo dentro de la ciudad, con plazas y bares de barrio. Para quien busca ambiente local y no le importa coger el metro.",
+   "Callejuelas, tiendas y restaurantes, a pie del centro y del mar. Ideal para parejas. De noche hay ruido en las calles de bares.",
+   "Estás en medio de todo, pero las calles son ruidosas de noche y están llenas de día. Pide una habitación interior.",
+   "Buena relación entre precio y ubicación, muchas tapas y Montjuïc al lado. Va bien para amigos y presupuestos ajustados.",
+   "Para quien pone el mar por delante. La Barceloneta es animada y ruidosa en verano; el Poblenou, más tranquilo y amplio."
+  ],
+  "food": [
+   "Pan untado con tomate, aceite y sal. Acompaña casi todo.",
+   "Pimientos y berenjenas asados, servidos fríos con aceite.",
+   "Ensalada de bacalao crudo desmigado, tomate, cebolla y aceitunas.",
+   "Bola frita de patata y carne con salsa picante, nacida en la Barceloneta.",
+   "Como una paella, pero con fideos cortos en lugar de arroz.",
+   "Salchicha catalana a la brasa con judías blancas.",
+   "Cebolletas a la brasa para mojar en salsa romesco. Solo en invierno, hasta marzo más o menos.",
+   "Crema con costra de azúcar quemado, aromatizada con limón y canela."
+  ],
+  "foodtip": "A mediodía, entre semana, busca el menú del día: varios platos y bebida, normalmente entre 13 y 20 €. Se come hacia las 14 y se cena a partir de las 20:30. Desconfía de los restaurantes con fotos de los platos y camareros que te llaman desde la calle.",
+  "move": [
+   [
+    "Desde el aeropuerto",
+    "El Aerobús une las dos terminales con la Plaça de Catalunya en unos 35 minutos, día y noche (7,75 € por trayecto). El tren R2 Nord sale solo de la Terminal 2 y es lo más barato. El metro L9 Sud exige un billete especial de 6,15 €. En taxi calcula entre 27 y 39 €."
+   ],
+   [
+    "En la ciudad",
+    "El metro llega a casi todas partes. De lunes a jueves cierra a medianoche, el viernes a las 2 y el sábado funciona toda la noche. El centro se visita a pie."
+   ],
+   [
+    "Qué billete",
+    "La T-casual vale 10 viajes en la zona 1 y cuesta 13,60 € desde el 1 de enero de 2027; es para una sola persona y no sirve en el metro del aeropuerto. El billete sencillo cuesta 3 €. Si te mueves mucho está la Hola Barcelona, de 1 a 5 días, que incluye el metro del aeropuerto."
+   ]
+  ],
+  "costs": [
+   [
+    "Económico",
+    "unos 80 €",
+    "Cama en albergue, menú del día, metro y alguna entrada."
+   ],
+   [
+    "Medio",
+    "unos 160 €",
+    "Habitación en un hotel medio, cena fuera y una o dos visitas al día."
+   ],
+   [
+    "Alto",
+    "desde 350 €",
+    "Hotel de lujo, taxis, cenas especiales y visitas guiadas."
+   ]
+  ],
+  "costnote": "Estimaciones por persona y día, sin vuelos. Aparte se paga la tasa turística: en un 4 estrellas, unos 8,40 € por persona y noche. Las entradas suman: Park Güell cuesta 18 € y la Sagrada Família, más.",
+  "tips": [
+   [
+    "Reserva antes",
+    "La Sagrada Família, Park Güell, las casas de Gaudí y el Museu Picasso tienen entrada con hora. En primavera y verano la Sagrada Família puede agotarse semanas antes."
+   ],
+   [
+    "Cuidado con los carteristas",
+    "Los puntos críticos son la Rambla, el metro y la playa. No dejes el móvil en la mesa y lleva la mochila delante. Clásicos: quien te mancha y se ofrece a limpiarte, los trileros y los falsos ayudantes en las máquinas de billetes. Emergencias: 112."
+   ],
+   [
+    "Apartamentos",
+    "Comprueba que el anuncio muestre el número de licencia turística (HUTB). Sin licencia es ilegal."
+   ],
+   [
+    "Costumbres",
+    "Unas palabras en catalán se agradecen: bon dia, si us plau, gràcies. La propina no es obligatoria. El bañador es solo para la playa: en la calle te pueden multar."
+   ],
+   [
+    "En las iglesias",
+    "En la Sagrada Família y la catedral hace falta ropa adecuada: nada de bañador, transparencias o pantalones demasiado cortos."
+   ]
+  ]
+ },
+ "fr": {
+  "intro": [
+   "Barcelone réunit ce que l’on trouve ailleurs dans plusieurs villes : les maisons de Gaudí, un centre médiéval aux ruelles étroites, une colline pleine de musées et la plage au bout du métro. Elle se découvre facilement à pied et en transports, et en une heure on passe d’une basilique à un bain de mer.",
+   "C’est la capitale de la Catalogne : à côté de l’espagnol, on y parle catalan, que vous verrez sur les panneaux et les menus. Trois jours suffisent pour voir l’essentiel sans courir. Avec quatre ou cinq, il reste du temps pour la mer et les quartiers moins touristiques."
+  ],
+  "places": {
+   "sagrada": [
+    "La basilique de Gaudí, en construction depuis 1882. Dehors, les façades racontent la vie de Jésus ; dedans, les colonnes s’ouvrent comme des arbres et les vitraux changent la couleur de la lumière. En 2026, la tour centrale de Jésus-Christ a atteint 172,5 mètres.",
+    "Réservez très à l’avance sur le site officiel : on entre uniquement à l’heure choisie. Les vitraux bleus et verts s’illuminent le matin, les rouges et orange l’après-midi."
+   ],
+   "guell": [
+    "Un parc né comme lotissement résidentiel et jamais achevé, avec son banc ondulé en mosaïque, la salamandre et une vue sur la ville jusqu’à la mer.",
+    "La zone monumentale est payante et à horaire fixe. Les créneaux pour les visiteurs vont de 9 h 30 à 17 h 30, et le premier est le plus calme."
+   ],
+   "batllo": [
+    "La maison la plus fantaisiste de Gaudí : des balcons en forme de masques, un toit en écailles de dragon et des intérieurs sans ligne droite. C’est l’un des bâtiments les plus photographiés du Passeig de Gràcia.",
+    "Pour ne visiter qu’une maison de Gaudí, choisissez celle-ci pour l’intérieur ou La Pedrera pour le toit. La façade, éclairée le soir, se voit gratuitement depuis la rue."
+   ],
+   "pedrera": [
+    "La dernière maison privée conçue par Gaudí, avec une façade qui ondule comme une carrière de pierre. Sur le toit, des cheminées en forme de guerriers ; sous les combles, une exposition sur sa façon de construire.",
+    "Le soir, une visite propose lumières et projections sur le toit. En janvier, la maison ferme en général quelques jours pour entretien : vérifiez avant."
+   ],
+   "gotic": [
+    "Le cœur ancien : ruelles médiévales, restes des remparts romains, petites places comme Sant Felip Neri et la cathédrale, dont le cloître abrite 13 oies.",
+    "Allez-y tôt le matin ou après le dîner, quand les groupes sont rares. L’église et le cloître ont des horaires gratuits ; la visite complète avec les terrasses est payante."
+   ],
+   "boqueria": [
+    "L’avenue la plus célèbre de la ville descend de la Plaça de Catalunya au port. À mi-chemin se trouve la Boqueria, le marché couvert avec ses fruits, ses poissons et ses comptoirs où manger.",
+    "Le marché est fermé le dimanche : allez-y avant 11 h et dépassez les premières rangées, où les prix baissent. Sur la Rambla, surveillez sac et téléphone. Les travaux de rénovation devraient se terminer en février 2027."
+   ],
+   "palau": [
+    "Une salle de concert moderniste de 1908, de Lluís Domènech i Montaner, inscrite au patrimoine mondial. La verrière colorée ressemble à une goutte qui tombe sur le parterre.",
+    "Elle se visite en journée, mais le mieux est d’y voir un concert : il y a souvent des places à prix raisonnable."
+   ],
+   "born": [
+    "Un quartier de boutiques, d’ateliers et de bars autour de Santa Maria del Mar, l’église gothique bâtie au XIVe siècle avec l’aide des débardeurs du port.",
+    "C’est le bon endroit pour l’apéritif et le dîner. Le Parc de la Ciutadella est à deux pas, pratique pour une pause sur l’herbe."
+   ],
+   "picasso": [
+    "Plus de 4 000 œuvres dans cinq palais médiévaux reliés entre eux. Le musée raconte surtout les années de formation, que Picasso a en partie passées ici, et conserve la série complète des Ménines.",
+    "Fermé le lundi. Il existe des créneaux gratuits, par exemple le premier dimanche du mois, mais il faut réserver en ligne quelques jours avant."
+   ],
+   "montjuic": [
+    "La colline verte au-dessus du port réunit le Musée national d’art de Catalogne, la Fondation Miró, des jardins, les sites olympiques de 1992 et le château.",
+    "La terrasse devant le musée est l’un des meilleurs endroits pour le coucher du soleil. Le MNAC et la Fondation Miró sont en général fermés le lundi."
+   ],
+   "barceloneta": [
+    "L’ancien quartier des pêcheurs et la plage la plus proche du centre. Derrière le front de mer, il reste des rues étroites avec du linge aux fenêtres et des bars à tapas.",
+    "Elle est bondée en été : pour plus d’espace, continuez vers Bogatell ou Mar Bella. Ne laissez jamais vos affaires sans surveillance pendant la baignade."
+   ],
+   "bunkers": [
+    "Une ancienne batterie antiaérienne de la guerre civile, à 262 mètres d’altitude, avec la plus belle vue à 360 degrés de la ville. L’entrée est gratuite.",
+    "Le site ferme tôt : à 17 h 30 d’octobre à avril et à 19 h 30 de mai à septembre. On y va avec les bus 22 ou 119, puis une montée à pied. Des gens habitent autour : évitez le bruit."
+   ]
+  },
+  "when": [
+   [
+    "D’avril à mi-juin",
+    "La meilleure période. Les journées sont longues, il fait entre 18 et 25 degrés et il pleut peu. Le 23 avril, à la Sant Jordi, la ville se remplit de livres et de roses. En juin, on peut déjà se baigner."
+   ],
+   [
+    "Septembre et octobre",
+    "La mer est encore bonne et il fait moins chaud en ville. Autour du 24 septembre a lieu la Mercè, la fête de Barcelone, avec concerts et tours humaines. Ce sont aussi les mois les plus pluvieux, avec des averses fortes mais brèves."
+   ],
+   [
+    "Juillet et août",
+    "Pour ceux qui veulent surtout la plage et la vie nocturne. Il fait chaud et humide, les prix montent et les sites célèbres sont pleins. En août, certains restaurants de quartier ferment pour congés."
+   ],
+   [
+    "De novembre à mars",
+    "Moins de files d’attente et des hôtels en général moins chers. En journée, on atteint souvent 14 à 17 degrés avec du soleil : idéal pour les musées et l’architecture, pas pour la mer. C’est la saison des calçots."
+   ]
+  ],
+  "seasons": [
+   [
+    "Printemps",
+    "Doux, avec des soirées fraîches. Prenez une veste légère : en mars, il fait 8 degrés la nuit."
+   ],
+   [
+    "Été",
+    "Chaud et humide, avec des nuits à plus de 20 degrés en août. La mer atteint 25 degrés."
+   ],
+   [
+    "Automne",
+    "Septembre est encore estival, novembre frais. Septembre et octobre sont les mois les plus pluvieux."
+   ],
+   [
+    "Hiver",
+    "Doux et assez ensoleillé. Le gel est rare, mais il faut un manteau le soir."
+   ]
+  ],
+  "itin": [
+   [
+    "En 1 jour",
+    "Le meilleur en une journée bien remplie : la Sagrada Família dès l’ouverture, une promenade sur le Passeig de Gràcia, le déjeuner, les ruelles du Gòtic, un verre au Born et un dîner près de la mer."
+   ],
+   [
+    "En 2 jours · Jour 1 : vieille ville et mer",
+    "La cathédrale et le Barri Gòtic le matin, la Boqueria pour grignoter, le Palau de la Música, puis le Museu Picasso et Santa Maria del Mar. Terminez sur la plage de la Barceloneta."
+   ],
+   [
+    "En 2 jours · Jour 2 : Gaudí",
+    "La Sagrada Família au premier créneau, puis La Pedrera et la Casa Batlló sur le Passeig de Gràcia. Park Güell l’après-midi, avant 17 h 30, et dîner sur les places de Gràcia."
+   ],
+   [
+    "En 3 jours · ajoutez : collines et panoramas",
+    "Les Bunkers del Carmel le matin, au calme, puis Montjuïc : Fondation Miró ou MNAC, jardins, château et coucher de soleil depuis la terrasse du musée. Dîner de tapas au Poble-sec."
+   ]
+  ],
+  "zones": [
+   "Central, élégant et bien desservi : le choix le plus simple pour une première visite et pour les familles. Les environs du Passeig de Gràcia sont les plus chers.",
+   "Un village dans la ville, avec ses petites places et ses bars de quartier. Pour ceux qui cherchent une ambiance locale et acceptent de prendre le métro.",
+   "Ruelles, boutiques et restaurants, à pied du centre et de la mer. Parfait pour les couples. Le soir, les rues à bars sont bruyantes.",
+   "Vous êtes au milieu de tout, mais les rues sont bruyantes la nuit et bondées le jour. Demandez une chambre côté cour.",
+   "Bon rapport entre prix et emplacement, beaucoup de tapas et Montjuïc tout près. Bien pour les amis et les budgets raisonnables.",
+   "Pour ceux qui mettent la mer en premier. La Barceloneta est animée et bruyante en été, le Poblenou plus calme et plus aéré."
+  ],
+  "food": [
+   "Pain frotté à la tomate, huile d’olive et sel. Il accompagne presque tout.",
+   "Poivrons et aubergines rôtis, servis froids à l’huile d’olive.",
+   "Salade de morue crue effilochée, tomate, oignon et olives.",
+   "Boulette frite de pomme de terre et de viande, sauce piquante, née à la Barceloneta.",
+   "Comme une paella, mais avec des vermicelles à la place du riz.",
+   "Saucisse catalane grillée aux haricots blancs.",
+   "Jeunes oignons grillés à tremper dans la sauce romesco. En hiver seulement, jusqu’en mars environ.",
+   "Crème à la croûte de sucre brûlé, parfumée au citron et à la cannelle."
+  ],
+  "foodtip": "Le midi en semaine, cherchez le menú del día : plusieurs plats et une boisson, en général entre 13 et 20 €. On déjeune vers 14 h et on dîne à partir de 20 h 30. Méfiez-vous des restaurants avec photos des plats et serveurs qui vous appellent dans la rue.",
+  "move": [
+   [
+    "Depuis l’aéroport",
+    "L’Aerobús relie les deux terminaux à la Plaça de Catalunya en 35 minutes environ, jour et nuit (7,75 € l’aller). Le train R2 Nord part seulement du Terminal 2 et c’est le moins cher. Le métro L9 Sud demande un billet spécial à 6,15 €. En taxi, comptez environ 27 à 39 €."
+   ],
+   [
+    "En ville",
+    "Le métro va presque partout. Du lundi au jeudi il ferme à minuit, le vendredi à 2 h, et le samedi il roule toute la nuit. Le centre se visite à pied."
+   ],
+   [
+    "Quel billet",
+    "La T-casual donne 10 trajets en zone 1 et coûte 13,60 € à partir du 1er janvier 2027 ; elle sert à une seule personne et n’est pas valable dans le métro de l’aéroport. Le billet simple coûte 3 €. Si vous vous déplacez beaucoup, il y a la Hola Barcelona, de 1 à 5 jours, qui comprend le métro de l’aéroport."
+   ]
+  ],
+  "costs": [
+   [
+    "Économique",
+    "environ 80 €",
+    "Lit en auberge, menú del día, métro et une entrée de temps en temps."
+   ],
+   [
+    "Moyen",
+    "environ 160 €",
+    "Chambre dans un hôtel moyen, dîner au restaurant et une ou deux visites par jour."
+   ],
+   [
+    "Élevé",
+    "dès 350 €",
+    "Hôtel de luxe, taxis, grands restaurants et visites guidées."
+   ]
+  ],
+  "costnote": "Estimations par personne et par jour, vol non compris. La taxe de séjour s’ajoute : environ 8,40 € par personne et par nuit dans un 4 étoiles. Les entrées pèsent : Park Güell coûte 18 €, la Sagrada Família davantage.",
+  "tips": [
+   [
+    "Réservez avant",
+    "La Sagrada Família, Park Güell, les maisons de Gaudí et le Museu Picasso ont des entrées à horaire fixe. Au printemps et en été, la Sagrada Família peut être complète des semaines à l’avance."
+   ],
+   [
+    "Attention aux pickpockets",
+    "Les points sensibles sont la Rambla, le métro et la plage. Ne posez pas le téléphone sur la table et portez le sac à dos devant. Les classiques : celui qui vous salit et propose de vous nettoyer, le bonneteau, les faux assistants aux distributeurs de billets. Urgences : 112."
+   ],
+   [
+    "Appartements",
+    "Vérifiez que l’annonce indique le numéro de licence touristique (HUTB). Sans licence, c’est illégal."
+   ],
+   [
+    "Usages",
+    "Quelques mots de catalan font plaisir : bon dia, si us plau, gràcies. Le pourboire n’est pas obligatoire. Le maillot de bain, c’est à la plage seulement : dans la rue, on risque une amende."
+   ],
+   [
+    "Dans les églises",
+    "À la Sagrada Família et à la cathédrale, il faut une tenue correcte : pas de maillot, de vêtements transparents ni de shorts trop courts."
+   ]
+  ]
+ }
+}
