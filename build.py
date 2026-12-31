@@ -379,8 +379,9 @@ def home_builder(l, alts):
     t = T[l]
     countries = [{'id': c['id'], 'll': c['ll'], 'name': c['n'][l]} for c in D]
     urls = {c['id']: country_path(l, c) for c in D}
-    lit = e(json.dumps([c['id'] for c in D if c['c']]))          # puntini solo sugli stati con almeno una citta'
-    globe = (f'<div class="gl" data-only="{lit}"><canvas></canvas><div class="gb">'
+    # un puntino per ogni citta', nella sua posizione; gli stati senza citta' non ne hanno
+    cities = [{'id': ci['id'], 'name': ci['n'][l], 'll': ci['ll'], 'country': c['id'], 'url': city_path(l, c, ci)} for c in D for ci in c['c']]
+    globe = ('<div class="gl"><canvas></canvas><div class="gb">'
              '<button type="button" class="ic" data-z="1" aria-label="Zoom in">＋</button>'
              '<button type="button" class="ic" data-z="-1" aria-label="Zoom out">－</button></div></div>')
     hero = (f'<section class="hero"><div class="hero-t"><h1>Mappamondo</h1><p>{e(t["tag"])}</p>'
@@ -389,7 +390,7 @@ def home_builder(l, alts):
     body = (hero + f'<div class="sh"><h2>{e(t["latest"])}</h2><a class="back" href="{path(l, "community")}">{e(t["seeAll"])}</a></div><div id="exp-latest" data-n="4"></div>'
             + f'<div class="sh"><h2>{e(t["diLive"])}</h2><a class="back" href="{path(l, "diaries")}">{e(t["seeAll"])}</a></div><div id="dia-live"></div>'
             + f'<div class="sh"><h2>{e(t["countries"])}</h2></div><div class="grid">{tiles}</div>')
-    scripts = (f'<script>window.SITE={jsj({"lang": l, "urls": urls, "countries": countries})}</script>'
+    scripts = (f'<script>window.SITE={jsj({"lang": l, "urls": urls, "countries": countries, "cities": cities})}</script>'
                f'<script src="{BASE}/assets/globe.js" defer></script>')
     ld = [{'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Mappamondo', 'url': SITE + alts[l], 'inLanguage': l}]
     return SEO[l]['home_t'], t['tag'], 'home', body, dict(jsonld=ld, scripts=scripts)
