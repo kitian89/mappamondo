@@ -106,6 +106,8 @@ shutil.rmtree(OUT, ignore_errors=True)      # si rigenera sempre tutto: i conten
 
 data = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))
 D, T, TAGS, QTAG, QT, EXTRA = data['D'], data['T'], data['TAGS'], data['QTAG'], data['QT'], data['EXTRA']
+ONE = {'it': 'città', 'en': 'city', 'es': 'ciudad', 'fr': 'ville'}
+D.sort(key=lambda c: not c['c'])   # prima gli stati con almeno una citta', poi quelli con le guide in arrivo (ordine di data.json dentro ogni gruppo)
 LANGS = ['it', 'en', 'es', 'fr']
 LOCALE = {'it': 'it_IT', 'en': 'en_US', 'es': 'es_ES', 'fr': 'fr_FR'}
 LANGNAME = {'it': 'Italiano', 'en': 'English', 'es': 'Español', 'fr': 'Français'}
@@ -386,7 +388,7 @@ def home_builder(l, alts):
              '<button type="button" class="ic" data-z="-1" aria-label="Zoom out">－</button></div></div>')
     hero = (f'<section class="hero"><div class="hero-t"><h1>Mappamondo</h1><p>{e(t["tag"])}</p>'
             f'<a class="cta" href="{path(l, "where-to")}">{e(t["mAdv"])}</a><span>{e(t["advIntro"])}</span></div>{globe}</section>')
-    tiles = ''.join(tile(country_path(l, c), c['n'][l], f'{len(c["c"])} {t["n"]}' if c['c'] else t['soonC']) for c in D)
+    tiles = ''.join(tile(country_path(l, c), c['n'][l], f'{len(c["c"])} {ONE[l] if len(c["c"]) == 1 else t["n"]}' if c['c'] else t['soonC']) for c in D)
     body = (hero + f'<div class="sh"><h2>{e(t["latest"])}</h2><a class="back" href="{path(l, "community")}">{e(t["seeAll"])}</a></div><div id="exp-latest" data-n="4"></div>'
             + f'<div class="sh"><h2>{e(t["diLive"])}</h2><a class="back" href="{path(l, "diaries")}">{e(t["seeAll"])}</a></div><div id="dia-live"></div>'
             + f'<div class="sh"><h2>{e(t["countries"])}</h2></div><div class="grid">{tiles}</div>')
