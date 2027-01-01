@@ -55,12 +55,6 @@ il Client Secret va solo nelle impostazioni di Supabase.
 - Controlla se il piano gratuito include i backup: se no, esporta ogni tanto i dati.
 - Se il sito cresce, il piano a pagamento toglie la pausa e aggiunge i backup.
 
-## 8. Cose che mancano
-- **Cancellazione dell'account** e esportazione dei dati (diritti GDPR): non sono ancora implementate.
-- **Privacy e Termini** sono vuoti e servono testi veri.
-- Le pagine delle esperienze si caricano con JavaScript e non vengono indicizzate da Google (le pagine di stati e città sì).
-- Le notifiche e gli aggiornamenti in tempo reale non ci sono: la pagina si aggiorna dopo le azioni.
-
 ## Eliminazione account ed esportazione dati (GDPR)
 
 Dopo `schema.sql`, esegui nell'SQL Editor anche `supabase/delete_account.sql` (una volta sola).

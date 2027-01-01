@@ -38,6 +38,11 @@ jobs:
           fi
       - name: Build
         run: |
+          # con un dominio proprio il sito sta alla radice: un BASE_PATH rimasto romperebbe tutti i link, quindi ci si ferma e resta online la versione precedente
+          case "$SITE_URL" in
+            ''|*.github.io|*.github.io/*) ;;
+            *) if [ -n "$BASE_PATH" ]; then echo "::error::SITE_URL e' un dominio proprio: cancella la variabile BASE_PATH e rilancia"; exit 1; fi ;;
+          esac
           ARGS=(--site="${SITE_URL:-https://example.com}" --base="${BASE_PATH:-}")
           if [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_ANON_KEY" ]; then ARGS+=(--fetch); fi
           python3 build.py "${ARGS[@]}"

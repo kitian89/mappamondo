@@ -101,12 +101,8 @@ Itinerari: `itin` elenca le tappe di ogni giornata, `plans` quali giornate forma
 - I dati comuni (indirizzi, clima, tappe) stanno in cima al file, i testi nei blocchi `it`, `en`, `es`, `fr`, sempre nello stesso ordine. Dopo ogni controllo di prezzi e orari aggiorna `checked`.
 - Le foto vanno in `guides/img/<id>/<posto>.webp`, con autore, licenza, link e misure in `credits.json`: senza crediti una foto non viene pubblicata. Si salvano già rimpicciolite, larghe 640 px (sul computer la pagina le mostra larghe circa 380 px: il margine serve agli schermi ad alta densità).
 
-## Cosa NON c'è ancora
-- Non ho potuto provare il sito con un Supabase vero né il login Google vero: il codice è stato provato con un Supabase simulato.
-  Il file SQL non è stato eseguito su un Postgres vero: se Supabase segnala un errore, va corretto.
-- Cancellazione dell'account ed esportazione dei dati (GDPR), notifiche e aggiornamenti in tempo reale.
-- Privacy e Termini sono vuoti: servono testi veri, meglio se rivisti da un professionista.
-- Le descrizioni delle città le ho scritte io da conoscenze generali, senza fonti: vanno riviste.
-- L'immagine di anteprima dei contenuti è la loro prima foto; senza foto si usa `src/og-default.png`, un'immagine generica da sostituire con la tua grafica.
-- Il globo carica i confini dei paesi da jsDelivr (con impronta di controllo); la libreria di Supabase è in `src/supabase.js`; i font vengono da Google Fonts.
-- Ogni pagina ha una Content-Security-Policy generata da `build.py`: se aggiungi un servizio esterno va aggiunto in `with_csp()`.
+## Da sapere
+- Privacy e Termini sono un modello: il nome e l'email arrivano dalle variabili `OWNER_NAME` e `CONTACT_EMAIL`; finché mancano si leggono i segnaposto tra parentesi quadre. Quando cambi i testi aggiorna `LEGAL_DATE` in `build.py`.
+- Le notifiche non sono in tempo reale: si aggiornano al caricamento della pagina e ogni 90 secondi.
+- L'immagine di anteprima dei contenuti è la loro prima foto; senza foto si usa `src/og-default.png`.
+- Il globo carica i confini dei paesi da jsDelivr (con impronta di controllo); la libreria di Supabase è in `src/supabase.js`; i font vengono da Google Fonts. Un servizio esterno nuovo va aggiunto sia in `with_csp()` sia nella Privacy.
