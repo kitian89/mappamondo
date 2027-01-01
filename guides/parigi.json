@@ -112,7 +112,11 @@
    },
    "q": "Tour Eiffel",
    "a": "Avenue Gustave Eiffel, 7e",
-   "u": "https://www.toureiffel.paris/"
+   "u": "https://www.toureiffel.paris/",
+   "ll": [
+    2.2945,
+    48.8584
+   ]
   },
   {
    "id": "louvre",
@@ -124,7 +128,11 @@
    },
    "q": "Musée du Louvre",
    "a": "Rue de Rivoli, 1er",
-   "u": "https://www.louvre.fr/"
+   "u": "https://www.louvre.fr/",
+   "ll": [
+    2.3364,
+    48.8611
+   ]
   },
   {
    "id": "notredame",
@@ -136,7 +144,11 @@
    },
    "q": "Cathédrale Notre-Dame de Paris",
    "a": "Parvis Notre-Dame, 4e",
-   "u": "https://www.notredamedeparis.fr/"
+   "u": "https://www.notredamedeparis.fr/",
+   "ll": [
+    2.3499,
+    48.853
+   ]
   },
   {
    "id": "montmartre",
@@ -148,7 +160,11 @@
    },
    "q": "Basilique du Sacré-Cœur de Montmartre",
    "a": "35 Rue du Chevalier-de-la-Barre, 18e",
-   "u": "https://www.sacre-coeur-montmartre.com/"
+   "u": "https://www.sacre-coeur-montmartre.com/",
+   "ll": [
+    2.3431,
+    48.8867
+   ]
   },
   {
    "id": "arc",
@@ -160,7 +176,11 @@
    },
    "q": "Arc de Triomphe",
    "a": "Place Charles-de-Gaulle, 8e",
-   "u": "https://www.paris-arc-de-triomphe.fr/"
+   "u": "https://www.paris-arc-de-triomphe.fr/",
+   "ll": [
+    2.295,
+    48.8738
+   ]
   },
   {
    "id": "versailles",
@@ -173,7 +193,11 @@
    "q": "Château de Versailles",
    "a": "Place d’Armes, Versailles",
    "u": "https://www.chateauversailles.fr/",
-   "out": true
+   "out": true,
+   "ll": [
+    2.1204,
+    48.8049
+   ]
   },
   {
    "id": "orsay",
@@ -185,13 +209,21 @@
    },
    "q": "Musée d'Orsay",
    "a": "Esplanade Valéry Giscard d’Estaing, 7e",
-   "u": "https://www.musee-orsay.fr/"
+   "u": "https://www.musee-orsay.fr/",
+   "ll": [
+    2.3266,
+    48.86
+   ]
   },
   {
    "id": "saintechapelle",
    "n": "Sainte-Chapelle",
    "a": "10 Boulevard du Palais, 1er",
-   "u": "https://www.sainte-chapelle.fr/"
+   "u": "https://www.sainte-chapelle.fr/",
+   "ll": [
+    2.345,
+    48.8554
+   ]
   },
   {
    "id": "marais",
@@ -203,7 +235,11 @@
    },
    "q": "Place des Vosges",
    "a": "Place des Vosges, 4e",
-   "u": ""
+   "u": "",
+   "ll": [
+    2.3655,
+    48.8556
+   ]
   },
   {
    "id": "orangerie",
@@ -215,7 +251,11 @@
    },
    "q": "Musée de l'Orangerie",
    "a": "Jardin des Tuileries, 1er",
-   "u": "https://www.musee-orangerie.fr/"
+   "u": "https://www.musee-orangerie.fr/",
+   "ll": [
+    2.3227,
+    48.8638
+   ]
   },
   {
    "id": "latino",
@@ -227,7 +267,11 @@
    },
    "q": "Panthéon",
    "a": "Place du Panthéon, 5e",
-   "u": "https://www.paris-pantheon.fr/"
+   "u": "https://www.paris-pantheon.fr/",
+   "ll": [
+    2.3461,
+    48.8462
+   ]
   },
   {
    "id": "luxembourg",
@@ -239,20 +283,32 @@
    },
    "q": "Jardin du Luxembourg",
    "a": "Rue de Médicis, 6e",
-   "u": ""
+   "u": "",
+   "ll": [
+    2.3372,
+    48.8462
+   ]
   },
   {
    "id": "pere",
    "n": "Père-Lachaise",
    "q": "Cimetière du Père-Lachaise",
    "a": "Boulevard de Ménilmontant, 20e",
-   "u": ""
+   "u": "",
+   "ll": [
+    2.3933,
+    48.8614
+   ]
   },
   {
    "id": "canal",
    "n": "Canal Saint-Martin",
    "a": "Quai de Valmy, 10e",
-   "u": ""
+   "u": "",
+   "ll": [
+    2.3645,
+    48.8722
+   ]
   }
  ],
  "itin": [
@@ -311,15 +367,27 @@
  "stops": {
   "opera": {
    "n": "Opéra Garnier",
-   "q": "Palais Garnier, Paris"
+   "q": "Palais Garnier, Paris",
+   "ll": [
+    2.3316,
+    48.872
+   ]
   },
   "rerc": {
    "n": "Saint-Michel Notre-Dame (RER C)",
-   "q": "Gare Saint-Michel Notre-Dame, Paris"
+   "q": "Gare Saint-Michel Notre-Dame, Paris",
+   "ll": [
+    2.3455,
+    48.8532
+   ]
   },
   "pontneuf": {
    "n": "Pont Neuf",
-   "q": "Pont Neuf, Paris"
+   "q": "Pont Neuf, Paris",
+   "ll": [
+    2.3413,
+    48.857
+   ]
   }
  },
  "zones": [

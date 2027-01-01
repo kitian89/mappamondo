@@ -115,14 +115,22 @@
    },
    "q": "Statue of Liberty",
    "a": "Liberty Island (Battery Park)",
-   "u": "https://www.nps.gov/stli/"
+   "u": "https://www.nps.gov/stli/",
+   "ll": [
+    -74.0445,
+    40.6892
+   ]
   },
   {
    "id": "centralpark",
    "n": "Central Park",
    "q": "Bow Bridge, Central Park",
    "a": "59th – 110th Street",
-   "u": "https://www.centralparknyc.org/"
+   "u": "https://www.centralparknyc.org/",
+   "ll": [
+    -73.9718,
+    40.7757
+   ]
   },
   {
    "id": "times",
@@ -134,7 +142,11 @@
    },
    "q": "Times Square",
    "a": "Broadway & 7th Avenue",
-   "u": ""
+   "u": "",
+   "ll": [
+    -73.9855,
+    40.758
+   ]
   },
   {
    "id": "bridge",
@@ -146,7 +158,11 @@
    },
    "q": "Brooklyn Bridge",
    "a": "Brooklyn Bridge (Washington St, DUMBO)",
-   "u": ""
+   "u": "",
+   "ll": [
+    -73.9969,
+    40.7061
+   ]
   },
   {
    "id": "wtc",
@@ -158,13 +174,21 @@
    },
    "q": "9/11 Memorial & Museum",
    "a": "180 Greenwich Street",
-   "u": "https://www.911memorial.org/"
+   "u": "https://www.911memorial.org/",
+   "ll": [
+    -74.0134,
+    40.7115
+   ]
   },
   {
    "id": "empire",
    "n": "Empire State Building",
    "a": "20 West 34th Street",
-   "u": "https://www.esbnyc.com/"
+   "u": "https://www.esbnyc.com/",
+   "ll": [
+    -73.9857,
+    40.7484
+   ]
   },
   {
    "id": "met",
@@ -176,7 +200,11 @@
    },
    "q": "The Metropolitan Museum of Art",
    "a": "1000 Fifth Avenue",
-   "u": "https://www.metmuseum.org/plan-your-visit"
+   "u": "https://www.metmuseum.org/plan-your-visit",
+   "ll": [
+    -73.9632,
+    40.7794
+   ]
   },
   {
    "id": "highline",
@@ -188,7 +216,11 @@
    },
    "q": "The High Line",
    "a": "Gansevoort Street – 34th Street",
-   "u": "https://www.thehighline.org/"
+   "u": "https://www.thehighline.org/",
+   "ll": [
+    -74.0048,
+    40.748
+   ]
   },
   {
    "id": "moma",
@@ -200,13 +232,21 @@
    },
    "q": "Museum of Modern Art",
    "a": "11 West 53rd Street",
-   "u": "https://www.moma.org/visit/"
+   "u": "https://www.moma.org/visit/",
+   "ll": [
+    -73.9776,
+    40.7614
+   ]
   },
   {
    "id": "grandcentral",
    "n": "Grand Central Terminal",
    "a": "89 East 42nd Street",
-   "u": "https://www.grandcentralterminal.com/"
+   "u": "https://www.grandcentralterminal.com/",
+   "ll": [
+    -73.9772,
+    40.7527
+   ]
   },
   {
    "id": "amnh",
@@ -218,7 +258,11 @@
    },
    "q": "American Museum of Natural History",
    "a": "200 Central Park West",
-   "u": "https://www.amnh.org/"
+   "u": "https://www.amnh.org/",
+   "ll": [
+    -73.974,
+    40.7813
+   ]
   },
   {
    "id": "village",
@@ -230,7 +274,11 @@
    },
    "q": "Washington Square Park",
    "a": "Washington Square Park, Greenwich Village",
-   "u": ""
+   "u": "",
+   "ll": [
+    -73.9973,
+    40.7308
+   ]
   },
   {
    "id": "harlem",
@@ -242,14 +290,22 @@
    },
    "q": "Apollo Theater",
    "a": "253 West 125th Street",
-   "u": "https://www.apollotheater.org/"
+   "u": "https://www.apollotheater.org/",
+   "ll": [
+    -73.95,
+    40.81
+   ]
   },
   {
    "id": "coney",
    "n": "Coney Island",
    "q": "Coney Island Beach & Boardwalk",
    "a": "Surf Avenue, Brooklyn",
-   "u": ""
+   "u": "",
+   "ll": [
+    -73.979,
+    40.5727
+   ]
   }
  ],
  "itin": [
@@ -308,15 +364,27 @@
  "stops": {
   "chelsea": {
    "n": "Chelsea Market",
-   "q": "Chelsea Market, New York"
+   "q": "Chelsea Market, New York",
+   "ll": [
+    -74.0061,
+    40.7424
+   ]
   },
   "soho": {
    "n": "SoHo",
-   "q": "SoHo, Manhattan, New York"
+   "q": "SoHo, Manhattan, New York",
+   "ll": [
+    -74.003,
+    40.7233
+   ]
   },
   "chinatown": {
    "n": "Chinatown",
-   "q": "Chinatown, Manhattan, New York"
+   "q": "Chinatown, Manhattan, New York",
+   "ll": [
+    -73.997,
+    40.7158
+   ]
   }
  },
  "zones": [

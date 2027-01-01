@@ -4,6 +4,7 @@ Le foto stanno in guides/img/<id>/<posto>.webp, con autore e licenza in guides/i
 Una foto senza crediti non viene pubblicata.
 """
 import html, json, math, os
+from trip_texts import TRIP
 from urllib.parse import urlencode
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -40,6 +41,12 @@ TABS = {   # etichette brevi: prime tre tab, poi la tab Consigli | e le parti ch
     'en': ('See|Itineraries|When', 'Tips', 'Stay|Eat|Transport|Costs|Practical'),
     'es': ('Qué ver|Itinerarios|Cuándo', 'Consejos', 'Dormir|Comer|Moverse|Costes|Prácticos'),
     'fr': ('À voir|Itinéraires|Quand', 'Conseils', 'Dormir|Manger|Transports|Coûts|Pratiques'),
+}
+MAP_T = {   # pulsante, avviso, titolo, scheda, fuori citta', torna, errore, legenda
+    'it': dict(btn='Mostra la mappa dei posti', note='Lo sfondo arriva da OpenStreetMap: premendo il pulsante, il tuo indirizzo IP viene visto dal suo servizio.', title='Mappa dei posti', card='Vedi la scheda', far='Fuori città:', back='Torna alla città', err='La mappa non si è caricata. Controlla la connessione e riprova.', leg='Altri posti'),
+    'en': dict(btn='Show the map of places', note='The background comes from OpenStreetMap: when you press the button, its service sees your IP address.', title='Map of places', card='See details', far='Out of town:', back='Back to the city', err='The map did not load. Check your connection and try again.', leg='Other places'),
+    'es': dict(btn='Mostrar el mapa de lugares', note='El fondo viene de OpenStreetMap: al pulsar el botón, su servicio ve tu dirección IP.', title='Mapa de lugares', card='Ver la ficha', far='Fuera de la ciudad:', back='Volver a la ciudad', err='El mapa no se ha cargado. Comprueba la conexión e inténtalo de nuevo.', leg='Otros lugares'),
+    'fr': dict(btn='Afficher la carte des lieux', note='Le fond vient d’OpenStreetMap : en appuyant sur le bouton, votre adresse IP est vue par ce service.', title='Carte des lieux', card='Voir la fiche', far='Hors de la ville :', back='Retour à la ville', err='La carte ne s’est pas chargée. Vérifiez votre connexion et réessayez.', leg='Autres lieux'),
 }
 SEASONS = [(2, 3, 4), (5, 6, 7), (8, 9, 10), (11, 0, 1)]   # primavera, estate, autunno, inverno; a sud dell'equatore si parte da settembre
 
@@ -150,6 +157,25 @@ def weather(g, t, tx, l):
             f'<p class="note">{e(tx.get("src", t["src"]))}</p>')
 
 
+def gmap(cid, g, l, ps, base):
+    """Mappa dei posti (src/map.js): finche' non si preme il pulsante non si contatta nessun servizio esterno."""
+    t = MAP_T[l]
+    pts = [{'id': p['id'], 'n': p['n'], 'll': p['ll'], 'href': '#p-' + p['id'], **({'out': 1} if p.get('out') else {}), **({'best': 1, 'must': 1, 'sub': L[l]['must']} if i < g.get('must', 0) else {}),
+            **({'img': f'{base}/assets/guides/{cid}/s/{p["id"]}.webp'} if p['id'] in g['credits'] else {})} for i, p in enumerate(ps)]
+    js = json.dumps({'c': cid, 'd': g['quiz']['days'][0], 'p': pts, 't': {k: t[k] for k in ('title', 'card', 'far', 'back', 'err')}}, ensure_ascii=False).replace('<', '\\u003c')
+    return (f'<div id="gmap" hidden><button type="button">🗺️ {e(t["btn"])}</button><p class="note mleg"><span><i class="pin best"></i>{e(L[l]["must"])}</span><span><i class="pin"></i>{e(t["leg"])}</span></p>'
+            f'<p class="note">{e(t["note"])}</p></div><script>window.GMAP={js}</script>')
+
+
+def trip_data(cid, g, l, city, base):
+    """Dati per "Il mio viaggio": posti (e tappe degli itinerari, `st`) con posizione e testo di ricerca per Google Maps."""
+    img = lambda k: f'{base}/assets/guides/{cid}/s/{k}.webp' if k in g['credits'] else ''
+    ps = [{'id': p['id'], 'n': p['n'], 'a': p['a'], 'll': p['ll'], 'img': img(p['id']), 'q': f'{p.get("q", p["n"])}, ' + (p['a'] if p.get('out') else city),
+           **({'out': 1} if p.get('out') else {}), **({'must': 1} if i < g.get('must', 0) else {})} for i, p in enumerate(places(g, l))]
+    ps += [{'id': k, 'n': s['n'], 'll': s['ll'], 'q': s['q'], 'st': 1} for k, s in g.get('stops', {}).items()]
+    return {'img': f'{base}/assets/guides/{cid}/{g.get("cover") or g["places"][0]["id"]}.webp', 'days': g['quiz']['days'][0], 'p': ps, 'plans': [[g['itin'][i] for i in ds] for ds in g['plans']]}
+
+
 def render(cid, g, l, city, base):
     """Restituisce (indice, sezioni) in HTML."""
     t, tx = L[l], g[l]
@@ -170,8 +196,8 @@ def render(cid, g, l, city, base):
             th = f'<img src="{base}/assets/guides/{cid}/s/{p["id"]}.webp" alt="" width="192" height="192" loading="lazy" decoding="async">'
         site = f'<a href="{e(p["u"])}" rel="noopener" target="_blank">{e(t["site"])}</a>' if p['u'] else ''
         out += (f'<article class="gp" id="p-{p["id"]}"><button type="button" class="gph" aria-expanded="false">{th}<span>{best}<b>{e(p["n"])}</b><small>{e(short)}</small></span></button>{fig}<div class="gb2"><h3>{best}{e(p["n"])}</h3><p>{e(d)}</p><p>{e(more)}</p><p class="gt"><b>{e(t["tip"])}.</b> {e(tip)}</p>'
-                f'<p class="ga">📍 {e(p["a"])}</p><p class="gl2"><a href="{e(maps(p, city))}" rel="noopener" target="_blank">{e(t["map"])}</a>{site}</p></div></article>')
-    sec.append(('places', f'<div class="gps">{out}</div>'))
+                f'<p class="ga">📍 {e(p["a"])}</p><p class="gl2"><a href="{e(maps(p, city))}" rel="noopener" target="_blank">{e(t["map"])}</a>{site}</p><p class="tadd"><button type="button" class="ic" data-trip="{p["id"]}" hidden></button> <a class="tsee" data-k="{p["id"]}" href="{base}/{l}/trip/" hidden>{e(TRIP[l]["see"])} →</a></p></div></article>')
+    sec.append(('places', gmap(cid, g, l, ps, base) + f'<div class="gps">{out}</div>'))
 
     # un blocco solo: si sceglie la durata e si vede l'itinerario completo, giorno per giorno (niente JavaScript)
     allst = {**g.get('stops', {}), **by}
@@ -192,7 +218,8 @@ def render(cid, g, l, city, base):
         name = t['days1'] if len(ds) == 1 else t['daysN'].format(n=len(ds))
         radios += f'<input type="radio" name="plan" id="pl-{k}" aria-label="{e(name)}"{" checked" if k == 1 else ""}>'
         labels += f'<label for="pl-{k}">{e(name)}</label>'
-        plans += f'<ol class="plan">{"".join(day(i, n if len(ds) > 1 else 0) for n, i in enumerate(ds, 1))}</ol>'
+        plans += (f'<div class="plan"><h3 class="ponly">{e(name)}</h3><ol>{"".join(day(i, n if len(ds) > 1 else 0) for n, i in enumerate(ds, 1))}</ol>'
+                  f'<p class="puse"><a class="btn" href="{base}/{l}/trip/?c={cid}&amp;p={k - 1}">🧳 {e(TRIP[l]["use"])}</a></p></div>')
     sec.append(('itin', f'<div class="plans">{radios}<div class="seg">{labels}</div><div class="box">{plans}</div></div>'))
     sec.append(('when', '<div class="g2">' + ''.join(
         f'<div class="box"><span class="pill{" best" if s == 3 else ""}">{e(t["stars"][s - 1])}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for (a, b), s in zip(tx['when'], g['when_stars'])) + '</div>'

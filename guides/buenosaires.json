@@ -112,7 +112,11 @@
    },
    "q": "Casa Rosada",
    "a": "Balcarce 50, Monserrat",
-   "u": "https://www.argentina.gob.ar/secretariageneral/museo-casa-rosada"
+   "u": "https://www.argentina.gob.ar/secretariageneral/museo-casa-rosada",
+   "ll": [
+    -58.3703,
+    -34.6081
+   ]
   },
   {
    "id": "laboca",
@@ -124,7 +128,11 @@
    },
    "q": "Caminito",
    "a": "Caminito, La Boca",
-   "u": ""
+   "u": "",
+   "ll": [
+    -58.3628,
+    -34.6393
+   ]
   },
   {
    "id": "recoleta",
@@ -136,20 +144,32 @@
    },
    "q": "Cementerio de la Recoleta",
    "a": "Junín 1760",
-   "u": "https://entradasba.buenosaires.gob.ar/"
+   "u": "https://entradasba.buenosaires.gob.ar/",
+   "ll": [
+    -58.3931,
+    -34.5875
+   ]
   },
   {
    "id": "santelmo",
    "n": "San Telmo",
    "q": "Plaza Dorrego",
    "a": "Plaza Dorrego, Defensa y Humberto Primo",
-   "u": ""
+   "u": "",
+   "ll": [
+    -58.3717,
+    -34.6205
+   ]
   },
   {
    "id": "colon",
    "n": "Teatro Colón",
    "a": "Tucumán 1171",
-   "u": "https://teatrocolon.org.ar/"
+   "u": "https://teatrocolon.org.ar/",
+   "ll": [
+    -58.3831,
+    -34.6011
+   ]
   },
   {
    "id": "obelisco",
@@ -161,14 +181,22 @@
    },
    "q": "Obelisco de Buenos Aires",
    "a": "Avenida Corrientes y 9 de Julio",
-   "u": ""
+   "u": "",
+   "ll": [
+    -58.3816,
+    -34.6037
+   ]
   },
   {
    "id": "palermo",
    "n": "Palermo Soho",
    "q": "Plaza Armenia, Palermo Soho",
    "a": "Plaza Armenia / Plaza Serrano",
-   "u": ""
+   "u": "",
+   "ll": [
+    -58.426,
+    -34.5886
+   ]
   },
   {
    "id": "madero",
@@ -180,13 +208,21 @@
    },
    "q": "Puente de la Mujer",
    "a": "Dique 3, Puerto Madero",
-   "u": ""
+   "u": "",
+   "ll": [
+    -58.3652,
+    -34.6079
+   ]
   },
   {
    "id": "ateneo",
    "n": "El Ateneo Grand Splendid",
    "a": "Avenida Santa Fe 1860",
-   "u": ""
+   "u": "",
+   "ll": [
+    -58.3942,
+    -34.596
+   ]
   },
   {
    "id": "rosedal",
@@ -198,7 +234,11 @@
    },
    "q": "El Rosedal de Palermo",
    "a": "Avenida Infanta Isabel, Palermo",
-   "u": ""
+   "u": "",
+   "ll": [
+    -58.4176,
+    -34.5713
+   ]
   },
   {
    "id": "malba",
@@ -210,7 +250,11 @@
    },
    "q": "MALBA",
    "a": "Avenida Figueroa Alcorta 3415",
-   "u": "https://malba.org.ar/en/visitar/"
+   "u": "https://malba.org.ar/en/visitar/",
+   "ll": [
+    -58.4034,
+    -34.5772
+   ]
   },
   {
    "id": "bellasartes",
@@ -222,7 +266,11 @@
    },
    "q": "Museo Nacional de Bellas Artes",
    "a": "Avenida del Libertador 1473",
-   "u": "https://www.bellasartes.gob.ar/"
+   "u": "https://www.bellasartes.gob.ar/",
+   "ll": [
+    -58.393,
+    -34.584
+   ]
   },
   {
    "id": "barolo",
@@ -234,7 +282,11 @@
    },
    "q": "Palacio Barolo",
    "a": "Avenida de Mayo 1370",
-   "u": "https://palaciobarolotours.com.ar/"
+   "u": "https://palaciobarolotours.com.ar/",
+   "ll": [
+    -58.3858,
+    -34.6096
+   ]
   },
   {
    "id": "tigre",
@@ -247,7 +299,11 @@
    "q": "Estación Fluvial de Tigre",
    "a": "Estación Fluvial, Tigre",
    "u": "",
-   "out": true
+   "out": true,
+   "ll": [
+    -58.5795,
+    -34.421
+   ]
   }
  ],
  "itin": [
@@ -304,7 +360,11 @@
  "stops": {
   "retiro": {
    "n": "Retiro (Línea Mitre)",
-   "q": "Estación Retiro Mitre, Buenos Aires"
+   "q": "Estación Retiro Mitre, Buenos Aires",
+   "ll": [
+    -58.3747,
+    -34.5912
+   ]
   }
  },
  "zones": [

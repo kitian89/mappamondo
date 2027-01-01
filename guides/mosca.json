@@ -108,7 +108,11 @@
    },
    "q": "Saint Basil's Cathedral, Moscow",
    "a": "Red Square",
-   "u": "https://en.shm.ru/"
+   "u": "https://en.shm.ru/",
+   "ll": [
+    37.6231,
+    55.7525
+   ]
   },
   {
    "id": "kremlin",
@@ -120,7 +124,11 @@
    },
    "q": "Moscow Kremlin",
    "a": "Aleksandrovskij Sad",
-   "u": "https://www.kreml.ru/en-Us/visit-to-kremlin/"
+   "u": "https://www.kreml.ru/en-Us/visit-to-kremlin/",
+   "ll": [
+    37.6178,
+    55.7517
+   ]
   },
   {
    "id": "metro",
@@ -132,7 +140,11 @@
    },
    "q": "Komsomolskaya metro station, Moscow",
    "a": "Komsomolskaya, Mayakovskaya, Ploshchad Revolyutsii",
-   "u": ""
+   "u": "",
+   "ll": [
+    37.6545,
+    55.7756
+   ]
   },
   {
    "id": "tretyakov",
@@ -144,7 +156,11 @@
    },
    "q": "State Tretyakov Gallery, Moscow",
    "a": "Lavrushinsky pereulok 10",
-   "u": "https://www.tretyakovgallery.ru/en/"
+   "u": "https://www.tretyakovgallery.ru/en/",
+   "ll": [
+    37.6208,
+    55.7414
+   ]
   },
   {
    "id": "bolshoi",
@@ -156,7 +172,11 @@
    },
    "q": "Bolshoi Theatre, Moscow",
    "a": "Teatralnaya ploshchad 1",
-   "u": "https://bolshoi.ru/en"
+   "u": "https://bolshoi.ru/en",
+   "ll": [
+    37.6186,
+    55.7602
+   ]
   },
   {
    "id": "zaryadye",
@@ -168,7 +188,11 @@
    },
    "q": "Zaryadye Park, Moscow",
    "a": "Varvarka 6",
-   "u": "https://www.zaryadyepark.ru/en/"
+   "u": "https://www.zaryadyepark.ru/en/",
+   "ll": [
+    37.6285,
+    55.7512
+   ]
   },
   {
    "id": "vdnkh",
@@ -180,7 +204,11 @@
    },
    "q": "VDNKh, Moscow",
    "a": "Prospekt Mira 119",
-   "u": "https://vdnh.ru/en/"
+   "u": "https://vdnh.ru/en/",
+   "ll": [
+    37.6377,
+    55.8263
+   ]
   },
   {
    "id": "gorky",
@@ -192,7 +220,11 @@
    },
    "q": "Gorky Park, Moscow",
    "a": "Krymsky Val 9",
-   "u": ""
+   "u": "",
+   "ll": [
+    37.6011,
+    55.7298
+   ]
   },
   {
    "id": "pushkin",
@@ -204,7 +236,11 @@
    },
    "q": "Pushkin State Museum of Fine Arts",
    "a": "Volkhonka 12",
-   "u": "https://pushkinmuseum.art/?lang=en"
+   "u": "https://pushkinmuseum.art/?lang=en",
+   "ll": [
+    37.6053,
+    55.7473
+   ]
   },
   {
    "id": "arbat",
@@ -216,7 +252,11 @@
    },
    "q": "Arbat Street, Moscow",
    "a": "Ulitsa Arbat",
-   "u": ""
+   "u": "",
+   "ll": [
+    37.5916,
+    55.7496
+   ]
   },
   {
    "id": "novodevichy",
@@ -228,7 +268,11 @@
    },
    "q": "Novodevichy Convent, Moscow",
    "a": "Novodevichy proezd 1",
-   "u": ""
+   "u": "",
+   "ll": [
+    37.5565,
+    55.7261
+   ]
   },
   {
    "id": "kolomenskoye",
@@ -240,7 +284,11 @@
    },
    "q": "Kolomenskoye, Moscow",
    "a": "Prospekt Andropova 39",
-   "u": ""
+   "u": "",
+   "ll": [
+    37.6708,
+    55.6674
+   ]
   },
   {
    "id": "izmailovo",
@@ -252,7 +300,11 @@
    },
    "q": "Izmailovo Kremlin, Moscow",
    "a": "Izmailovskoe shosse 73",
-   "u": ""
+   "u": "",
+   "ll": [
+    37.7486,
+    55.7946
+   ]
   },
   {
    "id": "lavra",
@@ -265,7 +317,11 @@
    "q": "Trinity Lavra of St. Sergius",
    "a": "Sergiyev Posad",
    "u": "",
-   "out": true
+   "out": true,
+   "ll": [
+    38.1302,
+    56.3104
+   ]
   }
  ],
  "itin": [
@@ -321,7 +377,11 @@
  "stops": {
   "yarosl": {
    "n": "Yaroslavsky (Moscow)",
-   "q": "Yaroslavsky railway station, Moscow"
+   "q": "Yaroslavsky railway station, Moscow",
+   "ll": [
+    37.6575,
+    55.7766
+   ]
   }
  },
  "zones": [

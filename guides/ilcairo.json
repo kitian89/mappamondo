@@ -112,7 +112,11 @@
    },
    "q": "Giza Pyramids Visitor Center",
    "a": "Fayoum Desert Road, Giza",
-   "u": "https://egymonuments.gov.eg/"
+   "u": "https://egymonuments.gov.eg/",
+   "ll": [
+    31.1342,
+    29.9792
+   ]
   },
   {
    "id": "gem",
@@ -124,13 +128,21 @@
    },
    "q": "Grand Egyptian Museum",
    "a": "Alexandria Desert Road, Giza",
-   "u": "https://visit-gem.com/"
+   "u": "https://visit-gem.com/",
+   "ll": [
+    31.1195,
+    29.994
+   ]
   },
   {
    "id": "khan",
    "n": "Khan el-Khalili",
    "a": "El-Gamaleya, Il Cairo",
-   "u": ""
+   "u": "",
+   "ll": [
+    31.2623,
+    30.0477
+   ]
   },
   {
    "id": "cittadella",
@@ -142,7 +154,11 @@
    },
    "q": "Mosque of Muhammad Ali",
    "a": "Salah Salem Street, El Khalifa",
-   "u": "https://egymonuments.gov.eg/"
+   "u": "https://egymonuments.gov.eg/",
+   "ll": [
+    31.2599,
+    30.0287
+   ]
   },
   {
    "id": "tahrir",
@@ -154,7 +170,11 @@
    },
    "q": "Egyptian Museum Cairo",
    "a": "Tahrir Square",
-   "u": "https://egyptianmuseumcairo.eg/"
+   "u": "https://egyptianmuseumcairo.eg/",
+   "ll": [
+    31.2336,
+    30.0478
+   ]
   },
   {
    "id": "saqqara",
@@ -167,7 +187,11 @@
    "q": "Pyramid of Djoser, Saqqara",
    "a": "Saqqara, Giza",
    "u": "https://egymonuments.gov.eg/",
-   "out": true
+   "out": true,
+   "ll": [
+    31.2165,
+    29.8713
+   ]
   },
   {
    "id": "copto",
@@ -179,7 +203,11 @@
    },
    "q": "Hanging Church Cairo",
    "a": "Mar Girgis Street, Old Cairo",
-   "u": ""
+   "u": "",
+   "ll": [
+    31.2302,
+    30.0053
+   ]
   },
   {
    "id": "muizz",
@@ -191,7 +219,11 @@
    },
    "q": "Al-Muizz Street",
    "a": "Al-Muizz li-Din Allah Street",
-   "u": ""
+   "u": "",
+   "ll": [
+    31.2612,
+    30.051
+   ]
   },
   {
    "id": "nmec",
@@ -203,7 +235,11 @@
    },
    "q": "National Museum of Egyptian Civilization",
    "a": "Al Fustat, Old Cairo",
-   "u": "https://nmec.gov.eg/"
+   "u": "https://nmec.gov.eg/",
+   "ll": [
+    31.2483,
+    30.0084
+   ]
   },
   {
    "id": "hassan",
@@ -215,7 +251,11 @@
    },
    "q": "Mosque-Madrasa of Sultan Hassan",
    "a": "Salah al-Din Square, El Khalifa",
-   "u": ""
+   "u": "",
+   "ll": [
+    31.2564,
+    30.0322
+   ]
   },
   {
    "id": "dahshur",
@@ -228,7 +268,11 @@
    "q": "Bent Pyramid, Dahshur",
    "a": "Dahshur, Giza",
    "u": "https://egymonuments.gov.eg/",
-   "out": true
+   "out": true,
+   "ll": [
+    31.2094,
+    29.7903
+   ]
   },
   {
    "id": "torre",
@@ -240,7 +284,11 @@
    },
    "q": "Cairo Tower",
    "a": "Gezira Island, Zamalek",
-   "u": ""
+   "u": "",
+   "ll": [
+    31.2243,
+    30.0459
+   ]
   },
   {
    "id": "ibntulun",
@@ -252,7 +300,11 @@
    },
    "q": "Mosque of Ibn Tulun",
    "a": "Ahmed Ibn Tolon Square",
-   "u": ""
+   "u": "",
+   "ll": [
+    31.2495,
+    30.0288
+   ]
   },
   {
    "id": "azhar",
@@ -264,7 +316,11 @@
    },
    "q": "Al-Azhar Park",
    "a": "Salah Salem Street, El-Darb El-Ahmar",
-   "u": "https://www.azharpark.com/"
+   "u": "https://www.azharpark.com/",
+   "ll": [
+    31.2647,
+    30.0407
+   ]
   }
  ],
  "itin": [

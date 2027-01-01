@@ -88,6 +88,12 @@ Campi facoltativi: `notice` in ogni lingua (titolo, testi, link) mostra un avvis
 
 Le sezioni sono quattro tab, con il meteo richiuso dentro Quando; Consigli ne contiene altre cinque (dormire, mangiare, muoversi, costi, pratici). In ogni lingua `teaser` è la riga per la scheda e per Google, `facts` il riepilogo in alto, e ogni posto ha descrizione, consiglio, riga breve e approfondimento. Le miniature quadrate da 192 px stanno in `guides/img/<id>/s/`.
 
+Ogni posto e ogni tappa extra (`stops`) ha `ll`, longitudine e latitudine, per la mappa.
+
+- **Mappa dei posti** (`src/map.js`): Leaflet è copiato in `src/`; lo sfondo viene da `tile.openstreetmap.org` e si carica solo premendo il pulsante. Le [regole di OpenStreetMap](https://operations.osmfoundation.org/policies/tiles/) chiedono l'attribuzione visibile e vietano di salvare le mappe per l'uso senza internet: non toglierla e non aggiungere quel dominio a `sw.js`.
+- **Il mio viaggio** (`/it/trip/`, `src/trip.js`, testi in `trip_texts.py`): tutto nel browser (`localStorage.trips`), nessuna tabella su Supabase. "Inizia il diario" riempie il modulo dei diari.
+- **Porta con te** (`src/offline.js`): copia la guida nella Cache Storage (`off-<città>-<lingua>-<versione>`), la aggiorna quando il sito cambia, oppure la stampa in PDF.
+
 Il blocco `quiz` di ogni guida raccoglie i dati per il questionario "Dove vado?" (punteggi in `src/quiz.js`; con `advise_against` la città non viene proposta): giorni consigliati (`days`, minimo e massimo), spesa al giorno a persona in euro (`cost_day`), voto dei mesi (`months`: 3 ideale, 2 buono, 1 possibile), interessi e compagnia da 0 a 3 (`interests`, `company`), ritmo, grandezza, mare (`sea`), quanto si gira a piedi (`walkable`, 0-3), affollamento (`crowds`, 0-3) e gite in giornata. Il clima mese per mese è in `climate`.
 
 Itinerari: `itin` elenca le tappe di ogni giornata, `plans` quali giornate formano ogni durata (oggi 1, 3 e 5 giorni), `stops` le tappe senza scheda propria.

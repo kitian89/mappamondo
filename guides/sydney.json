@@ -112,14 +112,22 @@
    },
    "q": "Sydney Opera House",
    "a": "Bennelong Point",
-   "u": "https://www.sydneyoperahouse.com/"
+   "u": "https://www.sydneyoperahouse.com/",
+   "ll": [
+    151.2153,
+    -33.8568
+   ]
   },
   {
    "id": "bridge",
    "n": "Harbour Bridge",
    "q": "Sydney Harbour Bridge",
    "a": "Cumberland Street, The Rocks",
-   "u": "https://www.bridgeclimb.com/"
+   "u": "https://www.bridgeclimb.com/",
+   "ll": [
+    151.2108,
+    -33.8523
+   ]
   },
   {
    "id": "bondi",
@@ -131,14 +139,22 @@
    },
    "q": "Bondi Beach",
    "a": "Campbell Parade, Bondi Beach",
-   "u": ""
+   "u": "",
+   "ll": [
+    151.277,
+    -33.8908
+   ]
   },
   {
    "id": "rocks",
    "n": "The Rocks",
    "q": "The Rocks, Sydney",
    "a": "George Street e Playfair Street",
-   "u": ""
+   "u": "",
+   "ll": [
+    151.2085,
+    -33.8592
+   ]
   },
   {
    "id": "manly",
@@ -150,7 +166,11 @@
    },
    "q": "Manly Beach",
    "a": "Circular Quay, Wharf 3",
-   "u": ""
+   "u": "",
+   "ll": [
+    151.2885,
+    -33.7985
+   ]
   },
   {
    "id": "bluemountains",
@@ -163,7 +183,11 @@
    "q": "Echo Point Lookout, Katoomba",
    "a": "Echo Point Road, Katoomba",
    "u": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/blue-mountains-national-park",
-   "out": true
+   "out": true,
+   "ll": [
+    150.312,
+    -33.7323
+   ]
   },
   {
    "id": "darling",
@@ -175,7 +199,11 @@
    },
    "q": "Darling Harbour",
    "a": "Pyrmont Bridge, Cockle Bay",
-   "u": ""
+   "u": "",
+   "ll": [
+    151.201,
+    -33.8693
+   ]
   },
   {
    "id": "botanic",
@@ -187,26 +215,42 @@
    },
    "q": "Mrs Macquarie’s Chair",
    "a": "Mrs Macquaries Road",
-   "u": "https://www.botanicgardens.org.au/"
+   "u": "https://www.botanicgardens.org.au/",
+   "ll": [
+    151.2225,
+    -33.8597
+   ]
   },
   {
    "id": "taronga",
    "n": "Taronga Zoo",
    "q": "Taronga Zoo Sydney",
    "a": "Bradleys Head Road, Mosman",
-   "u": "https://www.taronga.org.au/sydney-zoo"
+   "u": "https://www.taronga.org.au/sydney-zoo",
+   "ll": [
+    151.2411,
+    -33.8433
+   ]
   },
   {
    "id": "artgallery",
    "n": "Art Gallery of New South Wales",
    "a": "Art Gallery Road, The Domain",
-   "u": "https://www.artgallery.nsw.gov.au/"
+   "u": "https://www.artgallery.nsw.gov.au/",
+   "ll": [
+    151.2174,
+    -33.8688
+   ]
   },
   {
    "id": "qvb",
    "n": "Queen Victoria Building",
    "a": "455 George Street",
-   "u": "https://www.qvb.com.au/"
+   "u": "https://www.qvb.com.au/",
+   "ll": [
+    151.2067,
+    -33.8717
+   ]
   },
   {
    "id": "watsons",
@@ -218,7 +262,11 @@
    },
    "q": "Hornby Lighthouse",
    "a": "Military Road, Watsons Bay",
-   "u": ""
+   "u": "",
+   "ll": [
+    151.281,
+    -33.8336
+   ]
   },
   {
    "id": "barracks",
@@ -230,7 +278,11 @@
    },
    "q": "Hyde Park Barracks Museum",
    "a": "Macquarie Street, Queens Square",
-   "u": "https://mhnsw.au/visit-us/hyde-park-barracks/"
+   "u": "https://mhnsw.au/visit-us/hyde-park-barracks/",
+   "ll": [
+    151.2126,
+    -33.8695
+   ]
   },
   {
    "id": "newtown",
@@ -242,7 +294,11 @@
    },
    "q": "King Street, Newtown",
    "a": "King Street, Newtown",
-   "u": ""
+   "u": "",
+   "ll": [
+    151.1795,
+    -33.8965
+   ]
   }
  ],
  "itin": [
@@ -298,7 +354,11 @@
  "stops": {
   "central": {
    "n": "Central Station",
-   "q": "Central Station, Sydney"
+   "q": "Central Station, Sydney",
+   "ll": [
+    151.2065,
+    -33.8833
+   ]
   }
  },
  "zones": [

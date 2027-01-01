@@ -112,13 +112,21 @@
    },
    "q": "Fushimi Inari Taisha",
    "a": "68 Fukakusa Yabunouchicho, Fushimi",
-   "u": "https://inari.jp/"
+   "u": "https://inari.jp/",
+   "ll": [
+    135.7727,
+    34.9671
+   ]
   },
   {
    "id": "kiyomizu",
    "n": "Kiyomizu-dera",
    "a": "1-294 Kiyomizu, Higashiyama",
-   "u": "https://www.kiyomizudera.or.jp/en/"
+   "u": "https://www.kiyomizudera.or.jp/en/",
+   "ll": [
+    135.785,
+    34.9949
+   ]
   },
   {
    "id": "kinkakuji",
@@ -130,7 +138,11 @@
    },
    "q": "Kinkaku-ji",
    "a": "1 Kinkakujicho, Kita",
-   "u": "https://www.shokoku-ji.jp/en/kinkakuji/"
+   "u": "https://www.shokoku-ji.jp/en/kinkakuji/",
+   "ll": [
+    135.7292,
+    35.0394
+   ]
   },
   {
    "id": "arashiyama",
@@ -142,14 +154,22 @@
    },
    "q": "Arashiyama Bamboo Grove",
    "a": "Sagaogurayama, Ukyo",
-   "u": ""
+   "u": "",
+   "ll": [
+    135.6716,
+    35.017
+   ]
   },
   {
    "id": "gion",
    "n": "Gion",
    "q": "Gion Shirakawa",
    "a": "Gion, Higashiyama",
-   "u": ""
+   "u": "",
+   "ll": [
+    135.7746,
+    35.0056
+   ]
   },
   {
    "id": "higashiyama",
@@ -161,7 +181,11 @@
    },
    "q": "Hokan-ji Temple Yasaka Pagoda",
    "a": "Yasakakamimachi, Higashiyama",
-   "u": ""
+   "u": "",
+   "ll": [
+    135.7793,
+    34.9986
+   ]
   },
   {
    "id": "nara",
@@ -169,7 +193,11 @@
    "q": "Todai-ji, Nara",
    "a": "Todai-ji, Zoshicho, Nara",
    "u": "https://www.todaiji.or.jp/en/",
-   "out": true
+   "out": true,
+   "ll": [
+    135.8398,
+    34.689
+   ]
   },
   {
    "id": "nijo",
@@ -181,7 +209,11 @@
    },
    "q": "Nijo Castle",
    "a": "541 Nijojocho, Nakagyo",
-   "u": "https://nijo-jocastle.city.kyoto.lg.jp/?lang=en"
+   "u": "https://nijo-jocastle.city.kyoto.lg.jp/?lang=en",
+   "ll": [
+    135.748,
+    35.0142
+   ]
   },
   {
    "id": "nishiki",
@@ -193,7 +225,11 @@
    },
    "q": "Nishiki Market",
    "a": "Nishikikoji-dori, Nakagyo",
-   "u": ""
+   "u": "",
+   "ll": [
+    135.7649,
+    35.005
+   ]
   },
   {
    "id": "ginkakuji",
@@ -205,7 +241,11 @@
    },
    "q": "Ginkaku-ji",
    "a": "2 Ginkakujicho, Sakyo",
-   "u": "https://www.shokoku-ji.jp/en/ginkakuji/"
+   "u": "https://www.shokoku-ji.jp/en/ginkakuji/",
+   "ll": [
+    135.7982,
+    35.027
+   ]
   },
   {
    "id": "pontocho",
@@ -217,25 +257,41 @@
    },
    "q": "Pontocho Alley",
    "a": "Pontocho-dori, Nakagyo",
-   "u": ""
+   "u": "",
+   "ll": [
+    135.771,
+    35.0055
+   ]
   },
   {
    "id": "tenryuji",
    "n": "Tenryu-ji",
    "a": "68 Sagatenryuji Susukinobabacho, Ukyo",
-   "u": "https://www.tenryuji.com/en/"
+   "u": "https://www.tenryuji.com/en/",
+   "ll": [
+    135.6738,
+    35.0158
+   ]
   },
   {
    "id": "ryoanji",
    "n": "Ryoan-ji",
    "a": "13 Ryoanji Goryonoshitacho, Ukyo",
-   "u": "http://www.ryoanji.jp/smph/eng/"
+   "u": "http://www.ryoanji.jp/smph/eng/",
+   "ll": [
+    135.7183,
+    35.0345
+   ]
   },
   {
    "id": "tofukuji",
    "n": "Tofuku-ji",
    "a": "15-778 Honmachi, Higashiyama",
-   "u": "https://tofukuji.jp/en/"
+   "u": "https://tofukuji.jp/en/",
+   "ll": [
+    135.7738,
+    34.9765
+   ]
   }
  ],
  "itin": [
@@ -296,15 +352,27 @@
  "stops": {
   "nanzenji": {
    "n": "Nanzen-ji",
-   "q": "Nanzen-ji, Kyoto"
+   "q": "Nanzen-ji, Kyoto",
+   "ll": [
+    135.794,
+    35.0113
+   ]
   },
   "heian": {
    "n": "Heian Jingu",
-   "q": "Heian Shrine, Kyoto"
+   "q": "Heian Shrine, Kyoto",
+   "ll": [
+    135.7824,
+    35.016
+   ]
   },
   "kyotost": {
    "n": "Kyoto Station",
-   "q": "Kyoto Station"
+   "q": "Kyoto Station",
+   "ll": [
+    135.7588,
+    34.9858
+   ]
   }
  },
  "zones": [

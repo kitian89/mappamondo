@@ -120,52 +120,84 @@
    "id": "sagrada",
    "n": "Sagrada Família",
    "a": "Carrer de Mallorca, 401",
-   "u": "https://sagradafamilia.org/"
+   "u": "https://sagradafamilia.org/",
+   "ll": [
+    2.1744,
+    41.4036
+   ]
   },
   {
    "id": "guell",
    "n": "Park Güell",
    "a": "Carrer d'Olot, 5",
-   "u": "https://parkguell.barcelona/"
+   "u": "https://parkguell.barcelona/",
+   "ll": [
+    2.1527,
+    41.4145
+   ]
   },
   {
    "id": "boqueria",
    "n": "La Rambla · La Boqueria",
    "q": "Mercat de la Boqueria",
    "a": "La Rambla, 91",
-   "u": "https://www.boqueria.barcelona/"
+   "u": "https://www.boqueria.barcelona/",
+   "ll": [
+    2.1716,
+    41.3817
+   ]
   },
   {
    "id": "gotic",
    "n": "Barri Gòtic",
    "q": "Catedral de Barcelona",
    "a": "Pla de la Seu, 3",
-   "u": "https://catedralbcn.org/"
+   "u": "https://catedralbcn.org/",
+   "ll": [
+    2.1763,
+    41.3839
+   ]
   },
   {
    "id": "batllo",
    "n": "Casa Batlló",
    "a": "Passeig de Gràcia, 43",
-   "u": "https://www.casabatllo.es/"
+   "u": "https://www.casabatllo.es/",
+   "ll": [
+    2.1649,
+    41.3917
+   ]
   },
   {
    "id": "pedrera",
    "n": "La Pedrera (Casa Milà)",
    "a": "Passeig de Gràcia, 92",
-   "u": "https://www.lapedrera.com/"
+   "u": "https://www.lapedrera.com/",
+   "ll": [
+    2.1619,
+    41.3954
+   ]
   },
   {
    "id": "picasso",
    "n": "Museu Picasso",
    "a": "Carrer de Montcada, 15-23",
-   "u": "https://museupicassobcn.cat/"
+   "u": "https://museupicassobcn.cat/",
+   "ll": [
+    2.1809,
+    41.3852
+   ]
   },
   {
    "id": "montjuic",
    "n": "Montjuïc · MNAC",
    "q": "Museu Nacional d'Art de Catalunya",
    "a": "Palau Nacional, Parc de Montjuïc",
-   "u": "https://www.museunacional.cat/"
+   "u": "https://www.museunacional.cat/",
+   "ll": [
+    2.1535,
+    41.3685
+   ]
   },
   {
    "id": "montserrat",
@@ -173,40 +205,64 @@
    "q": "Monestir de Montserrat",
    "a": "08199 Montserrat",
    "u": "https://www.montserratvisita.com/",
-   "out": true
+   "out": true,
+   "ll": [
+    1.8377,
+    41.5934
+   ]
   },
   {
    "id": "born",
    "n": "El Born · Santa Maria del Mar",
    "q": "Basílica de Santa Maria del Mar",
    "a": "Plaça de Santa Maria, 1",
-   "u": ""
+   "u": "",
+   "ll": [
+    2.182,
+    41.3837
+   ]
   },
   {
    "id": "palau",
    "n": "Palau de la Música Catalana",
    "a": "Carrer Palau de la Música, 4-6",
-   "u": "https://www.palaumusica.cat/"
+   "u": "https://www.palaumusica.cat/",
+   "ll": [
+    2.1753,
+    41.3876
+   ]
   },
   {
    "id": "barceloneta",
    "n": "La Barceloneta",
    "q": "Platja de la Barceloneta",
    "a": "Passeig Marítim de la Barceloneta",
-   "u": ""
+   "u": "",
+   "ll": [
+    2.1925,
+    41.3785
+   ]
   },
   {
    "id": "santpau",
    "n": "Recinte Modernista de Sant Pau",
    "a": "Carrer de Sant Antoni Maria Claret, 167",
-   "u": "https://santpaubarcelona.org/"
+   "u": "https://santpaubarcelona.org/",
+   "ll": [
+    2.1744,
+    41.4115
+   ]
   },
   {
    "id": "bunkers",
    "n": "Bunkers del Carmel (Turó de la Rovira)",
    "q": "Turó de la Rovira",
    "a": "Carrer de Marià Labèrnia, s/n",
-   "u": ""
+   "u": "",
+   "ll": [
+    2.1617,
+    41.4193
+   ]
   }
  ],
  "itin": [
@@ -267,23 +323,43 @@
  "stops": {
   "ciutadella": {
    "n": "Parc de la Ciutadella",
-   "q": "Parc de la Ciutadella, Barcelona"
+   "q": "Parc de la Ciutadella, Barcelona",
+   "ll": [
+    2.186,
+    41.3881
+   ]
   },
   "rpoblenou": {
    "n": "Rambla del Poblenou",
-   "q": "Rambla del Poblenou, Barcelona"
+   "q": "Rambla del Poblenou, Barcelona",
+   "ll": [
+    2.2035,
+    41.4017
+   ]
   },
   "bogatell": {
    "n": "Platja del Bogatell",
-   "q": "Platja del Bogatell, Barcelona"
+   "q": "Platja del Bogatell, Barcelona",
+   "ll": [
+    2.2068,
+    41.3946
+   ]
   },
   "espanya": {
    "n": "Plaça d'Espanya (FGC R5)",
-   "q": "Barcelona Plaça Espanya FGC"
+   "q": "Barcelona Plaça Espanya FGC",
+   "ll": [
+    2.149,
+    41.3751
+   ]
   },
   "santjoan": {
    "n": "Funicular de Sant Joan",
-   "q": "Funicular de Sant Joan, Montserrat"
+   "q": "Funicular de Sant Joan, Montserrat",
+   "ll": [
+    1.8352,
+    41.5925
+   ]
   }
  },
  "zones": [

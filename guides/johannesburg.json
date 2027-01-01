@@ -100,7 +100,8 @@
   2,
   2
  ],
- "must": 4, "cover": "sandton",
+ "must": 4,
+ "cover": "sandton",
  "places": [
   {
    "id": "apartheid",
@@ -112,7 +113,11 @@
    },
    "q": "Apartheid Museum",
    "a": "Northern Parkway, Ormonde",
-   "u": "https://www.apartheidmuseum.org/"
+   "u": "https://www.apartheidmuseum.org/",
+   "ll": [
+    28.009,
+    -26.2376
+   ]
   },
   {
    "id": "mandela",
@@ -124,13 +129,21 @@
    },
    "q": "Mandela House",
    "a": "8115 Vilakazi Street, Orlando West, Soweto",
-   "u": "https://www.mandelahouse.com/"
+   "u": "https://www.mandelahouse.com/",
+   "ll": [
+    27.9088,
+    -26.2385
+   ]
   },
   {
    "id": "consthill",
    "n": "Constitution Hill",
    "a": "11 Kotze Street, Braamfontein",
-   "u": "https://www.constitutionhill.org.za/"
+   "u": "https://www.constitutionhill.org.za/",
+   "ll": [
+    28.0425,
+    -26.189
+   ]
   },
   {
    "id": "cradle",
@@ -143,7 +156,11 @@
    "q": "Maropeng Visitor Centre",
    "a": "R400, Mogale City",
    "u": "https://www.maropeng.co.za/",
-   "out": true
+   "out": true,
+   "ll": [
+    27.6625,
+    -25.9672
+   ]
   },
   {
    "id": "pieterson",
@@ -155,7 +172,11 @@
    },
    "q": "Hector Pieterson Museum",
    "a": "8287 Khumalo Street, Orlando West, Soweto",
-   "u": ""
+   "u": "",
+   "ll": [
+    27.9083,
+    -26.235
+   ]
   },
   {
    "id": "pilanesberg",
@@ -168,21 +189,33 @@
    "q": "Pilanesberg National Park",
    "a": "Mogwase, North West",
    "u": "https://www.pilanesbergnationalpark.org/",
-   "out": true
+   "out": true,
+   "ll": [
+    27.1008,
+    -25.261
+   ]
   },
   {
    "id": "goldreef",
    "n": "Gold Reef City",
    "q": "Gold Reef City Theme Park",
    "a": "Northern Parkway, Ormonde",
-   "u": "https://www.goldreefcity.co.za/"
+   "u": "https://www.goldreefcity.co.za/",
+   "ll": [
+    28.0133,
+    -26.2358
+   ]
   },
   {
    "id": "towers",
    "n": "Orlando Towers",
    "q": "Orlando Towers, Soweto",
    "a": "Chris Hani Road, Orlando, Soweto",
-   "u": "https://sowetotowers.co.za/"
+   "u": "https://sowetotowers.co.za/",
+   "ll": [
+    27.927,
+    -26.2534
+   ]
   },
   {
    "id": "sandton",
@@ -194,21 +227,33 @@
    },
    "q": "Nelson Mandela Square, Sandton",
    "a": "West Street e Maude Street, Sandton",
-   "u": ""
+   "u": "",
+   "ll": [
+    28.0546,
+    -26.1074
+   ]
   },
   {
    "id": "braam",
    "n": "Braamfontein",
    "q": "Wits Art Museum",
    "a": "Jorissen Street, Braamfontein",
-   "u": "https://www.wits.ac.za/wam/"
+   "u": "https://www.wits.ac.za/wam/",
+   "ll": [
+    28.0325,
+    -26.1929
+   ]
   },
   {
    "id": "rosebank",
    "n": "Rosebank",
    "q": "Rosebank Mall, Johannesburg",
    "a": "Bath Avenue, Rosebank",
-   "u": ""
+   "u": "",
+   "ll": [
+    28.0415,
+    -26.1465
+   ]
   },
   {
    "id": "sisulu",
@@ -220,7 +265,11 @@
    },
    "q": "Walter Sisulu National Botanical Garden",
    "a": "Malcolm Road, Poortview, Roodepoort",
-   "u": "https://www.sanbi.org/gardens/walter-sisulu/"
+   "u": "https://www.sanbi.org/gardens/walter-sisulu/",
+   "ll": [
+    27.843,
+    -26.088
+   ]
   }
  ],
  "itin": [
@@ -274,7 +323,11 @@
  "stops": {
   "sandtonst": {
    "n": "Sandton (Gautrain)",
-   "q": "Sandton Gautrain Station, Johannesburg"
+   "q": "Sandton Gautrain Station, Johannesburg",
+   "ll": [
+    28.0572,
+    -26.1077
+   ]
   }
  },
  "zones": [

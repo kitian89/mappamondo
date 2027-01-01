@@ -126,7 +126,11 @@
    },
    "q": "Colosseo",
    "a": "Piazza del Colosseo, 1",
-   "u": "https://colosseo.it/"
+   "u": "https://colosseo.it/",
+   "ll": [
+    12.4922,
+    41.8902
+   ]
   },
   {
    "id": "vaticani",
@@ -138,7 +142,11 @@
    },
    "q": "Musei Vaticani",
    "a": "Viale Vaticano",
-   "u": "https://www.museivaticani.va/"
+   "u": "https://www.museivaticani.va/",
+   "ll": [
+    12.4536,
+    41.9065
+   ]
   },
   {
    "id": "sanpietro",
@@ -150,7 +158,11 @@
    },
    "q": "Basilica di San Pietro",
    "a": "Piazza San Pietro",
-   "u": "https://www.basilicasanpietro.va/"
+   "u": "https://www.basilicasanpietro.va/",
+   "ll": [
+    12.4539,
+    41.9022
+   ]
   },
   {
    "id": "trevi",
@@ -162,13 +174,21 @@
    },
    "q": "Fontana di Trevi",
    "a": "Piazza di Trevi",
-   "u": ""
+   "u": "",
+   "ll": [
+    12.4833,
+    41.9009
+   ]
   },
   {
    "id": "pantheon",
    "n": "Pantheon",
    "a": "Piazza della Rotonda",
-   "u": "https://direzionemuseiroma.cultura.gov.it/"
+   "u": "https://direzionemuseiroma.cultura.gov.it/",
+   "ll": [
+    12.4769,
+    41.8986
+   ]
   },
   {
    "id": "foro",
@@ -180,13 +200,21 @@
    },
    "q": "Foro Romano",
    "a": "Via dei Fori Imperiali",
-   "u": "https://colosseo.it/"
+   "u": "https://colosseo.it/",
+   "ll": [
+    12.4853,
+    41.8925
+   ]
   },
   {
    "id": "navona",
    "n": "Piazza Navona",
    "a": "Piazza Navona",
-   "u": ""
+   "u": "",
+   "ll": [
+    12.4731,
+    41.8992
+   ]
   },
   {
    "id": "spagna",
@@ -198,14 +226,22 @@
    },
    "q": "Piazza di Spagna",
    "a": "Piazza di Spagna",
-   "u": ""
+   "u": "",
+   "ll": [
+    12.4823,
+    41.9057
+   ]
   },
   {
    "id": "santangelo",
    "n": "Castel Sant’Angelo",
    "q": "Castel Sant'Angelo",
    "a": "Lungotevere Castello, 50",
-   "u": "https://direzionemuseiroma.cultura.gov.it/"
+   "u": "https://direzionemuseiroma.cultura.gov.it/",
+   "ll": [
+    12.4663,
+    41.9031
+   ]
   },
   {
    "id": "borghese",
@@ -217,7 +253,11 @@
    },
    "q": "Galleria Borghese",
    "a": "Piazzale Scipione Borghese, 5",
-   "u": "https://galleriaborghese.cultura.gov.it/"
+   "u": "https://galleriaborghese.cultura.gov.it/",
+   "ll": [
+    12.4922,
+    41.9142
+   ]
   },
   {
    "id": "capitolini",
@@ -229,14 +269,22 @@
    },
    "q": "Musei Capitolini",
    "a": "Piazza del Campidoglio, 1",
-   "u": "https://www.museicapitolini.org/"
+   "u": "https://www.museicapitolini.org/",
+   "ll": [
+    12.4826,
+    41.893
+   ]
   },
   {
    "id": "trastevere",
    "n": "Trastevere",
    "q": "Piazza di Santa Maria in Trastevere",
    "a": "Piazza di Santa Maria in Trastevere",
-   "u": ""
+   "u": "",
+   "ll": [
+    12.4697,
+    41.8895
+   ]
   },
   {
    "id": "ostia",
@@ -244,7 +292,11 @@
    "q": "Parco archeologico di Ostia Antica",
    "a": "Viale dei Romagnoli, 717",
    "u": "https://ostiaantica.cultura.gov.it/",
-   "out": true
+   "out": true,
+   "ll": [
+    12.2917,
+    41.7556
+   ]
   },
   {
    "id": "appia",
@@ -256,7 +308,11 @@
    },
    "q": "Mausoleo di Cecilia Metella",
    "a": "Via Appia Antica, 161",
-   "u": "https://www.parcoarcheologicoappiaantica.it/"
+   "u": "https://www.parcoarcheologicoappiaantica.it/",
+   "ll": [
+    12.5208,
+    41.8521
+   ]
   }
  ],
  "itin": [
@@ -316,15 +372,27 @@
  "stops": {
   "caracalla": {
    "n": "Terme di Caracalla",
-   "q": "Terme di Caracalla, Roma"
+   "q": "Terme di Caracalla, Roma",
+   "ll": [
+    12.4924,
+    41.879
+   ]
   },
   "testaccio": {
    "n": "Testaccio",
-   "q": "Piazza Testaccio, Roma"
+   "q": "Piazza Testaccio, Roma",
+   "ll": [
+    12.4759,
+    41.8774
+   ]
   },
   "psp": {
    "n": "Porta San Paolo (Metromare)",
-   "q": "Stazione Roma Porta San Paolo"
+   "q": "Stazione Roma Porta San Paolo",
+   "ll": [
+    12.4811,
+    41.8757
+   ]
   }
  },
  "zones": [

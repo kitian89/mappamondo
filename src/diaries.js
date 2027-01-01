@@ -80,6 +80,9 @@
       list.innerHTML = show.length ? show.map(function (d) { return dcard(d, st[d.id]); }).join('') : '<p class="note" style="grid-column:1/-1">' + E('diNone') + '</p>';
     }
     draw();
+    // arrivo da "Il mio viaggio": modulo gia' compilato, una volta sola
+    var tp = new URLSearchParams(location.search).get('trip'), tr = tp && canWrite() && trips().filter(function (x) { return x.id === tp; })[0];
+    if (tr) { history.replaceState(null, '', location.pathname); openDiaryForm(null, tr); }
   }
   async function liveBlock(el) {
     var res = await fetchDiaries(14), live = res.rows.filter(function (d) { return dstatus(d) === 'live'; }).slice(0, 3);
@@ -95,15 +98,18 @@
       else if (b.getAttribute('data-add')) { var id = b.getAttribute('data-add'); m.$('#' + id).insertAdjacentHTML('beforeend', id === 'd-ph' ? A.prow() : dprow('')); }
     };
   }
-  function openDiaryForm(d) {
+  // viaggio preparato in "Il mio viaggio" (trip.js lo tiene nel browser): serve solo a riempire i moduli
+  function trips() { try { var a = JSON.parse(localStorage.getItem('trips') || '[]'); return Array.isArray(a) ? a.filter(function (x) { return x && x.id && Array.isArray(x.d); }) : []; } catch (e) { return []; } }
+  function plus(s, n) { var d = new Date(s + 'T12:00:00'); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function openDiaryForm(d, trip) {
     if (!canWrite()) { location.href = url('account'); return; }
     var edit = !!d, cs = Object.keys(A.cities).map(function (id) { return { id: id, n: A.cities[id].n + ', ' + A.cities[id].c }; });
     var m = A.modal('<b>' + E(edit ? 'diEdit' : 'diNew') + '</b><form id="dfm">' +
-      '<label class="note">' + E('diTitle') + '<input name="t" required minlength="3" maxlength="80" value="' + esc(edit ? d.title : '') + '"></label>' +
-      '<div class="row"><label class="note">' + E('diStart') + '<input type="date" name="s" required value="' + esc(edit ? d.start : today()) + '"></label><label class="note">' + E('diEnd') + '<input type="date" name="e" value="' + esc(edit && d.end ? d.end : '') + '"></label></div>' +
-      '<fieldset class="fs"><legend>' + E('diDest') + '</legend><div class="chk">' + cs.map(function (c) { return '<label><input type="checkbox" name="c" value="' + esc(c.id) + '"' + (edit && d.cities.indexOf(c.id) > -1 ? ' checked' : '') + '> ' + esc(c.n) + '</label>'; }).join('') + '</div></fieldset>' +
+      '<label class="note">' + E('diTitle') + '<input name="t" required minlength="3" maxlength="80" value="' + esc(edit ? d.title : trip ? cityName(trip.c) : '') + '"></label>' +
+      '<div class="row"><label class="note">' + E('diStart') + '<input type="date" name="s" required value="' + esc(edit ? d.start : trip && trip.s || today()) + '"></label><label class="note">' + E('diEnd') + '<input type="date" name="e" value="' + esc(edit && d.end ? d.end : trip && trip.s ? plus(trip.s, trip.d.length - 1) : '') + '"></label></div>' +
+      '<fieldset class="fs"><legend>' + E('diDest') + '</legend><div class="chk">' + cs.map(function (c) { return '<label><input type="checkbox" name="c" value="' + esc(c.id) + '"' + ((edit ? d.cities.indexOf(c.id) > -1 : trip && trip.c === c.id) ? ' checked' : '') + '> ' + esc(c.n) + '</label>'; }).join('') + '</div></fieldset>' +
       '<label class="note">' + E('diSum') + '<textarea name="u" rows="3" maxlength="500">' + esc(edit ? d.summary : '') + '</textarea></label>' +
-      '<label class="note">' + E('diVis') + '<select name="v"><option value="public">' + E('diPub') + '</option><option value="private"' + (edit && d.vis === 'private' ? ' selected' : '') + '>' + E('diPriv') + '</option></select></label>' +
+      '<label class="note">' + E('diVis') + '<select name="v"><option value="public">' + E('diPub') + '</option><option value="private"' + ((edit ? d.vis === 'private' : trip) ? ' selected' : '') + '>' + E('diPriv') + '</option></select></label>' +
       '<label class="note">' + E('diCover') + '<input type="file" name="f" accept="image/*"></label>' +
       '<button type="submit">' + E('diSave') + '</button><span class="note" id="dfe"></span></form>');
     m.$('#dfm').onsubmit = async function (e) {
@@ -118,6 +124,7 @@
         else { id = A.uuid(); row.id = id; row.user_id = me().id; r = await sb().from('diaries').insert(row); }
         if (r.error) throw r.error;
         if (edit && up && d.cover) A.dropFiles('photos', [d.cover]);
+        if (trip) { var ts = trips(); ts.forEach(function (x) { if (x.id === trip.id) x.dia = id; }); try { localStorage.setItem('trips', JSON.stringify(ts)); } catch (x) { } }
         m.close();
         if (edit) A.mount(); else location.href = dUrl(id);
       } catch (err) { console.error(err); if (up) A.dropFiles('photos', [up]); er.textContent = A.errMsg(err); b.disabled = false; }
@@ -137,6 +144,19 @@
       '<div class="row"><label class="note">' + E('diSpent') + '<input type="number" name="b" min="0" step="any" value="' + esc(edit && e.spent ? e.spent.a : '') + '"></label><label class="note">&nbsp;<select name="u">' + ['€', '$', '£'].map(function (c) { return '<option' + (edit && e.spent && e.spent.c === c ? ' selected' : '') + '>' + c + '</option>'; }).join('') + '</select></label></div>' +
       '<button type="submit">' + E('diSave') + '</button><span class="note" id="efe"></span></form>');
     rowsWire(m);
+    // se il diario nasce da un viaggio, i posti previsti per quel giorno sono gia' scritti (e cambiano con la data, finche' non li tocchi)
+    var tr = !edit && trips().filter(function (x) { return x.dia === d.id; })[0];
+    if (tr) fetch((window.APP_CFG || {}).base + '/assets/trip-' + L + '.json').then(function (r) { return r.json(); }).then(function (j) {
+      var ps = (j[tr.c] || {}).p || [], box = m.$('#d-pl'), dt = m.$('[name=d]'), hand = false;
+      if (box.querySelector('.rn').value) return;
+      function fill() {
+        if (hand) return;
+        var ns = (tr.d[dayN(dt.value, tr.s || d.start) - 1] || []).map(function (k) { return ps.filter(function (p) { return p.id === k; })[0]; }).filter(Boolean).slice(0, 15);
+        box.innerHTML = ns.length ? ns.map(function (p) { return dprow(p.n); }).join('') : dprow('');
+      }
+      box.addEventListener('input', function () { hand = true; }); box.addEventListener('click', function (x) { if (x.target.closest('.rm')) hand = true; });
+      dt.addEventListener('change', fill); fill();
+    }).catch(function () { });
     m.$('#efm').onsubmit = async function (ev) {
       ev.preventDefault(); var f = ev.target, b = f.querySelector('button[type=submit]'), er = m.$('#efe'), up = []; b.disabled = true; er.textContent = '';
       var tx = f.x.value.trim();
@@ -338,7 +358,7 @@
         q('#de').onclick = function () { openDiaryForm(D); };
         var df = q('#df');
         if (df) df.onclick = async function () { var t0 = today(); var r = await sb().from('diaries').update({ done: true, end_date: t0 > D.start ? t0 : D.start }).eq('id', D.id); if (r.error) { console.error(r.error); A.say(A.errMsg(r.error)); } refresh(); };
-        q('#dd').onclick = function () { confirmBox(t('diConf'), async function () { var r = await sb().from('diaries').delete().eq('id', D.id); if (r.error) { console.error(r.error); return; }
+        q('#dd').onclick = function () { confirmBox(t('diConf'), async function () { var r = await sb().from('diaries').delete().eq('id', D.id); if (r.error) { console.error(r.error); return; } var ts = trips(); ts.forEach(function (x) { if (x.dia === D.id) delete x.dia; }); try { localStorage.setItem('trips', JSON.stringify(ts)); } catch (x) { }
           await A.dropFiles('photos', [D.cover].concat.apply([D.cover], ES.map(function (x) { return x.photos.map(function (p) { return p.u; }); }))); location.href = url('diaries'); }); };
         Array.prototype.forEach.call(el.querySelectorAll('[data-ed]'), function (b) { b.onclick = function () { confirmBox(t('diConf'), async function () { var id = b.getAttribute('data-ed'), r = await sb().from('diary_entries').delete().eq('id', id); if (r.error) console.error(r.error); else ES.forEach(function (x) { if (x.id === id) A.dropFiles('photos', x.photos.map(function (p) { return p.u; })); }); refresh(); }); }; });
         Array.prototype.forEach.call(el.querySelectorAll('[data-ee]'), function (b) { if (!b.closest('#bw')) b.onclick = function () { openEntry(D, ES.filter(function (x) { return x.id === b.getAttribute('data-ee'); })[0]); }; });

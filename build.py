@@ -13,6 +13,7 @@ import base64
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import guide_page
+from trip_texts import TRIP, OFF
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -237,7 +238,7 @@ NEW = {
 }
 CHIPS = ['art', 'food', 'relax', 'fun', 'europe', 'far']
 
-UTIL = ['destinations', 'community', 'where-to', 'about', 'privacy', 'terms', 'rules', 'saved', 'feed', 'notifications', 'team']
+UTIL = ['destinations', 'community', 'where-to', 'trip', 'about', 'privacy', 'terms', 'rules', 'saved', 'feed', 'notifications', 'team']
 
 
 def path(l, *parts):
@@ -275,7 +276,7 @@ def with_csp(html_):
                  for s in re.findall(r'<script>(.*?)</script>', html_, re.S)})
     csp = '; '.join(["default-src 'none'", "script-src 'self' https://cdn.jsdelivr.net/npm/@amcharts/amcharts5-geodata@5.2.0/dist/worldLow.js " + ' '.join(hs),
                      "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com", 'font-src https://fonts.gstatic.com',
-                     f"img-src 'self' data: blob: {SUPA}", 'media-src blob:', f"connect-src 'self' {SUPA} {SUPA.replace('http', 'ws', 1)}",
+                     f"img-src 'self' data: blob: {SUPA} https://tile.openstreetmap.org", 'media-src blob:', f"connect-src 'self' {SUPA} {SUPA.replace('http', 'ws', 1)}",
                      "manifest-src 'self'", "worker-src 'self'", "base-uri 'none'", "form-action 'self'", "object-src 'none'", "frame-src 'none'"])
     return re.sub(r'(<meta charset="utf-8">)', lambda m: m.group(1) + f'<meta http-equiv="Content-Security-Policy" content="{e(csp)}"><meta name="referrer" content="strict-origin-when-cross-origin">', html_, count=1)
 
@@ -299,7 +300,7 @@ LANG_T = {'it': ('Scegli la lingua', 'Chiudi'), 'en': ('Choose your language', '
 
 def layout(l, sec, title, desc, body, alts, jsonld=None, scripts='', noindex=False, image=None, og_type='website'):
     t = T[l]
-    nav = [('destinations', t['mDest']), ('community', t['mComm']), ('diaries', t['mDiary']), ('where-to', t['mAdv']), ('about', t['mAbout'])]
+    nav = [('destinations', t['mDest']), ('community', t['mComm']), ('diaries', t['mDiary']), ('where-to', t['mAdv']), ('trip', TRIP[l]['nav'])]
     navh = ''.join(f'<a href="{path(l, k)}"' + (' class="on"' if sec == k else '') + f'>{e(v)}</a>' for k, v in nav)
     opts = ''.join(f'<a href="{alts[k]}" lang="{k}" hreflang="{k}" data-l="{k}"' + (' aria-current="true"' if k == l else '') + f'>{LANGNAME[k]}</a>' for k in LANGS)
     globe_i = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.6 6 3.6 9s-.6 6-3.6 9c-3-3-3.6-6-3.6-9S9 6 12 3z"/></svg>'
@@ -344,11 +345,11 @@ def layout(l, sec, title, desc, body, alts, jsonld=None, scripts='', noindex=Fal
 <main id="main">{body}</main><button id="top" class="ic" type="button" aria-label="{e(NEW[l]['top'])}" hidden>↑</button>
 <footer><div class="fin">
 <div><h4>Mappamondo</h4>{e(t['tag'])}</div>
-<div><h4>{e(t['explore'])}</h4><a href="{path(l)}">{e(t['mHome'])}</a><a href="{path(l, 'destinations')}">{e(t['mDest'])}</a><a href="{path(l, 'community')}">{e(t['mComm'])}</a><a href="{path(l, 'diaries')}">{e(t['mDiary'])}</a><a href="{path(l, 'saved')}">♥ {e(NEW[l]['savedT'])}</a><a href="{path(l, 'where-to')}">{e(t['mAdv'])}</a></div>
+<div><h4>{e(t['explore'])}</h4><a href="{path(l)}">{e(t['mHome'])}</a><a href="{path(l, 'destinations')}">{e(t['mDest'])}</a><a href="{path(l, 'community')}">{e(t['mComm'])}</a><a href="{path(l, 'diaries')}">{e(t['mDiary'])}</a><a href="{path(l, 'trip')}">{e(TRIP[l]['nav'])}</a><a href="{path(l, 'saved')}">♥ {e(NEW[l]['savedT'])}</a><a href="{path(l, 'where-to')}">{e(t['mAdv'])}</a></div>
 <div><h4>{e(t['countries'])}</h4>{foot_c}</div>
 <div><h4>{e(t['info'])}</h4><a href="{path(l, 'about')}">{e(t['mAbout'])}</a><a href="{path(l, 'privacy')}">{e(t['priv'])}</a><a href="{path(l, 'terms')}">{e(t['terms'])}</a><a href="{path(l, 'rules')}">{e(t['rulesT'])}</a></div>
 </div><div class="cp">© {datetime.date.today().year} Mappamondo · {e(t['rights'])}</div></footer>
-<script>window.SITE_CFG={jsj({'lang': l, 'search': f'{BASE}/assets/search-{l}.json?v={BUILD}', 'none': t['none'], 'base': BASE, 'sw': f'{BASE}/sw.js', 'saveB': NEW[l]['saveB'], 'savedB': NEW[l]['savedB']})}</script>
+<script>window.SITE_CFG={jsj({'lang': l, 'search': f'{BASE}/assets/search-{l}.json?v={BUILD}', 'none': t['none'], 'base': BASE, 'v': BUILD, 'sw': f'{BASE}/sw.js', 'saveB': NEW[l]['saveB'], 'savedB': NEW[l]['savedB']})}</script>
 <script src="{BASE}/assets/site.js" defer></script>
 <script src="{BASE}/assets/config.js"></script>
 <script>window.APP_CFG=Object.assign(window.APP_CFG||{{}},{jsj({'lang': l, 'base': BASE})})</script>
@@ -436,6 +437,25 @@ emit(lambda l: ['destinations'], dest_builder)
 
 
 # ---------------------------------------------------------------- countries and cities
+def trip_scripts(l):
+    cfg = {'lang': l, 'url': path(l, 'trip'), 'diaries': path(l, 'diaries'), 'diary': path(l, 'diary'), 'data': f'{BASE}/assets/trip-{l}.json?v={BUILD}', 't': TRIP[l]}
+    return f'<script>window.TRIP={jsj(cfg)}</script><script src="{BASE}/assets/trip.js" defer></script>'
+
+
+def off_scripts(l, cid='', name=''):
+    cfg = {'c': cid, 'n': name, 't': OFF[l], 'also': [path(l, 'trip'), path(l, 'saved')],
+           'files': [f'{BASE}/assets/{x}?v={BUILD}' for x in (f'trip-{l}.json', f'search-{l}.json', 'leaflet.js', 'leaflet.css')]}
+    return f'<script>window.OFF={jsj(cfg)}</script><script src="{BASE}/assets/offline.js" defer></script>'
+
+
+def take_dialog(l, cid, g):
+    x = OFF[l]
+    mb = max(1, round(sum(os.path.getsize(f) for f, _ in guide_page.images(cid, g)) / 1e6 + .9))
+    return (f'<dialog id="taked" class="dlg" aria-labelledby="tkt"><div class="lgh"><h2 id="tkt">{e(x["title"])}</h2><button type="button" class="ic tkx" aria-label="{e(x["close"])}">✕</button></div>'
+            f'<button type="button" id="tk-save">{e(x["save"])}</button><button type="button" class="ic" id="tk-rm" hidden>{e(x["rm"])}</button><p class="note">{e(x["saveN"].format(m=mb))}</p>'
+            f'<button type="button" class="ic" id="tk-pdf">{e(x["pdf"])}</button><p class="note">{e(x["pdfN"])}</p><p id="tk-msg" role="status"></p></dialog>')
+
+
 for c in D:
     def country_builder(l, alts, c=c):
         t = T[l]
@@ -467,8 +487,9 @@ for c in D:
             if g:                                                # guida completa: guides/<id>.json
                 toc, secs = guide_page.render(ci['id'], g, l, ci['n']['es' if c['id'] == 'spagna' else 'en'], BASE)
                 body = (f'<a class="back" href="{country_path(l, c)}">← {e(cn)}</a><h1>{e(n)}</h1>' + guide_page.intro(g, l)
-                        + f'<p><button type="button" class="ic" id="sharebtn" data-title="{e(n + ", " + cn)}" data-quote="{e(d)}">↗ {e(t["shT"])}</button> <button type="button" class="ic" id="fav" data-id="{e(ci["id"])}">{e(NEW[l]["saveB"])}</button></p>'
+                        + f'<p><button type="button" class="ic" id="sharebtn" data-title="{e(n + ", " + cn)}" data-quote="{e(d)}">↗ {e(t["shT"])}</button> <button type="button" class="ic" id="fav" data-id="{e(ci["id"])}">{e(NEW[l]["saveB"])}</button> <a class="ic tbar" id="tripbar" href="{path(l, "trip")}?c={e(ci["id"])}">{e(TRIP[l]["btn"])}</a> <button type="button" class="ic" id="take" aria-haspopup="dialog" hidden>{e(OFF[l]["btn"])}</button></p>' + take_dialog(l, ci['id'], g)
                         + toc + secs + f'<div id="city-sum"></div><div id="exp-share" data-city="{e(ci["id"])}"></div><h2>{e(t["comm"])}</h2><div id="exp-city" data-city="{e(ci["id"])}"></div>')
+            scripts = f'<script src="{BASE}/assets/map.js" defer></script>' + trip_scripts(l) + off_scripts(l, ci['id'], n) if g else ''
             ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
                       {'@type': 'ListItem', 'position': 1, 'name': 'Mappamondo', 'item': SITE + path(l)},
                       {'@type': 'ListItem', 'position': 2, 'name': cn, 'item': SITE + country_path(l, c)},
@@ -478,9 +499,22 @@ for c in D:
                    'geo': {'@type': 'GeoCoordinates', 'latitude': ci['ll'][1], 'longitude': ci['ll'][0]},
                    'touristType': [], 'includesAttraction': [{'@type': 'TouristAttraction', 'name': p} for p in ([x['n'] for x in guide_page.places(g, l)] if g else ci['p'])]}]
             ld[1].pop('touristType')
-            return SEO[l]['city_t'].format(n=n, c=cn), d, 'destinations', body, dict(jsonld=ld)
+            return SEO[l]['city_t'].format(n=n, c=cn), d, 'destinations', body, dict(jsonld=ld, scripts=scripts)
 
         emit(lambda l, c=c, ci=ci: [cs[l][c['id']], ct[l][ci['id']]], city_builder)
+
+
+# ---------------------------------------------------------------- il mio viaggio
+def trip_builder(l, alts):
+    x = TRIP[l]
+    body = (f'<div id="trip"><h1>{e(x["title"])}</h1><p class="sub">{e(x["intro"])}</p><p class="note">…</p></div>')
+    return f'{x["title"]} | Mappamondo', x['desc'], 'trip', body, dict(scripts=f'<script src="{BASE}/assets/map.js" defer></script>' + trip_scripts(l) + off_scripts(l))
+
+
+emit(lambda l: ['trip'], trip_builder)
+for l in LANGS:
+    write(f'assets/trip-{l}.json', json.dumps({ci['id']: {'n': ci['n'][l], 'co': c['n'][l], 'u': city_path(l, c, ci), **guide_page.trip_data(ci['id'], GUIDES[ci['id']], l, ci['n']['es' if c['id'] == 'spagna' else 'en'], BASE)}
+                                               for c in D for ci in c['c'] if ci['id'] in GUIDES}, ensure_ascii=False))
 
 
 # ---------------------------------------------------------------- quiz (where-to)
@@ -521,8 +555,8 @@ def legal_sections(l, kind):
       ('Quali dati raccogliamo', 'Se ti registri con Google riceviamo il tuo indirizzo email e l’identificativo dell’account; non riceviamo la tua password. Nel profilo inserisci nome utente, paese e la conferma di avere almeno 14 anni; puoi aggiungere una foto. Tutto ciò che pubblichi (esperienze, commenti, diari, foto, posti consigliati) è memorizzato e, se pubblico, visibile a tutti. Se non ti registri non raccogliamo dati personali.'),
       ('Perché li usiamo', 'Per farti accedere, mostrare i tuoi contenuti, permettere like, commenti e follow, moderare le segnalazioni e prevenire abusi (limiti di pubblicazione). Non vendiamo i dati e non facciamo profilazione pubblicitaria.'),
       ('Base giuridica', 'L’esecuzione del servizio che richiedi registrandoti, il tuo consenso (ad esempio quando pubblichi contenuti pubblici) e il legittimo interesse a mantenere il sito sicuro.'),
-      ('Con chi li condividiamo', 'Usiamo fornitori che trattano i dati per nostro conto: Supabase (database, accesso e archiviazione file, server nell’Unione Europea), Google (accesso con Google), GitHub (hosting delle pagine) e Google Fonts (caratteri; il tuo indirizzo IP viene visto dal servizio quando carichi la pagina).'),
-      ('Cookie e archiviazione locale', 'Non usiamo cookie di pubblicità o di tracciamento. Il browser conserva solo dati tecnici: tema chiaro/scuro, lingua, i luoghi che salvi, e la sessione di accesso se sei registrato.'),
+      ('Con chi li condividiamo', 'Usiamo fornitori che trattano i dati per nostro conto: Supabase (database, accesso e archiviazione file, server nell’Unione Europea), Google (accesso con Google), GitHub (hosting delle pagine) e Google Fonts (caratteri; il tuo indirizzo IP viene visto dal servizio quando carichi la pagina). Le mappe delle guide usano le immagini di OpenStreetMap (OpenStreetMap Foundation), che riceve il tuo indirizzo IP e l’indirizzo del nostro sito solo se premi il pulsante per mostrare la mappa.'),
+      ('Cookie e archiviazione locale', 'Non usiamo cookie di pubblicità o di tracciamento. Il browser conserva solo dati tecnici: tema chiaro/scuro, lingua, i luoghi che salvi, i viaggi che prepari e le guide che salvi per usarle senza internet, e la sessione di accesso se sei registrato.'),
       ('Traduzione dei testi', 'Il pulsante “Traduci” usa, quando c’è, il traduttore del tuo browser: il testo resta sul tuo dispositivo. Altrimenti apre Google Traduttore in una nuova scheda e invia a Google il testo da tradurre solo se premi il pulsante.'),
       ('Per quanto tempo', 'Conserviamo i dati finché il tuo account esiste. Quando elimini l’account dal tuo profilo, cancelliamo profilo, contenuti e foto. Copie tecniche di sicurezza possono restare per un breve periodo. Se l’account era sospeso, conserviamo fino alla fine della sospensione un’impronta cifrata dell’email, solo per impedire una nuova iscrizione.'),
       ('I tuoi diritti', 'Puoi accedere ai tuoi dati e scaricarli dal profilo (“Scarica i miei dati”), correggerli, eliminarli (“Elimina il mio account”), opporti al trattamento o chiedere la limitazione scrivendo a ' + c + '. Puoi anche presentare reclamo al Garante per la protezione dei dati personali.'),
@@ -544,8 +578,8 @@ def legal_sections(l, kind):
       ('What we collect', 'If you sign up with Google we receive your email address and account identifier; we never receive your password. In your profile you enter a username, a country and a confirmation that you are at least 14; you may add a photo. Everything you publish (experiences, comments, diaries, photos, recommended places) is stored and, when public, visible to everyone. If you do not sign up we collect no personal data.'),
       ('Why we use it', 'To sign you in, show your content, enable likes, comments and follows, handle reports and prevent abuse (posting limits). We do not sell data and do not do advertising profiling.'),
       ('Legal basis', 'Performing the service you request by signing up, your consent (for example when you publish public content) and our legitimate interest in keeping the site safe.'),
-      ('Who we share it with', 'Providers acting on our behalf: Supabase (database, sign-in and file storage, servers in the European Union), Google (Google sign-in), GitHub (page hosting) and Google Fonts (typefaces; the service sees your IP address when the page loads).'),
-      ('Cookies and local storage', 'We use no advertising or tracking cookies. Your browser stores only technical data: light/dark theme, language, the places you save, and the sign-in session if you are registered.'),
+      ('Who we share it with', 'Providers acting on our behalf: Supabase (database, sign-in and file storage, servers in the European Union), Google (Google sign-in), GitHub (page hosting) and Google Fonts (typefaces; the service sees your IP address when the page loads). Maps in the guides use images from OpenStreetMap (OpenStreetMap Foundation), which receives your IP address and our site’s address only if you press the button to show the map.'),
+      ('Cookies and local storage', 'We use no advertising or tracking cookies. Your browser stores only technical data: light/dark theme, language, the places you save, the trips you plan and the guides you save for offline use, and the sign-in session if you are registered.'),
       ('Translation', 'The “Translate” button uses your browser’s built-in translator when available: the text stays on your device. Otherwise it opens Google Translate in a new tab and sends the text to Google only if you press the button.'),
       ('How long', 'We keep data while your account exists. When you delete your account from your profile we erase profile, content and photos. Technical safety copies may remain for a short time. If the account was suspended, we keep a hashed fingerprint of the email until the suspension ends, only to prevent signing up again.'),
       ('Your rights', 'You can access and download your data from your profile (“Download my data”), correct it, delete it (“Delete my account”), object to or ask to restrict processing by writing to ' + c + '. You may also complain to your data protection authority.'),
@@ -567,8 +601,8 @@ def legal_sections(l, kind):
       ('Qué datos recogemos', 'Si te registras con Google recibimos tu correo y el identificador de la cuenta; nunca tu contraseña. En el perfil indicas nombre de usuario, país y la confirmación de tener al menos 14 años; puedes añadir una foto. Lo que publicas (experiencias, comentarios, diarios, fotos, lugares) se guarda y, si es público, lo ve cualquiera. Sin registro no recogemos datos personales.'),
       ('Para qué los usamos', 'Para iniciar sesión, mostrar tus contenidos, permitir likes, comentarios y seguimientos, gestionar denuncias y evitar abusos. No vendemos datos ni hacemos perfiles publicitarios.'),
       ('Base jurídica', 'La prestación del servicio que solicitas al registrarte, tu consentimiento (por ejemplo al publicar contenido público) y nuestro interés legítimo en mantener el sitio seguro.'),
-      ('Con quién los compartimos', 'Proveedores que actúan por nuestra cuenta: Supabase (base de datos, acceso y archivos, servidores en la Unión Europea), Google (inicio de sesión), GitHub (alojamiento) y Google Fonts (tipografías; el servicio ve tu IP al cargar la página).'),
-      ('Cookies y almacenamiento local', 'No usamos cookies publicitarias ni de seguimiento. El navegador guarda solo datos técnicos: tema claro/oscuro, idioma, los lugares que guardas y la sesión si estás registrado.'),
+      ('Con quién los compartimos', 'Proveedores que actúan por nuestra cuenta: Supabase (base de datos, acceso y archivos, servidores en la Unión Europea), Google (inicio de sesión), GitHub (alojamiento) y Google Fonts (tipografías; el servicio ve tu IP al cargar la página). Los mapas de las guías usan imágenes de OpenStreetMap (OpenStreetMap Foundation), que recibe tu dirección IP y la dirección de nuestro sitio solo si pulsas el botón para mostrar el mapa.'),
+      ('Cookies y almacenamiento local', 'No usamos cookies publicitarias ni de seguimiento. El navegador guarda solo datos técnicos: tema claro/oscuro, idioma, los lugares que guardas, los viajes que preparas, las guías que guardas para usarlas sin internet y la sesión si estás registrado.'),
       ('Traducción', 'El botón «Traducir» usa el traductor del navegador cuando existe: el texto no sale de tu dispositivo. Si no, abre Google Traductor en otra pestaña y envía el texto a Google solo si pulsas el botón.'),
       ('Cuánto tiempo', 'Mientras exista tu cuenta. Al eliminarla desde tu perfil borramos perfil, contenidos y fotos. Pueden quedar copias técnicas de seguridad durante poco tiempo. Si la cuenta estaba suspendida, conservamos hasta el fin de la suspensión una huella cifrada del correo, solo para impedir un nuevo registro.'),
       ('Tus derechos', 'Puedes acceder y descargar tus datos desde el perfil («Descargar mis datos»), rectificarlos, eliminarlos («Eliminar mi cuenta»), oponerte o pedir la limitación escribiendo a ' + c + '. También puedes reclamar ante tu autoridad de protección de datos.'),
@@ -590,8 +624,8 @@ def legal_sections(l, kind):
       ('Données collectées', 'Si vous vous inscrivez avec Google, nous recevons votre e-mail et l’identifiant du compte, jamais votre mot de passe. Dans le profil vous indiquez un nom d’utilisateur, un pays et la confirmation d’avoir au moins 14 ans ; vous pouvez ajouter une photo. Ce que vous publiez (expériences, commentaires, carnets, photos, lieux) est conservé et, s’il est public, visible par tous. Sans inscription, nous ne collectons aucune donnée personnelle.'),
       ('Finalités', 'Vous connecter, afficher vos contenus, permettre likes, commentaires et abonnements, traiter les signalements et prévenir les abus. Nous ne vendons pas les données et ne faisons pas de profilage publicitaire.'),
       ('Base juridique', 'L’exécution du service demandé en vous inscrivant, votre consentement (par exemple en publiant du contenu public) et notre intérêt légitime à sécuriser le site.'),
-      ('Destinataires', 'Prestataires agissant pour notre compte : Supabase (base de données, connexion et fichiers, serveurs dans l’Union européenne), Google (connexion), GitHub (hébergement) et Google Fonts (polices ; le service voit votre adresse IP au chargement de la page).'),
-      ('Cookies et stockage local', 'Aucun cookie publicitaire ou de suivi. Le navigateur ne garde que des données techniques : thème clair/sombre, langue, les lieux enregistrés et la session si vous êtes inscrit.'),
+      ('Destinataires', 'Prestataires agissant pour notre compte : Supabase (base de données, connexion et fichiers, serveurs dans l’Union européenne), Google (connexion), GitHub (hébergement) et Google Fonts (polices ; le service voit votre adresse IP au chargement de la page). Les cartes des guides utilisent des images d’OpenStreetMap (OpenStreetMap Foundation), qui reçoit votre adresse IP et l’adresse de notre site uniquement si vous appuyez sur le bouton pour afficher la carte.'),
+      ('Cookies et stockage local', 'Aucun cookie publicitaire ou de suivi. Le navigateur ne garde que des données techniques : thème clair/sombre, langue, les lieux enregistrés, les voyages que vous préparez, les guides enregistrés pour l’utilisation sans internet et la session si vous êtes inscrit.'),
       ('Traduction', 'Le bouton « Traduire » utilise le traducteur du navigateur quand il existe : le texte reste sur votre appareil. Sinon il ouvre Google Traduction dans un nouvel onglet et n’envoie le texte à Google que si vous appuyez sur le bouton.'),
       ('Durée', 'Tant que votre compte existe. Quand vous le supprimez depuis votre profil, nous effaçons profil, contenus et photos. Des copies techniques de sécurité peuvent subsister brièvement. Si le compte était suspendu, nous gardons jusqu’à la fin de la suspension une empreinte chiffrée de l’e-mail, uniquement pour empêcher une réinscription.'),
       ('Vos droits', 'Vous pouvez accéder à vos données et les télécharger depuis le profil (« Télécharger mes données »), les rectifier, les supprimer (« Supprimer mon compte »), vous opposer ou demander la limitation en écrivant à ' + c + '. Vous pouvez aussi saisir votre autorité de protection des données.'),
@@ -644,9 +678,9 @@ emit(lambda l: ['rules'], info_builder('rules', 'rulesT', lambda l: '<div class=
 def saved_builder(l, alts):
     nw = NEW[l]
     items = {ci['id']: {'n': ci['n'][l], 'co': c['n'][l], 'u': city_path(l, c, ci)} for c in D for ci in c['c']}
-    body = (f'<h1>♥ {e(nw["savedT"])}</h1><p class="note">{e(nw["savedNote"])}</p><div id="saved-list" class="grid"></div><p class="note" id="saved-empty" hidden>{e(nw["savedEmpty"])}</p>'
+    body = (f'<h1>♥ {e(nw["savedT"])}</h1><p class="note">{e(nw["savedNote"])}</p><div id="saved-list" class="grid"></div><p class="note" id="saved-empty" hidden>{e(nw["savedEmpty"])}</p><div id="off-h" hidden><h2>{e(OFF[l]["list"])}</h2><div id="off-list" class="grid"></div></div>'
             f'<script>window.SAVED={jsj({"items": items, "rm": nw["savedRm"]})}</script>')
-    return f'{nw["savedT"]} | Mappamondo', nw['savedNote'], 'saved', body, dict(noindex=True)
+    return f'{nw["savedT"]} | Mappamondo', nw['savedNote'], 'saved', body, dict(noindex=True, scripts=off_scripts(l))
 
 
 emit(lambda l: ['saved'], saved_builder, index=False)
@@ -834,7 +868,7 @@ for l in LANGS:
     cities = {ci['id']: {'n': ci['n'][l], 'c': c['n'][l], 'u': city_path(l, c, ci)} for c in D for ci in c['c']}
     write(f'assets/cities-{l}.js', 'window.CITIES=' + json.dumps(cities, ensure_ascii=False) + ';')
 shutil.copy(os.path.join(HERE, 'config.js'), os.path.join(OUT, 'assets', 'config.js'))
-for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'diaries.js', 'video.js', 'supabase.js', 'og-default.png'):
+for f in ('site.css', 'site.js', 'globe.js', 'quiz.js', 'app.js', 'share.js', 'diaries.js', 'video.js', 'supabase.js', 'map.js', 'trip.js', 'offline.js', 'leaflet.js', 'leaflet.css', 'og-default.png'):
     shutil.copy(os.path.join(HERE, 'src', f), os.path.join(OUT, 'assets', f))
 
 for cid, g in GUIDES.items():
@@ -860,9 +894,11 @@ self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET' || u.origin !== location.origin) return;
   e.respondWith(fetch(r).then(res => { if (res.ok) { const c = res.clone(); caches.open(V).then(k => k.put(r, c)); } return res; })
-    .catch(() => caches.match(r).then(m => m || (r.mode === 'navigate' ? caches.match('%s/404.html') : null) || Response.error())));
+    .catch(() => caches.match(r, { ignoreVary: true }).then(m => m || caches.match(r, { ignoreVary: true, ignoreSearch: true }))   // le guide salvate (off-...) restano anche quando cambia la versione
+      .then(m => m || (r.mode === 'navigate' ? caches.match('%s/' + (u.pathname.slice(%d).match(/^\\/(it|en|es|fr)\\//) || ['/it/'])[0].slice(1) + 'saved/').then(s => s || caches.match('%s/404.html')) : null))
+      .then(m => m || Response.error())));
 });
-""" % (BUILD, BASE, BASE))
+""" % (BUILD, BASE, BASE, len(BASE), BASE))
 
 
 n_pages = len(pages_for_sitemap) * len(LANGS)
