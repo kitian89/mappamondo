@@ -138,6 +138,7 @@ function mountGlobes(){
       if(!fc){
         cx.font='600 12px system-ui,sans-serif';cx.lineWidth=3;cx.lineJoin='round';
         var boxes=hits.map(function(h){return[h.x-h.r-1,h.y-h.r-1,h.x+h.r+1,h.y+h.r+1]});
+        boxes.push([w-58,H-112,w,H]);                          // i pulsanti dello zoom
         hits.forEach(function(h,k){
           if(h.z<.2)return;
           var tw=cx.measureText(h.c.n).width,o=h.r+6,a=[[h.x+o,h.y-7],[h.x-o-tw,h.y-7],[h.x-tw/2,h.y-o-14],[h.x-tw/2,h.y+o]];

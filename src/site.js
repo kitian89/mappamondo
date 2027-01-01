@@ -14,7 +14,7 @@
   function load(cb){if(idx)return cb();fetch(C.search).then(function(r){return r.json()}).then(function(j){idx=j;cb()}).catch(function(){idx=[];cb()})}
   function lev(a,b,m){if(Math.abs(a.length-b.length)>m)return m+1;var p=[],i,j;for(j=0;j<=b.length;j++)p[j]=j;for(i=1;i<=a.length;i++){var c=[i],mn=i;for(j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));if(c[j]<mn)mn=c[j]}if(mn>m)return m+1;p=c}return p[b.length]}
   function score(x,qs){var tot=0,ws=x.w||(x.w=x.k.split(/\s+/));for(var i=0;i<qs.length;i++){var q=qs[i],best=9;
-    if(x.k.indexOf(q)>-1)best=0;else{var m=q.length>=5?2:q.length>=3?1:0;if(m)for(var j=0;j<ws.length;j++){var w=ws[j],d=Math.min(lev(q,w,m),lev(q,w.slice(0,q.length),m)+0.5);if(d<best&&d<=m)best=d}}
+    if((' '+x.k).indexOf(' '+q)>-1||norm(x.n).indexOf(q)>-1)best=0;else{var m=q.length>=5?2:q.length>=3?1:0;if(m)for(var j=0;j<ws.length;j++){var w=ws[j],d=Math.min(lev(q,w,m),lev(q,w.slice(0,q.length),m)+0.5);if(d<best&&d<=m)best=d}}
     if(best>=9)return -1;tot+=best}return tot}
   function hits(v){v=norm(v.trim());if(!v)return[];var qs=v.split(/\s+/),out=[];idx.forEach(function(x){var s=score(x,qs);if(s>=0)out.push([s,x])});out.sort(function(a,b){return a[0]-b[0]});return out.slice(0,8).map(function(a){return a[1]})}
   if(q&&sr){

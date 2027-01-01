@@ -390,7 +390,7 @@ def home_builder(l, alts):
             f'<a class="cta" href="{path(l, "where-to")}">{e(t["mAdv"])}</a><span>{e(t["advIntro"])}</span></div>{globe}</section>')
     tiles = ''.join(tile(country_path(l, c), c['n'][l], f'{len(c["c"])} {ONE[l] if len(c["c"]) == 1 else t["n"]}' if c['c'] else t['soonC']) for c in D)
     body = (hero + f'<div class="sh"><h2>{e(t["latest"])}</h2><a class="back" href="{path(l, "community")}">{e(t["seeAll"])}</a></div><div id="exp-latest" data-n="4"></div>'
-            + f'<div class="sh"><h2>{e(t["diLive"])}</h2><a class="back" href="{path(l, "diaries")}">{e(t["seeAll"])}</a></div><div id="dia-live"></div>'
+            + f'<div class="sh"><h2>{e(t["diLive"])}</h2><a class="back" href="{path(l, "diaries")}">{e(t["seeAllM"])}</a></div><div id="dia-live"></div>'
             + f'<div class="sh"><h2>{e(t["countries"])}</h2></div><div class="grid">{tiles}</div>')
     scripts = (f'<script>window.SITE={jsj({"lang": l, "urls": urls, "countries": countries, "cities": cities})}</script>'
                f'<script src="{BASE}/assets/globe.js" defer></script>')
@@ -429,7 +429,7 @@ for c in D:
         if c['c']:
             grid = '<div class="grid">' + ''.join(guide_page.card(ci['id'], GUIDES[ci['id']], l, city_path(l, c, ci), ci['n'][l], BASE) if ci['id'] in GUIDES else tile(city_path(l, c, ci), ci['n'][l], '') for ci in c['c']) + '</div>'
         else:
-            grid = f'<p class="note">{e(t["noGuideC"])}</p>'
+            grid = f'<p>{e(t["noGuideC"])}</p><div class="grid">' + ''.join(tile(city_path(l, x, y), y['n'][l], x['n'][l]) for x in D for y in x['c']) + '</div>'
         body = f'{crumb}<h1>{e(n)}</h1><h2>{e(t["cities"])}</h2>{grid}'
         ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Mappamondo', 'item': SITE + path(l)},
@@ -444,14 +444,14 @@ for c in D:
             n, cn = ci['n'][l], c['n'][l]
             d = GUIDES[ci['id']][l]['teaser'] if ci['id'] in GUIDES else desc_of(ci, l)
             places = ''.join(f'<div class="place"><span>📍 {e(p)}</span></div>' for p in ci['p'])
-            body = (f'<a class="back" href="{country_path(l, c)}">{e(t["back"])} {e(cn)}</a><h1>{e(n)}</h1><p>{e(d)}</p>'
+            body = (f'<a class="back" href="{country_path(l, c)}">← {e(cn)}</a><h1>{e(n)}</h1><p>{e(d)}</p>'
                     f'<p><button type="button" class="ic" id="sharebtn" data-title="{e(n + ", " + cn)}" data-quote="{e(d)}">↗ {e(t["shT"])}</button> <button type="button" class="ic" id="fav" data-id="{e(ci["id"])}">{e(NEW[l]["saveB"])}</button></p>'
                     f'<div class="box"><b>{e(t["must"])}</b> <span class="lbl">{e(t["lEd"])}</span>{places}</div><div id="city-sum"></div>'
                     f'<div id="exp-share" data-city="{e(ci["id"])}"></div><h2>{e(t["comm"])}</h2><div id="exp-city" data-city="{e(ci["id"])}"></div>')
             g = GUIDES.get(ci['id'])
             if g:                                                # guida completa: guides/<id>.json
                 toc, secs = guide_page.render(ci['id'], g, l, ci['n']['es' if c['id'] == 'spagna' else 'en'], BASE)
-                body = (f'<a class="back" href="{country_path(l, c)}">{e(t["back"])} {e(cn)}</a><h1>{e(n)}</h1>' + guide_page.intro(g, l)
+                body = (f'<a class="back" href="{country_path(l, c)}">← {e(cn)}</a><h1>{e(n)}</h1>' + guide_page.intro(g, l)
                         + f'<p><button type="button" class="ic" id="sharebtn" data-title="{e(n + ", " + cn)}" data-quote="{e(d)}">↗ {e(t["shT"])}</button> <button type="button" class="ic" id="fav" data-id="{e(ci["id"])}">{e(NEW[l]["saveB"])}</button></p>'
                         + toc + secs + f'<div id="city-sum"></div><div id="exp-share" data-city="{e(ci["id"])}"></div><h2>{e(t["comm"])}</h2><div id="exp-city" data-city="{e(ci["id"])}"></div>')
             ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
@@ -711,7 +711,7 @@ def exp_preview(x):
         dr = drange(x.get('trip_start'), x.get('trip_end'), l)
         img = photo_url(x.get('photos'))
         guide = f'<a class="ic" href="{city_path(l, co, ci)}" style="text-decoration:none">📍 {e(SEO[l]["guide"].format(c=cn))}</a>' if ci else ''
-        body = (f'<a class="back" href="{city_path(l, co, ci) if ci else path(l)}">{e(t["back"])} {e(cn)}</a><h1>{e(cn)}{", " + e(con) if con else ""}</h1>'
+        body = (f'<a class="back" href="{city_path(l, co, ci) if ci else path(l)}">{"← " + e(cn) if ci else e(t["back"])}</a><h1>{e(cn)}{", " + e(con) if con else ""}</h1>'
                 f'<div class="meta"><b>{e(user)}</b> · <span class="sr">{stars(x["rating"])}</span>{" · " + e(dr) if dr else ""}</div>'
                 f'<div class="box"><b>{e(t["lTrip"])}</b><div style="white-space:pre-wrap;margin-top:6px">{e(x["story"])}</div></div>'
                 + (f'<p class="meta">{e(t["lBud"])}: <b>{e(x["budget_amount"])} {e(x.get("budget_currency") or "")}</b></p>' if x.get('budget_amount') is not None else '')
