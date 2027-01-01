@@ -76,19 +76,19 @@ estratto, foto, dati strutturati e collegamento alla pagina interattiva (Mi piac
 
 ## Aggiungere o modificare città e stati
 Modifica `data.json` e rilancia `build.py`. Per ogni città servono `id`, `ll` (`[longitudine, latitudine]`), `n` (nome in it, en, es, fr),
-`d` (descrizione in it ed en), `p` (posti da non perdere). Per farla comparire nel quiz aggiungi le etichette in `TAGS` con lo stesso `id`.
+`d` (descrizione in it ed en), `p` (posti da non perdere). In `TAGS`, con lo stesso `id`, metti le etichette per i filtri di Destinazioni; `europe` serve anche al quiz.
 Gli indirizzi si ricavano dai nomi: se cambi un nome, cambia anche l'indirizzo. Le esperienze sono legate all'`id` della città: non cambiarlo.
 
 ## Guide complete delle città (`guides/`)
 Una città con il file `guides/<id>.json` ha la pagina completa (posti, quando andare, meteo, itinerari, dove dormire, cibo, trasporti, costi, consigli); le altre restano nella versione breve.
 
-`places` è in ordine di importanza; i primi `must` posti hanno l’etichetta «Da non perdere».
+`places` è in ordine di importanza; i primi `must` posti hanno l’etichetta «Da non perdere». La foto delle schede è quella del primo posto, o del posto indicato in `cover`.
 
 Campi facoltativi: `notice` in ogni lingua (titolo, testi, link) mostra un avviso datato sopra la guida, per i paesi sconsigliati; `far: "driving"` fa partire in auto i percorsi delle gite. A sud dell’equatore le `seasons` cominciano dalla primavera di settembre.
 
 Le sezioni sono quattro tab, con il meteo richiuso dentro Quando; Consigli ne contiene altre cinque (dormire, mangiare, muoversi, costi, pratici). In ogni lingua `teaser` è la riga per la scheda e per Google, `facts` il riepilogo in alto, e ogni posto ha descrizione, consiglio, riga breve e approfondimento. Le miniature quadrate da 192 px stanno in `guides/img/<id>/s/`.
 
-Il blocco `quiz` di ogni guida raccoglie i dati per il questionario "Dove vado?", che per ora usa ancora `TAGS` in `data.json`: giorni consigliati (`days`, minimo e massimo), spesa al giorno a persona in euro (`cost_day`), voto dei mesi (`months`: 3 ideale, 2 buono, 1 possibile), interessi e compagnia da 0 a 3 (`interests`, `company`), ritmo, grandezza, mare (`sea`), quanto si gira a piedi (`walkable`, 0-3), affollamento (`crowds`, 0-3) e gite in giornata. Il clima mese per mese è in `climate`.
+Il blocco `quiz` di ogni guida raccoglie i dati per il questionario "Dove vado?" (punteggi in `src/quiz.js`; con `advise_against` la città non viene proposta): giorni consigliati (`days`, minimo e massimo), spesa al giorno a persona in euro (`cost_day`), voto dei mesi (`months`: 3 ideale, 2 buono, 1 possibile), interessi e compagnia da 0 a 3 (`interests`, `company`), ritmo, grandezza, mare (`sea`), quanto si gira a piedi (`walkable`, 0-3), affollamento (`crowds`, 0-3) e gite in giornata. Il clima mese per mese è in `climate`.
 
 Itinerari: `itin` elenca le tappe di ogni giornata, `plans` quali giornate formano ogni durata (oggi 1, 3 e 5 giorni), `stops` le tappe senza scheda propria.
 - I dati comuni (indirizzi, clima, tappe) stanno in cima al file, i testi nei blocchi `it`, `en`, `es`, `fr`, sempre nello stesso ordine. Dopo ogni controllo di prezzi e orari aggiorna `checked`.

@@ -105,7 +105,7 @@ for _es in PREV_ENTS.values():
 shutil.rmtree(OUT, ignore_errors=True)      # si rigenera sempre tutto: i contenuti rimossi spariscono
 
 data = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))
-D, T, TAGS, QTAG, QT, EXTRA = data['D'], data['T'], data['TAGS'], data['QTAG'], data['QT'], data['EXTRA']
+D, T, TAGS, QTAG, QT = data['D'], data['T'], data['TAGS'], data['QTAG'], data['QT']
 ONE = {'it': 'città', 'en': 'city', 'es': 'ciudad', 'fr': 'ville'}
 D.sort(key=lambda c: not c['c'])   # prima gli stati con almeno una citta', poi quelli con le guide in arrivo (ordine di data.json dentro ogni gruppo)
 LANGS = ['it', 'en', 'es', 'fr']
@@ -376,6 +376,23 @@ def tile(href, name, sub, tags=None):
     return f'<a class="tile" href="{href}"{dt}><b>{e(name)}</b><span>{e(sub)}</span></a>'
 
 
+GUIDES = {ci['id']: g for c in D for ci in c['c'] if (g := guide_page.load(ci['id']))}
+
+
+def city_cards(l, teaser=False):
+    """Griglia di tutte le citta' con la foto; teaser aggiunge la frase (solo su schermi larghi)."""
+    return '<div class="cgrid">' + ''.join(
+        guide_page.mini(ci['id'], GUIDES[ci['id']], l, city_path(l, c, ci), ci['n'][l], c['n'][l], BASE, [x for x in TAGS.get(ci['id'], []) if x in CHIPS], teaser)
+        for c in D for ci in c['c'] if ci['id'] in GUIDES) + '</div>'
+
+
+def soon_states(l):
+    """Gli stati senza citta', in una riga compatta."""
+    x = ''.join(f'<a class="chip" href="{country_path(l, c)}">{e(c["n"][l])}</a>' for c in D if not c['c'])
+    s = T[l]['soonC']
+    return f'<section id="soon"><div class="sh"><h2>{e(s[0].upper() + s[1:])}</h2></div><div class="chips">{x}</div></section>' if x else ''
+
+
 # ---------------------------------------------------------------- home
 def home_builder(l, alts):
     t = T[l]
@@ -388,10 +405,9 @@ def home_builder(l, alts):
              '<button type="button" class="ic" data-z="-1" aria-label="Zoom out">－</button></div></div>')
     hero = (f'<section class="hero"><div class="hero-t"><h1>Mappamondo</h1><p>{e(t["tag"])}</p>'
             f'<a class="cta" href="{path(l, "where-to")}">{e(t["mAdv"])}</a><span>{e(t["advIntro"])}</span></div>{globe}</section>')
-    tiles = ''.join(tile(country_path(l, c), c['n'][l], f'{len(c["c"])} {ONE[l] if len(c["c"]) == 1 else t["n"]}' if c['c'] else t['soonC']) for c in D)
-    body = (hero + f'<div class="sh"><h2>{e(t["latest"])}</h2><a class="back" href="{path(l, "community")}">{e(t["seeAll"])}</a></div><div id="exp-latest" data-n="4"></div>'
-            + f'<div class="sh"><h2>{e(t["diLive"])}</h2><a class="back" href="{path(l, "diaries")}">{e(t["seeAllM"])}</a></div><div id="dia-live"></div>'
-            + f'<div class="sh"><h2>{e(t["countries"])}</h2></div><div class="grid">{tiles}</div>')
+    body = (hero + f'<div class="sh"><h2>{e(t["cities"])}</h2><a class="back" href="{path(l, "destinations")}">{e(t["seeAll"])}</a></div>' + city_cards(l) + soon_states(l)
+            + f'<div class="sh"><h2>{e(t["latest"])}</h2><a class="back" href="{path(l, "community")}">{e(t["seeAll"])}</a></div><div id="exp-latest" data-n="4"></div>'
+            + f'<div class="sh"><h2>{e(t["diLive"])}</h2><a class="back" href="{path(l, "diaries")}">{e(t["seeAllM"])}</a></div><div id="dia-live"></div>')
     scripts = (f'<script>window.SITE={jsj({"lang": l, "urls": urls, "countries": countries, "cities": cities})}</script>'
                f'<script src="{BASE}/assets/globe.js" defer></script>')
     ld = [{'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Mappamondo', 'url': SITE + alts[l], 'inLanguage': l}]
@@ -407,12 +423,7 @@ def dest_builder(l, alts):
     nw = NEW[l]
     chips = f'<div class="chips" role="group" aria-label="{e(nw["filtT"])}"><button type="button" class="chip on" data-f="">{e(nw["fAll"])}</button>' + ''.join(f'<button type="button" class="chip" data-f="{k}" aria-pressed="false">{e(nw["ch_" + k])}</button>' for k in CHIPS) + '</div>'
     out = f'<h1>{e(t["mDest"])}</h1>{chips}<p class="note" id="filtnone" hidden>{e(nw["filtNone"])}</p>'
-    for c in D:
-        out += f'<div class="sh grp"><h2><a href="{country_path(l, c)}" style="color:inherit;text-decoration:none">{e(c["n"][l])}</a></h2></div>'
-        if c['c']:
-            out += '<div class="grid">' + ''.join(tile(city_path(l, c, ci), ci['n'][l], '', [x for x in TAGS.get(ci['id'], []) if x in CHIPS]) for ci in c['c']) + '</div>'
-        else:
-            out += f'<p class="note">{e(t["soonC"])}</p>'
+    out += city_cards(l, True) + soon_states(l)
     return f'{t["mDest"]} | Mappamondo', SEO[l]['dest_d'], 'destinations', out, {}
 
 
@@ -420,7 +431,6 @@ emit(lambda l: ['destinations'], dest_builder)
 
 
 # ---------------------------------------------------------------- countries and cities
-GUIDES = {ci['id']: g for c in D for ci in c['c'] if (g := guide_page.load(ci['id']))}
 for c in D:
     def country_builder(l, alts, c=c):
         t = T[l]
@@ -469,20 +479,23 @@ for c in D:
 
 
 # ---------------------------------------------------------------- quiz (where-to)
+QUIZ_T = {'it': ('← Domanda precedente', 'Adatta a quello che hai scelto:', 'Budget'), 'en': ('← Previous question', 'Matches what you chose:', 'Budget'),
+          'es': ('← Pregunta anterior', 'Encaja con lo que has elegido:', 'Presupuesto'), 'fr': ('← Question précédente', 'Correspond à vos choix :', 'Budget')}
+
+
 def quiz_builder(l, alts):
     t = T[l]
-    cities, seen = [], set()
+    # solo citta' con la guida pronta e senza avviso; i dati vengono dal blocco "quiz" della guida
+    cities = []
     for c in D:
         for ci in c['c']:
-            seen.add(ci['id'])
-            cities.append({'id': ci['id'], 'n': ci['n'][l], 'co': c['n'][l], 'd': desc_of(ci, l), 'u': city_path(l, c, ci), 'g': TAGS.get(ci['id'], [])})
-    for x in EXTRA:
-        if x['id'] in seen:
-            continue
-        nm = x['n'] if isinstance(x['n'], str) else (x['n'].get(l) or x['n']['en'])
-        co = x['c'] if isinstance(x['c'], str) else (x['c'].get(l) or x['c']['en'])
-        cities.append({'id': x['id'], 'n': nm, 'co': co, 'd': '', 'u': None, 'g': x['g']})
-    qz = {'t': {k: t[k] for k in ('of', 'rec', 'alt', 'again', 'see', 'noGuide', 'soonShort')},
+            g = GUIDES.get(ci['id'])
+            if not g or g['quiz'].get('advise_against'):
+                continue
+            z = g['quiz']
+            cities.append({'eu': 'europe' in TAGS.get(ci['id'], []), 'h': guide_page.card(ci['id'], g, l, city_path(l, c, ci), ci['n'][l], BASE),
+                           'z': {'i': z['interests'], 'c': z['company'], 'p': z['pace'], 's': z['size'], 'm': z['months'], 'b': z['cost_day']['mid'], 'd': z['days'][0]}})
+    qz = {'t': dict({k: t[k] for k in ('of', 'rec', 'alt', 'again')}, prev=QUIZ_T[l][0], why=QUIZ_T[l][1], bud=QUIZ_T[l][2]),
           'q': QT[l]['q'], 'o': QT[l]['o'], 'tag': QTAG, 'cities': cities}
     body = (f'<h1>{e(t["advTitle"])}</h1><p class="sub">{e(t["advIntro"])}</p><div id="quiz"></div>'
             f'<noscript><p class="note">JavaScript</p></noscript>')

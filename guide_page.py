@@ -71,9 +71,17 @@ def intro(g, l):
             f'<dl class="gf">{facts}</dl>')
 
 
+def mini(cid, g, l, href, name, sub, base, tags, teaser):
+    """Scheda piccola con foto, nome e stato (home e Destinazioni)."""
+    k = g.get('cover') or g['places'][0]['id']
+    img = f'<img src="{base}/assets/guides/{cid}/{k}.webp" alt="" loading="lazy" width="{g["credits"][k]["w"]}" height="{g["credits"][k]["h"]}">' if k in g['credits'] else ''
+    tz = f'<i>{e(g[l]["teaser"])}</i>' if teaser else ''
+    return f'<a class="ctile mini" data-tags="{e(" ".join(tags))}" href="{href}">{img}<span><b>{e(name)}</b><span>{e(sub)}</span>{tz}</span></a>'
+
+
 def card(cid, g, l, href, name, base):
     """Scheda della citta' nella pagina dello stato."""
-    k = g['places'][0]['id']
+    k = g.get('cover') or g['places'][0]['id']
     img = f'<img src="{base}/assets/guides/{cid}/{k}.webp" alt="" width="{g["credits"][k]["w"]}" height="{g["credits"][k]["h"]}">' if k in g['credits'] else ''
     return f'<a class="ctile" href="{href}">{img}<span><b>{e(name)}</b><span>{e(g[l]["teaser"])}</span><em>{e(L[l]["full"])} →</em></span></a>'
 

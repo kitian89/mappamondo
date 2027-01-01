@@ -100,7 +100,7 @@
   2,
   2
  ],
- "must": 4,
+ "must": 4, "cover": "sandton",
  "places": [
   {
    "id": "apartheid",
