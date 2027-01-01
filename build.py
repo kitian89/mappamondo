@@ -294,11 +294,15 @@ def write(rel, content):
         f.write(content)
 
 
+LANG_T = {'it': ('Scegli la lingua', 'Chiudi'), 'en': ('Choose your language', 'Close'), 'es': ('Elige el idioma', 'Cerrar'), 'fr': ('Choisissez la langue', 'Fermer')}
+
+
 def layout(l, sec, title, desc, body, alts, jsonld=None, scripts='', noindex=False, image=None, og_type='website'):
     t = T[l]
     nav = [('destinations', t['mDest']), ('community', t['mComm']), ('diaries', t['mDiary']), ('where-to', t['mAdv']), ('about', t['mAbout'])]
     navh = ''.join(f'<a href="{path(l, k)}"' + (' class="on"' if sec == k else '') + f'>{e(v)}</a>' for k, v in nav)
-    opts = ''.join(f'<option value="{k}"' + (' selected' if k == l else '') + f'>{LANGNAME[k]}</option>' for k in LANGS)
+    opts = ''.join(f'<a href="{alts[k]}" lang="{k}" hreflang="{k}" data-l="{k}"' + (' aria-current="true"' if k == l else '') + f'>{LANGNAME[k]}</a>' for k in LANGS)
+    globe_i = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.6 6 3.6 9s-.6 6-3.6 9c-3-3-3.6-6-3.6-9S9 6 12 3z"/></svg>'
     canon = SITE + alts[l]
     hl = ''.join(f'<link rel="alternate" hreflang="{k}" href="{SITE}{alts[k]}">' for k in LANGS)
     hl += f'<link rel="alternate" hreflang="x-default" href="{SITE}{alts["it"]}">'
@@ -335,7 +339,8 @@ def layout(l, sec, title, desc, body, alts, jsonld=None, scripts='', noindex=Fal
 <div class="tools"><div class="srch"><input id="q" type="search" autocomplete="off" aria-label="{e(t['search'])}" placeholder="{e(t['search'])}"><div id="sr" hidden></div></div>
 <a id="acc" class="ic" href="{path(l, 'account')}" style="text-decoration:none;white-space:nowrap">👤 {e(t['loginS'])}</a>
 <button id="th" class="ic" type="button" aria-label="Theme">🌓</button>
-<select id="lang" aria-label="Language" data-alt="{e(json.dumps(alts))}">{opts}</select></div></header>
+<button id="lang" class="ic" type="button" aria-haspopup="dialog" aria-label="{e(LANG_T[l][0])}: {LANGNAME[l]}">{globe_i}{LANGNAME[l]}</button></div></header>
+<dialog id="langd" aria-labelledby="langt"><div class="lgh"><h2 id="langt">{e(LANG_T[l][0])}</h2><button type="button" class="ic" aria-label="{e(LANG_T[l][1])}">✕</button></div>{opts}</dialog>
 <main id="main">{body}</main><button id="top" class="ic" type="button" aria-label="{e(NEW[l]['top'])}" hidden>↑</button>
 <footer><div class="fin">
 <div><h4>Mappamondo</h4>{e(t['tag'])}</div>

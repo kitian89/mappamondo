@@ -7,8 +7,17 @@
     var r=document.documentElement,cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),n=cur==='dark'?'light':'dark';
     r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}
   };
-  var sel=$('lang');
-  if(sel)sel.onchange=function(){var a={};try{a=JSON.parse(sel.getAttribute('data-alt')||'{}')}catch(e){}if(a[sel.value]){try{localStorage.setItem('lang',sel.value)}catch(e){}location.href=a[sel.value]}};
+  // lingua: popup con la lista; si resta sulla stessa pagina, compresi parametri (?...) e punto (#...)
+  var lb=$('lang'),ld=$('langd');
+  if(lb&&ld&&ld.showModal){
+    lb.onclick=function(){ld.showModal();ld.querySelector('[aria-current]').focus()};
+    ld.onclick=function(e){
+      var a=e.target.closest('a');
+      if(a){try{localStorage.setItem('lang',a.getAttribute('data-l'))}catch(x){}
+        if(a.hasAttribute('aria-current')){e.preventDefault();ld.close()}else a.href=a.getAttribute('href').split(/[?#]/)[0]+location.search+location.hash}
+      else if(e.target===ld||e.target.closest('button'))ld.close();
+    };
+  }
   var q=$('q'),sr=$('sr'),idx=null;
   function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
   function load(cb){if(idx)return cb();fetch(C.search).then(function(r){return r.json()}).then(function(j){idx=j;cb()}).catch(function(){idx=[];cb()})}
