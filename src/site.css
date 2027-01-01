@@ -263,7 +263,7 @@ a.chip{text-decoration:none}
 .mapbox .leaflet-popup-content-wrapper,.mapbox .leaflet-popup-tip{background:var(--card);color:var(--ink)}.mapbox .leaflet-popup-content{margin:10px 26px 10px 10px;font:inherit;font-size:.95rem}.mpop{display:flex;gap:10px;align-items:center}.mpop img{flex:none;width:64px;height:64px;border-radius:8px;object-fit:cover}.mpop b,.mpop small{display:block;line-height:1.25}.mpop small{color:var(--mute)}.mapbox .mpop a{display:inline-block;padding:6px 0 2px;color:var(--acc);font-weight:600}
 .mapbox .leaflet-popup-close-button{width:30px!important;height:30px!important;line-height:30px!important}.mfar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0}.mleg{display:flex;flex-wrap:wrap;gap:4px 18px}.mleg .pin{display:inline-flex;vertical-align:-5px;margin-right:6px}#gmap:not(.on) .mleg{display:none}
 /* mappa sempre chiara, anche con il tema scuro: il fondo beige di OpenStreetMap diventa bianco */
-.mapbox{background:#fff}.mapbox .leaflet-tile-pane{filter:grayscale(.5) brightness(1.13) contrast(1.05)}
+.mapbox{background:#fff}.mapbox .leaflet-tile-pane{filter:grayscale(.5) brightness(1.08)}
 @media print{#gmap{display:none!important}}
 /* il mio viaggio */
 a.ic{text-decoration:none}.tadd{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:4px 0 0}.tadd .ic{font-weight:600}.tadd .ic[aria-pressed=true]{background:var(--wash);border-color:var(--acc);color:var(--acc)}.tsee{font-weight:600;font-size:.94rem;padding:9px 0}.tbar{display:inline-block;font-weight:600;border-color:var(--acc)}
@@ -281,3 +281,7 @@ a.ic{text-decoration:none}.tadd{display:flex;flex-wrap:wrap;gap:6px 14px;align-i
 @media print{#tripbar,#take,#taked,.back,#city-sum,#exp-city,#city-sum~h2,.seg{display:none!important}main{padding:0}.gp{grid-template-columns:150px minmax(0,1fr)!important;margin:0 0 10px}.gps{display:block}.gp figure img{aspect-ratio:3/2}.gp figcaption{font-size:.6rem}.js #gi p{display:block!important;-webkit-line-clamp:none}.plan{display:block!important}.ponly{margin:18px 0 0}.iday{break-inside:avoid}.gs h2{break-after:avoid}.wx>summary{display:none}.wt,.wr,.pill.best{-webkit-print-color-adjust:exact;print-color-adjust:exact}.gs{padding-top:8px}.g2{grid-template-columns:1fr 1fr}.g2 .box,.gd>div{break-inside:avoid}.wtb{overflow:visible}}
 @media print{html{font-size:13px}}
 @media(min-width:1180px) and (max-width:1340px){nav a{padding-left:8px;padding-right:8px}header{gap:10px}}
+/* mappa nel PDF */
+.pck{display:flex;gap:10px;align-items:flex-start;margin:4px 0 12px;cursor:pointer}.pck input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--acc)}.pck small{display:block;color:var(--mute);line-height:1.35}
+.pmap{position:absolute;left:-9999px;top:0;width:680px}.pmap .mapbox{width:680px;height:440px}
+@media print{.pmap{position:static;break-inside:avoid;margin:0 0 14px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.pmap *{-webkit-print-color-adjust:exact;print-color-adjust:exact}.pmap .mapbox{border-color:#999}.pmap p{margin:5px 0 0;max-width:680px;font-size:12px}.pmap .pcr{font-size:10px;color:var(--mute)}.pleg{display:flex;flex-wrap:wrap;gap:4px 16px}.pleg span{display:flex;align-items:center}.pleg .pin{flex:none;width:18px;height:18px;margin-right:5px;font-size:10px;font-style:normal;box-shadow:none}.pleg .pin:not(:empty){width:20px;height:20px}}

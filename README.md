@@ -90,7 +90,7 @@ Le sezioni sono quattro tab, con il meteo richiuso dentro Quando; Consigli ne co
 
 Ogni posto e ogni tappa extra (`stops`) ha `ll`, longitudine e latitudine, per la mappa.
 
-- **Mappa dei posti** (`src/map.js`): Leaflet è copiato in `src/`; lo sfondo viene da `tile.openstreetmap.org` e si carica solo premendo il pulsante. Le [regole di OpenStreetMap](https://operations.osmfoundation.org/policies/tiles/) chiedono l'attribuzione visibile e vietano di salvare le mappe per l'uso senza internet: non toglierla e non aggiungere quel dominio a `sw.js`.
+- **Mappa dei posti** (`src/map.js`): Leaflet è copiato in `src/`; lo sfondo viene da `tile.openstreetmap.org` e si carica solo premendo il pulsante. Le [regole di OpenStreetMap](https://operations.osmfoundation.org/policies/tiles/) chiedono l'attribuzione visibile e vietano di salvare le mappe per l'uso senza internet: non toglierla e non aggiungere quel dominio a `sw.js`. Nel PDF la mappa è a parte (`MMMap.print`), con la scritta © OpenStreetMap e l'indirizzo della licenza per esteso, come chiedono le [linee guida](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines).
 - **Il mio viaggio** (`/it/trip/`, `src/trip.js`, testi in `trip_texts.py`): tutto nel browser (`localStorage.trips`), nessuna tabella su Supabase. "Inizia il diario" riempie il modulo dei diari.
 - **Porta con te** (`src/offline.js`): copia la guida nella Cache Storage (`off-<città>-<lingua>-<versione>`), la aggiorna quando il sito cambia, oppure la stampa in PDF.
 

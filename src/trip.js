@@ -85,7 +85,7 @@
 
   /* ---------- pagina del viaggio ---------- */
   var el=$('trip');if(!el)return;
-  var A=null,cur=null,undo=null,api=null,pickOpen=null;
+  var A=null,cur=null,undo=null,api=null,pickOpen=null,pmap=true;
   fetch(T.data).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){A=j;
     Object.keys(A).forEach(function(c){A[c].k={};A[c].p.forEach(function(p){A[c].k[p.id]=p})});start()
   }).catch(function(e){if(e)console.error(e);el.innerHTML='<p class="note">'+esc(t.err)+'</p>'});
@@ -139,7 +139,7 @@
               (cur.d.length>1?'<select data-k="'+p.id+'" data-f="to-'+p.id+'" aria-label="'+esc(t.to+': '+p.n)+'">'+cur.d.map(function(_,m){return '<option value="'+m+'"'+(m===i?' selected':'')+'>'+esc(t.day.replace('{n}',m+1))+'</option>'}).join('')+'</select>':'')+
               '<button type="button" class="ic" data-a="rm" data-k="'+p.id+'" aria-label="'+esc(t.rm+': '+p.n)+'">✕</button></span></li>'}).join('')+'</ol><p class="noprint"><a href="'+esc(gmaps(z,ps))+'" target="_blank" rel="noopener">'+esc(t.route)+'</a></p>':'<p class="note">'+esc(t.empty)+'</p>')+
           '<textarea class="noprint" rows="2" maxlength="600" data-n="'+i+'" data-f="n-'+i+'" aria-label="'+esc(t.note+' · '+t.day.replace('{n}',i+1))+'" placeholder="'+esc(t.note)+'">'+esc(cur.n[i]||'')+'</textarea><p class="pn">'+esc(cur.n[i]||'')+'</p></li>'}).join('')+'</ol>'+
-        '<div class="box noprint tend"><div class="tact"><button type="button" data-a="print">'+esc(t.print)+'</button><a class="btn" href="'+esc(cur.dia?T.diary+'?id='+encodeURIComponent(cur.dia):T.diaries+'?trip='+cur.id)+'">'+esc(cur.dia?t.diaO:t.dia)+'</a></div><p class="note">'+esc(t.diaN)+'</p></div>';
+        '<div class="box noprint tend"><label class="pck"><input type="checkbox" id="tpm"'+(pmap?' checked':'')+'> <span>'+esc(t.pmap)+'<small>'+esc(t.pmapN)+'</small></span></label><div class="tact"><button type="button" data-a="print">'+esc(t.print)+'</button><a class="btn" href="'+esc(cur.dia?T.diary+'?id='+encodeURIComponent(cur.dia):T.diaries+'?trip='+cur.id)+'">'+esc(cur.dia?t.diaO:t.dia)+'</a></div><p class="note">'+esc(t.diaN)+'</p></div>';
     }else h+='<p class="note">'+esc(t.none)+'</p>';
     if(sv)h+='<p class="noprint"><button type="button" class="lnk" data-a="del">'+esc(t.rmT)+'</button></p>';
     el.innerHTML=h;
@@ -167,7 +167,12 @@
     else if(act==='undo'){cur.d=JSON.parse(undo);undo=null;ok()}
     else if(act==='up'||act==='down'){var j=w[1]+(act==='up'?-1:1);d.splice(w[1],1);d.splice(j,0,k);ok()}
     else if(act==='rm'){d.splice(w[1],1);ok()}
-    else if(act==='print')window.print();
+    else if(act==='print'){
+      if(!pmap){var o=el.querySelector('.pmap');if(o)o.remove();return window.print()}
+      a.disabled=true;a.textContent=t.pwait;
+      var rows=cur.d.map(function(d,i){return d.length?[COL[i],'',t.day.replace('{n}',i+1)]:null}).filter(Boolean);
+      window.MMMap.print(el.querySelector('h1'),pts(),rows,{line:true,t:t}).then(function(){a.disabled=false;a.textContent=t.print;window.print()});
+    }
     else if(act==='del'){var p=a.parentNode;p.innerHTML='<span role="alert">'+esc(t.rmQ)+'</span> <button type="button" data-a="delok">'+esc(t.yes)+'</button> <button type="button" class="ic" data-a="delno">'+esc(t.no)+'</button>';p.querySelector('[data-a=delno]').focus()}
     else if(act==='delno')render();
     else if(act==='delok'){store(all().filter(function(y){return y.id!==cur.id}));list();scrollTo(0,0)}
@@ -178,7 +183,8 @@
   });
   el.addEventListener('change',function(e){
     var i=e.target;
-    if(i.id==='tst'){cur.s=i.value;ok()}
+    if(i.id==='tpm')pmap=i.checked;
+    else if(i.id==='tst'){cur.s=i.value;ok()}
     else if(i.type==='checkbox'){var w=find(i.value);undo=null;if(w)cur.d[w[0]].splice(w[1],1);else put(cur,A[cur.c].k,i.value);ok()}
     else if(i.tagName==='SELECT'){var v=find(i.getAttribute('data-k'));undo=null;cur.d[v[0]].splice(v[1],1);cur.d[+i.value].push(i.getAttribute('data-k'));ok()}
   });
