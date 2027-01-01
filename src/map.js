@@ -36,14 +36,15 @@
       api.set(ps,o.line);return api;
     });
   }
-  /* mappa per la stampa e il PDF: dimensioni fisse, fuori dallo schermo finché non si stampa. ps: come sopra; rows: [[colore, numero, testo]] per la legenda.
+  /* mappe per la stampa e il PDF (ms: [{after, ps, rows}]), una dopo ogni elemento "after": dimensioni fisse, fuori dallo schermo finché non si stampa. ps: come sopra; rows: [[colore, numero, testo]] per la legenda.
      Lo sfondo si scarica adesso, su richiesta di chi stampa. Se non arriva (niente rete) si stampa senza mappa. */
-  function print(after,ps,rows,o){
-    var old=document.querySelector('.pmap');if(old)old.remove();
+  function clear(){document.querySelectorAll('.pmap').forEach(function(x){x.remove()})}
+  function print(ms,o){clear();return Promise.all(ms.map(function(m){return one(m.after,m.ps,m.rows||[],o)}))}
+  function one(after,ps,rows,o){
     var w=el('section','pmap'),box=el('div','mapbox'),near=ps.filter(function(p){return !p.out}),far=near.length?ps.filter(function(p){return p.out}):[];if(!near.length)near=ps;
     w.setAttribute('inert','');w.setAttribute('aria-hidden','true');w.appendChild(box);
     w.appendChild(el('p','pcr',o.t.pcr));
-    var l=el('p','pleg');rows.forEach(function(r){var s=el('span'),i=el('i','pin',r[1]);i.style.background=r[0];s.appendChild(i);s.appendChild(document.createTextNode(r[2]));l.appendChild(s)});w.appendChild(l);
+    if(o.small)w.className+=' small';var l=el('p','pleg');rows.forEach(function(r){var s=el('span'),i=el('i','pin',r[1]);i.style.background=r[0];s.appendChild(i);s.appendChild(document.createTextNode(r[2]));l.appendChild(s)});if(rows.length)w.appendChild(l);
     if(far.length)w.appendChild(el('p','pfar',o.t.pfar+' '+far.map(function(p){return p.n}).join(', ')));
     after.parentNode.insertBefore(w,after.nextSibling);
     var late=new Promise(function(r){setTimeout(r,12000)}),n=0;
@@ -58,7 +59,7 @@
       return new Promise(function(r){api.tiles.on('tileload',function(){n++});api.tiles.on('load',function(){setTimeout(r,150)})});
     })]).catch(function(){}).then(function(){if(!n)w.remove();return n>0});
   }
-  window.MMMap={draw:draw,print:print};
+  window.MMMap={draw:draw,print:print,clear:clear};
 
   /* guida di una città */
   var g=document.getElementById('gmap');

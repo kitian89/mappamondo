@@ -60,10 +60,10 @@
   // prima di stampare le foto devono essere tutte caricate
   pr.onclick=function(){
     pr.disabled=true;m.textContent=t.wait;var im=[].slice.call(document.querySelectorAll('.gp figure img'));im.forEach(function(i){i.loading='eager'});
-    var mp=$('tk-map'),G=window.GMAP,T=window.TRIP,o=document.querySelector('.pmap');if(o)o.remove();
+    var mp=$('tk-map'),G=window.GMAP,T=window.TRIP;if(window.MMMap)window.MMMap.clear();
     var map=mp.checked&&G&&T&&window.MMMap?function(){
       m.textContent=T.t.pwait;var c=function(p){return p.best?'#C2410C':'#0E7C86'},ps=G.p.map(function(p,i){return{id:p.id,n:p.n,ll:p.ll,out:p.out,num:i+1,col:c(p)}});
-      return window.MMMap.print($('gmap'),ps,G.p.map(function(p,i){return p.out?null:[c(p),i+1,p.n]}).filter(Boolean),{t:T.t});
+      return window.MMMap.print([{after:$('gmap'),ps:ps,rows:G.p.map(function(p,i){return p.out?null:[c(p),i+1,p.n]}).filter(Boolean)}],{t:T.t});
     }:function(){};
     Promise.race([Promise.all(im.map(function(i){return i.decode().catch(function(){})})),new Promise(function(r){setTimeout(r,15000)})]).then(map).then(function(){pr.disabled=false;d.close();window.print()});
   };

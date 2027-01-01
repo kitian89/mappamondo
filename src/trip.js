@@ -85,7 +85,7 @@
 
   /* ---------- pagina del viaggio ---------- */
   var el=$('trip');if(!el)return;
-  var A=null,cur=null,undo=null,api=null,pickOpen=null,pmap=true;
+  var A=null,cur=null,undo=null,api=null,pickOpen=null,pmap=true,mday=-1;
   fetch(T.data).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){A=j;
     Object.keys(A).forEach(function(c){A[c].k={};A[c].p.forEach(function(p){A[c].k[p.id]=p})});start()
   }).catch(function(e){if(e)console.error(e);el.innerHTML='<p class="note">'+esc(t.err)+'</p>'});
@@ -110,14 +110,15 @@
       '<h2>'+esc(t.new)+'</h2><div class="cgrid">'+Object.keys(A).map(function(c){var z=A[c];
       return '<a class="ctile mini" href="'+T.url+'?c='+c+'" data-c="'+c+'"><img src="'+esc(z.img)+'" alt="" loading="lazy" width="640" height="427"><span><b>'+esc(z.n)+'</b><span>'+esc(z.co)+'</span></span></a>'}).join('')+'</div><p class="note">'+esc(t.local)+'</p>';
   }
-  function show(x,first){cur=x;undo=null;api=null;pickOpen=!x.d.some(function(d){return d.length});go(MMTrip.get(x.id)?'?t='+x.id:'?c='+x.c);render();if(!first)scrollTo(0,0)}
+  function show(x,first){cur=x;undo=null;api=null;mday=-1;pickOpen=!x.d.some(function(d){return d.length});go(MMTrip.get(x.id)?'?t='+x.id:'?c='+x.c);render();if(!first)scrollTo(0,0)}
 
   function gmaps(z,ps){
     var q=function(p){return p.q},u='https://www.google.com/maps/',e=encodeURIComponent;
     if(ps.length===1)return u+'search/?api=1&query='+e(q(ps[0]));
     return u+'dir/?api=1&origin='+e(q(ps[0]))+'&destination='+e(q(ps[ps.length-1]))+(ps.length>2?'&waypoints='+e(ps.slice(1,-1).map(q).join('|')):'');
   }
-  function pts(){var z=A[cur.c],r=[];cur.d.forEach(function(d,i){d.forEach(function(k,j){var p=z.k[k];r.push({id:k,n:p.n,ll:p.ll,out:p.out,num:j+1,col:COL[i],g:i,sub:t.day.replace('{n}',i+1),img:p.img,href:p.st?'':z.u+'#p-'+k})})});return r}
+  // posti per la mappa: tutti, o solo quelli di un giorno (allora si inquadrano anche le gite fuori città)
+  function pts(only){var z=A[cur.c],r=[];cur.d.forEach(function(d,i){if(only>=0&&i!==only)return;d.forEach(function(k,j){var p=z.k[k];r.push({id:k,n:p.n,ll:p.ll,out:only>=0?0:p.out,num:j+1,col:COL[i],g:i,sub:t.day.replace('{n}',i+1),img:p.img,href:p.st?'':z.u+'#p-'+k})})});return r}
   function render(){
     var z=A[cur.c],on=[].concat.apply([],cur.d),any=on.length>0,sv=MMTrip.get(cur.id);
     var box=$('tmap'),act=document.activeElement,f=act&&el.contains(act)?act.getAttribute('data-f'):null;
@@ -139,16 +140,23 @@
               (cur.d.length>1?'<select data-k="'+p.id+'" data-f="to-'+p.id+'" aria-label="'+esc(t.to+': '+p.n)+'">'+cur.d.map(function(_,m){return '<option value="'+m+'"'+(m===i?' selected':'')+'>'+esc(t.day.replace('{n}',m+1))+'</option>'}).join('')+'</select>':'')+
               '<button type="button" class="ic" data-a="rm" data-k="'+p.id+'" aria-label="'+esc(t.rm+': '+p.n)+'">✕</button></span></li>'}).join('')+'</ol><p class="noprint"><a href="'+esc(gmaps(z,ps))+'" target="_blank" rel="noopener">'+esc(t.route)+'</a></p>':'<p class="note">'+esc(t.empty)+'</p>')+
           '<textarea class="noprint" rows="2" maxlength="600" data-n="'+i+'" data-f="n-'+i+'" aria-label="'+esc(t.note+' · '+t.day.replace('{n}',i+1))+'" placeholder="'+esc(t.note)+'">'+esc(cur.n[i]||'')+'</textarea><p class="pn">'+esc(cur.n[i]||'')+'</p></li>'}).join('')+'</ol>'+
-        '<div class="box noprint tend"><label class="pck"><input type="checkbox" id="tpm"'+(pmap?' checked':'')+'> <span>'+esc(t.pmap)+'<small>'+esc(t.pmapN)+'</small></span></label><div class="tact"><button type="button" data-a="print">'+esc(t.print)+'</button><a class="btn" href="'+esc(cur.dia?T.diary+'?id='+encodeURIComponent(cur.dia):T.diaries+'?trip='+cur.id)+'">'+esc(cur.dia?t.diaO:t.dia)+'</a></div><p class="note">'+esc(t.diaN)+'</p></div>';
+        '<div class="box noprint tend"><label class="pck"><input type="checkbox" id="tpm"'+(pmap?' checked':'')+'> <span>'+esc(t.pmapD)+'<small>'+esc(t.pmapN)+'</small></span></label><div class="tact"><button type="button" data-a="print">'+esc(t.print)+'</button><a class="btn" href="'+esc(cur.dia?T.diary+'?id='+encodeURIComponent(cur.dia):T.diaries+'?trip='+cur.id)+'">'+esc(cur.dia?t.diaO:t.dia)+'</a></div><p class="note">'+esc(t.diaN)+'</p></div>';
     }else h+='<p class="note">'+esc(t.none)+'</p>';
     if(sv)h+='<p class="noprint"><button type="button" class="lnk" data-a="del">'+esc(t.rmT)+'</button></p>';
     el.innerHTML=h;
     var mh=$('tmaph');
     if(mh){
-      if(api&&box){mh.appendChild(box);api.set(pts(),true,true)}
+      if(api&&box){
+        var was=mday;if(mday>=0&&!(cur.d[mday]||[]).length)mday=-1;
+        mh.innerHTML=chips();mh.appendChild(box);api.set(pts(mday),true,was===mday);
+      }
       else{api=null;mh.innerHTML='<button type="button" class="ic" data-a="map">'+esc(t.map)+'</button><p class="note">'+esc(t.mnote)+'</p>'}
     }else api=null;
     if(f){var b=el.querySelector('[data-f="'+f+'"]');if(b&&b.disabled)b=b.parentNode.querySelector('button:not(:disabled)');if(b)b.focus({preventScroll:true})}
+  }
+  function chips(){
+    var b=function(i,x){return '<button type="button" class="chip'+(i===mday?' on':'')+'" data-a="mday" data-i="'+i+'" data-f="md-'+i+'" aria-pressed="'+(i===mday)+'"'+(i>=0?' style="--c:'+COL[i]+'"':'')+'>'+(i>=0?'<i></i>':'')+esc(x)+'</button>'};
+    return '<div class="mdays">'+b(-1,t.mall)+cur.d.map(function(d,i){return d.length?b(i,t.day.replace('{n}',i+1)):''}).join('')+'</div>';
   }
   function find(k){for(var i=0;i<cur.d.length;i++){var j=cur.d[i].indexOf(k);if(j>-1)return[i,j]}}
   function ok(){save(cur);go('?t='+cur.id);render()}
@@ -158,7 +166,7 @@
     if(a.hasAttribute('data-t')){e.preventDefault();var x=MMTrip.get(a.getAttribute('data-t'));clean(x);return show(x)}
     if(a.hasAttribute('data-c')){e.preventDefault();var c=a.getAttribute('data-c');return show(blank(c,A[c].days))}
     var k=a.getAttribute('data-k'),w=k&&find(k),d=w&&cur.d[w[0]],act=a.getAttribute('data-a');
-    if(act!=='map'&&act!=='print'&&act!=='del'&&act!=='undo')undo=null;
+    if(act!=='map'&&act!=='mday'&&act!=='print'&&act!=='del'&&act!=='undo')undo=null;
     if(act==='list'){e.preventDefault();list();scrollTo(0,0)}
     else if(act==='less'){var z=cur.d.pop(),n=cur.n.splice(cur.d.length,1)[0],l=cur.d.length-1;cur.d[l]=cur.d[l].concat(z);if(n)cur.n[l]=((cur.n[l]?cur.n[l]+'\n':'')+n).slice(0,600);ok()}
     else if(act==='more'){cur.d.push([]);ok()}
@@ -168,17 +176,19 @@
     else if(act==='up'||act==='down'){var j=w[1]+(act==='up'?-1:1);d.splice(w[1],1);d.splice(j,0,k);ok()}
     else if(act==='rm'){d.splice(w[1],1);ok()}
     else if(act==='print'){
-      if(!pmap){var o=el.querySelector('.pmap');if(o)o.remove();return window.print()}
+      window.MMMap.clear();if(!pmap)return window.print();
       a.disabled=true;a.textContent=t.pwait;
-      var rows=cur.d.map(function(d,i){return d.length?[COL[i],'',t.day.replace('{n}',i+1)]:null}).filter(Boolean);
-      window.MMMap.print(el.querySelector('h1'),pts(),rows,{line:true,t:t}).then(function(){a.disabled=false;a.textContent=t.print;window.print()});
+      // una mappa per giorno, inquadrata sui posti di quel giorno
+      var ms=[];el.querySelectorAll('.tdays>li').forEach(function(li,i){if(cur.d[i].length)ms.push({after:li.querySelector('h2'),ps:pts(i)})});
+      window.MMMap.print(ms,{line:true,small:true,t:t}).then(function(){a.disabled=false;a.textContent=t.print;window.print()});
     }
     else if(act==='del'){var p=a.parentNode;p.innerHTML='<span role="alert">'+esc(t.rmQ)+'</span> <button type="button" data-a="delok">'+esc(t.yes)+'</button> <button type="button" class="ic" data-a="delno">'+esc(t.no)+'</button>';p.querySelector('[data-a=delno]').focus()}
     else if(act==='delno')render();
     else if(act==='delok'){store(all().filter(function(y){return y.id!==cur.id}));list();scrollTo(0,0)}
+    else if(act==='mday'){mday=+a.getAttribute('data-i');api.map.closePopup();api.set(pts(mday),true);var q=$('tmaph').querySelector('.mdays');q.outerHTML=chips();$('tmaph').querySelector('[data-i="'+mday+'"]').focus({preventScroll:true})}
     else if(act==='map'){
       a.disabled=true;var h=$('tmaph'),b=document.createElement('div');b.id='tmap';b.className='mapbox';b.setAttribute('role','region');b.setAttribute('aria-label',t.mt);h.insertBefore(b,h.firstChild);
-      window.MMMap.draw(b,pts(),{card:t.card,line:true}).then(function(m){api=m;h.innerHTML='';h.appendChild(b)}).catch(function(){b.remove();a.disabled=false;h.querySelector('.note').textContent=t.merr});
+      window.MMMap.draw(b,pts(),{card:t.card,line:true}).then(function(m){api=m;h.innerHTML=chips();h.appendChild(b)}).catch(function(){b.remove();a.disabled=false;h.querySelector('.note').textContent=t.merr});
     }
   });
   el.addEventListener('change',function(e){
