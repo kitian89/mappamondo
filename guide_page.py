@@ -78,18 +78,26 @@ def intro(g, l):
             f'<dl class="gf">{facts}</dl>')
 
 
+def cover(cid, g, base, lazy=''):
+    """Foto della scheda. Quelle verticali (torri, statue) si vedono intere: ai lati continua il bordo della foto, allungato e sfocato."""
+    k = g.get('cover') or g['places'][0]['id']
+    c = g['credits'].get(k)
+    if not c:
+        return ''
+    img = f'<img src="{base}/assets/guides/{cid}/{k}.webp" alt=""{lazy} width="{c["w"]}" height="{c["h"]}">'
+    return f'<div class="cfit">{img}{img}{img}</div>' if c['w'] < c['h'] else img
+
+
 def mini(cid, g, l, href, name, sub, base, tags, teaser):
     """Scheda piccola con foto, nome e stato (home e Destinazioni)."""
-    k = g.get('cover') or g['places'][0]['id']
-    img = f'<img src="{base}/assets/guides/{cid}/{k}.webp" alt="" loading="lazy" width="{g["credits"][k]["w"]}" height="{g["credits"][k]["h"]}">' if k in g['credits'] else ''
+    img = cover(cid, g, base, ' loading="lazy"')
     tz = f'<i>{e(g[l]["teaser"])}</i>' if teaser else ''
     return f'<a class="ctile mini" data-tags="{e(" ".join(tags))}" href="{href}">{img}<span><b>{e(name)}</b><span>{e(sub)}</span>{tz}</span></a>'
 
 
 def card(cid, g, l, href, name, base):
     """Scheda della citta' nella pagina dello stato."""
-    k = g.get('cover') or g['places'][0]['id']
-    img = f'<img src="{base}/assets/guides/{cid}/{k}.webp" alt="" width="{g["credits"][k]["w"]}" height="{g["credits"][k]["h"]}">' if k in g['credits'] else ''
+    img = cover(cid, g, base)
     return f'<a class="ctile" href="{href}">{img}<span><b>{e(name)}</b><span>{e(g[l]["teaser"])}</span><em>{e(L[l]["full"])} →</em></span></a>'
 
 
@@ -173,7 +181,7 @@ def trip_data(cid, g, l, city, base):
     ps = [{'id': p['id'], 'n': p['n'], 'a': p['a'], 'll': p['ll'], 'img': img(p['id']), 'q': f'{p.get("q", p["n"])}, ' + (p['a'] if p.get('out') else city),
            **({'out': 1} if p.get('out') else {}), **({'must': 1} if i < g.get('must', 0) else {})} for i, p in enumerate(places(g, l))]
     ps += [{'id': k, 'n': s['n'], 'll': s['ll'], 'q': s['q'], 'st': 1} for k, s in g.get('stops', {}).items()]
-    return {'img': f'{base}/assets/guides/{cid}/{g.get("cover") or g["places"][0]["id"]}.webp', 'days': g['quiz']['days'][0], 'p': ps, 'plans': [[g['itin'][i] for i in ds] for ds in g['plans']]}
+    return {'ph': cover(cid, g, base, ' loading="lazy"'), 'img': f'{base}/assets/guides/{cid}/{g.get("cover") or g["places"][0]["id"]}.webp', 'days': g['quiz']['days'][0], 'p': ps, 'plans': [[g['itin'][i] for i in ds] for ds in g['plans']]}
 
 
 def render(cid, g, l, city, base):
@@ -190,7 +198,8 @@ def render(cid, g, l, city, base):
         cr, fig, th = g['credits'].get(p['id']), '', ''
         if cr:
             lic = f'<a href="{e(cr["license_url"])}" rel="noopener" target="_blank">{e(cr["license"])}</a>' if cr.get('license_url') else e(cr['license'])
-            fig = (f'<figure><img src="{base}/assets/guides/{cid}/{p["id"]}.webp" alt="{e(p["n"])}" width="{cr["w"]}" height="{cr["h"]}" loading="lazy" decoding="async">'
+            crop = ' class="crop"' if cr['w'] < 1.3 * cr['h'] and not p.get('tall') else ''   # sul telefono si accorcia; non i soggetti alti (`tall`)
+            fig = (f'<figure{crop}><img src="{base}/assets/guides/{cid}/{p["id"]}.webp" alt="{e(p["n"])}" width="{cr["w"]}" height="{cr["h"]}" loading="lazy" decoding="async">'
                    f'<figcaption>{e(t["photo"])} · <a href="{e(cr["source"])}" rel="noopener" target="_blank">{e(cr["author"])}</a>, {lic}{" (" + t["cut"] + ")" if cr.get("edited") else ""}</figcaption></figure>')
         if cr:
             th = f'<img src="{base}/assets/guides/{cid}/s/{p["id"]}.webp" alt="" width="192" height="192" loading="lazy" decoding="async">'

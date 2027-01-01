@@ -82,7 +82,7 @@ Gli indirizzi si ricavano dai nomi: se cambi un nome, cambia anche l'indirizzo. 
 ## Guide complete delle città (`guides/`)
 Una città con il file `guides/<id>.json` ha la pagina completa (posti, quando andare, meteo, itinerari, dove dormire, cibo, trasporti, costi, consigli); le altre restano nella versione breve.
 
-`places` è in ordine di importanza; i primi `must` posti hanno l’etichetta «Da non perdere». La foto delle schede è quella del primo posto, o del posto indicato in `cover`.
+`places` è in ordine di importanza; i primi `must` posti hanno l’etichetta «Da non perdere». La foto delle schede è quella del primo posto, o del posto indicato in `cover`. Le foto verticali nelle schede si vedono intere, con il bordo allungato e sfocato ai lati. `"tall": 1` in un posto (torri, statue, facciate alte) evita il taglio della foto sul telefono; la sua miniatura in `s/` va ritagliata partendo dall’alto.
 
 Campi facoltativi: `notice` in ogni lingua (titolo, testi, link) mostra un avviso datato sopra la guida, per i paesi sconsigliati; `far: "driving"` fa partire in auto i percorsi delle gite. A sud dell’equatore le `seasons` cominciano dalla primavera di settembre.
 

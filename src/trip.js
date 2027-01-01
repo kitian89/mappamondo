@@ -108,7 +108,7 @@
     el.innerHTML='<h1>'+esc(t.title)+'</h1><p class="sub">'+esc(t.intro)+'</p>'+(a.length?'<h2>'+esc(t.mine)+'</h2><div class="grid">'+a.map(function(x){
       return '<a class="tile" href="'+T.url+'?t='+x.id+'" data-t="'+x.id+'"><b>'+esc(name(x))+'</b><span>'+esc(nDays(x.d.length)+(x.s?' · '+dayDate(x,0):''))+'</span></a>'}).join('')+'</div>':'')+
       '<h2>'+esc(t.new)+'</h2><div class="cgrid">'+Object.keys(A).map(function(c){var z=A[c];
-      return '<a class="ctile mini" href="'+T.url+'?c='+c+'" data-c="'+c+'"><img src="'+esc(z.img)+'" alt="" loading="lazy" width="640" height="427"><span><b>'+esc(z.n)+'</b><span>'+esc(z.co)+'</span></span></a>'}).join('')+'</div><p class="note">'+esc(t.local)+'</p>';
+      return '<a class="ctile mini" href="'+T.url+'?c='+c+'" data-c="'+c+'">'+z.ph+'<span><b>'+esc(z.n)+'</b><span>'+esc(z.co)+'</span></span></a>'}).join('')+'</div><p class="note">'+esc(t.local)+'</p>';
   }
   function show(x,first){cur=x;undo=null;api=null;mday=-1;pickOpen=!x.d.some(function(d){return d.length});go(MMTrip.get(x.id)?'?t='+x.id:'?c='+x.c);render();if(!first)scrollTo(0,0)}
 
