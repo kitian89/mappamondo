@@ -58,7 +58,8 @@ Con questa strada GitHub rigenera e ripubblica il sito **ogni ora**: legge da Su
    - *Secrets*: `SUPABASE_URL` e `SUPABASE_ANON_KEY` (Project URL e chiave "anon public" di Supabase);
    - *Variables*: `SITE_URL` (es. `https://tuonome.github.io`) e `BASE_PATH` (es. `/nome-repo`; lascialo vuoto se usi un dominio tuo alla radice).
 5. Scheda **Actions → deploy → Run workflow**. Dopo un paio di minuti il sito è online; poi si aggiorna da solo ogni ora e a ogni modifica.
-6. Per un dominio tuo: **Settings → Pages → Custom domain**. Invia `https://tuodominio/sitemap.xml` a Google Search Console.
+6. Per un dominio tuo: **Settings → Pages → Custom domain**, poi imposta `SITE_URL` sul nuovo indirizzo (es. `https://tuodominio.it`), cancella `BASE_PATH` e rilancia il deploy: sitemap, robots.txt e link si aggiornano da soli.
+7. Invia `sitemap.xml` a Google Search Console, meglio dopo aver messo il dominio definitivo. In una sottocartella (`/mappamondo`) i motori non leggono `robots.txt`, che vale solo alla radice del dominio, quindi non trovano la sitemap da soli.
 
 Il lavoro orario interroga Supabase, quindi tiene anche sveglio il progetto gratuito (non serve più un file a parte).
 Se un'esecuzione fallisce (per esempio Supabase non risponde) resta online la versione precedente.

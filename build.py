@@ -846,7 +846,7 @@ for alts, lastmod in pages_for_sitemap:
                   + f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{alts["it"]}"/></url>')
 sm.append('</urlset>')
 write('sitemap.xml', '\n'.join(sm))
-write('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+write('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}{BASE}/sitemap.xml\n')
 write('.nojekyll', '')
 
 for l in LANGS:
